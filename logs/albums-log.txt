@@ -1,54 +1,35 @@
-goncourt 130
-renaudot 102
-palme-or 89
-oscar-film 98
-cesar-film 37
-  retry 1 HTTP Error 504: Gateway Timeout
-  retry 2 HTTP Error 502: Bad Gateway
-  retry 3 HTTP Error 504: Gateway Timeout
-  retry 4 HTTP Error 502: Bad Gateway
-  FAILED
-saga-james-bond 0
-  retry 1 HTTP Error 504: Gateway Timeout
-  retry 2 HTTP Error 500: Internal Server Error
-  retry 3 HTTP Error 504: Gateway Timeout
-  retry 4 HTTP Error 504: Gateway Timeout
-  FAILED
-saga-star-wars 0
-  retry 1 HTTP Error 504: Gateway Timeout
-  retry 2 HTTP Error 504: Gateway Timeout
-  retry 3 HTTP Error 500: Internal Server Error
-  retry 4 HTTP Error 500: Internal Server Error
-  FAILED
-saga-harry-potter 0
-  retry 1 HTTP Error 504: Gateway Timeout
-saga-seigneur-anneaux 4
-  retry 1 HTTP Error 504: Gateway Timeout
-  retry 2 HTTP Error 504: Gateway Timeout
-  retry 3 HTTP Error 504: Gateway Timeout
-  retry 4 HTTP Error 504: Gateway Timeout
-  FAILED
-saga-hunger-games 0
-  retry 1 HTTP Error 502: Bad Gateway
-saga-mission-impossible 8
+goncourt 130 1s
+renaudot 102 4s
+palme-or 89 12s
+oscar-film 98 6s
+cesar-film 37 8s
   retry 1 HTTP Error 429: Too Many Requests
-  retry 2 HTTP Error 504: Gateway Timeout
-  retry 3 HTTP Error 504: Gateway Timeout
-  retry 4 HTTP Error 504: Gateway Timeout
-  FAILED
-saga-rocky 0
-  retry 1 HTTP Error 502: Bad Gateway
-  retry 2 HTTP Error 504: Gateway Timeout
-  retry 3 HTTP Error 504: Gateway Timeout
-  retry 4 HTTP Error 504: Gateway Timeout
-  FAILED
-saga-indiana-jones 0
-  retry 1 HTTP Error 504: Gateway Timeout
-  retry 2 HTTP Error 504: Gateway Timeout
-  retry 3 HTTP Error 502: Bad Gateway
-  retry 4 HTTP Error 429: Too Many Requests
-  FAILED
-saga-marvel 0
-  retry 1 HTTP Error 504: Gateway Timeout
-  retry 2 HTTP Error 502: Bad Gateway
-  retry 3 HTTP Error 504: Gateway Timeout
+saga-james-bond 27 11s
+saga-star-wars 22 2s
+saga-harry-potter 8 5s
+saga-seigneur-anneaux 4 8s
+saga-hunger-games 6 0s
+saga-mission-impossible 9 13s
+saga-rocky 9 0s
+saga-indiana-jones 12 0s
+saga-marvel 42 1s
+saga-fast-furious 10 7s
+saga-pirates-caraibes 5 1s
+saga-toy-story 7 0s
+real-scorsese 44 3s
+real-tarantino 0 0s
+real-kubrick 14 1s
+real-nolan 0 2s
+real-truffaut 22 5s
+real-miyazaki 0 0s
+real-spielberg 41 3s
+real-coppola 32 0s
+real-wes-anderson 14 19s
+real-villeneuve 16 7s
+genre-gangsters 30 6s
+genre-western 30 27s
+genre-sf 0 0s
+genre-horreur 0 3s
+genre-animation 40 5s
+genre-noel 25 7s
+genre-casse 0 1s
