@@ -9,16 +9,16 @@ UA = 'sixseven-things/1.0 (https://github.com/qcopps/sixseven-osm-data; album li
 OUT = sys.argv[1] if len(sys.argv) > 1 else 'data/things/albums'
 
 
-def run(q, tries=4):
+def run(q, tries=2):
     data = urllib.parse.urlencode({'query': q, 'format': 'json'}).encode()
     for i in range(tries):
         try:
             req = urllib.request.Request(EP, data=data, headers={'User-Agent': UA, 'Accept': 'application/sparql-results+json'})
-            with urllib.request.urlopen(req, timeout=180) as r:
+            with urllib.request.urlopen(req, timeout=70) as r:
                 return json.load(r)['results']['bindings']
         except Exception as e:
             print('  retry', i + 1, e, flush=True)
-            time.sleep(20 * (i + 1))
+            time.sleep(10)
     print('  FAILED', flush=True)
     return []
 
@@ -45,8 +45,8 @@ PRIZE = '''SELECT ?item (MAX(?sl0) AS ?sl) (SAMPLE(?fr0) AS ?fr) (SAMPLE(?en0) A
 } GROUP BY ?item ORDER BY ?y'''
 
 SAGA = '''SELECT ?item (MAX(?sl0) AS ?sl) (SAMPLE(?fr0) AS ?fr) (SAMPLE(?en0) AS ?en) (MIN(YEAR(?d)) AS ?y) (SAMPLE(?cr0) AS ?cr) WHERE {
-  ?item wdt:P31 ?cls . VALUES ?cls { wd:Q11424 wd:Q24869 wd:Q202866 }
-  ?item wdt:P179 ?s . ?s rdfs:label ?sname FILTER(lang(?sname) = "en" && CONTAINS(LCASE(?sname), "%s"))
+  ?s rdfs:label "%s"@en .
+  ?item wdt:P8345|wdt:P179 ?s ; wdt:P31 ?cls . VALUES ?cls { wd:Q11424 wd:Q24869 wd:Q202866 }
   OPTIONAL { ?item wdt:P577 ?d }
   OPTIONAL { ?item wdt:P57 ?c . ?c rdfs:label ?cr0 FILTER(lang(?cr0) = "fr") }
   %s
@@ -74,18 +74,18 @@ JOBS = [
     ('palme-or', PRIZE % ("Palme d'or", 'wdt:P57', LABELS)),
     ('oscar-film', PRIZE % ('Oscar du meilleur film', 'wdt:P57', LABELS)),
     ('cesar-film', PRIZE % ('César du meilleur film', 'wdt:P57', LABELS)),
-    ('saga-james-bond', SAGA % ('james bond', LABELS)),
-    ('saga-star-wars', SAGA % ('star wars', LABELS)),
-    ('saga-harry-potter', SAGA % ('harry potter', LABELS)),
-    ('saga-seigneur-anneaux', SAGA % ('lord of the rings', LABELS)),
-    ('saga-hunger-games', SAGA % ('hunger games', LABELS)),
-    ('saga-mission-impossible', SAGA % ('mission: impossible', LABELS)),
-    ('saga-rocky', SAGA % ('rocky', LABELS)),
-    ('saga-indiana-jones', SAGA % ('indiana jones', LABELS)),
-    ('saga-marvel', SAGA % ('marvel cinematic universe', LABELS)),
-    ('saga-fast-furious', SAGA % ('fast & furious', LABELS)),
-    ('saga-pirates-caraibes', SAGA % ('pirates of the caribbean', LABELS)),
-    ('saga-toy-story', SAGA % ('toy story', LABELS)),
+    ('saga-james-bond', SAGA % ('James Bond', LABELS)),
+    ('saga-star-wars', SAGA % ('Star Wars', LABELS)),
+    ('saga-harry-potter', SAGA % ('Harry Potter', LABELS)),
+    ('saga-seigneur-anneaux', SAGA % ('The Lord of the Rings', LABELS)),
+    ('saga-hunger-games', SAGA % ('The Hunger Games', LABELS)),
+    ('saga-mission-impossible', SAGA % ('Mission: Impossible', LABELS)),
+    ('saga-rocky', SAGA % ('Rocky', LABELS)),
+    ('saga-indiana-jones', SAGA % ('Indiana Jones', LABELS)),
+    ('saga-marvel', SAGA % ('Marvel Cinematic Universe', LABELS)),
+    ('saga-fast-furious', SAGA % ('Fast & Furious', LABELS)),
+    ('saga-pirates-caraibes', SAGA % ('Pirates of the Caribbean', LABELS)),
+    ('saga-toy-story', SAGA % ('Toy Story', LABELS)),
     ('real-scorsese', DIRECTOR % ('Martin Scorsese', LABELS)),
     ('real-tarantino', DIRECTOR % ('Quentin Tarantino', LABELS)),
     ('real-kubrick', DIRECTOR % ('Stanley Kubrick', LABELS)),
@@ -112,6 +112,7 @@ def main():
     for key, q in JOBS:
         if only and key not in only:
             continue
+        t0 = time.time()
         rows = run(q)
         with open(os.path.join(OUT, f'{key}.tsv'), 'w', encoding='utf-8') as fh:
             for b in rows:
@@ -119,7 +120,7 @@ def main():
                     continue
                 vals = [v(b, 'item').rsplit('/', 1)[-1], v(b, 'sl'), v(b, 'fr'), v(b, 'en'), v(b, 'y'), v(b, 'cr')]
                 fh.write('\t'.join(x.replace('\t', ' ').replace('\n', ' ') for x in vals) + '\n')
-        print(key, len(rows), flush=True)
+        print(key, len(rows), f'{time.time()-t0:.0f}s', flush=True)
         time.sleep(4)
 
 
