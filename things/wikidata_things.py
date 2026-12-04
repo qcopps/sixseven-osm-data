@@ -21,16 +21,16 @@ FAM = {
     'album': (['Q482994', 'Q208569', 'Q209939'], 10, 4000, 'wdt:P175', 'wdt:P577'),
     'jeu_societe': (['Q131436', 'Q142714', 'Q1643932'], 6, 1500, 'wdt:P287|wdt:P50', 'wdt:P577'),
     'jeu_video': (['Q7889'], 20, 5000, 'wdt:P178', 'wdt:P577'),
-    'spectacle': (['Q2743', 'Q1344', 'Q25379', 'Q1143604'], 10, 2000, 'wdt:P86|wdt:P50|wdt:P170', 'wdt:P577|wdt:P1191'),
-    'festival': (['Q868557', 'Q220505', 'Q132241', 'Q27968055'], 5, 2000, None, 'wdt:P571'),
-    'club': (['Q476028', 'Q6979593', 'Q13393265', 'Q4498974', 'Q14752149', 'Q17156793', 'Q1478437'], 8, 5000, None, 'wdt:P571'),
+    'spectacle': (['Q2743', 'Q1344', 'Q25379', 'Q1371849'], 10, 2000, 'wdt:P86', None),
+    'festival': (['Q868557', 'Q220505', 'Q132241'], 5, 2000, None, 'wdt:P571'),
+    'club': (['Q476028', 'Q6979593', 'Q13393265', 'Q4498974', 'Q14752149', 'Q17156793'], 8, 5000, None, 'wdt:P571'),
 }
 # artists: bands and people whose occupation is music
 ART_BANDS = ['Q215380', 'Q5741069', 'Q9212979', 'Q2088357']
 ART_JOBS = ['Q177220', 'Q2252262', 'Q639669', 'Q130857', 'Q488205', 'Q36834', 'Q753110']
 # dishes and drinks: instance or subclass of these
-PLAT = ['Q746549', 'Q182940', 'Q477248', 'Q28803', 'Q41415', 'Q9266', 'Q13276', 'Q10943', 'Q178', 'Q1047141', 'Q5873', 'Q12117', 'Q6663']
-BOISSON = ['Q134768', 'Q154', 'Q147538', 'Q8486', 'Q6097', 'Q44', 'Q282', 'Q3117929', 'Q178780', 'Q1092181', 'Q11030', 'Q4686819']
+PLAT = ['Q746549', 'Q182940', 'Q477248', 'Q28803', 'Q41415', 'Q9266', 'Q13276', 'Q10943', 'Q178', 'Q6663', 'Q177']
+BOISSON = ['Q134768', 'Q154', 'Q147538', 'Q8486', 'Q6097', 'Q44', 'Q282', 'Q178780']
 
 
 def run(q, tries=4):
@@ -101,6 +101,10 @@ def main():
             continue
         where = '?item wdt:P31 ?cls . VALUES ?cls { %s }' % ' '.join('wd:' + c for c in classes)
         write(fam, run(SELECT % (where, minsl, creator_clause(cr), date_clause(dt), limit)))
+        time.sleep(5)
+    if not only or 'club' in only:
+        rugby = run(SELECT % ('?item wdt:P641 wd:Q5849 ; wdt:P31/wdt:P279* wd:Q847017 .', 8, '', date_clause('wdt:P571'), 800))
+        write('club_rugby', rugby)
         time.sleep(5)
     if not only or 'artiste' in only:
         bands = run(SELECT % ('?item wdt:P31 ?cls . VALUES ?cls { %s }' % ' '.join('wd:' + c for c in ART_BANDS), 25, '', date_clause('wdt:P571'), 3000))
