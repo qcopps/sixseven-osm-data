@@ -1,0 +1,592 @@
+@type	@id	@lat	@lon	name	admin_level	postal_code	ref:INSEE	amenity	addr:housenumber	addr:postcode	addr:street	addr:place
+relation	1			Nesoddtangen	8		NO					
+node	293400220	59.8706074	10.6596563	Badeodden				beach				
+node	1608134657	59.8561915	10.6610885	Baker Nordby				bakery				
+node	2735789558	59.8682674	10.6549122	Hornstranda				beach				
+node	3220431982	59.8700129	10.6579705	Rødstua				hotel				
+node	12014757442	59.8707853	10.6569588	Backstube				bakery				
+way	154726787	59.8739536	10.6221036	Ytre Vassholmen				hotel				
+way	230768268	59.8780757	10.6233131	Møkkalassene naturreservat				nature_reserve				
+way	230768416	59.8734640	10.6207600	Ytre Vassholmen naturreservat				nature_reserve				
+way	491959276	59.8617536	10.6724609	Oksval				beach				
+relation	2			Oslo	8		NO					
+node	25416923	59.9133880	10.7285300	Vika kino				cinema				
+node	25416924	59.9134680	10.7328930	Klingenberg kino				cinema				
+node	25416925	59.9141220	10.7324630	Saga Kino				cinema				
+node	25715271	59.9182220	10.7397121	Scandic St. Olavs plass				hotel				
+node	28380722	59.9186550	10.7099610	Frogner kino				cinema				
+node	30310859	59.9357546	10.7115263	Det internasjonale barnekunstmuseet				museum				
+node	33245456	59.9394772	10.8291547	Thon Hotell Linne				hotel				
+node	33730394	59.9184460	10.7341080	Radisson Blu Scandinavia Hotel, Oslo				hotel				
+node	34693408	59.9137282	10.7322982	Chat Noir				theatre				
+node	34693409	59.9152186	10.7386249	Det Norske Teatret				theatre				
+node	60753744	59.9170003	10.7420746	MediInn Hotel Oslo				hotel				
+node	263710835	59.9220628	10.7594146	Rebell				nightclub				
+node	270315261	59.9078030	10.7357620	Norges hjemmefrontmuseum				museum				
+node	294016047	59.9196410	10.7344080	Scandic Holberg				hotel				
+node	305913819	59.9312730	10.7163630	Sporveismuseet				museum				
+node	307504199	59.9179070	10.7349390	Thon Hotel Europa				hotel				
+node	307505492	59.9137334	10.7394776	Grand Hotel				hotel				
+node	307508937	59.9323440	10.7126380	Chateau Neuf				theatre				
+node	311268459	59.9094670	10.7408580	Att Kvadraturen				hotel				
+node	325064284	59.9173752	10.7091982	Gimle Kino				cinema				
+node	325868329	59.9361726	10.7656686	Soria Moria				theatre				
+node	330082033	59.9239183	10.7030137	Bymuseet				museum				
+node	356345433	59.9156064	10.8049863	Scandic Helsfyr				hotel				
+node	358485761	59.9102940	10.7247580	Felix konferansesenter				cinema				
+node	361368848	59.9285740	10.7607330	Ringen Kino				cinema				
+node	376571925	59.9156730	10.7405000	Thon Hotel Rosenkrantz				hotel				
+node	376577902	59.9119370	10.7492140	Scandic Oslo City				hotel				
+node	392058686	59.9111600	10.7241130	Thon Hotel Vika Atrium				hotel				
+node	417226389	59.9201938	10.6828352	Scandic Sjølyst				hotel				
+node	441543677	59.9135420	10.7359174	Hotel Christiania Teater				hotel				
+node	441543679	59.9128370	10.7373750	Thon Hotel Cecil				hotel				
+node	450644117	59.9437020	10.7209260	Dana Bakeri				bakery				
+node	475861368	59.9175930	10.7580350	Anker Hotel				hotel				
+node	475861369	59.9170480	10.7576500	Anker Hostel				hotel				
+node	485125777	59.9749378	10.6647515	Voksenåsen hotell				hotel				
+node	615960458	59.9489905	10.7660543	Radisson Blu Hotel Nydalen				hotel				
+node	619018831	59.9289019	10.8186699	Quality Hotel 33				hotel				
+node	667383136	59.9111483	10.7407086	Radisson RED Oslo City Centre, A Verified Net Zero Hotel				hotel				
+node	667447334	59.9103470	10.7472430	Citybox Oslo				hotel				
+node	679406857	59.9133630	10.7528010	Thon Hotel Terminus				hotel				
+node	796491156	59.8924279	10.8829569	Donsbautaen				museum				
+node	836596664	59.9111520	10.7467970	Thon Hotel Astoria				hotel				
+node	838853686	59.9236202	10.7583527	Parkteatret Scene				theatre				
+node	842924350	59.9093690	10.7474280	Comfort Hotel Boersparken				hotel				
+node	847629728	59.9489688	10.7665923	Godt Brød				bakery				
+node	854462004	59.9349758	10.7646646	Backstube				bakery				
+node	855363455	59.9087590	10.7402270	Nasjonalmuseet - Arkitektur				museum				
+node	861277550	59.9327750	10.7681670	Trikkestallen				theatre				
+node	864946066	59.9143950	10.7418960	P-Hotels Oslo				hotel				
+node	865263980	59.9140650	10.7429100	Bake Me Up				bakery				
+node	931907584	59.9253176	10.7225571	Thon Hotel Gyldenløve				hotel				
+node	973793392	59.9028330	10.6986620	Norsk Maritimt Museum				museum				
+node	973857205	59.9206895	10.7281379	Cochs pensjonat				hotel				
+node	973857863	59.9185360	10.7321280	Thon Hotel Slottsparken				hotel				
+node	973872552	59.9229511	10.7223842	Ellingsens Pensjonat				hotel				
+node	1022397184	59.9112560	10.7620570	Dramatikkens hus				theatre				
+node	1141236227	59.9214032	10.6794177	Kanelsnurren				bakery				
+node	1198976219	59.9259043	10.7751497	Samson				bakery				
+node	1215969583	59.9136438	10.7667518	Madina Sweets				bakery				
+node	1246332420	59.9326240	10.7242180	Kristines Franske Fristelser				bakery				
+node	1288126595	59.8731613	10.8560791	Sagstua fritidshytte				hotel				
+node	1312713750	59.9276494	10.7317401	Godt Brød				bakery				
+node	1313234004	59.8738755	10.8114227	Symra kino				cinema				
+node	1363026029	59.9112850	10.7411740	First Hotel Millennium				hotel				
+node	1371627381	59.9161383	10.7253578	Dronningparken				park				
+node	1401414895	59.8984625	10.7736730	Topcamp Ekeberg				hotel				
+node	1416736874	59.9310120	10.7356028	Åpent Bakeri Adamstuen				bakery				
+node	1437766224	59.9147106	10.7403548	Hotell Bondeheimen				hotel				
+node	1602633933	59.9668357	10.8248510	Ole Høilands hule				museum				
+node	1664967162	59.9155642	10.7312163	Niels Henrik Abel				museum				
+node	1694634845	59.9222489	10.7510382	Scandic Hotel				hotel				
+node	1694639938	59.9216130	10.7523480	Dansens Hus				theatre				
+node	1728456802	59.9197770	10.7610330	Popsenteret				museum				
+node	1768125233	59.9776010	10.6558733	Lysebu				hotel				
+node	1787805252	59.9140968	10.7976432	Baker Hansen				bakery				
+node	1795411261	59.9416540	10.7591490	Norð Bjølsen				bakery				
+node	1884293696	59.9140900	10.7335210	Hotel Continental				hotel				
+node	1884362795	59.9143770	10.7412730	Scandic Grensen				hotel				
+node	1884426647	59.9125960	10.7369480	Scandic Victoria				hotel				
+node	1886462775	59.9123340	10.7530420	Backstube				bakery				
+node	1929813126	59.9151620	10.7397120	Hotel Bristol				hotel				
+node	1931359713	59.9069250	10.7219380	Astrup Fearnley Museet				museum				
+node	1951110158	59.9678707	10.7169726	Gaustadgruven flaggermusreservat				nature_reserve				
+node	1960919882	59.9076130	10.7209800	THE THIEF				hotel				
+node	1983640615	59.8829835	10.8454969	Kaffekos				bakery				
+node	1988631732	59.9143690	10.7187470	Nox				nightclub				
+node	1988991449	59.9162410	10.7115280	Hippo Social				nightclub				
+node	1989018368	59.9496120	10.7361930	Thon Hotel Ullevaal Stadion				hotel				
+node	2036733124	59.9154765	10.7517805	Sentrum Scene				theatre				
+node	2045497212	59.9212475	10.7272045	Mabou				nightclub				
+node	2260290567	59.9264195	10.6210594	Kanelsnurren				bakery				
+node	2348004237	59.9379880	10.7567260	Den Lille Kokosbollefabrikken				bakery				
+node	2381579436	59.9266750	10.7589689	W.B. Samson				bakery				
+node	2387753970	59.9386767	10.7656090	Det Andre Teatret				theatre				
+node	2452107755	59.9145400	10.7434550	Oslo Nye Centralteatret				theatre				
+node	2452107757	59.9144140	10.7397970	Oslo Nye Hovedscenen				theatre				
+node	2555016576	59.9095330	10.7457190	Cinemateket				cinema				
+node	2614490884	59.8818947	10.7843104	Åpent bakeri				bakery				
+node	2631575439	59.9161470	10.7407200	Baker Nordby				bakery				
+node	2785332973	59.9136586	10.7090479	Home Hotel Gabelshus				hotel				
+node	2785415247	59.9085296	10.7228564	PARADIS Gelateria Tjuvholmen				ice_cream				
+node	2785549850	59.9152542	10.7446471	22. juli-senteret				museum				
+node	2785847337	59.9190530	10.7333500	Backstube				bakery				
+node	2785848162	59.9140450	10.7386260	Karl Johan hotell				hotel				
+node	2785921067	59.9099470	10.7414060	K7 Hotel Oslo				hotel				
+node	2789321759	59.9308920	10.7557600	Arbeidermuseet				museum				
+node	2790244101	59.9273168	10.7668559	Bunks at Rode				hotel				
+node	2793878832	59.9152225	10.7883577	Happis				ice_cream				
+node	3235098313	59.9133084	10.7290900	Oslo Konserthus				theatre				
+node	3441434864	59.9099851	10.7280265	Hennig-Olsen				ice_cream				
+node	3441434869	59.9085864	10.7249601	Diplomis				ice_cream				
+node	3454575214	59.9263853	10.7084137	Annes Dukketeater				theatre				
+node	3566976493	59.9106410	10.7507000	Comfort Hotel Grand Central				hotel				
+node	3650497118	59.9130480	10.7632510	Interkulturelt museum				museum				
+node	3679537727	59.9300620	10.8684450	Radisson Blue Hotel & Conference Center, Oslo Alna				hotel				
+node	3712490725	59.9228260	10.7203230	Saga Hotel Oslo				hotel				
+node	3977735963	59.9264479	10.7757224	Backstube				bakery				
+node	4131364916	59.9177567	10.7365472	Smarthotel Oslo				hotel				
+node	4312299494	59.9201590	10.7528430	Blå				nightclub				
+node	4510536740	59.9103510	10.7670210	Nordic Black Theatre & Cafeteatret				theatre				
+node	4566940681	59.9199330	10.7527420	Ingensteds				nightclub				
+node	4637376887	59.9142808	10.7504213	Folketeatret				theatre				
+node	4639549997	59.9161025	10.7502771	Rockefeller Music Hall				music_venue				
+node	4665880832	59.9274276	10.7205291	Baker Hansen				bakery				
+node	4730614822	59.9143632	10.7373146	åpent bakeri				bakery				
+node	4736654304	59.9117035	10.7454904	Comfort Hotel Karl Johan				hotel				
+node	4738519186	59.9139807	10.7505941	Home Hotel Folketeateret				hotel				
+node	5015490124	59.9141673	10.7408032	Scandic Karl Johan				hotel				
+node	5141601838	59.9371055	10.7203522	Salen - Institutt for musikkvitenskap				theatre				
+node	5236963259	59.9307777	10.7097521	Bakeriet Colosseum				bakery				
+node	5392213996	59.9060883	10.7387308	Nasjonalmonumentet for krigens ofre 1940-45				museum				
+node	5412354900	59.9197830	10.7717140	Naturhistorisk museum				museum				
+node	5536011925	59.9219743	10.7520888	PARADIS Gelateria Mathallen				ice_cream				
+node	5632428622	59.9182071	10.6354711	Åpent Bakeri				bakery				
+node	5679245260	59.8989460	10.6781400	Senter for studier av Holocaust og livssynsminoriteter				museum				
+node	5865065935	59.9106862	10.7487686	Comfort Hotel Xpress Central Station				hotel				
+node	5865838773	59.9101930	10.7434888	Baker Hansen				bakery				
+node	5868561545	59.9122941	10.7191314	Guldsmeden Hotel				hotel				
+node	6083559611	59.9193320	10.7524618	Grusomhetens teater				theatre				
+node	6235965895	59.9140173	10.7557581	Thon Hotel Spectrum				hotel				
+node	6463659344	59.8691154	10.7184030	Langøyene				hotel				
+node	6490565573	59.9471407	10.7724778	Thon Hotel Storo				hotel				
+node	6550107258	59.9148506	10.7303251	Bake Me Up				bakery				
+node	6593517789	59.9646108	10.6666128	Skimuseet				museum				
+node	6593517790	59.9098172	10.7418568	Kreftforeningens Vitensenter				museum				
+node	6593517792	59.9116584	10.7670017	Brannmuseet i Oslo				museum				
+node	6593517795	59.9132799	10.7340478	The Viking Planet				museum				
+node	6593517797	59.9113605	10.6803409	Bygdø kongsgård				museum				
+node	6593517799	59.9668982	10.7841371	Telemuseet				museum				
+node	6593517800	59.9096410	10.7434020	Småflaskemuseet				museum				
+node	6593517801	59.9112029	10.7199527	Norsk tryllemuseum				museum				
+node	6593517802	59.9182871	10.7499149	Oslo skolemuseum				museum				
+node	6757226533	59.9361387	10.7655501	Nieu Scene				theatre				
+node	6757226534	59.9361090	10.7656590	Cosmopolite				theatre				
+node	6757226545	59.9364760	10.7653310	Sorialab				theatre				
+node	6757226546	59.9364370	10.7654530	Torshovloftet				theatre				
+node	6767271832	59.9124161	10.7362027	Hotel Verdandi				hotel				
+node	6780418993	59.9103260	10.7409450	Nordisk bibelmuseum				museum				
+node	6817579801	59.9114708	10.7451841	Bob W. ZSentralen				hotel				
+node	6817579805	59.9202344	10.7270162	Camillas hus				hotel				
+node	6817579806	59.9118823	10.7515141	Scandic Byporten				hotel				
+node	6817579807	59.9107333	10.7496017	Amerikalinjen				hotel				
+node	6833199604	59.9121480	10.7364410	sub.scene				nightclub				
+node	6836659194	59.9229740	10.7511060	NH Kontrast				hotel				
+node	7101264346	59.9147834	10.7755994	Backstube				bakery				
+node	7101291709	59.9144695	10.7755822	Mjøl				bakery				
+node	7118179979	59.9106277	10.7491471	The Little Bakery				bakery				
+node	7619934835	59.9268174	10.7941284	W. B. Samson				bakery				
+node	7810002134	59.9426114	10.8774877	Alnaparken				park				
+node	7836627235	59.9243240	10.6733870	LOKAL Harbitz Torg				market				
+node	8046314379	59.9116120	10.7304000	Nobels Fredssenter				museum				
+node	8071786980	59.9255330	10.7144089	Baker Rigal				bakery				
+node	8117540146	59.9170949	10.7451594	Schandorffs plass				park				
+node	8378548943	59.9081049	10.6845582	Hageteater				theatre				
+node	8653308017	59.9115250	10.7815280	Farine				bakery				
+node	8820605938	59.8804948	10.7646776	Bekkelagsbadet				beach				
+node	8900114419	59.9156019	10.7559685	Verdensbakeriet				bakery				
+node	9177182690	59.9206262	10.6822463	Baker Hansen				bakery				
+node	9200426623	59.9067045	10.7575144	Talormade				bakery				
+node	9209562842	59.9132986	10.7502099	Backstube				bakery				
+node	9549423817	59.9124689	10.7500425	Clarion Hotel The Hub				hotel				
+node	9557812431	59.9111750	10.7420360	Faksen Bar				nightclub				
+node	9810716521	59.8836451	10.7171597	Styrbord				hotel				
+node	9820788484	59.9277230	10.7094510	Skøytemuseet				museum				
+node	9833704376	59.8627309	10.7151573	Husbergøya				hotel				
+node	9851317250	59.9166190	10.7383460	Clarion Collection Hotel Savoy				hotel				
+node	9890658679	59.9155116	10.7452839	Regjeringshagen				park				
+node	10036658800	59.9249337	10.7593690	Creamy				ice_cream				
+node	10548648503	59.9140277	10.7476609	Backstube				bakery				
+node	10694985434	59.9209786	10.7591294	Backstube				bakery				
+node	10727602011	59.9150358	10.7217478	IVY				nightclub				
+node	10792631697	59.9170368	10.7392609	Backstube				bakery				
+node	10856054543	59.9233532	10.7567491	Soul cake				bakery				
+node	10877247735	59.8611948	10.8013930	W.B. Samson				bakery				
+node	10900350342	59.9296698	10.7914659	Bake me up				bakery				
+node	10929908439	59.9168947	10.7529023	Bake Me Up				bakery				
+node	10933957569	59.9149186	10.7368002	Lawo				nightclub				
+node	10947974231	59.9123601	10.7448580	PARADIS Gelateria Karl Johans gate				ice_cream				
+node	10978849682	59.9270076	10.7686799	Black Box Theater				theatre				
+node	11019694974	59.9361722	10.7657360	Torshovteatret				theatre				
+node	11105540805	59.9173207	10.7540834	Paradis Gelateria Torggata				ice_cream				
+node	11147258601	59.9011948	10.6242392	Fornebu Bilmuseum				museum				
+node	11230492414	59.9125299	10.7631386	Backstube				bakery				
+node	11281480728	59.9221568	10.7522743	The Cupcake & Pie Company				bakery				
+node	11556022918	59.9081790	10.7611615	FLOP museum				museum				
+node	11673356370	59.9189030	10.7341237	Backstube				bakery				
+node	11816105065	59.9272134	10.7202431	Soul Cake				bakery				
+node	11816185322	59.9221971	10.7245687	The Sweet				hotel				
+node	11884847915	59.9658260	10.7717145	Begeist				bakery				
+node	11916225664	59.9797760	10.6761921	Roseslottet				museum				
+node	11917507750	59.9075627	10.7229440	PARADIS Gelateria Tjuvholmen Kiosk				ice_cream				
+node	11931067101	59.9261692	10.7211758	Baker Brun				bakery				
+node	11971724863	59.9105589	10.7385688	Baker Hansen				bakery				
+node	11981162894	59.8656406	10.7633240	Sundveien badeplass				beach				
+node	12087436350	59.9014532	10.7900465	Kværner Bakeri og Pizzeria				bakery				
+node	12092706769	59.9404666	10.7293808	John Colletts plass				park				
+node	12103450510	59.9514511	10.7862241	Kakeriet				bakery				
+node	12182718575	59.9326100	10.7947778	Baker Nordby				bakery				
+node	12270761302	59.9088209	10.7250075	Pistache				ice_cream				
+node	12331390101	59.9143419	10.7392184	Paradox Museum				museum				
+node	12357910401	59.9221396	10.7257268	TBS Gallery				museum				
+node	12369609901	59.9713979	10.8079025	Designated bonfire place				hotel				
+node	12401818916	59.9335146	10.7936943	Børsteveien drivhus				park				
+node	12401831770	59.9335865	10.7937627	Børsteveien lekeplass				park				
+node	12444222121	59.9020708	10.7516265	PARADIS Gelateria Sørenga				ice_cream				
+node	12551370701	59.9428800	10.7044354	Åpent bakeri				bakery				
+node	12557119310	59.9276639	10.7969428	Quality Hotel™ Hasle Linie				hotel				
+node	12560193252	59.9081820	10.7451358	Home Hotel Bastion				hotel				
+node	12621369823	59.9474877	10.7330326	Bake Me Up				bakery				
+node	12625572005	59.9223079	10.7660013	Sofienbergprosjektet				music_venue				
+node	12635984964	59.9182583	10.7396307	Edderkoppen scene				theatre				
+node	12650108825	59.9099186	10.7771678	Glutenfrihuset				bakery				
+node	12656859202	59.9140894	10.7678188	Yadgar Sweets & Bakers AS				bakery				
+node	12656859301	59.9117270	10.7468614	Mendel’s				bakery				
+node	12669751601	59.9223538	10.7518248	Grains Bakeri & Creperi				bakery				
+node	12669751701	59.9174752	10.7157843	Grains Frogner - Bakeri & Crêperie				bakery				
+node	12715278701	59.9361445	10.7621711	La Bakeri de Jean				bakery				
+node	12749752010	59.9163635	10.7384768	Justisen				nightclub				
+node	12809196605	59.9096591	10.7762191	Obelia				bakery				
+node	12818743957	59.9189349	10.7407998	Lille bakeri				bakery				
+node	12875026732	59.9275064	10.7651055	Teater Manu				theatre				
+node	12902075554	59.9280556	10.7490369	Åpent Bakeri				bakery				
+node	12950198978	59.9059697	10.6868921	Norsk Farmasihistorisk Museum				museum				
+node	12964094237	59.9063935	10.7561576	PARADIS Gelateria Bjørvika/Munch Brygge				ice_cream				
+node	12966077023	59.9326289	10.7630189	Frida				bakery	33		Vogts gate	
+node	13089017222	59.9257463	10.7755271	Mjøl				bakery				
+node	13096543801	59.9075006	10.6867447	Norsk Folkemuseum				park				
+node	13134454359	59.9212949	10.7299151	Mjøl				bakery				
+node	13193360827	59.9126478	10.8013648	Bake Me Up				bakery				
+node	13243059793	59.9281030	10.8194263	Kloden Teater - Pilotscenen				theatre				
+node	13246591280	59.9153595	10.7174022	Backstube				bakery				
+node	13256090278	59.9183184	10.7149568	W.B. Samson				bakery				
+node	13307891991	59.9285275	10.7587427	Godt Brød				bakery				
+node	13330166451	59.9356463	10.8276955	Håndbakt				bakery				
+node	13390655526	59.9139218	10.7519933	Labyrinth				nightclub				
+node	13393277501	59.9178284	10.7184040	Numa Oslo Hotel				hotel				
+node	13427486071	59.9212331	10.7267433	Aanerud Bakeri				bakery				
+node	13469011550	59.9129949	10.7530848	Backstube				bakery				
+node	13515486601	59.9141608	10.7607982	Oslo BDSM - Nonna				nightclub				
+node	13556323625	59.8743300	10.8110105	Funky Frozen Lambertseter				ice_cream				
+node	13596038601	59.9505821	10.7655622	Riksteatret				theatre				
+node	13620529334	59.9141694	10.7324739	Paradis				ice_cream				
+node	13641108001	59.9112809	10.7469561	Hobo Hotel				hotel				
+node	13739805977	59.9117527	10.7415680	Pascal				bakery				
+node	13938117076	59.9665292	10.7827290	Åpent Bakeri				bakery				
+node	14006048067	59.9382801	10.7637946	Daegens bakeri				bakery				
+node	14019999921	59.9473228	10.6437731	Godt Brød				bakery				
+node	14125487068	59.9148095	10.7315736	W.B. Samson				bakery				
+node	14125593409	59.9096140	10.7272053	Pascal				ice_cream				
+node	14131837922	59.9109310	10.7524090	BAKE ME UP				bakery				
+node	14200889101	59.9313600	10.8008790	InBetween				bakery				
+node	14271776771	59.9144710	10.7499769	W.B. Samson				bakery				
+node	14376865704	59.9448475	10.7723656	Pan				bakery				
+way	3235895	59.9231337	10.7642447	Sofienbergparken				park				
+way	3236548	59.9228820	10.7582595	Olaf Ryes plass				park				
+way	3236549	59.9263502	10.7601249	Birkelunden				park				
+way	3426697	59.9272619	10.7413809	St. Hanshaugen				park				
+way	3612169	59.9380096	10.7513541	Gråbeinsletta				park				
+way	3630497	59.9448465	10.7539367	Voldsløkka				park				
+way	4045303	59.9183654	10.7697505	Botanisk hage				museum				
+way	4218904	59.9288361	10.7305793	Stensparken				park				
+way	4245701	59.9175610	10.7486415	Kristparken				park				
+way	4334023	59.9266588	10.7016558	Frognerparken				park				
+way	4334996	59.9130935	10.7571815	Vaterlandsparken				park				
+way	4345057	59.9597514	10.7917815	Myrerjordet				park				
+way	4368869	59.9143659	10.7342544	Nationaltheatret				theatre				
+way	4648305	59.9353539	10.7584636	Myraløkka				park				
+way	4709618	59.9315341	10.7522715	Iladalen park				park				
+way	4870612	59.9199631	10.7782718	Tøyenparken				park				
+way	4870715	59.9153809	10.7803186	Kampen park				park				
+way	4874898	59.9082718	10.7762704	Klosterenga				park				
+way	5050969	59.9568406	10.7529898	Havnabakken				park				
+way	5147537	59.9461532	10.7889233	Disenjordet				park				
+way	5249065	59.9157340	10.6967080	Frøyas have				park				
+way	5292351	59.9148671	10.7003823	Skarpsnoparken				park				
+way	8874969	59.9095275	10.7533012	Thon Hotel Opera				hotel				
+way	10568134	59.9129872	10.7547197	Oslo Spektrum				theatre				
+way	10576205	59.9101218	10.7504330	Paléhaven				park				
+way	24591377	59.8981435	10.7312122	Lavethuset				museum				
+way	24900009	59.9120494	10.7336915	Oslo rådhus				museum				
+way	25999030	59.9309849	10.7633772	Hallénparken				park				
+way	26310264	59.9205710	10.7602118	Schous plass				park				
+way	27011865	59.9198310	10.7710915	Zoologisk museum				museum				
+way	27011866	59.9198355	10.7723187	Geologisk museum				museum				
+way	27012015	59.9381372	10.7732151	Torshov kirkepark				park				
+way	28300146	59.9237776	10.7676834	Rodes plass				park				
+way	28447738	59.9019275	10.6653873	Paradisbukta				beach				
+way	28473177	59.8982410	10.7714197	Ekeberg Camping				hotel				
+way	28475470	59.9048373	10.6844777	Vikingskipshuset				museum				
+way	28476403	59.9034922	10.6980292	Kon-Tiki Museet				museum				
+way	29500226	59.9242378	10.7137249	Amaldus Nielsens plass				park				
+way	29500484	59.9217792	10.7213185	Uranienborgparken				park				
+way	30172494	59.9037527	10.8081563	Høyenhallparken				park				
+way	30176633	59.9228701	10.7000610	Vigelandmuseet				museum				
+way	30439166	59.9145185	10.7159888	Hydroparken				park				
+way	30439718	59.9193147	10.7192305	Riddervolds plass				park				
+way	30630141	59.9231468	10.7155558	Langaardsløkken				park				
+way	31106820	59.9167830	10.7355402	Historisk museum				museum				
+way	31258136	59.9041747	10.7636594	Middelalderparken				park				
+way	31989049	59.9041668	10.7928922	Svartdalsparken				park				
+way	33208853	59.9177635	10.7713798	Palmehuset				museum				
+way	33208940	59.9174974	10.7714844	Viktoriahuset				museum				
+way	33610051	59.9073454	10.7427782	Grev Wedels plass				park				
+way	35281121	59.8669727	10.7706153	Sydstranda				beach				
+way	36972584	59.9161516	10.7653078	Rudolf Nilsens plass				park				
+relation	198509	59.9716444	10.6261892	Bogstad gård museum				museum				
+way	43222619	59.9491356	10.7343286	Ullevaal Stadion				stadium				
+way	44044595	59.9181502	10.7544189	Kulturkirken Jakob				theatre				
+way	44660964	59.9263002	10.6887409	Skøyenparken				park				
+relation	1103963	59.9247544	10.7526415	Kuba park				park				
+way	54031035	59.9669230	10.7833250	Norsk Teknisk Museum				museum				
+way	54830211	59.9045110	10.7408879	Forsvarsmuseet				museum				
+way	59581624	59.9398924	10.7856759	Muselunden				park				
+way	59750899	59.9408775	10.7885680	Haraldsheim				hotel				
+way	64845752	59.9712228	10.8166596	Linderudkollen hoppbakke				ski_resort				
+way	65072278	59.9069590	10.7873630	Vålerenga park				park				
+way	70186922	59.9218156	10.7551358	Grünerhagen				park				
+way	75768374	59.9465608	10.7531581	Godalsparken				park				
+way	80871207	59.9418905	10.8337805	Linderud gård				museum				
+way	81300521	59.9649378	10.6725196	Holmenkollen nasjonalanlegg				ski_resort				
+way	81574141	59.9387728	10.8211542	Bjerkedalen park				park				
+way	81927103	59.9737013	10.8775883	Lillomarka Arena				ski_resort				
+way	82213404	59.9629888	10.6631713	Scandic Holmenkollen Park				hotel				
+way	88639599	59.9153362	10.7196462	Sommerro				hotel				
+way	88740233	59.9130449	10.7210258	Ankerhagen				park				
+way	89545556	59.9176980	10.7284673	Slottsparken				park				
+way	90768996	59.9150305	10.7270455	Ibsenmuseet				museum				
+way	90968243	59.9116193	10.7247276	Sommerfrydparken				park				
+way	92649935	59.9108663	10.7264687	Latter				theatre				
+way	95200947	59.9745427	10.8949208	Røverkollen naturreservat				nature_reserve				
+way	97706914	59.9323450	10.8869051	Jerikobakken				ski_resort				
+way	97772803	59.9125635	10.7114050	Skillebekkparken				park				
+way	99757041	59.9344306	10.7545542	Vøyenvollen				park				
+relation	13363583	59.8917953	10.7648550	Ekebergskråningen naturreservat				nature_reserve				
+way	106448238	59.9764770	10.6559665	Askeladdens Hus				hotel				
+way	106454864	59.9794665	10.6591190	Lysebu				hotel				
+way	106902060	59.9547542	10.7879001	Sverre Enevolds plass				park				
+way	108517748	59.9588842	10.8823645	Steinhoggermuseet				museum				
+way	110563171	59.9264225	10.7800760	Villa Furulund				museum				
+way	110586542	59.9332440	10.7858839	Sinsenparken				park				
+way	111402146	59.9117375	10.7763375	Sommerfrydhagen				park				
+way	111439490	59.9139218	10.7773758	Super Stay Hotel				hotel				
+way	111546637	59.9061608	10.7688379	Minneparken				park				
+way	111546665	59.9061890	10.7676265	Ladegården				museum				
+way	111845758	59.9156450	10.7355104	Universitetshagen				park				
+way	111867428	59.9170376	10.7345688	Kulturhistorisk museum				museum				
+way	112148452	59.9176255	10.7352758	Halfdan Kjerulfs plass				park				
+way	112243882	59.9164200	10.7495145	Comfort Hotel Xpress				hotel				
+way	112401084	59.9163380	10.7554205	Jødisk museum				museum				
+way	114727816	59.9395186	10.7274697	Arvid Storsveens plass				park				
+way	115219724	59.9309820	10.7375351	Idioten				park				
+way	115277337	59.9249727	10.7332885	Bislett stadion				stadium				
+way	115660150	59.9386693	10.7407212	Museet				museum				
+way	115886381	59.9445669	10.7351944	Harald Hals park				park				
+way	115901299	59.8985988	10.7596367	Ekebergparken				museum				
+way	115958003	59.9295905	10.7104380	Colosseum kino				cinema				
+way	116000376	59.9281038	10.7781616	Jenny Braatens plass				park				
+way	116386028	59.9246655	10.7203900	Saga Apartments Oslo				hotel				
+way	118336056	59.9258272	10.7800374	Billedhoggerparken				park				
+way	119385302	59.9124796	10.6463175	Sollerudstranda				beach				
+way	119385303	59.9142868	10.6539168	Vækerøparken				park				
+way	119385306	59.9123499	10.6501318	Vækerøstranda				beach				
+way	120248291	59.9502657	10.6489076	Hovseterdalen				park				
+way	122572921	59.9056336	10.7698660	Krakabøla				park				
+way	122898726	59.9341008	10.8210114	Sverre Refstads plass				park				
+way	125848624	59.9576274	10.8769471	Grorudparken				park				
+way	126850692	59.9318908	10.7922886	Peer Gynt-parken				park				
+way	128825356	59.9257176	10.7235305	Dronning Astrids park				park				
+way	128980495	59.9033623	10.6995260	Framhuset;Frammuseet				museum				
+way	132146516	59.9099212	10.7845496	Jordal park				park				
+way	132159902	59.9138917	10.7834273	Normannsparken				park				
+way	132604399	59.9026336	10.7931936	Kværnerparken				park				
+way	132730510	59.8836201	10.7174591	Babord				hotel				
+way	132766114	59.9161664	10.7234474	Dronning Sonjas kunststall				museum				
+way	133325958	59.9183530	10.7061550	Frogner House Apartments				hotel				
+way	133391366	59.9235763	10.6943656	Madserud gård				park				
+way	134403996	59.9068343	10.6830416	Norsk Folkemuseum				museum				
+way	134404007	59.9093403	10.6767990	Bygdøy kongsgård				park				
+way	136088769	59.9676452	10.8975281	Fotavtrykket nabolagspark				park				
+relation	15937521	59.8915271	10.7732087	Ballsletta				park				
+relation	1762278	59.9567043	10.8096679	Oslo Skisenter				ski_resort				
+way	147978315	59.9407587	10.7560038	Bjølsenparken				park				
+way	148637214	59.8625992	10.7560329	Mostranda				beach				
+way	150542667	59.9102658	10.6922559	Lystslottet Oscarshall				museum				
+way	155873155	59.9427740	10.8898642	Furuset kulturpark				park				
+way	156389255	59.9602757	10.7545247	Havnajordet				park				
+way	156523957	59.9448352	10.8959638	Verdensparken				park				
+way	158006633	59.9101256	10.7992181	Etterstadparken				park				
+way	158191238	59.9152592	10.8225667	Lunden				park				
+way	160041964	59.9639303	10.7602128	Hansemyrparken				park				
+way	160565710	59.9584622	10.7345172	Hamborgveien park				park				
+way	172520783	59.9024807	10.7588705	Losæter				park				
+way	173145217	59.9644480	10.6659718	Holmenkollbakken				stadium				
+way	178915908	59.9651267	10.6414196	Topcamp Bogstad				hotel				
+way	182184769	59.8553531	10.7830313	Katten				beach				
+way	210550069	59.9656854	10.7415492	Trollbakkene				ski_resort				
+way	213205652	59.9149959	10.6709147	Prinsesseåsen naturreservat				nature_reserve				
+way	213205653	59.8972707	10.6915737	Store Herbern naturreservat				nature_reserve				
+way	213206853	59.9414463	10.8340279	Linderud gård plantefredningsområde				nature_reserve				
+relation	13363590	59.8869018	10.8303992	Østensjøvannet naturreservat				nature_reserve				
+relation	2846869	59.9158199	10.6843557	Dronningberget naturreservat				nature_reserve				
+way	219440002	59.9392625	10.6986700	Villa Stenersen				museum				
+way	219498663	59.9723949	10.6274604	Bogstad gård				museum				
+way	219842767	59.9400091	10.6853578	Smestadparken				park				
+way	220645990	59.9421643	10.6621204	Gardeparken				park				
+way	221094368	59.9292220	10.6702630	Munchs Ekely				museum				
+way	221110378	59.9373013	10.8853106	Nordre Lindeberg gård				museum				
+way	221409177	59.9192286	10.6703802	Maritimparken				park				
+way	222829140	59.9243381	10.6508861	Blokkajordet				park				
+way	230768108	59.8832456	10.6223399	Dokkskjæret biotopvernområde				nature_reserve				
+way	230768119	59.8833164	10.6340110	Geitholmen naturreservat				nature_reserve				
+way	230768221	59.8970807	10.6348630	Lagmannsholmen naturreservat				nature_reserve				
+way	248741524	59.9415711	10.8484369	Veitvetparken				park				
+way	249829265	59.9519325	10.7234542	Museet				museum				
+way	252260743	59.9352966	10.7709795	Torshovparken				park				
+way	257602854	59.8942895	10.7056765	Galteskjær biotopvernområde				nature_reserve				
+way	262450757	59.9071340	10.7784045	Galgeberg park				park				
+way	267365551	59.8936985	10.6298745	Scandic Fornebu				hotel				
+way	268683600	59.9027221	10.8099546	Øvre park				park				
+way	278925456	59.9269837	10.7757870	Bülow Hanssens plass				park				
+way	319934714	59.9543546	10.7277330	Lekeplassen				park				
+way	320132598	59.9529984	10.7248364	Dalen				park				
+way	335046470	59.9492922	10.7647387	Park vest				park				
+relation	6043042	59.9031038	10.6238687	Unity Arena				stadium				
+relation	6043658	59.9025319	10.6291329	Quality Hotel Expo				hotel				
+way	429681336	59.8754106	10.7701270	Padda plantefredningsområde				nature_reserve				
+way	429681337	59.8713446	10.7618274	Kaninøya naturreservat				nature_reserve				
+way	435976947	59.9091952	10.7481365	Børshagen				park				
+way	443983964	59.9179901	10.8065530	Intility Arena				stadium				
+way	457724681	59.8963274	10.7283804	Hovedøya kloster				museum				
+way	461997937	59.9075395	10.7726768	Harald Hårdrådes plass				park				
+way	462679006	59.8605559	10.7954958	Agnes Thorsens plass				park				
+way	465671087	59.9453144	10.7961018	Liaparken				park				
+way	468453925	59.9234735	10.7265985	Josefines park				park				
+way	471852047	59.9334767	10.7618913	Rollparken				park				
+relation	959781	59.9349627	10.7767074	Torshovdalen				park				
+way	487511780	59.9697245	10.8969835	Humlebyparken				park				
+way	487801115	59.9660696	10.6465387	Åsly park				park				
+way	488565859	59.9269027	10.7012078	Fontenen i Vigelandsanlegget				museum				
+way	493197610	59.9127748	10.6450261	Sollerudparken				park				
+way	502809122	59.9013628	10.6908210	Den engelske hagen				park				
+way	511229553	59.9219184	10.7535945	Nedre foss park				park				
+way	545260792	59.9057241	10.7552547	Munchmuseet				museum				
+way	545698008	59.9102255	10.7365085	Kontraskjæret				park				
+way	546161589	59.9182982	10.7871747	Tiedemannsparken				park				
+way	547297401	59.9190514	10.7524575	Vega scene				theatre				
+way	547688836	59.9159013	10.7612474	Elgsletta				park				
+way	548103467	59.9050958	10.7398028	Festningsplassen				park				
+way	549930097	59.9435041	10.7337656	Damplassen				park				
+way	553213414	59.9172532	10.7908527	Stålverksparken				park				
+way	559020119	59.9076758	10.7361221	Retterstedet på Akershus festning				museum				
+way	559781745	59.9066543	10.7220319	Tjuvholmen skulpturpark				park				
+way	573537028	59.9219205	10.7789128	Ola Narr Hundepark				park				
+way	583173610	59.9173749	10.7428622	Kommandør T.I. Øgrims plass				park				
+way	584550321	59.9134052	10.7672495	Gartnerløkka				park				
+way	585949901	59.9013354	10.8207847	Myhreskogen				park				
+way	586107349	59.9286775	10.7890942	Frydenbergparken				park				
+way	626832689	59.9315184	10.7255722	Lille Jacob Park				park				
+way	654246696	59.8779825	10.7592774	Kock-haven				park				
+way	666946874	59.9165102	10.7364442	Tullinløkka				park				
+way	677234877	59.9224240	10.7510915	Vulkan arena				theatre				
+way	685309794	59.8509212	10.7928372	Knud Øyens vei park				park				
+relation	9578255	59.9684774	10.8986989	Svarttjernparken				park				
+relation	9904841	59.9696177	10.8939788	Humlebyparken				park				
+way	727490344	59.9077425	10.7570100	Clarion Hotel Oslo				hotel				
+way	760875553	59.9111707	10.7839610	Jordal amfi				stadium				
+way	761333023	59.9156395	10.7698524	Snippen lekepark				park				
+way	764249072	59.9273115	10.7801505	Et fint sted				park				
+way	765695100	59.9202652	10.7851755	Kaare Røddes plass				park				
+way	766738149	59.9149518	10.7187583	Sommerroparken				park				
+way	772265973	59.9090741	10.7343226	M314 Alta				museum				
+way	776330786	59.9207922	10.7392213	Kvinneklinikkparken				park				
+way	778522679	59.9151046	10.7714951	Schübelers gate friområde				park				
+relation	7951543	59.9095926	10.7711157	Botsparken				park				
+way	810259696	59.9074842	10.7526811	Operahuset i Oslo				theatre				
+way	837640484	59.9090984	10.7198732	Trettenparken				park				
+way	837640487	59.9046046	10.7379690	Gastenparken				park				
+way	837640491	59.9095473	10.7219479	Pocketparken				park				
+way	841080897	59.9133293	10.7389982	Eidsvolls plass				park				
+way	841080898	59.9145977	10.7344119	Studenterlunden				park				
+way	846482214	59.9209690	10.6354557	Lilleakerparken				park				
+way	852202327	59.9378880	10.7719349	Eplehagen				park				
+way	855363036	59.9335523	10.7224609	Marienlystparken				park				
+way	855828194	59.9391875	10.7200821	UB-parken				park				
+way	870945095	59.9252551	10.7648700	Freiaparken				park				
+way	877666371	59.9276113	10.7666133	Kirsten Hansteens plass				park				
+way	878740733	59.9083041	10.7690013	Munkeparken				park				
+way	879982490	59.9349906	10.8008193	Løkkehagen				park				
+relation	12267199	59.9171934	10.7272358	Det kongelige slott				museum				
+way	922847569	59.9048227	10.7541972	Inger Munchs brygge				park				
+way	955049810	59.9304151	10.7992653	Radisson RED Oslo Økern				hotel				
+way	975692926	59.9027270	10.7549876	Sentralparken Sørenga				park				
+way	995999038	59.8916577	10.7141158	Lindøya naturreservat				nature_reserve				
+way	995999039	59.9125789	10.6583643	Killingen naturminne				nature_reserve				
+way	995999040	59.8686551	10.7755593	Ulvøya plantefredningsområde				nature_reserve				
+way	995999041	59.8648434	10.7523210	Malmøya og Malmøykalven naturreservat				nature_reserve				
+way	995999042	59.8872176	10.6939468	Nakkeskjær biotopvernområde				nature_reserve				
+way	995999043	59.8906966	10.7449921	Bleikøya naturreservat				nature_reserve				
+way	995999044	59.9550256	10.8264399	Årvollåsen naturminne				nature_reserve				
+way	995999045	59.8725022	10.7567294	Nordre Malmøya naturreservat				nature_reserve				
+way	995999046	59.8683531	10.7617542	Malmøya brygge naturminne				nature_reserve				
+way	995999047	59.9082585	10.6619260	Kaffeskjær fuglefredningsområde				nature_reserve				
+way	995999048	59.9007500	10.7220364	Kavringen naturreservat				nature_reserve				
+relation	13363586	59.8962497	10.6739419	Huk naturminne				nature_reserve				
+relation	13363588	59.8824654	10.7200437	Gressholmen-Rambergøya naturreservat				nature_reserve				
+relation	13363592	59.8831048	10.7128440	Heggholmen naturreservat				nature_reserve				
+relation	13363589	59.8970499	10.7268079	Vestre Hovedøya naturreservat				nature_reserve				
+relation	13363587	59.8943500	10.7365564	Østre Hovedøya naturreservat				nature_reserve				
+relation	13363582	59.8943820	10.7291862	Hovedøya landskapsvernområde med plantevern				nature_reserve				
+relation	13363596	59.8894808	10.6941303	Nakholmen naturreservat				nature_reserve				
+way	996074280	59.8627806	10.7175335	Husbergøya naturreservat				nature_reserve				
+way	996074421	59.8524257	10.7271978	Søndre Skjælholmen naturreservat				nature_reserve				
+relation	13364595	59.8569632	10.7232904	Nordre Skjælholmen naturreservat				nature_reserve				
+relation	13676506	59.9753095	10.6553315	Soria Moria				hotel				
+way	1031550762	59.9056410	10.6945325	Villa Paus				museum				
+way	1039892466	59.9070102	10.7206181	Tjuvtitten				museum				
+way	1058666314	59.9146055	10.7603700	Lommeparken				park				
+relation	13920124	59.9137730	10.7214125	Scandic Solli				hotel				
+relation	13920125	59.9116084	10.7288214	Nasjonalmuseet				museum				
+relation	13931023	59.9066596	10.7361132	Akershus slott				museum				
+way	1062165580	59.9122109	10.7328361	Kronprinsesse Märthas plass				park				
+way	1086315742	59.9458988	10.7553116	Godalsparken				park				
+way	1089021283	59.9176729	10.8820633	Lutvann badeplass				beach				
+relation	15093297	59.9067876	10.7394990	Festningsplassen				park				
+way	1180660844	59.9102561	10.7769864	Håkons gate nabolagspark				park				
+way	1188593136	59.9208270	10.7144275	Marie Jørstads hage				park				
+way	1233131823	59.9113904	10.7926229	Malerhaugparken				park				
+way	1246174774	59.8882029	10.6340229	Pelvikodden Badeplass				beach				
+way	1285809553	59.8733607	10.8158949	Cuba				park				
+way	1292734505	59.8717990	10.8164500	Lambertseter skole - Atrium				theatre				
+way	1299861747	59.9356298	10.8269680	Torgkvartalet Bakgård				park				
+way	1304785009	59.8651097	10.7516926	Solvik Camping				hotel				
+way	1305415824	59.9124513	10.7875704	Rolf Hofmos park				park				
+way	1328849248	59.9030877	10.7773338	Bakerenga				park				
+way	1353234249	59.9263596	10.8094419	Ulven T Park				park				
+way	1358123340	59.9476828	10.7725463	ODEON Oslo				cinema				
+way	1371007440	59.9142857	10.7917660	Biblioteksparken				park				
+way	1381696499	59.9138039	10.7202108	Wehrmacht bunkeren				museum				
+way	1408633099	59.8983936	10.8856273	Hauktjern falkevernesone				nature_reserve				
+way	1417579059	59.9163447	10.7628775	Ille Brød Surdeigsbakeri				bakery				
+relation	19053201	59.9115032	10.7107451	Framneshaven				park				
+way	1434402611	59.9157526	10.7919948	Østre parkdrag				park				
+way	1469228106	59.9334090	10.7924738	Sørøy-lottenes park				park				
+relation	20326074	59.8940868	10.8104611	Havredalen				park				
+way	1500653186	59.9037585	10.6641912	Homolulu				beach				
+way	1501038320	59.9010437	10.6228292	H3 Arena				theatre				
+way	1505325353	59.9245688	10.8637633	Søsterlunden				park				
+way	1509499373	59.9124666	10.7563770	Radisson Blu Plaza Hotel, Oslo				hotel				
+way	1509940247	59.9241926	10.7135144	Vestkanttorvet antikk- og bruktmarked				market				
+way	1511657739	59.9005447	10.6221021	Fornebu Historisk museum				museum				
+way	1528387076	59.9184860	10.8043217	Valle Hovin				stadium				
+way	1543145013	59.9745598	10.6309091	Jegersborgdammen teltplass				hotel				
+way	1544580759	59.9035765	10.6315288	Radisson Blu Park Hotel				hotel				
+way	1547711866	59.8727049	10.7179116	Langøyene Teltplass				hotel				
+way	1548266926	59.9652020	10.7073630	Båntjern Teltplass				hotel				
+way	1551792576	59.9471176	10.6925911	Emanuel Vigelands museum				museum				
+relation	3			Ursvik	8		NO					
+node	293400197	59.8513408	10.6872839	Hellviktangen				beach				
+relation	4			Østerås	8		NO					
+node	13569091601	59.9502247	10.6208662	Grini hjemmebakeri				bakery				

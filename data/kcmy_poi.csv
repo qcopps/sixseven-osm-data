@@ -1,0 +1,81 @@
+@type	@id	@lat	@lon	name	admin_level	postal_code	ref:INSEE	amenity	addr:housenumber	addr:postcode	addr:street	addr:place
+relation	1			Courmayeur	8		IT					
+node	1109709986	45.8145033	6.9630565	Aiguille Noire				hotel	1	11013	Via Passerin D' Entreves	
+node	2369796208	45.7925327	6.9710339	Venezia				hotel				
+node	3696626158	45.7881394	6.9736366	Hotel Cristallo				hotel	158		Via Roma	
+node	3696653187	45.7918302	6.9725874	Museo Alpino Duca degli Abruzzi				museum	2	11013	Strada del Villair	
+node	4014494192	45.7931341	6.9670430	Club Haus 80's Courmayeur				nightclub				
+node	4365864801	45.7819990	6.9738038	Condominio Le Combe				hotel	31		Avenue Dent Du Geant	
+node	4937462921	45.7891700	6.9644281	Lo Nampio				hotel	16	11013	Passaggio la Sorgente	
+node	6565094733	45.7925503	6.9762743	Chalet Plan Gorret				hotel				
+node	7151637103	45.7922941	6.9718991	Caffetteria cremes et chocolat				ice_cream				
+node	9261538511	45.8141506	6.9635792	Hotel Aigle				hotel	5	11013	Strada La Palud	
+node	9577318500	45.7905776	6.9710778	Vini Tipici Italiani				wine_shop				
+node	9931738179	45.7960186	6.9695392	Villa Novecento				hotel	64		Viale Monte Bianco	
+node	9931744604	45.7963294	6.9696401	Albergo del viale				hotel	74		Viale Monte Bianco	
+node	11076667605	45.7997036	6.9675447	L'Abri des Amis				hotel	5a	11013	Strada Entrelevie	
+node	12064983002	45.7929886	6.9662562	The Club				nightclub				
+node	12066741531	45.7905889	6.9716212	Maison Saint Jean				hotel	18	11013	Vicolo Dolonne	
+node	12140297723	45.7899705	6.9735576	Mario Il Pasticcere				ice_cream				
+node	12533576978	45.7903209	6.9632700	Lo Campagnard				hotel	14	11013	Rue Des Granges	
+node	12896999648	45.7901223	6.9726411	Hotel Berthod				hotel	11		Via/Rue Mario Puchoz	
+node	12897017851	45.7879383	6.9732273	Hotel Courmayeur				hotel	158		Via Roma	
+node	12920060594	45.8147204	6.9619191	Auberge de a Maison				hotel	16a	11013	Via Passerin D' Entreves	
+node	12920075002	45.8115180	6.9623966	Maison Altea				hotel	6	11013	Via Padri Somaschi	
+node	14006195192	45.7907801	6.9733779	Pan Per Focaccia				bakery				
+node	14183212601	45.7883720	6.9723766	Cresta et Duc Contemporary Alpine Hotel				hotel	7	11013	Via/Rue Circonvallazione	
+way	77697399	45.7984442	6.9214332	Hobo Camping				hotel	7			Cuignon
+way	147963958	45.8051706	6.9912101	Baita Courmayeur				hotel				
+way	160843182	45.7896241	6.9705838	Hotel Walser				hotel	8a	11013	Strada della Margherita	
+way	160843214	45.7904609	6.9730610	Hotel Centrale				hotel	7	11013	Via/Rue Mario Puchoz	
+way	160843228	45.7920014	6.9708837	Hotel Croux				hotel	8	11013	Via Croux	
+way	160843260	45.7925416	6.9702466	Hotel Crampon				hotel	8	11013	Strada della Villette	
+way	160843286	45.7875118	6.9689020	Hotel Petit Meuble				hotel				
+way	160843305	45.7855204	6.9718643	Hotel Les Jumeaux Courmayeur				hotel	35	11013	Strada Regionale	
+way	160843312	45.7903852	6.9711713	Le Vieux Pommier				hotel				
+way	160891040	45.7852893	6.9726936	Le Massif Hotel & Lodge Courmayeur				hotel	38	11013	Strada Regionale	
+way	160891056	45.7897892	6.9746490	Hotel Edelweiss				hotel				
+way	160891073	45.7843515	6.9729801	Hotel Pavillon				hotel	62		Strada Regionale	
+way	160977651	45.7984488	6.9685928	Gran Baita Hotel & Wellness Resort				hotel	2	11013	Strada Larzey - Entreves	
+way	160977653	45.7923714	6.9695088	iH Hotels Courmayeur Mont Blanc Resort				hotel				
+way	160998323	45.7887011	6.9654567	Stella Del Nord				hotel				
+way	160998408	45.7939279	6.9679243	Chalet Svizzero Hotel & Restaurant				hotel		11013	Strada Statale n. 26, 11	
+way	161488378	45.8011614	6.9679886	Hotel dei Camosci				hotel	7		Strada Larzey - Entreves	
+way	185036901	45.7890258	6.9727528	Grand Hotel Royal E Golf				hotel	87		Via Roma	
+way	185036928	45.7923726	6.9699623	Hotel Bouton d'Or				hotel	10	11013	Strada Statale 26 dir della Valle d'Aosta	
+way	729859415	45.7883584	6.9654673	Parco giochi Tsan de Bla				park				
+way	813827648	45.7944928	6.9718479	Parco Bollino				park				
+way	1167321034	45.7962052	6.9726353	Grand Hotel Courmayeur Mont Blanc				hotel	1	11013	Strada Grand Ru	
+way	1210716576	45.7960031	6.9738131	parco Bollino - area giochi				park				
+way	1396053402	45.8114573	6.9609710	TH Courmayeur				hotel				
+relation	2			Gignod	8		IT					
+node	847131948	45.8185146	6.9636531	La Vallée Blanche				hotel				
+node	6565047378	45.8183338	6.9640676	Hotel Astoria				hotel	23		Strada la Palud	
+node	9388904099	45.8161738	6.9611371	Locanda la Brenva				hotel	14		Scorciatoia Raccourci della Palud	
+node	12915515295	45.8197827	6.9653530	Maison di Luisa				hotel	44		Strada la Palud	
+node	12915532878	45.8187745	6.9648243	Hotel Funivia				hotel	2		Via San Bernardo	
+node	12915535461	45.8192297	6.9651703	Dente del Gigante				hotel	42		Strada la Palud	
+node	12921922099	45.8153996	6.9572896	Shatush Hotel				hotel				
+node	12996082936	45.8154733	6.9571453	Shatush				nightclub				
+way	161482858	45.8167627	6.9616448	Pilier d'Angle				hotel	18		Via Grandes Jorasses	
+relation	3			Morgex	8		IT					
+way	186255789	45.7627932	7.0106008	Arc en Ciel				hotel	20		Strada Feysoulles	
+way	1457882986	45.7616860	7.0041301	Camping du Parc				hotel	143	11017	Rue du Mont Blanc	
+relation	4			Palleusieux	8		IT					
+way	148477754	45.7691809	6.9864425	Hotel Alpechiara				hotel				
+relation	5			Pré-Saint-Didier	8		IT					
+node	5459687823	45.7636553	6.9884649	Cooperativa Produttori Latte e Fontina				hotel	2		route Mont Blanc	
+node	5926234827	45.7636741	6.9864638	Residence Universo				hotel	3		Place Vittorio Emanuele II	
+node	8048332619	45.7639097	6.9851077	Foyer Don Bosco				hotel				
+node	9920491473	45.7643008	6.9856931	le Bonta' dal grano				bakery				
+node	13101319950	45.7639107	6.9870437	Hotel Bucaneve				hotel	30		Avenue du Mont Blanc	
+node	13101351873	45.7642959	6.9854903	Pasticceria Croquembouche				bakery				
+node	13101378447	45.7631244	6.9888324	Hotel Edelweiss				hotel				
+way	161031130	45.7644243	6.9859129	Locanda Bellevue				hotel				
+relation	6			Saint-Pierre	8		IT					
+node	1498230355	45.7619063	6.9208510	Ex Ricovero Magg. Reggiani				museum				
+relation	7			Étroubles	8		IT					
+node	3722861892	45.8291262	6.9498209	Sala Cinema delle Alpi				cinema				
+way	148242982	45.8063248	6.9248446	Montebianco La Sorgente				hotel				
+way	148457787	45.8004887	6.9240988	Campeggio Aiguille-Noire				hotel				
+way	447819146	45.8086422	6.9403638	Courmayeur				ski_resort				

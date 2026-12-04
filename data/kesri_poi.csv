@@ -1,0 +1,738 @@
+@type	@id	@lat	@lon	name	admin_level	postal_code	ref:INSEE	amenity	addr:housenumber	addr:postcode	addr:street	addr:place
+relation	1			Agoncillo	8		ES-RI					
+node	4575701396	42.4462459	-2.2916415	Castillo de Aguas Mansaas				museum				
+way	251601369	42.4426443	-2.3106339	Coto de Caza (Privado)				nature_reserve				
+relation	2			Aguilar del Río Alhama	8		ES-RI					
+node	3825608458	41.9708223	-1.9804318	Palacio de Inestrillas				museum				
+node	12291415245	41.9786254	-1.9731683	Centro de Interpretación de Contrebia Leucade				museum		26530	Camino Villarijo	
+way	95029053	41.9626267	-1.9926548	Centro de Interpretación Contrebia Leucade				museum				
+relation	3			Ajamil de Cameros	8		ES-RI					
+way	94831685	42.1679405	-2.4877510	Centro Rural de Ajamil de Cameros				hotel				
+relation	4			Albelda de Iregua	8		ES-RI					
+node	6307088466	42.3582531	-2.4751927	Hostal Valle del Iregua				hotel		26120		
+node	6901045951	42.3538187	-2.4757080	La casa del Cofrade				hotel				
+node	11697045556	42.3574831	-2.4748067	Panadería Cámara				bakery				
+way	286616052	42.3577813	-2.4741706	Plaza Mayor				park				
+way	673497890	42.3584170	-2.4726782	Plaza San Martín				park				
+relation	5			Alcanadre	8		ES-RI					
+node	11392228705	42.4035844	-2.1196618	La Casa Azul de Ramón y la Asun				hotel	29	26509	Trasera de Pilares	
+node	12695277101	42.4040984	-2.1215736	Albergue de peregrinos de Alcanadre				hotel	7	26509	Calle San Isidro	
+way	500325105	42.4074900	-2.1220199	Albergue de Peregrinos				hotel				
+relation	6			Aldeanueva de Ebro	8		ES-RI					
+node	2641666934	42.2287682	-1.8846936	La Cepa				hotel				
+way	96955743	41.9965380	-1.9057266	Roberto López Martínez				bakery	12	26529	Calle García Brieva	
+way	1422720593	42.0312664	-1.9277981	Balneario La Albotea				hotel				
+way	1570949287	42.2272615	-1.8842995	Plaza de Toros				stadium				
+relation	7			Alesanco	8		ES-RI					
+node	5039253273	42.4153267	-2.8189441	Elvi				bakery				
+node	7710723979	42.4166378	-2.8200757	Pensión Jauja				hotel				
+way	825793977	42.4132714	-2.8151884	Parque Nuevo				park				
+way	825793978	42.4135023	-2.8147176	Parque Allá Abajo				park				
+relation	8			Alfaro	8		ES-RI					
+node	1484739662	42.1777817	-1.7564748	Palacios				hotel				
+node	2554343571	42.1793769	-1.7521887	Albergue de Peregrinos				hotel				
+node	14206702601	42.1805033	-1.7485876	HM Alfaro				hotel	32	26540	Calle San Antón	
+node	14286765137	42.1776845	-1.7542452	Museo comedor de la bici en miniatura				museum				
+way	30958387	42.1651531	-1.7480976	Estadio de La Molineta				stadium				
+way	30958589	42.1789799	-1.7562015	Plaza de Toros				stadium				
+way	201413997	42.1799928	-1.7512866	La Florida				park				
+way	221540414	42.1820636	-1.7481325	Albergue Juvenil Alhama				hotel				
+way	1011303878	42.1793272	-1.7582362	Parque del Ninfeo				park				
+way	1011304099	42.1722300	-1.7497930	Parque de la Molineta				park				
+way	1011305501	42.1845184	-1.7483766	Plaza de la Harinera				park				
+relation	14689425	42.1942714	-1.8100427	Área Natural Singular del Carrizal de Cofín				nature_reserve				
+way	1468092783	42.1776924	-1.7486868	Parque del mirador				park				
+relation	9			Almarza de Cameros	8		ES-RI					
+node	1882390697	42.2305847	-2.8713189	Monasterio de Valvanera				hotel				
+relation	10			Anguciana	8		ES-RI					
+way	229044689	42.5731278	-2.9050578	Piscina Municipal				park				
+relation	11			Anguiano	8		ES-RI					
+node	14092833451	42.2602366	-2.7660166	Valdevenados				hotel				
+way	861085045	42.0144997	-2.8850374	Humedales de la Sierra de Urbión				nature_reserve				
+relation	12			Arnedillo	8		ES-RI					
+node	326166025	42.2066040	-2.2416004	Balneario Arnedillo				hotel				
+node	5068839153	42.2117816	-2.2354429	La Fuente				hotel				
+node	14298964901	42.2070757	-2.2419799	Hotel Marrodán				hotel				
+node	14298964902	42.2073864	-2.2416666	Hotel Parras				hotel				
+way	1329206044	42.2132270	-2.2337141	Castillo de Arnedillo				museum				
+relation	13			Arnedo	8		ES-RI					
+node	538978632	42.2271880	-2.0983740	Hotel Virrey				hotel				
+node	824564666	42.2244712	-2.1086609	Hotel Victoria				hotel				
+node	3847251902	42.2287926	-2.0963688	Castillo de Arnedo				museum				
+node	3847251944	42.2234745	-2.0980929	Museo del Calzado				museum				
+node	3848663133	42.2257328	-2.1018382	El Horno de Ángel				bakery				
+node	6349363316	42.2094833	-2.1339453	Hospedería de Vico				hotel				
+node	13739911502	42.2261603	-2.1022313	Fardelejeria La Pala				bakery	59	26580	Paseo de la Constitución	
+way	248462298	42.2216343	-2.1073446	Plaza de Toros Arnedo Arena				stadium				
+way	985225508	42.2267155	-2.0993715	Teatro Cervantes				theatre				
+relation	14			Arrúbal	8		ES-RI					
+node	4431458536	42.4333530	-2.2516330	Casa Blanco y Tierra				hotel				
+node	5217600415	42.4360310	-2.2524353	Albergue de Peregrinos				hotel				
+way	410675266	42.4268952	-2.2687038	Museo Würth La Rioja				museum				
+relation	15			Autol	8		ES-RI					
+way	642268048	42.2162895	-2.0034410	Parque La Manzanera				park				
+way	642276698	42.2136402	-2.0058942	Parque Indiano				park				
+way	1570539211	42.2146961	-2.0092399	Parque Picuezos				park				
+relation	16			Azofra	8		ES-RI					
+node	1055210608	42.4232639	-2.8008029	Albergue Parroquial Herbert Simon				hotel		26323	Calle del Sol	
+node	1340449101	42.4245846	-2.8016764	Hotel Real Casona de las Amas				hotel	5	26323	Calle Mayor	
+way	90864530	42.4250307	-2.8004035	Albergue Municipal de Azofra				hotel	7	26323	Camino de las Parras	
+relation	17			Badarán	8		ES-RI					
+node	4714303989	42.3659779	-2.8144928	Bodegas David Moreno La Rioja Alt				wine_shop		26310	Carretera Santo Domingo-Badarán	
+relation	18			Bañares	8		ES-RI					
+way	692720093	42.4689033	-2.9134461	La salceda				park				
+relation	11258059	42.4466539	-2.9155910	Camping Bañares				hotel	2	26257	N-120 Km. 42	
+relation	19			Baños de Río Tobía	8		ES-RI					
+node	5730046905	42.3364559	-2.7596173	La Solana				hotel				
+relation	20			Berceo	8		ES-RI					
+way	198504140	42.3343370	-2.8537149	Camping Berceo				hotel				
+relation	21			Briones	8		ES-RI					
+node	14345205189	42.5445363	-2.7860768	Hotel Santa María Briones				hotel				
+way	231090780	42.5435825	-2.7849135	Palacio de los Marqueses de San Nicolás				museum				
+way	813371585	42.5394379	-2.7775881	Museo de la Cultura del Vino				museum				
+relation	22			Briñas	8		ES-RI					
+node	5758105805	42.6012751	-2.8321198	Casa Legarda				hotel				
+node	14061970270	42.6012111	-2.8331277	Hospedería Señorío De Briñas				hotel	5		Calle Señorío de Briñas	
+way	123157159	42.6044014	-2.8380848	El Portal de la Rioja				hotel		26290	s/n	
+way	315498768	42.6012193	-2.8302072	Hotel Palacio Tondón				hotel				
+relation	23			Cabezón de Cameros	8		ES-RI					
+way	1097519056	42.1479170	-2.2132098	Reserva de la Biosfera Valles del Leza, Jubera, Cidacos y Alhama				nature_reserve				
+relation	24			Calahorra	8		ES-RI					
+node	264395094	42.3050526	-1.9612599	Cines Arcca				cinema				
+node	1641633293	42.3001614	-1.9581844	Exposición permanente pasos Semana Santa				museum				
+node	1641649061	42.3001603	-1.9588073	Museo de la Verdura				museum				
+node	3422117242	42.3197807	-2.0005024	Hotel Zenit Calahorra				hotel				
+node	4914112853	42.3002232	-1.9587659	Albergue de Peregrinos Calahorra				hotel				
+node	11889545472	42.0564911	-1.9084175	Alojamiento La Parra				hotel				
+node	13372388642	42.3075100	-1.9679659	Heladeria Sirvent Lledó				ice_cream	47	26500	Avenida de Valvanera	
+way	23695589	42.2996420	-1.9639548	Parque del Cidacos				park				
+way	27572124	42.3076880	-1.9633120	Parque Víctimas del Terrorismo				park				
+way	28459323	42.3040266	-1.9758959	Polideportivo La Planilla				park				
+way	248604276	42.3075832	-1.9665253	Plaza Diego Camporredondo				park				
+way	248604277	42.3077204	-1.9676419	Plaza Monasterio de Yuste				park				
+way	248604278	42.3062357	-1.9668065	Plaza de la Constitución				park				
+way	262738149	42.3032385	-1.9737669	Plaza de Caussade				park				
+way	842244217	42.3058888	-1.9612641	Parador de Turismo Marco Fabio Quintiliano				hotel				
+way	842246976	42.3062864	-1.9602886	Hostal Gala				hotel				
+way	842476286	42.3027917	-1.9678184	Plaza Roma				park				
+way	1565328454	42.3022160	-1.9606910	Museo de la Romanizacion				museum				
+relation	25			Camprovín	8		ES-RI					
+way	224492231	42.5390815	-2.7326942	Castillo de Davalillo				museum				
+relation	26			Casalarreina	8		ES-RI					
+node	13096902798	42.5485633	-2.9106334	Casa rural La Ilera				hotel	3	26230	Hornos	
+node	13096939327	42.5471635	-2.9077317	Hotel/Restaurante Entrerraíles				hotel				
+way	284551177	42.5323712	-2.9220340	Camping de La Rioja				hotel				
+way	979870345	42.5398600	-2.9160163	Hotel Valle del Oja				hotel				
+way	1424853984	42.5473850	-2.9138720	Hospedería Señorío de Casalarreina				hotel				
+way	1514064081	42.5494675	-2.9065085	Bodegas Ajuarte				wine_shop				
+relation	27			Castañares de Rioja	8		ES-RI					
+node	7258994625	42.5107914	-2.9331950	El Horno de Fede				bakery			Camino de Lucea	
+relation	28			Cenicero	8		ES-RI					
+node	2900078857	42.4808218	-2.6404926	Ciudad de Cenicero				hotel				
+node	4714239889	42.4810323	-2.6467120	Bodegas y Viñedos Tritium				wine_shop	9	26350	Avenida de la Libertad	
+node	12634609175	42.4813596	-2.6431071	La Cigüeña				bakery				
+way	96245575	42.4810992	-2.6478797	Plaza de toros				stadium				
+way	1061416728	42.4822156	-2.6493437	Parque Santa Ana				park	9	26350	Avenida Félix Rodríguez de la Fuente	
+way	1071528526	42.4821261	-2.6333782	Piscinas municipales de Cenicero				park				
+relation	29			Cervera del Río Alhama	8		ES-RI					
+node	5136208046	42.0083382	-1.9517879	Castillo de Cervera				museum				
+relation	30			Cihuri	8		ES-RI					
+way	822867078	42.5650126	-2.9205188	Parque el Sestil				park				
+way	1082526206	42.5673282	-2.9151042	Playa fluvial				beach				
+way	1181212807	42.5686188	-2.9195509	El priorato				park				
+relation	31			Cirueña	8		ES-RI					
+node	2428203746	42.4100970	-2.8960254	Pensión Casa Victoria				hotel	8	26258	Plaza del Horno	
+node	2439145886	42.4127185	-2.8944185	Albergue Virgen de Guadalupe				hotel	1	26258	Calle Barrio Alto	
+node	3066884279	42.4102214	-2.8944595	Albergue Turístico Victoria				hotel	10	26258	Calle Prado San Andrés	
+relation	32			Clavijo	8		ES-RI					
+way	222755484	42.3503500	-2.4274708	Castillo de Clavijo				museum				
+relation	33			Cornago	8		ES-RI					
+way	97235929	42.0659318	-2.0961458	Castillo de Cornago				museum				
+relation	34			Cuzcurrita de Río Tirón	8		ES-RI					
+node	14076534840	42.3189412	-2.9666528	La Solana de Turza				hotel				
+node	14324506435	42.5417429	-2.9640440	Teatrisso				hotel				
+way	224944592	42.5408020	-2.9653680	Castillo de los Velasco				museum				
+way	836147012	42.5469525	-2.9674035	Hostal Botero				hotel				
+way	1046827856	42.5498875	-2.9684045	Parque del Crucero				park				
+way	1581577494	42.5421786	-2.9614521	Paseo del Rio Tirón				park				
+relation	35			Enciso	8		ES-RI					
+node	4462044891	42.1439186	-2.2717414	Yacimiento Virgen del Campo				museum		26586		
+node	12068682360	42.1480983	-2.2684133	Casa Rural La Tahona				hotel	4		Carretera de Soria	
+node	13127803052	42.1482051	-2.2693395	Centro Paleontológico de Enciso				museum	3		Calle Portillo	
+way	385673770	42.1469429	-2.2697791	Laboratorio del Tiempo				museum		26586	Carretera Enciso-Cornago	
+way	385673771	42.1470688	-2.2703776	Museo Cretácico 3D				museum		26586	Carretera Enciso-Cornago	
+way	451971001	42.1498828	-2.2700005	Castillo de Enciso				museum		26586		
+way	451976692	42.1467278	-2.2709218	Playa Cretácica				beach				
+way	452037565	42.1484427	-2.2685671	Apartamentos La Casa del Reloj				hotel	5	26586	Plaza Mayor	
+way	452090742	42.1494523	-2.2677363	Posada Santa Rita				hotel	7	26586	Carretera de Soria	
+relation	36			Entrena	8		ES-RI					
+node	9015065773	42.3777638	-2.5221732	Hotel Finca los Arandinos				hotel				
+way	96957919	42.3874514	-2.5298971	Plaza El Coso				park				
+way	1192658897	42.3842861	-2.5295319	Parque Virgen de Valvanera				park				
+way	1284993313	42.3777520	-2.5220771	Hotel Finca Los Arandinos				hotel				
+relation	37			Ezcaray	8		ES-RI					
+node	1039479321	42.3255722	-3.0146521	Hotel Echaurren				hotel				
+node	11366716566	42.3249296	-3.0156608	Hotel Casa Masip				hotel				
+node	12064774387	42.3249459	-3.0148375	Bina bina				ice_cream	2	26280	Plaza de la Verdura	
+way	248368418	42.3215964	-3.0137687	Parque Tenorio				park				
+way	285040033	42.3129530	-3.0144678	camping Ezcay				hotel				
+way	1089952423	42.3176411	-3.0163733	El Molino Viejo				hotel				
+way	1528563578	42.3256504	-3.0209146	Arboleda del sur				park				
+relation	38			Fuenmayor	8		ES-RI					
+way	286598158	42.4838244	-2.5667352	Camping de Fuenmayor				hotel				
+relation	39			Gimileo	8		ES-RI					
+node	4869897821	42.5488593	-2.8165887	bodegas santalba				wine_shop				
+relation	40			Grañón	8		ES-RI					
+node	1340584573	42.4504067	-3.0274576	Panaderia Jesus				bakery				
+node	1340584635	42.4503070	-3.0270343	Albergue parroquial San Juan Bautista				hotel		26259	Iglesia San Juan Bautista	
+node	2428203681	42.4374624	-3.0229508	Ermita El Carrasquedo				hotel	120	26259	Carretera Garñón-Corporales	
+node	2439181490	42.4501298	-3.0278337	Albergue Casa de las Sonrisas				hotel	16	26259	Calle Mayor	
+node	3434235836	42.4374792	-3.0229012	Albergue Nuestra Señora de Carrasquedo				hotel	45	26259	Ermita	
+node	4570508458	42.4507543	-3.0255120	Albergue Ave de Paso				hotel				
+way	843625525	42.2520735	-2.9693957	Estación de esquí de Valdezcaray				ski_resort				
+relation	41			Haro	8		ES-RI					
+node	837584450	42.5765698	-2.8500154	Bretón				theatre				
+node	4714281389	42.5844956	-2.8473339	Bodegas La Rioja Alta				wine_shop	8	26200	Avenida Vizcaya	
+node	4927522565	42.5729656	-2.8499603	Albergue de Haro				hotel				
+node	7689514187	42.5753451	-2.8517240	Tahona La Vega				bakery				
+node	11665303248	42.5770310	-2.8487735	Isasi				bakery				
+node	12297065094	42.5762724	-2.8497956	Eurostars Los Agustinos				hotel	2	26200	Calle San Augustin	
+node	14091530854	42.5835607	-2.8497222	Vinoteca				wine_shop				
+node	14183849479	42.5768534	-2.8464666	Vinos de Rioja Isabel Gutiérrez Ortiz				wine_shop	5	26200	Plaza de la Paz	
+way	53160534	42.5670576	-2.8513149	Estadio Muncipal Luis de la Fuente				stadium				
+way	53197091	42.5743270	-2.8534172	Parque de los Liberales				park				
+way	53199303	42.5752454	-2.8522129	Jardines de la Vega				park				
+way	70122287	42.5751769	-2.8504865	Plaza de Los Pintores Tubía y Santamaría				park				
+way	228938954	42.5773921	-2.8473921	El Torreón				museum				
+way	230903712	42.5779702	-2.8565476	Camping de Haro				hotel				
+way	233878430	42.5717701	-2.8666246	Parque Fuente del Moro				park				
+way	352987494	42.5714641	-2.8467877	Alda Malvasía				hotel	1		Calle Camilo José Cela	
+way	560637063	42.5612182	-2.8607506	Parque Félix Rodríguez de la Fuente				park				
+way	560638795	42.5673873	-2.8480889	Parque Félix Rodríguez de la Fuente				park				
+way	823626545	42.5818241	-2.8487665	Cvne;Cvne Vino				wine_shop		26200	Calle de la Estación	
+way	834702428	42.5767276	-2.8493911	Hotel Arrope				hotel	31		Calle Virgen de la Vega	
+way	834702454	42.5761949	-2.8500669	Los Agustinos				hotel		26200		
+way	1250496340	42.5657438	-2.8384011	Hotel Ciudad de Haro				hotel		01330		
+way	1256863123	42.5641172	-2.8371690	ETH Rioja				hotel		26200		
+relation	17364827	42.5717607	-2.8546963	Plaza de toros de Haro				stadium				
+relation	42			Herce	8		ES-RI					
+node	11238050168	42.2142198	-2.1647892	Panaderia Martinez				bakery				
+way	760424592	42.2149268	-2.1715871	Castillo de Herce				museum				
+way	1212987699	42.2134114	-2.1684073	Albergue juvenil				hotel				
+relation	43			Hervías	8		ES-RI					
+relation	11134898	42.4523820	-2.8663890	Área Natural Singular de la Laguna de Hervías				nature_reserve				
+relation	44			Hormilla	8		ES-RI					
+node	9321978890	42.4313570	-2.7629886	Valcarce				hotel				
+relation	45			Hormilleja	8		ES-RI					
+way	732953426	42.4555674	-2.7309591	Plaza Santa Catalina				park				
+way	732997368	42.4548416	-2.7310550	Plazoleta				park				
+way	733002123	42.4565748	-2.7330052	Olivos				park				
+relation	46			Huércanos	8		ES-RI					
+way	733897375	42.4286673	-2.6957916	Plaza San Pantaleon				park				
+way	733897376	42.4273219	-2.6961041	Parque Donantes de Sangre				park				
+way	733897377	42.4289434	-2.6939283	Plaza de Los Aires				park				
+way	733897378	42.4287980	-2.6944638	Plaza Mayor				park				
+way	733897379	42.4277565	-2.6985060	Parque de Arena				park				
+way	733897380	42.4269587	-2.7006585	Plaza de La Playa				park				
+way	733897381	42.4288642	-2.7073237	Parque La Gira de Huercanos				park				
+way	733897382	42.4308934	-2.6903641	Antiguo campo de futbol				park				
+way	733897383	42.4303124	-2.6929498	Pozo de los Deseos				park				
+relation	47			Igea	8		ES-RI					
+node	5119318933	42.0683014	-2.0087207	Centro de Interpretaciòn Paleontòlogica de La Rioja				museum				
+way	1482712077	42.0695302	-2.0094644	Albergue Juvenil de Igea				hotel				
+relation	48			Laguna de Cameros	8		ES-RI					
+node	5865889574	42.1739914	-2.5428734	Hotel Rural Camero Viejo				hotel				
+node	12515881766	42.1761855	-2.5405986	Parque infantil				park				
+way	1352769043	42.1728236	-2.5442082	Parque de Santo Domingo				park				
+relation	49			Lagunilla del Jubera	8		ES-RI					
+way	1012169201	42.3338572	-2.3224124	Parque de la Iglesia				park				
+way	1012169297	42.3349197	-2.3197824	Parque del Frontón				park				
+relation	50			Lardero	8		ES-RI					
+way	296693088	42.4269436	-2.4613907	Parque del Molino				park				
+way	296693091	42.4271348	-2.4594264	Parque de la Cigüeña				park				
+way	459857807	42.4242531	-2.4671054	Aqualar				park				
+way	766047202	42.4265338	-2.4615307	Plaza de San Pedro				park				
+way	766221023	42.4250527	-2.4582149	Parque del Pintor Rosales				park				
+way	766230539	42.4262444	-2.4596872	Parque de las Acacias				park				
+relation	51			Leiva	8		ES-RI					
+way	180534988	42.5015187	-3.0477796	Castillo de Leiva				museum				
+way	185785036	42.5024981	-3.0468120	El Vergel				hotel	27		Calle Mayor	
+relation	52			Logroño	8		ES-RI					
+node	269355856	42.4668202	-2.4476821	Cines Moderno				cinema				
+node	269355901	42.4685108	-2.4431592	F&G Logroño				hotel	2-6	26001	Avenida de Viana	
+node	485884999	42.4682372	-2.4446687	Albergue de Peregrinos Municipal de Logroño				hotel	32	26001	Rua Vieja	
+node	497078085	42.4649391	-2.4545338	Hotel Gran Vía				hotel	71	26005	Avda Gran Vía Rey Juan Carlos I	
+node	497078086	42.4657919	-2.4529461	Hotel Logroño NH Herencia Rioja				hotel	14	26005	Calle Marqués de Murrieta	
+node	497078089	42.4658069	-2.4517778	Hotel Murrieta				hotel	1	26005	Calle Marqués de Murrieta	
+node	532100335	42.4661538	-2.4504558	Sercotel Portales				hotel	85	26001	Calle de los Portales	
+node	532100349	42.4653891	-2.4498229	Hotel AA Bracos				hotel	29	26001	Calle Bretón de los Herreros	
+node	532100363	42.4657816	-2.4456773	Eurostars Marqués de Vallejo				hotel	8	26001	Calle Marqués de Vallejo	
+node	563174222	42.4650394	-2.4564194	Pensión El Camino				hotel	2	26005	Calle Industria	
+node	572106428	42.4651070	-2.4431646	Concept				nightclub		26003		
+node	572106433	42.4650831	-2.4429432	Dreams				nightclub		26003		
+node	572115422	42.4664763	-2.4467037	La Veneciana				ice_cream				
+node	742522195	42.4659672	-2.4565653	Fuente				bakery				
+node	817325871	42.4657296	-2.4557313	Pan Caliente				bakery			Avenida Gonzalo de Berceo	
+node	1340275253	42.4658861	-2.4445582	Pension Daniel				hotel	21	26001	Calle de San Juan	
+node	1340275785	42.4658989	-2.4444621	Pension Sebastian				hotel	21	26001	Calle San Juan	
+node	1541248190	42.4677621	-2.4760757	Veoveo				bakery	41	26007	Calle Fuenmayor	
+node	1882466792	42.4663158	-2.4475642	Albergue Logroño				hotel	10	26001	Calle Capitán Gallarza	
+node	2438981263	42.4674362	-2.4425823	Albergue Check-in Rioja				hotel	2	26001	Calle de los Baños	
+node	2438989949	42.4679889	-2.4360892	Albergue Albas				hotel	4	26004	Plaza Martínez Flamarique	
+node	2459474570	42.4653770	-2.4408940	Mercado del Corregidor				market				
+node	2459520328	42.4637302	-2.4330080	Mercado de Patricia				market				
+node	2597482718	42.4665215	-2.4445033	Hostel Entresueños				hotel	12	26001	Calle Portales	
+node	2627206138	42.4686188	-2.4437422	Albergue Santiago Apóstol				hotel	42		Calle Ruavieja	
+node	3095792022	42.4648150	-2.4318458	Hostal La Cortijana				hotel	16	26004	Calle Beatos Mena y Navarrete	
+node	3562361062	42.4684998	-2.4383846	Pensión Parque del Ebro				hotel	24	26001	Avenida de la Constitución	
+node	4720622721	42.4618694	-2.4433808	Pensión Belchite				hotel	2, 7-1	26003	Calle Belchite	
+node	4835225366	42.4658785	-2.4444900	Pension Daniel II				hotel	21	26001	Calle de San Juan	
+node	4835225367	42.4658555	-2.4446213	Pensión San Juan				hotel	2		Calle San Juan	
+node	4835225368	42.4662361	-2.4465424	Hostal Residencia La Numantina				hotel	4		Calle de Sagasta	
+node	4835225369	42.4669419	-2.4468004	Apartahotel Sagasta				hotel	17		Calle de Sagasta	
+node	5043504404	42.4640895	-2.4341293	Horno Arguiñano				bakery	72	26004	Avenida de La Paz	
+node	5043508579	42.4686006	-2.4310176	El Progreso				bakery	25	26004	Calle Madre de Dios	
+node	5053036942	42.4691840	-2.4324878	Hotel AC Logroño				hotel	21	26004	Calle Madre de Dios	
+node	5258147518	42.4637543	-2.4347747	Panadería Fuente				bakery				
+node	5275081925	42.4629170	-2.4285978	Monumento al IX centenario del Fuero de Logroño				museum				
+node	5301287232	42.4640898	-2.4427250	Filmoteca de la Rioja Rafael Azcona - sala Gonzalo de Berceo;Sala Gonzalo de Berceo				cinema				
+node	5345139721	42.4661928	-2.4465333	Hostal la Numantina				hotel	4		Calle Sagasta	
+node	5421055075	42.4436982	-2.5149639	Bodega Institucional de la Grajera				wine_shop				
+node	5443657442	42.4671701	-2.4490884	Cumpanis				bakery	41		Barriocepo	
+node	5918805986	42.4663507	-2.4440750	La Luci Delicatessen				wine_shop	3	26001	Calle Portales	
+node	6432355686	42.4608983	-2.4459256	La Veneciana				ice_cream				
+node	6433913287	42.4664674	-2.4471980	dellaSera				ice_cream	28	26001	C. Portales	
+node	6792507856	42.4658603	-2.4491641	El Paraíso				bakery	27	26001	Calle de San Agustín	
+node	6796568694	42.4626772	-2.4203209	Yelmo Cines				cinema				
+node	6796896529	42.4623842	-2.4425640	La Veneciana				ice_cream				
+node	6796901128	42.4606150	-2.4370955	Chapatta				bakery				
+node	6806316331	42.4561360	-2.4354693	Panymas				bakery				
+node	9160187048	42.4652854	-2.4415508	El Horno				bakery			Calle Juan XXIII	
+node	9182567532	42.4603924	-2.4541103	Panadería - Pastelería Arthur & Maxime				bakery	38		Calle Huesca	
+node	9806753134	42.4662090	-2.4584010	Panadería Garpesa				bakery				
+node	10846861425	42.4641441	-2.4474439	Arthur & Maxime				bakery	1		Avenida Portugal	
+node	10895671442	42.4640505	-2.4490347	La Veneciana				ice_cream				
+node	10895925211	42.4638778	-2.4480282	La Espiga de Oro				bakery				
+node	10895925222	42.4646749	-2.4498985	De la rica				wine_shop				
+node	10895963099	42.4644958	-2.4484795	Salón de columnas				theatre				
+node	10895972307	42.4641404	-2.4472773	La palmera				bakery				
+node	11847989571	42.4661783	-2.4449608	Pensión La Redonda				hotel				
+node	11882317269	42.4635654	-2.4522811	Sala Fundición				theatre	4	26002	Calle Fundición	
+node	12323344822	42.4682118	-2.4452277	Eurostars Fuerte Ruavieja				hotel	22-28	26001	Calle Ruavieja	
+node	12828019470	42.4672937	-2.4448126	Winederful Bar And Hostel				hotel	14	26001	Calle Herrerías	
+node	13308720740	42.4564513	-2.4495220	Lelio Gelato				ice_cream	3	26007	Plaza Las Gaunas	
+node	13308739941	42.4659202	-2.4464126	Melt Cakes				bakery	12	26001	Calle Hermanos Moroy	
+node	13755113812	42.4669262	-2.4481761	Ibis Budget Logroño Centro				hotel				
+node	13810593101	42.4671539	-2.4476887	Albergue de peregrinos San Nicolás				hotel	102		calle Marqués de san Nicolás  102	
+node	14024885740	42.4609923	-2.4438210	Cine Embajadores				cinema	10	26003	Calle Belchite	
+node	14194528603	42.4676754	-2.4468595	Albergue exclusivo para peregrinos : alaia rooms				hotel	23	26001	Calle Sagasta	
+way	23439219	42.4696057	-2.4623739	Parque del Oeste				park				
+way	23445790	42.4609657	-2.4426555	Parque del Carmen				park				
+way	23941550	42.4595894	-2.4362737	Parque de los Tilos				park				
+way	29280507	42.4687871	-2.4298940	Parque de Santa Juliana				park				
+way	29330459	42.4680443	-2.4365811	Plaza Martínez Flamarique				park				
+way	29332557	42.4628575	-2.4359821	Parque de las Chiribitas				park				
+way	29332560	42.4713712	-2.4371750	Plaza de Toros de La Ribera				stadium		26004	Calle La Ribera	
+way	29876838	42.4598370	-2.4639202	Parque Europa				park				
+way	29876958	42.4586283	-2.4692939	Parque San Miguel				park				
+way	29877788	42.4660100	-2.4608082	Parque de la Cometa				park				
+way	30051106	42.4683991	-2.4287393	Parque de Santa Juliana				park				
+way	30055641	42.4616472	-2.4298080	Parque del Carpa				park				
+way	30692610	42.4615941	-2.4078180	Plaza de la Juventud				park				
+way	37135654	42.4620150	-2.4590983	Parque del Semillero				park				
+way	37975311	42.4686398	-2.4391396	Parque de la Constitución				park				
+way	42495967	42.4634851	-2.4271303	Jardines de la UNIR				park				
+way	42807605	42.4677938	-2.4543460	Parque de Miguel Hernández				park				
+way	43027137	42.4581640	-2.4810255	Calle Enrique Granados				park				
+way	45121404	42.4692164	-2.4608355	Parque del Oeste				park				
+way	45664049	42.4667374	-2.4393899	Auditorio Municipal				theatre				
+way	46107372	42.4565184	-2.4590555	Parque San Adrián				park				
+way	46257572	42.4668515	-2.4628075	Parque Fontanillas				park				
+way	46258608	42.4720444	-2.4309035	Palacio de Congresos "Riojaforum"				theatre	25	26004	Calle San Millán	
+way	46770589	42.4519041	-2.4614833	Parque de los Picos de Urbión				park				
+way	48119494	42.4661213	-2.4713092	Parque de los Enamorados				park				
+way	48120608	42.4656830	-2.4426790	Glorieta Del Doctor Zubía				park				
+way	48290870	42.4661318	-2.4643917	Parque Cerámica				park				
+way	86925470	42.4620257	-2.4532790	Plaza de la Primavera				park				
+way	86930688	42.4607460	-2.4485564	Parque Gallarza				park				
+way	93625043	42.4661425	-2.4488515	Áurea Palacio de Correos				hotel	1	26001	Plaza de San Agustín	
+way	93793345	42.4562671	-2.4613087	Cines siete infantes				cinema				
+way	106486472	42.4579970	-2.4514702	Parque Libourne				park				
+way	106488384	42.4563992	-2.4542468	Plaza de la Vendimia				park				
+way	106889111	42.4657260	-2.4471780	Plaza de Abastos - Mercado de San Blas				market				
+way	111673318	42.4578374	-2.4638059	Parque Juan II				park				
+way	146651950	42.4576741	-2.4619943	Plaza Brescia				park				
+way	146990422	42.4592926	-2.4571356	Plaza Hagunia				park				
+way	146990423	42.4596677	-2.4588048	Plaza Escocia				park				
+way	199320471	42.4538366	-2.4608794	Parque de los Picos de Urbión				park				
+way	205198489	42.4710719	-2.4456089	Casa de las Ciencias				museum	1	26006	Calle del Ebro	
+way	205206610	42.4671715	-2.4419589	Norma				nightclub				
+way	205210487	42.4685593	-2.4408163	Plaza del Coso				park				
+way	222278934	42.4564634	-2.4463223	Plaza México				park				
+way	222282205	42.4545695	-2.4470292	Plaza de Rancagua				park				
+way	228653864	42.4637239	-2.4086151	Plaza Bella Vista				park				
+way	228653868	42.4623157	-2.4082127	Parque del Cerrado				park				
+way	232706836	42.4528564	-2.4259034	Plaza San Pedro				park				
+way	232707586	42.4542210	-2.4237561	Plaza San Pío X				park				
+way	232920480	42.4551395	-2.4503289	Parque Las Gaunas				park				
+way	232921398	42.4566834	-2.4559786	Plaza Joan Miró				park				
+way	237985526	42.4610826	-2.4755735	Plaza de los Fueros de Logroño				park				
+way	253037202	42.4607581	-2.3197608	Aeropuerto de Logroño-Agoncillo				airport				
+way	258895500	42.4658020	-2.4487740	Museo de la Rioja				museum	23	26001	Plaza de San Agustín	
+way	279990490	42.4604771	-2.4293976	Parque de Los Obispos 1				park				
+way	288962358	42.4569056	-2.4494944	Plaza Sotillo				park				
+way	288962359	42.4563629	-2.4496595	Plaza Las Gaunas				park				
+way	288971859	42.4541386	-2.4254546	Plaza de La Estrella				park				
+way	288971860	42.4565926	-2.4366362	Plaza Rosalía de Castro				park				
+way	288971861	42.4571707	-2.4334285	Parque de los Cedros				park				
+way	288973318	42.4618909	-2.4382373	Plaza de Luis Braile				park				
+way	288973320	42.4528719	-2.4506027	Parque Luis Díez del Corral				park				
+way	288973480	42.4504398	-2.4516455	Parque de La Guindalera				park				
+way	288973791	42.4513162	-2.4566831	Parque Juan Gispert (Bombero)				park				
+way	288974507	42.4606263	-2.4613818	Parque de La Laguna				park				
+way	288979125	42.4721515	-2.4433862	Parque de San Antonio				park				
+way	309055450	42.4559079	-2.4393552	Calle Estambrera				park				
+way	309088614	42.4553858	-2.4426349	Paseo de Clara Campoamor				park				
+way	309088691	42.4542150	-2.4385303	Parque Carmen Rivas Llorente (Ginecologa)				park				
+way	309088825	42.4540950	-2.4403838	Parque Avda. Lope de Vega				park				
+way	309088856	42.4539721	-2.4418590	Parque Avda. Lope de Vega				park				
+way	309089106	42.4538831	-2.4429809	Parque Avda. Lope de Vega				park				
+way	309089133	42.4557296	-2.4330279	Parque de los Rotarios				park				
+way	310243233	42.4553007	-2.4540318	Parque Inventor Cosme García				park				
+way	310243241	42.4570933	-2.4345789	Parque Infantil de columpios				park				
+way	312945609	42.4591216	-2.4423831	Plaza Monseñor Romero				park				
+way	313861298	42.4635873	-2.4458582	Plaza de la Paz				park				
+way	317937708	42.4610914	-2.4348006	Parque Padre Claret				park				
+way	317937713	42.4605047	-2.4349326	Terraza Enbocca				park				
+way	317937714	42.4605687	-2.4343663	Parque Padre Claret 3				park				
+way	317937715	42.4610703	-2.4341336	Parque Padre Claret 2				park				
+way	318118217	42.4565409	-2.4302586	Plaza Luis de Góngora				park				
+way	318118218	42.4576738	-2.4290836	Calderón de la Barca				park				
+way	318119058	42.4586479	-2.4324867	Parque Avenida Lobete 1				park				
+way	318119616	42.4543302	-2.4618370	Parque de La Cava				park				
+way	326377289	42.4622222	-2.4656621	Calle Río Somero				park				
+way	357498852	42.4772847	-2.4562892	Instalaciones Mundial 82				stadium				
+way	453076399	42.4653960	-2.4516756	Hotel Condes De Haro				hotel	6	26001	Calle Saturnino Ulargui	
+way	470009184	42.4588681	-2.4649926	NH Logroño				hotel	98	26007	Avenida Club Deportivo	
+way	482834441	42.4730446	-2.4170734	Hotel Zenit Logroño				hotel	5	26006	Avenida de Mendavia	
+way	486685995	42.4601538	-2.4209842	Parque de Los Lirios 2				park				
+way	490973083	42.4648759	-2.4485066	Teatro Bretón de los Herreros				theatre	11		Calle Bretón de los Herreros	
+way	490973085	42.4677595	-2.4458485	CCR Centro de Cultura del Rioja				museum	9		Calle Mercaderes	
+way	491165610	42.4679680	-2.4455365	Espacio Lagares				museum	18-20		Calle Ruavieja	
+way	507630710	42.4617334	-2.4521800	Plaza del Verano				park				
+way	517892026	42.4694739	-2.4319803	Plaza Tomás y Valiente				park				
+way	529043088	42.4618134	-2.4780440	Plaza Rafa Ojeda				park				
+way	545052317	42.4646823	-2.4454988	Paseo del Espolón				park				
+way	545187755	42.4564814	-2.4637480	Jardin Residencial San Adrian				park				
+way	551360362	42.4704693	-2.4394699	Parque de la Florida				park				
+way	551361664	42.4699798	-2.4388053	Parque de Rodancha				park				
+way	556294266	42.4619171	-2.4586512	Parque del semillero, Logroño				park				
+way	561505181	42.4596222	-2.4805960	Parque de la Solana				park				
+way	579561781	42.4697956	-2.4469048	Puente de Hierro				museum				
+way	594357459	42.4587582	-2.4279888	Parque Avenida Lobete 2				park				
+way	598398305	42.4711013	-2.4456010	Parque de las ciencias				park				
+way	598402658	42.4711255	-2.4514725	Parque del Ebro				beach				
+way	674556966	42.4620260	-2.4059287	Parque Verde				park				
+way	675614052	42.4631149	-2.4664269	Plaza Donostia				park				
+way	770609204	42.4606398	-2.4335235	Parque López Mencía Haro				park				
+way	843188203	42.4514839	-2.4586007	Parque Juan Gispert (Bombero)				park				
+way	843203027	42.4658838	-2.4661167	Parque de San Lázaro				park				
+way	843203028	42.4659013	-2.4665844	Parque de San Lázaro				park				
+way	843203029	42.4654932	-2.4666139	Parque de San Lázaro				park				
+way	843203030	42.4655605	-2.4660453	Parque de San Lázaro				park				
+way	843445923	42.4601397	-2.4238530	Parque de la Torre Onyx				park				
+way	846716773	42.4625780	-2.4831303	Parque Horcajo				park				
+way	846716776	42.4565165	-2.4693826	Paseo Maria Moliner				park				
+way	869714152	42.4712629	-2.4550985	Camping La Playa				hotel			Avenida de La Playa	
+way	964334021	42.4699700	-2.4361682	Parque de las Memorias Basilio Gurrea				park				
+way	1041503658	42.4522413	-2.4215412	Parque vecinal puente madre				park				
+relation	3723833	42.4595817	-2.4303997	Jardines de Lobete				park				
+relation	3723849	42.4600197	-2.4286403	Parque de los Obispos 2				park				
+relation	4284673	42.4531824	-2.4533317	Estadio Municipal Las Gaunas				stadium		26007	Avenida de Salustiano Olozaga	
+relation	7685732	42.4611028	-2.4221462	Jardin de Los Lirios				park				
+way	1110336803	42.4629020	-2.4330207	Parque Av. Autonomía de la Rioja				park				
+way	1124617292	42.4570411	-2.4462715	Parque Princesa Leonor				park				
+way	1162811949	42.4611185	-2.4314971	Plaza Joaquín Elizalde				theatre				
+way	1188263257	42.4617079	-2.3696420	Finca el Cónsul				hotel	2	26006	Camino del Cónsul	
+way	1246120611	42.4663587	-2.4503644	Plaza de la Diversidad				park				
+way	1270930838	42.4597563	-2.4190208	Parque Vecinal Los Lirios				park				
+way	1272503080	42.4745291	-2.4577105	Parque de Las Norias				park				
+way	1274952882	42.4627608	-2.4318849	Parque del San Millán				park				
+way	1281963428	42.4527748	-2.4479110	Hotel Iraipe				hotel				
+way	1290115634	42.4628361	-2.4381971	Plaza Luisa Marin				park				
+way	1290115635	42.4631406	-2.4382011	Plaza Marqués de la Ensenada				park				
+way	1290254417	42.4674554	-2.4314643	Parque Maestro Lópe				park				
+way	1297130792	42.4622728	-2.4220179	Parque del Centro Comercial Berceo				park				
+way	1297138058	42.4633548	-2.4347514	Parque duquesa de la victoria				park				
+way	1299542028	42.4540877	-2.4032546	AK Museum				museum				
+way	1300901738	42.4633104	-2.4317965	Parque Donantes de Sangre				park				
+way	1303074597	42.4577389	-2.4498885	Plaza Virgen de la Esperanza				park				
+way	1303079545	42.4605974	-2.4534230	Pepe Maguregui				park				
+way	1307258670	42.4647153	-2.4455099	Espolón				park				
+way	1307262650	42.4591647	-2.4269698	Parque del Seminario 1				park				
+way	1307262651	42.4591702	-2.4258662	Parque del Seminario 2				park				
+way	1307268205	42.4608673	-2.4308143	Parque Centro Joven Lobete				park				
+way	1312681794	42.4913042	-2.5196079	Plaza Doña Pantaleona Melón				park		26005		
+way	1313108815	42.4598607	-2.4227007	Parque Los Lirios 1				park				
+way	1314648305	42.4501916	-2.4261834	Parque infantil de Urgencias Pediatricas				park				
+way	1316385464	42.4649842	-2.4242011	Parque Cantabria				park				
+way	1316814267	42.4672065	-2.4435330	Iglesia de San Bartolomé				museum				
+way	1319279481	42.4600018	-2.4551153	Plaza Padre Arrupe				park				
+relation	12772235	42.4577968	-2.4394744	Parque de Felipe VI				park				
+way	1334286722	42.4579448	-2.4649196	Plaza Reyes de Castilla				park				
+way	1334309446	42.4680182	-2.4382136	Plaza Manuel García Herreros				park				
+way	1347981877	42.4595010	-2.4447577	Parque de la Calle Oviedo				park				
+way	1348459744	42.4614263	-2.4325032	Parque de Joaquín Elizalde				park				
+way	1362986978	42.4728363	-2.4397382	Pozo Cubillas				park				
+way	1362987882	42.4744510	-2.4471652	Parque Francisco Sáez Porres				park				
+way	1363399487	42.4679912	-2.4327540	Plaza Fermín Gurbindo				park				
+way	1363401097	42.4654744	-2.4282718	Plaza Barrio de Ballesteros				park				
+way	1368114650	42.4633374	-2.4409325	Plaza Ciriaco Garrido				park				
+way	1370924811	42.4594969	-2.4316959	Parque de la Petanca				park				
+way	1391261441	42.4606680	-2.4541418	Plaza del Otoño				park				
+way	1391261442	42.4604188	-2.4526838	Plaza del Invierno				park				
+way	1431030558	42.4677125	-2.4479520	Albergue Parroquial de Santiago				hotel	8, 1º	26001	Calle Barriocepo	
+way	1451503920	42.4642121	-2.4264637	Universidad (Luis Vives)				park				
+way	1452484434	42.4587784	-2.4293257	Parque de mayores Vitalia				park				
+way	1534226928	42.4600531	-2.4445436	Plaza Antigua Estación				park				
+way	1552408217	42.4715369	-2.4476945	Parque Fermin Manso Zuñiga				park				
+way	1556666806	42.4713130	-2.4520015	Parque Fermín Manso Zúñiga				park				
+way	1566873130	42.4668074	-2.4458279	Plaza de la Redonda				park				
+way	1566873131	42.4679663	-2.4446043	Plaza Logroño 2010				park				
+way	1566873132	42.4678075	-2.4439110	Plaza Sta. Ana				park				
+relation	19853225	42.4612329	-2.4531504	Plaza del Primero de Mayo				park				
+relation	19851237	42.4606907	-2.4461991	Plaza de la donación de sangre				park				
+relation	8098765	42.4595607	-2.4154182	Parque del Iregua				park				
+relation	18764688	42.4731474	-2.4602337	Parque de La Isla				park				
+relation	18764739	42.4695574	-2.4551379	Parque de la Concordia				park				
+relation	18764740	42.4691671	-2.4483464	Parque del Ebro				park				
+relation	8098755	42.4709551	-2.4292551	Parque de La Ribera				park				
+relation	19851238	42.4599361	-2.4433931	Plaza de La Alhóndiga Municipal				park				
+relation	53			Los Molinos de Ocón	8		ES-RI					
+node	13174244808	42.1215710	-2.2287493	Casa Rural La Casa de la Hiedra				hotel				
+way	1458533123	42.3145629	-2.2096015	Trujal Los Molinos de Ocón				museum				
+relation	54			Lumbreras de Cameros	8		ES-RI					
+way	98656265	42.1038535	-2.6214705	Casa Rural Arca				hotel			Calle del Peso	
+way	98656309	42.1036323	-2.6205891	Parque de La Solana				park				
+way	98656423	42.1041265	-2.6213625	Casa Rural Isabel				hotel		26126	Calle Solana	
+way	238483494	42.1029447	-2.6202447	Albergue El Asilo				hotel				
+way	238484170	42.1044314	-2.6235590	Plaza del Alcalde				park				
+way	238485004	42.1110114	-2.6432930	La Nava				park				
+way	238489760	42.1021434	-2.6193867	Parque de San Martín				park				
+relation	55			Mansilla de la Sierra	8		ES-RI					
+relation	15828749	42.1298983	-2.9345548	Parque Natural del Alto Najerilla				nature_reserve				
+relation	56			Munilla	8		ES-RI					
+node	4461992596	42.1949885	-2.2855138	yacimiento Peña Portillo				museum				
+relation	57			Murillo de Río Leza	8		ES-RI					
+way	1114905875	42.4013742	-2.3225798	Parque del Jubera				park				
+relation	58			Nalda	8		ES-RI					
+node	5180453017	42.3341221	-2.4873736	Casa Rural Torredano				hotel	14		Plaza de la Fuente	
+way	567901775	42.3350926	-2.4883081	Castillo de Nalda				museum				
+way	672993946	42.3339869	-2.4857984	El Arañal				park				
+way	673731562	42.3243622	-2.5130291	Parque de la Hermandad de Islallana				park				
+relation	59			Navarrete	8		ES-RI					
+node	1340275599	42.4292403	-2.5604593	Albergue Municipal de Navarrete				hotel	2	26370	Calle San Juan	
+node	1340275847	42.4304172	-2.5639108	El Cantaro				hotel	16	26370	Calle Herrerías	
+node	2428203690	42.4292115	-2.5629263	Albergue Pilgrim's				hotel	1	26370	Calle Abadía	
+node	2428203691	42.4290333	-2.5613813	Albergue Buen Camino				hotel	2	26370	Calle La Cruz	
+node	2428203770	42.4312300	-2.5595360	Albergue la Casa del Peregrino Ángel				hotel	3	26370	Calle Las Huertas	
+node	2429922055	42.4290452	-2.5609173	Hostal Villa de Navarrete				hotel	2	26370	Calle La Cruz	
+node	3066849683	42.4298342	-2.5689954	Albergue a La sombra del Laurel				hotel	52	26370	Calle Carretera de Burgos	
+node	4985655754	42.4318350	-2.5583340	Albergue El Camino de las Estrellas				hotel	9	26370	Calle Carretera de Burgos	
+node	6691403135	42.4293808	-2.5620746	Hotel Restaurante Rey Sancho				hotel		26370	Calle Cal Nueva	
+node	8861300817	42.4419927	-2.5713671	Bodegas Montecillo				wine_shop		26370	Carretera Nalda-Fuenmayor	
+node	12688097501	42.4295717	-2.5617287	Albergue Turístico la Iglesia				hotel	2	26370	Calle Mayor Alta	
+node	13371505312	42.4302638	-2.5627031	Hotel Rural Peregrinando				hotel	34	26370	Calle Mayor Alta	
+node	13371538294	42.4285043	-2.5569955	Casa Rural Saleros				hotel	5	26370	Calle Iregua	
+node	13371608043	42.4305432	-2.5629966	Posada Ignatius				hotel	4	26370		Plaza del Arco
+way	99078123	42.4301423	-2.5685447	Centro de Interpretación de la Alfarería				museum	34	26370	Calle Carretera de Burgos	
+way	216480088	42.4271999	-2.5579569	Parque de calle de la Mora				park				
+way	248243780	42.4160908	-2.5529280	Camping Navarrete				hotel		26370	Carretera Entrena	
+way	785103097	42.4293547	-2.5579020	Parque de las Tinajas				park				
+way	966515799	42.4292918	-2.5617300	Museo de Navarrete				museum				
+way	966515810	42.4289903	-2.5618010	Plaza Donantes de Sangre				park				
+way	966515815	42.4284267	-2.5620689	Plaza de Toros de Navarrete				stadium				
+way	966563417	42.4288994	-2.5618919	Plaza Donantes de Sangre				park				
+way	982196992	42.4336715	-2.5667856	Hotel San Camilo				hotel				
+relation	60			Nestares	8		ES-RI					
+way	46254029	42.0784154	-2.6360091	Parque natural de la Sierra Cebollera				nature_reserve				
+way	551666930	42.0812697	-2.6763243	Camping Los Cameros				hotel				
+relation	14689422	42.3166735	-2.3649948	Área Natural Singular de las Dolinas de Zenzano				nature_reserve				
+relation	61			Nájera	8		ES-RI					
+node	2428203769	42.4156041	-2.7350382	Albergue de Peregrinos Sancho III - La Judería				hotel	6	26300	Calle San Marcial	
+node	2428203771	42.4176535	-2.7338231	Albergue Calle Mayor				hotel	5	26300	Calle Dicarán	
+node	2428203772	42.4177575	-2.7334877	Albergue Puerta de Nájera				hotel	1	26300	Calle Ribera del Najerilla	
+node	2428203784	42.4181344	-2.7347673	Hostal Ciudad de Nájera				hotel	14	26300	Cuarta Calleja de San Miguel	
+node	3005657966	42.4181260	-2.7350155	Albergue Nido de Cigüeña				hotel	4	26300	Calleja Cuarta San Miguel	
+node	3645331393	42.4182082	-2.7256741	Albergue El Peregrino				hotel	90	26300	Calle San Fernando	
+node	6694748174	42.4166930	-2.7348179	Pension San Lorenzo				hotel	10		Garrān	
+node	7752623124	42.4177048	-2.7330338	Playa fluvial Río Najerilla				beach				
+node	9741333871	42.4154250	-2.7306690	Hostal Hispano				hotel	2		Calle La Sepa	
+node	13207691401	42.4172006	-2.7318635	Najera				hotel	1	26300	Calle San Julián	
+node	13705401162	42.4163163	-2.7320886	Hotel San Fernando				hotel				
+way	89798730	42.4150640	-2.7341640	Albergue de Peregrinos Municipal de Nájera				hotel		26300	Plaza Santiago	
+way	284609971	42.4113779	-2.7329112	Plaza de Toros				stadium				
+way	292870921	42.4161425	-2.7351670	Museo Histórico Arqueológico Najerillense				museum				
+relation	2875664	42.4164205	-2.7356910	Monasterio de Santa María la Real				museum				
+relation	3891579	42.4174150	-2.7305870	Convento de Santa Elena				museum				
+relation	62			Ojacastro	8		ES-RI					
+way	835539789	42.3462453	-3.0053570	Verde la Iglesia				park				
+way	835550702	42.3462202	-2.9990375	Campo fútbol				park				
+way	835554997	42.3473166	-2.9986058	Parque del Río				park				
+way	835554998	42.3495829	-2.9971827	Parque del Río				park				
+way	835557485	42.3467550	-3.0050834	Antiguo Cementerio				park				
+relation	63			Pazuengos	8		ES-RI					
+node	4195511420	42.3170993	-2.9262771	Horno comunal de Pazuengos				bakery				
+relation	64			Pradejón	8		ES-RI					
+node	3718433797	42.3337739	-2.0678843	Panadería Lucy				bakery				
+node	3718433798	42.3338984	-2.0690796	Panadería Ezquerro				bakery				
+way	367976875	42.3340825	-2.0678953	Parque de la Conchi				park				
+way	694460151	42.3343366	-2.0675032	Parque de la calle Velasco				park				
+relation	65			Préjano	8		ES-RI					
+node	1608542906	42.1863542	-2.1786235	Museo activo de la cultura del aceite de Préjano				museum				
+way	23138298	42.1874328	-2.1797053	Castillo de Préjano				museum				
+relation	66			Quel	8		ES-RI					
+way	1568666290	42.2284791	-2.0465207	Castillo de Quel				museum				
+relation	67			Sajazarra	8		ES-RI					
+node	9350334154	42.5887828	-2.9627421	Bodega Alegre Valgañon				wine_shop				
+way	1013346668	42.5893837	-2.9602351	Castillo de Sajazarra				museum				
+relation	68			San Asensio	8		ES-RI					
+node	2976450406	42.4974067	-2.7487479	Panaderia Rosi				bakery				
+node	4450142693	42.4981199	-2.7472670	cada Peru				hotel				
+node	4714240895	42.5001081	-2.7537297	Bodegas Lecea				wine_shop		26340	Barrio de Las Cuevas	
+node	14350353305	42.5014332	-2.7447728	La Matilla				hotel				
+relation	69			San Millán de la Cogolla	8		ES-RI					
+node	2314336883	42.3260848	-2.8650444	Hostería San Millán				hotel				
+node	9312412686	42.3248958	-2.8658783	La Posada de San Millán				hotel				
+way	198504959	42.3293769	-2.8727111	Monasterio de Suso				museum				
+relation	2665923	42.3259011	-2.8651224	Monasterio San Millán de Yuso				museum				
+way	1279080439	42.3287468	-2.8589813	Fábrica de Harinas “La Gloria”				hotel	3	26326	Carretera de Estollo	
+relation	70			San Román de Cameros	8		ES-RI					
+node	8515202340	42.2345444	-2.4679530	Casa Conejos				hotel				
+node	8515208258	42.2347926	-2.4683962	Casa Tío Conejo				hotel			Calle del puente	
+relation	71			San Vicente de la Sonsierra	8		ES-RI					
+node	6497859394	42.5660464	-2.7610454	Abel Mendoza				wine_shop			Carretera Briones-San Vicente	
+node	11164941709	42.5655895	-2.7608101	Bodegas Sonsierra				wine_shop				
+node	11644958905	42.5647475	-2.7599197	Lurena Ramirez				wine_shop			Calle Remedios	
+node	11644965142	42.5640659	-2.7594987	Pensión San Vicente				hotel	37		Calle Remedios	
+node	11645007594	42.5636270	-2.7592171	Alcoholera San Vicente				wine_shop			Calle Remedios	
+way	189098567	42.5580953	-2.7531069	Bodegas Castillo de Mendoza				wine_shop				
+way	248814852	42.5599287	-2.7572170	Torre del Reloj				museum				
+way	248820355	42.5648767	-2.7607061	Parque del Remedio				park				
+way	823985590	42.5599572	-2.7568750	Museo de la Cofradía de la Santa Vera Cruz de los Disciplinantes				museum				
+way	1115992296	42.5525346	-2.7714817	Área de Exhibiciones Viña Ijalba				park				
+way	1139590789	42.5660479	-2.7598776	Parque del Calvario				park				
+way	1204658804	42.5655456	-2.7645608	Parque de las Vistillas				park				
+relation	72			Santa Engracia del Jubera	8		ES-RI					
+way	102216177	42.2912855	-2.5674216	Casa Rural Senderuela				hotel				
+way	102216180	42.2902683	-2.5673755	Anahuaska - casa rural				hotel				
+relation	73			Santa Eulalia Bajera	8		ES-RI					
+node	14088321269	42.2100674	-2.1916898	Riojana Slow				hotel				
+node	14088349978	42.2101668	-2.1917818	Riojana La Posada				hotel				
+relation	74			Santo Domingo de la Calzada	8		ES-RI					
+node	535152716	42.4405188	-2.9506441	Albergue de la Abadía Cisterciense Nuestra Señora de la Anunciación				hotel	31	26250	Calle Mayor	
+node	1271975248	42.4427206	-2.9539310	Hostal El Molino de Floren				hotel	5	26250	Calle de Margubete	
+node	2086526470	42.4408823	-2.9525362	Albergue Peregrinos;Casa del Santo				hotel	42	26250	Calle Mayor	
+node	2314314132	42.4413057	-2.9540908	Museo Catedralicio				museum				
+node	2535811473	42.4392520	-2.9538785	Avenida				theatre				
+node	2555639763	42.4393484	-2.9544689	Pastelería Isasi				bakery				
+node	3677675157	42.4400806	-2.9543379	Pastelería Heladería Isidro Obrador				bakery			Calle Pinar	
+node	4097105024	42.4398341	-2.9509112	Hospedería Cisterciense				hotel				
+node	4408270290	42.4394641	-2.9529893	Hostal Rey Pedro I				hotel				
+node	9748005191	42.4404486	-2.9546091	Carpe Viam Hostel				hotel				
+way	42796952	42.4405572	-2.9525528	Plaza de la Alameda				park				
+way	100219427	42.4415851	-2.9500281	Plaza la Constitución				park				
+way	230945449	42.4406379	-2.9505592	Hotel El Corregidor				hotel	14	26250	Calle Mayor	
+relation	2666201	42.4394404	-2.9575162	Parador Bernardo de Fresneda				hotel	1	26250	Plaza de San Francisco	
+way	248837991	42.4440847	-2.9520349	Parque del IX Centenario				park				
+way	330523104	42.4342968	-2.9440335	Plaza de toros - La Hija Pródiga				stadium				
+way	541712837	42.4347066	-2.9516271	Polideportivo Valle de Oja				stadium				
+way	557968477	42.4400693	-2.9578013	Parque de San Francisco				park				
+way	563000279	42.4542958	-2.9486643	Ermita de la Mesa del Santo				park				
+way	574454501	42.4422486	-2.9496990	Parque Atenas				park				
+way	574457270	42.4405667	-2.9473171	Parque Enrique II de Trastamara				park				
+way	621420381	42.4406656	-2.9541589	Parador de Santo Domingo de la Calzada				hotel	3	26250	Plaza del Santo	
+way	679839006	42.4395119	-2.9578856	Jardín del Santo				park		26250		
+way	680559064	42.4407791	-2.9546479	Parque de las Carnicerias				park		26250	Calle Mayor	
+way	680559450	42.4415636	-2.9533173	Jardínes Plaza Espaza				park		26250	Plaza de España	
+way	682383314	42.4354141	-2.9528060	Paseo Carretallinero				park				
+way	697138308	42.4252094	-2.9623538	Ribera del Oja				park				
+way	697138409	42.4304972	-2.9623390	Ribera del Oja				park				
+way	697138617	42.4367423	-2.9624429	Paseo de la Ribera del Oja				park				
+way	698106383	42.4381565	-2.9538157	Plaza de San Jerónimo Hermosilla				park				
+way	1030920236	42.4464729	-2.9162060	495				hotel				
+way	1030920237	42.4464245	-2.9160657	494				hotel				
+way	1030920238	42.4463815	-2.9159222	493				hotel				
+way	1030920239	42.4463367	-2.9157803	492				hotel	492			
+relation	11258226	42.4410172	-2.9611588	Parque de la Ribera del Oja				park				
+relation	8202776	42.4375687	-2.9506239	Parque Winnenden				park				
+way	1102594938	42.4455315	-2.9151276	Barricas (467)				hotel	467			
+way	1102594939	42.4455433	-2.9152058	Barricas (475)				hotel				
+way	1102594940	42.4455332	-2.9152767	Barricas (483)				hotel				
+way	1247922468	42.4396103	-2.9583631	Parque Perdón de los Pecados				park	5	26250	Calle San Franciso	
+relation	11258060	42.4431618	-2.9163527	Camping Bañares				hotel				
+relation	75			Santurdejo	8		ES-RI					
+node	14052176512	42.3780847	-2.9548293	Albergue San Jorge				hotel	77		Calle Real	
+relation	76			Sojuela	8		ES-RI					
+way	566821187	42.3704132	-2.5441921	Bodega Ojuel				wine_shop				
+relation	77			Soto en Cameros	8		ES-RI					
+node	6433012864	42.2867051	-2.4270585	Las Huellas de Cameros				hotel		26132	Calle San José / LR-250	
+node	13716075778	42.2860943	-2.4246331	Palacios				bakery				
+relation	78			Sotés	8		ES-RI					
+node	2428203776	42.3986287	-2.6030688	La Casa de Sotés				hotel	45-47	26371	Calle Conde de Garay	
+node	2597555318	42.3975551	-2.6030840	Albergue de Peregrinos San Martin				hotel	67	26371	Calle San Miguel	
+relation	79			Tormantos	8		ES-RI					
+node	10917768637	42.2816482	-3.0264230	Casar Rural Zaldierna				hotel				
+way	1466128027	42.4941142	-3.0727406	Parque de los Olivos				park	15	26213	Calle de las Eras	
+way	1468273171	42.4935051	-3.0736635	Parque de los Leones				park	25	26213	Calle de las Eras	
+relation	80			Torrecilla en Cameros	8		ES-RI					
+node	5014966039	42.2561435	-2.6302133	Boema				bakery	2		Calle Eusebio Nestares	
+node	5036594776	42.2557635	-2.6297285	Espacio Sagasta				museum				
+node	5042436260	42.2545532	-2.6284756	Casa Rural Villa Liquidámbar				hotel				
+node	5042436261	42.2564297	-2.6317832	Hostal Sagasta				hotel				
+node	5064810683	42.2550965	-2.6297538	Casa rural La Central				hotel				
+node	7846996009	42.2568925	-2.6268551	Hostal La terraza II				hotel				
+way	370403993	42.2544937	-2.6318674	El Santo				park				
+way	514725084	42.2569333	-2.6317807	Centro de la Emigración Riojana				museum	1	26100	Plaza General Urrutia	
+way	514733983	42.2561317	-2.6323017	Parque Javier Saenz Díez de la Gándara				park				
+way	514738887	42.2550657	-2.6298974	Parque del Iregua				park				
+way	514738888	42.2550089	-2.6289974	Parque del iregua				park				
+way	840990492	42.2559007	-2.6314336	Parque Felipe Nestares				park				
+relation	81			Valgañón	8		ES-RI					
+node	13659838410	42.3177878	-3.0667923	Pura Vida				hotel	7	26288	Calle Real	
+relation	82			Ventosa	8		ES-RI					
+node	2428203773	42.4044252	-2.6255520	Albergue San Saturnino				hotel	33	26371	Calle Mayor	
+node	2428203774	42.4036591	-2.6268985	Hotel Casona de Las Águedas				hotel	11	26371	Plaza Santa Coloma	
+node	2428203775	42.4035089	-2.6279741	Loft & Garden				hotel	3	26371	Callejón San Andrés	
+relation	83			Ventrosa	8		ES-RI					
+way	985862471	42.1567624	-2.8516118	Albergue Las Escuelas				hotel				
+relation	84			Viguera	8		ES-RI					
+way	276197903	42.3183296	-2.5205628	La casa verde - Casa Rural				hotel	12	26121	Valdegarea	
+way	276461969	42.3119043	-2.5456756	Venta La Paula				hotel				
+relation	85			Villamediana de Iregua	8		ES-RI					
+way	369633560	42.4269611	-2.4199164	ParteCortijo				park				
+way	843604371	42.4262691	-2.4188096	Plaza Cándido Sarramián				park				
+way	1264650157	42.4294274	-2.4169859	Parque de Cantos Blancos				park				
+way	1265138862	42.4301270	-2.4160996	descampado rafael azcona				park			Calle Valdecarros	
+way	1265161104	42.4288598	-2.4160365	descampado valdecarros				park			Avenida de los Caballeros Templarios	
+way	1266967965	42.4226735	-2.4204853	Parque de las Piscinas				park				
+relation	17419453	42.4291523	-2.4184376	Parque de la Fragua				park				
+relation	86			Villanueva de Cameros	8		ES-RI					
+way	1282498493	42.1674103	-2.6501767	Plaza				park		26123	Plaza de la Constitución	
+way	1283213616	42.1671971	-2.6504605	Plaza				park		26123	Plaza Delfin Gómez	
+relation	87			Villarroya	8		ES-RI					
+way	85646514	42.1144052	-2.0552838	Laberinto				park				
+relation	14689423	42.1246569	-2.0479075	Área Natural Singular del Carrascal de Villarroya				nature_reserve				
+relation	88			Villoslada de Cameros	8		ES-RI					
+node	11917643370	42.1135643	-2.6733761	Casa Rural Sanchoviejo				hotel	3	26125	Huerto Rey	
+node	12330729271	42.1136653	-2.6722937	Posada Hoyos de Iregua				hotel	10	26125	Calle Francisco Zabala	
+relation	89			Viniegra de Abajo	8		ES-RI					
+node	8024947066	42.1484434	-2.8908432	Albergue Urbión				hotel	50	26329	Calle Domingo Sangrador	
+node	8024977890	42.1507940	-2.8889397	Casa Rural Somera				hotel	17	26329	Calle Somera	
+node	8024977914	42.1513839	-2.8883495	Casa Rural La Tía Quica				hotel				
+way	846214149	42.1736651	-2.8858444	Venta de Goyo				hotel				
+way	861023870	42.1533298	-2.8894249	Parque de los Castaños				park				
+relation	90			Zorraquín	8		ES-RI					
+node	3240333282	42.3237230	-3.0343327	Apartamentos Real Valle Ezcaray				hotel				
+relation	91			Ábalos	8		ES-RI					
+node	3669272107	42.5729099	-2.7097445	Villa de Abalos				hotel	2	26339	Plaza Fermin Gurbindo	

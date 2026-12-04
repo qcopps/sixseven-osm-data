@@ -1,0 +1,2254 @@
+@type	@id	@lat	@lon	name	admin_level	postal_code	ref:INSEE	amenity	addr:housenumber	addr:postcode	addr:street	addr:place
+relation	1			Brandýs nad Labem-Stará Boleslav	8		CZ					
+node	9421921053	50.1783358	14.6700304	Na Zápské				hotel				
+node	13586594656	50.1788592	14.6702997	U Zastávky				bakery				
+node	13586615252	50.1769916	14.6722591	Tříška				hotel				
+relation	2			Brnky	8		CZ					
+way	110479739	50.1565304	14.4106701	Zámek Brnky				museum				
+relation	3			Břve	8		CZ					
+node	2816963325	50.0687734	14.2490709	Sporthotel Hostivice Břve				hotel	1866	25301	Hájecká	Břve
+way	667628965	50.0756952	14.2357778	Litovická tvrz				museum				
+relation	2331233	50.0712357	14.2473275	přírodní památka Hostivické rybníky				nature_reserve				
+relation	4			Chomutovice	8		CZ					
+node	2262646526	49.9442760	14.6057711	zámek Nebřenice				museum				
+relation	5			Choteč	8		CZ					
+node	2150140657	49.9889210	14.2901342	Mlýn u Veselých				museum				
+relation	6			Chýně	8		CZ					
+way	164524545	50.0585229	14.2222458	Višňovka				park				
+way	643760640	50.0564536	14.2212725	Opatovka				park				
+relation	7			Dobřejovice	8		CZ					
+node	1361170934	49.9806937	14.5758939	Penzion Inema				hotel				
+node	1382676386	49.9825149	14.5792034	zámek Dobřejovice				museum				
+relation	8			Dobřichovice	8		CZ					
+relation	2331370	49.9418909	14.2731406	přírodní památka Krásná stráň				nature_reserve				
+relation	9			Dolní Břežany	8		CZ					
+node	5966240892	49.9626436	14.4570023	Chateau Clara Futura				hotel				
+relation	2250512	49.9654234	14.4529215	Mlynářský park				park				
+relation	2250513	49.9646238	14.4568103	Keltský park				park				
+relation	5509373	49.9626811	14.4571591	Dolní Břežany				museum				
+relation	10			Horoměřice	8		CZ					
+node	1155194194	50.1331120	14.3347009	Modrá Stodola				hotel				
+relation	11			Hostivice	8		CZ					
+node	599496053	50.0805881	14.2590157	Domov důchodců				hotel				
+node	11739506942	50.0807937	14.2574366	Víno Hruška - Vinotéka				wine_shop				
+node	11742722453	50.0812298	14.2537057	Fermento				bakery				
+node	13097156861	50.0820092	14.2386410	moto moto				ice_cream				
+way	4301465	50.0798845	14.2494223	Hostivický stadion				stadium				
+way	98164552	50.0804542	14.2555740	Zámek Hostivice				museum				
+way	137533803	50.0851874	14.2581494	Třešňovka				park				
+way	137893171	50.0758315	14.2581041	Ziklův park				park				
+way	137898735	50.0782477	14.2422153	park T.G. Masaryka				park				
+relation	12			Jeneč	8		CZ					
+way	377437457	50.0875409	14.2244336	Gardenpark Jeneč				park				
+relation	13			Jenštejn	8		CZ					
+node	7620168242	50.1527827	14.6136779	Okénko U Martina				ice_cream				
+node	9031603092	50.1541634	14.6082774	Letní kino Jenštejn				cinema		25073	V Katovičkách	
+way	291714410	50.1534611	14.6110029	Jenštejn - hrad - zřícenina				museum				
+relation	14			Jesenice	8		CZ					
+node	3698436300	49.9736366	14.5021463	Jesenická pekárna				bakery				
+node	6156972518	49.9901922	14.4903990	Motel U Krbu				hotel	360	252 42	Vídeňská	
+node	7966936400	49.9672564	14.5152204	Jesenická vinotéka				wine_shop				
+node	8119512439	49.9899393	14.4888306	Sporthotel Vestec				hotel	456		Sportovní	
+node	11271733891	49.9674198	14.5148195	Psárská pekárna Laguna				bakery				
+relation	15			Jirny	8		CZ					
+node	1433425035	50.1182969	14.6960406	Kulturní dům				theatre	73	25090	Pražská	Jirny
+node	12182244926	50.1157963	14.6990458	Zmrzlina U Lípy				ice_cream				
+way	75314282	50.1169104	14.6902226	Zámek Jirny				museum				
+relation	16			Klecany	8		CZ					
+node	1600815339	50.1770236	14.4178168	Milada				hotel				
+node	9314898945	50.1778203	14.4105602	Allegro				hotel	281/5	25067	Čsl. armády	
+node	12472150469	50.1765981	14.4115672	U sv. Václava				hotel				
+way	110478086	50.1782396	14.4102043	zámek Klecany				museum				
+way	165334859	50.1762205	14.4249296	ZŠ Klecany				park				
+relation	17			Kocanda	8		CZ					
+node	927271151	49.9711879	14.5410755	Šabatovo Zmrzlinářství				ice_cream	42	25242	Ke mlýnu	Osnice
+relation	18			Kosoř	8		CZ					
+relation	2216246	49.9898077	14.3377057	národní přírodní památka Černé rokle				nature_reserve				
+relation	19			Lhota	8		CZ					
+node	1727403026	49.9624393	14.4083413	Akropole oppida Závist				museum				
+relation	8775428	49.9588373	14.4108911	přírodní památka Břežanské údolí				nature_reserve				
+relation	20			Nové Jirny	8		CZ					
+node	9219196497	50.1074803	14.7085657	Penzion na Americe				hotel				
+relation	21			Nupaky	8		CZ					
+node	1474895737	49.9929702	14.5958461	Hotel U Věže				hotel				
+node	12960080411	49.9958429	14.6022661	Tavi Apart-Hotel				hotel				
+relation	22			Nučice	8		CZ					
+node	3671317792	50.0167653	14.2291264	Muzeum Nučice				museum				
+relation	23			Okoř	8		CZ					
+node	419844579	50.1613918	14.2588648	Divadelní soubor MANETKA				theatre	3	25264		Okoř
+relation	24			Ořech	8		CZ					
+node	6270299093	50.0133888	14.2940911	Muzeum medu				museum	352	25225	Rovná	Ořech
+way	190634832	50.0167605	14.2962854	Husí plácek				park				
+way	303891308	50.0136777	14.2967020	U Barona Prášila				hotel				
+way	1497914036	50.0117104	14.2951426	Arboretum				park				
+relation	25			Popovičky	8		CZ					
+node	7408868708	49.9620875	14.5984557	Park Hotel Popovičky				hotel				
+way	288453535	49.9621109	14.5983144	Park Hotel Popovičky				hotel				
+relation	26			Praha	8		CZ					
+node	26861150	50.0438890	14.2841670	Familiy Camp Drusus				hotel				
+node	59818463	50.1053874	14.4879310	Carol				hotel				
+node	117460430	50.0243282	14.4471458	Villa Voyta				hotel				
+node	130238716	50.1368304	14.5027289	Palace Cinemas Letňany				cinema		199 00	Veselská	
+node	135586843	50.1070829	14.4884404	Divadlo Gong				theatre	969/191	19000	Sokolovská	
+node	139439901	50.1059146	14.4874545	Arlington				hotel				
+node	144033716	50.0999576	14.4299522	Bio Oko				cinema	460/15	17000	Františka Křížka	Holešovice
+node	150705331	50.1077774	14.4502708	Plaza Prague Hotel				hotel				
+node	166673048	50.1093750	14.4512828	Plus Prague				hotel				
+node	244211692	50.0829309	14.4569580	Hotel Olšanka				hotel				
+node	282481865	50.0749404	14.4392315	EA Hotel Tosca				hotel	718/10	120 00	Blanická	
+node	283043273	50.0982422	14.5053676	Siesta				hotel				
+node	284733214	50.0034782	14.4045778	Modřanský biograf				cinema		143 00	U Kina	
+node	286327380	50.1431696	14.4518470	menhir Zkamenělý slouha				museum				
+node	287474686	50.0898903	14.4357360	Hotel AXA				hotel	40	11000	Na Poříčí	
+node	288056906	50.0989951	14.3988777	Divadlo Spejbla a Hurvínka				theatre		16000	Dejvická	
+node	288056907	50.0991575	14.3976202	Semafor				theatre		16000	Dejvická	
+node	290034583	50.0794426	14.4215083	Divadlo Komedie				theatre				
+node	290703096	50.1512562	14.5034109	Astra				hotel				
+node	292754380	50.0652396	14.4212153	Gorlice				museum	163/2	12800	V Pevnosti	Vyšehrad
+node	292756808	50.0652045	14.4192720	Vyšehradské kasematy				museum	46/1	12800	V pevnosti	Vyšehrad
+node	296469708	50.0919761	14.4270001	Bezlepková Pekárna				bakery	1044/14	11000	Hradební	
+node	296482466	50.0860246	14.4310234	Vinoshop				wine_shop	1464/6	11000	Senovážné náměstí	
+node	296487048	50.0868992	14.4518108	Our Place Music Club				nightclub	147/18	13000	Prokopova	
+node	296490235	50.0846158	14.4140872	The Mozart Prague				hotel	208/34	11000	Karoliny Světlé	
+node	296491079	50.0838369	14.4193317	Old Prague Hotel				hotel	421/5	11000	Skořepka	
+node	296494094	50.0834200	14.4525950	Theatrino				hotel	1216/53	13000	Bořivojova	
+node	296507713	50.0860395	14.4179503	Czech Beer Museum				museum	156/21	11000	Husova	
+node	296510295	50.0759610	14.4379184	Onefam Míru Hostel Prague				hotel	1357/1	12000	Slezská	Vinohrady
+node	296511430	50.0203784	14.4950469	Sazava dormitory				hotel	952	14800	Chemická	
+node	296515266	50.0857057	14.4182972	Crème de la Crème				ice_cream	231/12	11000	Husova	
+node	296517522	50.0795837	14.4529333	Prague City Stay Jagellonská ApartHotel				hotel	1062/11	13000	Jagellonská	
+node	296549176	50.0777048	14.4633183	Minimol.cz				hotel	2325/7	13000	Hradecká	
+node	296552371	50.0829082	14.4249114	Hostel Orange				hotel	781/20	11000	Václavské náměstí	Nové Město
+node	296585828	50.0843795	14.4187539	Jazz Republic				nightclub	361/1	11000	Jilská	
+node	296587511	50.0886175	14.3979596	Arpacay Backpackers				hotel	223/40	11800	Nerudova	
+node	296587523	50.0914341	14.4088892	Muzeum Kouzlo starých časů				museum	150/4	11800	Valdštejnská	
+node	296599891	50.0733905	14.4412102	Crème de la Crème				ice_cream	761/21	12000	Francouzská	
+node	296606004	50.0785440	14.4267963	Atlas Hostel				hotel	603/13	11000	Ve Smečkách	
+node	296607658	50.0790532	14.4270118	Wellness Rooms Central				hotel	1593/19	11000	Ve Smečkách	
+node	296618507	50.0803124	14.4532716	Galerie Troba				museum	1320/24	13000	Velehradská	
+node	296624715	50.0918554	14.4355890	EA Hotel Embassy Prague				hotel	1167/31	11000	Petrská	
+node	296628458	50.0927426	14.4527230	AARON				hotel	173/42	18600	Křižíkova	
+node	296634962	50.1031233	14.4480928	Sir Toby's				hotel	1155/24	17000	Dělnická	
+node	296636635	50.0988315	14.4706261	Olympik Tristar				hotel	71/14	18600	U Sluncové	
+node	296640045	50.1164328	14.2984634	Penzion Oto Plus				hotel	10	16400	K Padesátníku	Přední Kopanina
+node	296645925	50.1036521	14.4090095	Na staré poště				hotel	54/2	16000	Gotthardská	
+node	296648500	50.0815581	14.6428923	Bonsai				hotel	398	19016	Nesměřická	
+node	296651091	50.0878366	14.4093633	Bakeshop				bakery	99/22	11800	U Lužického semináře	Malá Strana
+node	296653514	50.1220899	14.4570197	Henrietta				hotel	1774/42	18200	Ke Stírce	
+node	296663021	50.1205822	14.4804835	habitat16				hotel	183/16	19000	Habartická	
+node	296674401	50.0304257	14.6093839	Na Zámečku				hotel	240/8	10400	Rozdělená	
+node	296685041	50.0715060	14.4492262	Le Caveau				bakery	103/27	10100	Krymská	
+node	296688449	50.0820080	14.3081365	Sporthostel Scandinavia				hotel	737	16100	Ztracená	
+node	296688530	50.0582299	14.4328114	Na Pankráci				bakery	968/65	14000	Na Pankráci	
+node	296693360	50.0908768	14.4456727	Seven Wishes				hotel	265/14	18600	Vítkova	
+node	296693693	50.0876632	14.4451644	Vojenský historický ústav Praha				museum	1600/2	13000	U Památníku	
+node	296718810	50.0945195	14.4544482	Pulse8				hotel	54/112	18600	Sokolovská	
+node	296718996	50.0955998	14.4360589	Vila Štvanice				theatre	858	17000	ostrov Štvanice	
+node	296725349	50.0696576	14.4072192	La Boutique				hotel	728/9	15000	Vltavská	
+node	296750191	50.1000433	14.4218167	Cruz Panaderia				bakery	141/70	17000	Milady Horákové	
+node	296751811	50.0970968	14.6706713	Beseda				cinema	128	19014	Slavětínská	
+node	296752486	50.0634068	14.4451547	Hotel ASKANIA				hotel	199/19	14000	Rostislavova	
+node	296753563	50.0123059	14.4209800	Hotel DUM				hotel	3061/2	14300	Kutilova	
+node	296756262	50.1075346	14.4488058	Leon Hotel & Hostel				hotel	1026/26	17000	Ortenovo náměstí	Holešovice
+node	296767138	50.0761469	14.4046591	Onefam Arbes Hostel Prague				hotel	258/6	15000	Arbesovo náměstí	
+node	296768833	50.1011575	14.3976627	Hotel Meda of Museum Kampa				hotel	825/33	16000	Národní obrany	
+node	296772623	50.0765989	14.6576037	Pekařství Kollinger				bakery	54	19016	Starokolínská	
+node	296772930	50.0549658	14.2934027	Fiala - Praha s.r.o.				bakery	115/1	15521	Ringhofferova	
+node	296788317	50.0659990	14.4029123	PrahaJoa Guesthouse				hotel	648/52	15000	Radlická	
+node	296791200	50.0633260	14.4451769	Hotel SIS				hotel	253/17	14000	Rostislavova	
+node	296801717	50.1066776	14.3931444	Dejvické divadlo				theatre	1084/15a	16000	Zelená	Dejvice
+node	296821493	49.9841394	14.3563505	Kino Radotín				cinema	875/4	15300	Na Výšince	
+node	296844703	50.0642398	14.5065959	Hotel Astra				hotel	1740/22	100 00	Mukařovská	
+node	304155378	50.0997647	14.3962285	Paul				bakery	576/1	16000	Vítězné náměstí	Dejvice
+node	304964013	50.0414342	14.4960322	TOP HOTEL Praha				hotel				
+node	305074330	50.0817519	14.4047067	U Kříže				hotel	20	11800	Újezd	
+node	305075235	50.0820733	14.4045971	Roma				hotel				
+node	306044576	50.0778552	14.4611824	Minit				bakery				
+node	307220746	50.0893691	14.4630431	Ehrlich				hotel				
+node	307414535	50.0916843	14.4772452	My Hotel Apollon Prague				hotel	1086/158	13000	Hartigova	
+node	309291509	50.0929640	14.4089966	Hoffmeister				hotel	144/7	11800	Pod Bruskou	Malá Strana
+node	316726314	50.0911143	14.4108239	Boutique Hotel Klarov				hotel	12	11800	U Železné lávky	
+node	317007180	50.0750659	14.4304869	Alton				hotel	62	12000	Legerova	
+node	320099298	50.1035947	14.4744033	Libeřské lahůdky				bakery				
+node	330094287	50.0992083	14.3372981	Spartakiáda				hotel	105/6	16000	Nad Lávkou	
+node	330200788	50.1060541	14.3691117	U Rafa				nightclub				
+node	330200812	50.1077036	14.3725030	Libuše				hotel				
+node	331956704	50.0854385	14.4130786	Klub lávka				nightclub	1	11000	Novotného lávka	
+node	331960910	50.1017893	14.3812783	Silenzio				hotel				
+node	332304732	50.0826859	14.4548688	Carlton				hotel	18	130 00	Táboritská	
+node	334363004	50.0815953	14.4047388	Klub Újezd				nightclub	422/18	11800	Újezd	Malá Strana
+node	335700129	50.0808432	14.4199029	Lahůdky				bakery				
+node	335700130	50.0808882	14.4202839	Studio Ypsilon				theatre	75/16	11000	Spálená	Nové Město
+node	335800540	50.0912346	14.4267504	Divadlo V Dlouhé				theatre	727/39	11000	Dlouhá	Staré Město
+node	338605665	50.0836336	14.4541374	Golden City Garni				hotel	3	130 00	Táboritská	
+node	338726949	50.0686344	14.4028210	Akcent				hotel	1/253	150 00	Stroupežnického	
+node	339041768	50.0751478	14.4036998	Artic bakehouse				bakery	31	15000	Štefánikova	
+node	340039060	50.0805653	14.4195866	U dvou zlatých klíčů				hotel	31	110 00	Spálená	
+node	340222077	50.0863078	14.4338450	NH Collection Prague Carlo IV				hotel	13/991	11000	Senovážné náměstí	
+node	344547620	50.0847577	14.4483027	Hotel Ariston & Ariston Patio				hotel	65	130 00	Seifertova	
+node	344797137	50.0995161	14.4862573	Jasmín				hotel	515		Skloněná	
+node	344975004	50.0840937	14.4159695	Náprstkovo muzeum				museum	269/1	11000	Betlémské náměstí	Staré Město
+node	346200182	50.0809274	14.3111057	Meritum				hotel	14/8	16100	Staré náměstí	Ruzyně
+node	352852584	50.0651226	14.4248225	Hotel Union Praha				hotel	4	12800	Ostrčilovo náměstí	
+node	354692388	50.0895078	14.4341757	ARCHA+				theatre	1047/26	11000	Na Poříčí	Nové Město
+node	354692393	50.0901221	14.4412410	Hudební divadlo Karlín				theatre		18600	Křižíkova	
+node	355003395	50.0755720	14.4157816	Galerie VIA ART				museum		12000	Resslova	Nové Město
+node	355008189	50.0777963	14.4169708	Hotel Caesar Prague				hotel	15	110 00	Myslíkova	
+node	355008190	50.0776613	14.4174708	The Manes Boutique Hotel				hotel	20	12000	Myslíkova	
+node	355008196	50.0777515	14.4190486	Kino MAT				cinema				
+node	355284130	50.0882292	14.3884707	Hotel Savoy				hotel	6	11800	Keplerova	
+node	355658947	50.0810699	14.4257487	Lucerna				cinema	704/36	11000	Vodičkova	Nové Město
+node	360656867	50.0841327	14.3693433	Pekařství Pivák				bakery	1420/94	16900	Bělohorská	Břevnov
+node	360656966	50.0838050	14.3700196	Passion Bakery				bakery	243/75	16900	Bělohorská	
+node	361213959	50.0894995	14.4075512	Royal Palace Hotel				hotel				
+node	361241028	50.0839240	14.4276986	Art Nouveau Palace Hotel				hotel	12	110 00	Panská	
+node	361241046	50.0874086	14.4286972	Divadlo Hybernia				theatre				
+node	366265046	50.0821319	14.4271549	W				hotel	25	11000	Václavské náměstí	Nové Město
+node	366265620	50.0828748	14.4316331	Maria Prag				hotel			Opletalova	
+node	366273568	50.0869542	14.4828232	Hotel Populus				hotel	11	13000	U Staré cihelny	
+node	366277844	50.0831058	14.4245831	Pytloun				hotel	16	11000	Václavské náměstí	
+node	367836263	50.0948259	14.3703248	Discounts Prague Hotel				hotel	64	16200	Cukrovarnická	
+node	368056708	50.1016079	14.4844982	Step				hotel				
+node	368363211	50.0866732	14.4963412	Hector				hotel				
+node	370364610	50.0751640	14.4284699	Ankora				hotel	42	12000	Kateřinská	
+node	370365825	50.0842375	14.4046922	William				hotel	455/5	11800	Hellichova	
+node	370387252	50.0832355	14.4542397	Il pane italská pekárna				bakery	12	13000		Il pane Italian bakery
+node	382922916	50.1011851	14.4304718	Alfred ve dvoře				theatre	495/36	17000	Františka Křížka	Holešovice
+node	385954664	50.1054678	14.4730962	Divadlo pod Palmovkou				theatre	566/34	18000	Zenklova	
+node	390278818	50.0635702	14.4164557	Galerie Vyšehrad				museum				
+node	390278819	50.0634338	14.4168397	Gotický sklep				museum				
+node	390584170	50.0899150	14.4780889	Pension Luna				hotel				
+node	394693189	50.0434585	14.4492150	Pekárna Kabát				bakery				
+node	410726423	50.0996716	14.4459841	Holešovická tržnice				market				
+node	412271532	50.0320916	14.5987169	Uhříněveské muzeum				museum				
+node	428930152	50.0705967	14.4160420	P.M. Club & Cocktail bar				theatre	387/8	12000	Trojická	
+node	434520417	50.0782667	14.4159938	Chilli				hotel				
+node	443297509	50.0879841	14.4105113	Kafka Museum				museum	2b		Cihelná	
+node	445855230	50.0625431	14.4673165	Villa Assen				hotel				
+node	449725585	50.0837659	14.3183869	Pension Větrný mlýn				hotel	96/3	16100	Ruzyňská	
+node	449743401	50.0623916	14.4094226	Akát Pension				hotel				
+node	457717555	50.0744467	14.4176976	Merhaut pekařství				bakery	2068/14	12000	Václavská	Nové Město
+node	467964164	50.0885304	14.4630249	Hejtman				hotel				
+node	472461368	50.0921179	14.4733151	Prague Central Camp				hotel				
+node	475376666	50.1067852	14.4475546	Centrum současného umění DOX				museum	793/1	17000	Poupětova	Holešovice
+node	475379711	50.1082927	14.4432281	Cross Club				nightclub	1096/23	17000	Plynární	Holešovice
+node	479484132	50.0358252	14.4138519	Branické divadlo				theatre				
+node	479484146	50.0358031	14.4134157	U Divadla				hotel	247/6	14700	U Staré pošty	
+node	480731776	50.0391760	14.4371560	hotel Vladař				hotel				
+node	485606702	50.0378225	14.4120542	Konzervatoř Duncan centre				theatre				
+node	486741798	50.0531789	14.5174716	Premiere Cinemas				cinema	1391/32		Švehlova	
+node	488597160	50.0916744	14.4412565	Hotel Mucha				hotel				
+node	528432006	50.0839604	14.4173452	Betlem Club				hotel	9	11000	Betlémské náměstí	
+node	528455636	50.0844610	14.4166299	Hotel U Červené židle				hotel	4	11000	Liliová	
+node	529127928	50.0922484	14.4264585	Clarion Hotel Prague				hotel				
+node	534367670	50.0739755	14.4078157	Futurum				nightclub	82/7	15000	Zborovská	Smíchov
+node	534882294	50.0912370	14.4106722	Hotel KLARINN				hotel	14	11800	U Železné lávky	
+node	539142322	50.0123976	14.5121027	Prager				hotel				
+node	539831998	50.1154920	14.6127044	Moravec				bakery				
+node	539833795	50.1164649	14.6217244	Divadlo Horní Počernice				theatre				
+node	559264574	50.0902167	14.4351620	Hotel Harmony				hotel	1064/31	11000	Na Poříčí	
+node	570832508	50.0869067	14.4456835	Hostel Elf				hotel				
+node	603707781	50.0550248	14.5804147	Daspek				bakery				
+node	623126619	50.0863067	14.4465116	R3 Bar				nightclub	5		Orebitská	
+node	653858798	50.0705857	14.4014934	Angelo Hotel Prague				hotel	3216/1g	15000	Radlická	
+node	653876864	50.0709484	14.4026011	OREA Hotel Andel's				hotel				
+node	656405949	50.0862567	14.4278328	Cinema City Slovanský dům				cinema				
+node	660103120	50.0643113	14.4191425	Čertův sloup				museum				
+node	662716890	50.1265686	14.4697514	Pekařství Hello!				bakery				
+node	664468229	50.0772585	14.4224130	Radisson Blu				hotel	8	12000	Žitná	
+node	668643656	50.0719553	14.6801570	hotel Rohožník				hotel				
+node	669212052	50.0998892	14.4237134	Pekarna Kabat				bakery	611/73	17000	Milady Horákové	Holešovice
+node	688828166	50.0868124	14.4192080	Hotel Rott				hotel	4	11000	Malé náměstí	
+node	714124398	50.0824807	14.4217804	Divadlo Bez zábradlí				theatre	31	11000	Jungmannova	
+node	714161044	50.1039193	14.4331534	Olga				hotel		170 00	Janovského	
+node	718337243	50.0949857	14.3546711	Avion				hotel				
+node	766147385	50.0074117	14.4630881	Penzion U Bati				hotel				
+node	794600674	50.0861707	14.4461102	Ostaš				hotel				
+node	804656642	50.0752222	14.4268111	Miss Sophie's New Town				hotel	3	12000	Melounová	
+node	804923748	49.9756457	14.3962535	divadlo Jana Kašky				theatre				
+node	809695932	50.0611877	14.4271811	Holiday Inn Prague Congress Centre				hotel				
+node	809702717	50.1085360	14.2769739	Holiday Inn Prague Airport				hotel				
+node	821144632	50.0930994	14.4989764	Mařenka				bakery				
+node	860259139	50.0997519	14.2866722	Ramada Airport Hotel Praha				hotel				
+node	871336431	50.0818199	14.4247184	Kino Světozor				cinema	41	11000	Vodičkova	
+node	895013540	50.0213092	14.4635841	Emmy				hotel				
+node	906624472	50.0748982	14.4377245	Antonínovo pekařství				bakery	585/1	12000	Francouzská	Vinohrady
+node	920064653	50.0823296	14.4487433	Palác Akropolis				theatre	1548/27	13000	Kubelíkova	Žižkov
+node	955964354	50.0552715	14.4516915	Michle				hotel				
+node	961288202	50.0771050	14.4538735	Aparthotel G.E.O.				hotel				
+node	976641766	50.0491111	14.4485996	Pension U Akátu				hotel				
+node	977658007	50.0996778	14.4352915	Radar				theatre	1387/9	17000	Podplukovníka Sochora	
+node	989045390	50.0896927	14.4223119	Bakeshop				bakery	1	110 00	Kozí	
+node	993541537	50.1015228	14.4323339	Národní galerie v Praze - Veletržní palác				museum	530/47	17000	Dukelských hrdinů	
+node	995953368	50.0713236	14.4025345	Království železnic				museum	3181/23	15000	Stroupežnického	Smíchov
+node	995953386	50.0710952	14.4015675	Multikino Cinestar – Anděl				cinema				
+node	997696056	50.0742723	14.4289608	Hotel DaVinci Wenceslas Square				hotel	25	12000	Sokolská	
+node	1008232213	50.0650825	14.3076558	Wine Bar Fénix				wine_shop				
+node	1024636293	50.0532423	14.4944356	Hotel Na Zámečku				hotel				
+node	1024931523	50.1014898	14.4337742	Klára				hotel				
+node	1039468592	50.0617811	14.4362091	Ubytovna Třineckých železáren				hotel				
+node	1041033082	50.1104441	14.4478841	Spoas				hotel				
+node	1054481714	50.0277319	14.5078145	Ječmínek				bakery				
+node	1058918765	50.0866429	14.3900859	Památník národního písemnictví				museum	132/1	11800	Strahovské nádvoří	Hradčany
+node	1083723494	50.0839986	14.4084909	Museum Kampa				museum	503/2	11800	U Sovových mlýnů	Malá Strana
+node	1092571824	50.0883490	14.4020379	Inspirace				theatre	13	11800	Malostranské náměstí	
+node	1097938664	50.0538438	14.3427351	Aparthotel Nitsch				hotel				
+node	1110573766	50.0329905	14.4997978	Grand Mary				hotel				
+node	1117508092	50.0680461	14.4182144	Hermitage Hotel Prague				hotel	1	12800	Svobodova	
+node	1122326062	50.1285812	14.4553721	Excellent				hotel				
+node	1134171469	50.1276612	14.4561031	Pension Lucie				hotel				
+node	1134845608	50.0992141	14.4330863	Libeřské lahůdky				bakery	691/33	17000	Dukelských hrdinů	Holešovice
+node	1158916492	50.0399471	14.5053199	Hotel Chodov				hotel				
+node	1185904830	50.0843014	14.4069924	Divadlo Kampa				theatre				
+node	1188834618	50.0854648	14.4130083	Divadlo Lávka				theatre	1	11000	Novotného lávka	
+node	1200986338	50.0903180	14.4003885	svatý Jiří				museum				
+node	1201707824	50.0856129	14.4129250	Muzeum Bedřicha Smetany				museum				
+node	1208804195	50.0769842	14.4293970	Sonata				hotel				
+node	1226525970	50.0813911	14.4262691	Rokoko				theatre	794/38	11000	Václavské náměstí	Nové Město
+node	1226525971	50.0803653	14.4248805	Divadlo ABC				theatre	699/28	11000	Vodičkova	Nové Město
+node	1229052820	50.0863674	14.4220734	AghaRTA Jazz Centrum				nightclub	491/16	11000	Železná	Staré Město
+node	1229057545	50.0905163	14.4202726	Aloha Wave Lounge				nightclub				
+node	1229086344	50.0896854	14.4235127	Harley's bar				nightclub	18	11000	Dlouhá	
+node	1229108524	50.0880421	14.4246270	Chapeau Rouge				nightclub	647/2	11000	Jakubská	Staré Město
+node	1229108525	50.0857063	14.4209226	Popocafepetl				nightclub	10	11000	Melantrichova	
+node	1229108526	50.0853237	14.4198327	Popocafepetl				nightclub	15	11000	Michalská	
+node	1237556564	50.0955973	14.4684661	Divadlo Kámen				theatre	2	186 00	Nekvasilova	
+node	1237600414	50.0982208	14.4254259	pidivadlo				theatre				
+node	1240219036	50.1010259	14.4172797	Nablízko				theatre				
+node	1240224938	50.1023316	14.4337071	Mimotaurus				theatre		170 00	Veletržní	
+node	1240244383	50.0855462	14.4228597	All Colours Theatre				theatre				
+node	1240249400	50.0978493	14.4305283	The Bear Theatre				theatre		170 00	Františka Křížka	
+node	1252317575	50.0859390	14.4172908	Divadlo Disk				theatre	223/26	11000	Karlova	Staré Město
+node	1253195147	50.0785219	14.4218795	Divadlo Minor				theatre	674/6	11000	Vodičkova	Nové Město
+node	1255951468	50.0781445	14.4236913	Divadlo v Řeznické				theatre	662/17	11000	Řeznická	Nové Město
+node	1255973598	50.0802864	14.4217936	Divadlo Kalich				theatre				
+node	1256014702	50.0859978	14.4242138	Divadlo Kolowrat				theatre				
+node	1256042277	50.0872843	14.4246474	Divadlo v Celetné				theatre	595/17	11000	Celetná	Staré Město
+node	1257276077	50.0835999	14.4142671	Bookquet				hotel	27	11000	Karoliny Světlé	
+node	1257276114	50.0825137	14.4148245	Tingl Tangl				theatre	12	11000	Karoliny Světlé	
+node	1257356212	50.0803155	14.4177071	Jerome House				hotel	13	11000	V Jirchářích	
+node	1257356269	50.0738889	14.4173340	Best Western Hotel Moran				hotel	15	12000	Na Moráni	
+node	1257356288	50.0769145	14.4169585	All in one				hotel				
+node	1257768348	50.0764397	14.4137161	Botel Matylda				hotel			Masarykovo nábřeží	
+node	1258730179	50.0822896	14.4201459	Komorní kino Evald				cinema	28	11000	Národní	
+node	1258758427	50.0831293	14.4174081	Ponrepo				cinema	11	11000	Bartolomějská	
+node	1258773027	50.0826010	14.4182802	Divadlo Metro				theatre	25	11000	Národní	
+node	1260632308	50.0771085	14.4341099	Arkada				hotel	8	12000	Balbínova	
+node	1261026184	50.1034126	14.4794584	A1 Hotel				hotel				
+node	1261026209	50.1034906	14.4741323	Kavino				wine_shop				
+node	1268808455	50.0995054	14.3998824	La Fuente				nightclub		16000	Národní obrany	
+node	1268819683	50.0724457	14.3191020	Music Club V.I.P.				nightclub				
+node	1268889585	50.0809467	14.3925650	Klub 007 Strahov				nightclub		16900	Chaloupeckého	
+node	1268916775	50.0818455	14.4151891	Divadlo Viola				theatre	7	11000	Národní	
+node	1268946125	50.0687528	14.4242769	Chlupáčovo muzeum historie Země				museum		12800	Albertov	
+node	1268963413	50.0865112	14.4139273	Muzeum Karlova mostu				museum	191/3	11000	Křižovnické náměstí	Staré Město
+node	1269076942	50.0857858	14.4150968	Divadlo Lucie Bílé				theatre	8	11000	Karlova	
+node	1269085411	50.0850203	14.4145776	Divadlo Na zábradlí				theatre	5	11000	Anenské náměstí	
+node	1269102371	50.0837227	14.4144709	Divadlo 90: U Valšů				theatre	18	11000	Karoliny Světlé	
+node	1269227960	50.0866868	14.4270091	Divadlo Broadway				theatre				
+node	1269502274	50.0902854	14.4211001	Židovské muzeum				museum	141/1	11000	U staré školy	Josefov
+node	1269584632	50.0877719	14.4175947	Národní divadlo Marionet				theatre	98/1		Žatecká	
+node	1269712364	50.1091931	14.5853820	CineStar Praha – Černý most				cinema	765/6	19800	Chlumecká	
+node	1269744968	50.0541768	14.2874529	Cinema City				cinema				
+node	1269809238	50.0753423	14.4991083	Strašnické divadlo				theatre				
+node	1270186404	50.0290726	14.6057500	Divadlo Bolka Polívky U22				theatre				
+node	1270663146	50.0853954	14.4138645	Karlovy lázně				nightclub	1	11000	Smetanovo nábřeží	
+node	1270697652	50.0820382	14.4186455	Rock Café				nightclub	116/20	11000	Národní	Nové Město
+node	1271002097	50.0907169	14.4259055	Club Roxy Prague				nightclub	33	110 00	Dlouhá	
+node	1271002105	50.0824067	14.4268404	DUPLEX				nightclub	21	11000	Václavské náměstí	
+node	1271002121	50.0858267	14.4140017	Kamenný most music club				nightclub	5	11000	Smetanovo nábřeží	
+node	1271444214	50.0930167	14.4147692	Občanská plovárna				nightclub	337/8		U Plovárny	
+node	1271444224	50.0844665	14.4218491	Cafe - Cafe				nightclub	406/10	11000	Rytířská	Staré Město
+node	1271582194	50.0682973	14.4150598	Puro Gelato				ice_cream	410/1	12800	Na hrobci	Nové Město
+node	1275832509	50.0850388	14.4244135	Friday				hotel	13	110 00	Na Příkopě	
+node	1278472947	50.1261345	14.4569476	Cukrárna Tichý				bakery	161/35	18200	Klapkova	
+node	1278483776	50.1272700	14.4509790	Pohoda				wine_shop				
+node	1282853754	50.0313673	14.5967767	Misuri				hotel				
+node	1283244558	50.0878439	14.4243083	Divadlo Ungelt				theatre				
+node	1283258370	50.0766644	14.4384976	Divadlo U Hasičů				theatre	2135/45	12000	Římská	
+node	1290212669	50.0792842	14.4274839	Činoherní klub				theatre				
+node	1290561563	50.0579161	14.4444913	Divadlo Na Jezerce				theatre	1451/2a	14000	Na Jezerce	
+node	1290660691	50.0814566	14.4295398	Divadlo Radka Brzobohatého				theatre	5	11000	Opletalova	
+node	1291472734	50.0822970	14.4056755	Na Prádle				theatre	487/3	11800	Besední	Malá Strana
+node	1298213788	50.0982690	14.4706073	Olympik Artemis				hotel	14	18676	U Sluncové	
+node	1301715531	50.0805719	14.4172692	Galerie ART+UM				museum	22	11000	Ostrovní	
+node	1301735321	50.0806198	14.4204088	Galerie České pojišťovny				museum				
+node	1302064019	50.0822373	14.4133177	Galerie Hollar				museum				
+node	1302140338	50.0862961	14.4195279	Galerie Zlatá lilie				museum	458/12	110 00	Malé náměstí	
+node	1302217408	50.0824118	14.4203337	Galerie Václava Špály				museum	30	11000	Národní	
+node	1302296817	50.0791685	14.4272996	Galerie Smečky				museum				
+node	1302346548	50.1009390	14.4172396	Galerie Scarabeus				museum				
+node	1302407411	50.0901629	14.4152797	Galerie Rudolfinum				museum				
+node	1311741092	50.0747216	14.4328178	Hotel Beránek				hotel	110	12000	Bělehradská	
+node	1314039385	50.0734161	14.4306958	Club Sabotage				nightclub				
+node	1314039386	50.0790847	14.4352957	Le Clan				nightclub	752/23		Balbínova	
+node	1314039389	50.0759012	14.4323598	Radost Fx				nightclub	234/120	12000	Bělehradská	
+node	1314039390	50.0765976	14.4271008	Jampa Dampa				nightclub				
+node	1314039392	50.0747509	14.4313936	Le Mirage				nightclub	647/48	12000	Lublaňská	
+node	1314084711	50.0845116	14.4506383	La Pantera				nightclub	413/1	13000	Milíčova	
+node	1314084713	50.0875412	14.4548586	MATRIX club				nightclub	1730/13		Hartigova	
+node	1316889817	50.0195872	14.4961050	El Mágico				nightclub	953	14800	Chemická	
+node	1316908986	50.0675527	14.4071904	Dogs Bollocks				nightclub	42/82		Nádražní	
+node	1317040210	50.1007685	14.4261400	Misch Masch				nightclub	826/61		Veletržní	
+node	1317040213	50.1052347	14.4476912	Mecca				nightclub				
+node	1317072361	50.1113419	14.4654724	Prostor Abaton				nightclub	2175/8	18000	Na Košince	Libeň
+node	1332744787	50.0785799	14.4250165	Hotel Majestic Plaza Prague				hotel	33	11000	Štěpánská	
+node	1332744793	50.0780535	14.4252629	Amarilis Hotel				hotel				
+node	1340065902	50.0994670	14.4938795	Modrá Vopice				nightclub		190 00	K Žižkovu	
+node	1353760034	50.0945331	14.4597661	Letní kino Regina				cinema		18600	Hybešova	Karlín
+node	1369322809	50.0906692	14.3090207	Libeřské lahůdky				bakery				
+node	1382255589	50.0858810	14.4153090	Hostel Bridge				hotel	10	11000	Karlova	
+node	1387496086	50.0716882	14.4999438	Uno Prague				hotel				
+node	1400420593	50.0924588	14.3754689	U Staré cesty				hotel	11/29	16200	Nad hradním vodojemem	Střešovice
+node	1408426694	50.1240012	14.4561692	Divadlo Karla Hackera				theatre				
+node	1410235920	50.1237552	14.4735777	Garni - Mazanka				hotel				
+node	1417314807	50.1448726	14.4503644	Penzion Iva				hotel				
+node	1428590842	50.0991005	14.3969936	Kolo kolo mlýnský				bakery				
+node	1446626046	50.0758482	14.4293221	Silver Tap				wine_shop	1787/1		náměstí I. P. Pavlova	
+node	1462546062	50.0274235	14.5054551	Pension Berta				hotel				
+node	1478256354	50.0584487	14.4234765	Hotel iNOS				hotel				
+node	1482725942	50.0832674	14.4455380	Pension 15				hotel				
+node	1487327463	50.0882134	14.4634666	Aron				hotel				
+node	1493298564	50.0983736	14.3972328	La Grapperia				wine_shop				
+node	1494661533	50.0993309	14.4009675	Dakura				hotel	544/7	16000	Národní obrany	Bubeneč
+node	1494661552	50.0994585	14.4002974	Špek a víno				wine_shop	502/14	160 00	V. P. Čkalova	
+node	1496873691	50.0714762	14.4309059	Prague Season				hotel	24	12000	Legerova	
+node	1507174545	50.0748197	14.4287623	Hostel Centre				hotel	29	12000	Sokolská	
+node	1508527328	50.1518505	14.5127786	Hotel IMOS				hotel				
+node	1512478873	50.0705918	14.4769393	Pekařství - Cukrařství				bakery	1288/92		Vršovická	
+node	1517942471	50.0898195	14.4240121	Antik Hotel				hotel	22	11000	Dlouhá	
+node	1562520976	50.0886624	14.4010592	Hostel Santini Prague				hotel	14	11800	Nerudova	
+node	1569812138	50.0859394	14.4339756	987 Hotel				hotel	987/15	11000	Senovážné náměstí	
+node	1583551697	50.1245754	14.4564965	Kabát				bakery		18200	Klapkova	Kobylisy
+node	1594316388	50.0649424	14.4305634	Pension Beta				hotel	46	12800	Jaromírova	
+node	1594676129	50.0818592	14.4165160	Eurostars Thalia				hotel	13	110 00	Narodní	
+node	1601885026	50.0907509	14.4259019	Traveller's Hostel				hotel				
+node	1667164355	50.1033809	14.5713119	Hotel Bridge				hotel				
+node	1680404549	50.0875618	14.4028733	A studio Rubín				theatre	9	11800	Malostranské náměstí	
+node	1680404560	50.0876279	14.4031832	Metro Comedy Club				theatre	7	11800	Malostranské náměstí	
+node	1681021793	50.0874978	14.4015660	ubytovací zařízení Akademie můzických umění				hotel				
+node	1681021880	50.0876228	14.4025220	Three Golden Crowns				hotel	11	11800	Malostranské náměstí	
+node	1696144038	50.0764584	14.4231959	Antik City				hotel				
+node	1715903482	50.1029318	14.4087784	Appart Hotel				hotel				
+node	1721717356	50.0727140	14.4295196	Hotel Saint George				hotel	2	12000	Tyršova	
+node	1727663236	50.0898737	14.4181716	MyHouse Apartments				hotel				
+node	1774635448	50.1022635	14.4021970	Lichtenbergovo pekařství				bakery				
+node	1777927880	50.0808916	14.4189558	Hotel Elite Prague				hotel	32	11000	Ostrovní	
+node	1796362964	50.0902099	14.4296664	Hotel Salvator				hotel	10	11000	Truhlářská	
+node	1813901506	50.0751421	14.4271025	Sophie's Hostel				hotel				
+node	1821242241	50.0698409	14.3715324	Kavalír				hotel				
+node	1822104779	50.0869917	14.4516447	Hotel Gloria				hotel	118/20	130 00	Prokopova	
+node	1856988395	50.0698882	14.3796160	Klamovka				hotel				
+node	1876530302	50.0467702	14.4158942	LovelyDream				bakery				
+node	1882216134	50.0910100	14.4247855	Hotel Haštal Prague Old Town				hotel	16	11000	Haštalská	
+node	1919997786	50.0856753	14.4493771	Žižkovské divadlo Járy Cimrmana				theatre	520/5	13000	Štítného	Žižkov
+node	1927001358	50.0850459	14.4495119	Hostel One Prague				hotel	8	13000	Cimburkova	Žižkov
+node	1946542587	50.0859846	14.4141698	Museum of Medieval Torture Instruments				museum				
+node	1946542643	50.0740813	14.4294382	Hotel Brixen				hotel	44	12000	Sokolská	
+node	1946542658	50.0734615	14.4289715	Hostel Advantage				hotel	11	12000	Sokolská	
+node	1948155686	50.0879237	14.4192744	Amorino				bakery	24/3	11000	náměstí Franze Kafky	
+node	1948155787	50.0902181	14.4352627	Arctic Bakehouse				bakery	1064/31		Na Poříčí	
+node	1948155850	50.0893830	14.4308427	ibis Praha Old Town				hotel	5	11000	Na Poříčí	
+node	1950566237	50.0719449	14.4327239	Pure White				hotel	12	12000	Koubkova	
+node	1977821280	50.0871534	14.4226910	Madame Tussauds				museum	6	11000	Celetná	
+node	1982905663	50.0888451	14.4603394	Hostel Marabou				hotel				
+node	1988043287	50.0508822	14.3534662	Pekařství Kabát				bakery				
+node	1991084583	50.0594759	14.4272339	Hotel Coronet				hotel				
+node	1991104740	50.0820899	14.4173151	Downtown				hotel	19	11000	Národní	
+node	2013403058	50.1038246	14.4504463	La Fabrika				theatre	1001/30	17000	Komunardů	Holešovice
+node	2014818127	50.0682815	14.4716891	Iris Hotel Eden				hotel	2	10000	Vladivostocká	
+node	2026305031	50.0753335	14.4311308	Paul				bakery	6	12000	Jugoslávská	
+node	2032691065	50.0879548	14.3989056	Muzeum alchymistů a mágů staré Prahy				museum	8		Jánský vršek	
+node	2032716125	50.0907586	14.4225595	Speculum Alchemiæ Prague				museum				
+node	2047259008	50.1065898	14.4906857	Arena				hotel				
+node	2047259019	50.1061112	14.4873713	Káva a Pečivo				bakery				
+node	2066527208	50.1303155	14.3816246	Carl Inn				hotel	1167/1	16500	Sídlištní	Suchdol
+node	2084882225	50.0714084	14.4468548	Kino Pilotů				cinema				
+node	2087454714	50.1054840	14.5349741	Bella				hotel				
+node	2089324493	50.1094392	14.5011389	Clarion Congress Hotel Prague				hotel	945/33	19000	Freyova	
+node	2093943090	50.1103831	14.3321436	Dolce Villa Hotel				hotel				
+node	2101901711	50.0782899	14.4491773	Farmářské tržiště Jiřák				market				
+node	2166048749	50.0038971	14.4663907	Lifestyle Karaoke				nightclub	1	14200	V Lužích	
+node	2197547437	50.0688998	14.4280982	Muzeum Policie ČR				museum	453/1	12000	Ke Karlovu	Nové Město
+node	2199110054	50.1343964	14.4196921	Divadlo Za plotem				theatre	249	18102	Ústavní	
+node	2203172425	50.0509062	14.4395223	Farmářské trhy				market				
+node	2213334775	50.0673369	14.4463613	HASA				hotel	1	10100	Sámova	
+node	2213334786	50.0688824	14.4552776	Pekárna a cukrárna Hořovice				bakery				
+node	2217367036	50.0705762	14.4576340	Moravské koláče				bakery				
+node	2251261280	50.0789716	14.4249186	Kino 35				cinema				
+node	2260242083	50.0687660	14.4579738	Galerie Deset - Waldesovo muzeum				museum	57	10100	Moskevská	
+node	2278082989	50.0289187	14.4876340	Hraniční dub				museum				
+node	2288230818	50.0798628	14.4220099	Le Papillon				hotel	5	11000	Jungmannova	
+node	2291607737	50.0998743	14.4498147	RockOpera Praha				theatre	306/1	17000	Komunardů	
+node	2291991159	50.0683678	14.4506073	Garni Hotel Ronni				hotel	10	10100	Rostovská	
+node	2295721323	50.0901686	14.4055326	Trčkovská galerie				museum				
+node	2296487393	50.0857044	14.4078532	Kampa Garden				hotel	9	11800	U Sovových mlýnů	
+node	2298379386	50.0904174	14.4407534	Florenc				hotel	275/11	186 00	Krizikova	
+node	2323807815	50.0995796	14.3950118	Hotel DAP				hotel	4	16000	Vítězné náměstí	
+node	2360136604	50.0995990	14.4273988	Capri House				hotel				
+node	2402545456	50.0860985	14.4173026	Ritchie’s hostel & hotel				hotel	9	11000	Karlova	
+node	2407622351	50.1422685	14.4830459	Nová doba				hotel				
+node	2409213405	50.0774635	14.4530202	Taurus				hotel	105/137	130 00	Vinohradská	
+node	2409856155	50.0780098	14.4480364	Pavillon du vin				wine_shop				
+node	2420027468	50.1693292	14.4829684	Golem				hotel				
+node	2421641262	50.0871382	14.4428867	Divadlo Ponec				theatre	899/24a	13000	Husitská	Žižkov
+node	2424666238	50.0749802	14.4317703	Hotel Tyl				hotel	5	12000	Tylovo náměstí	
+node	2432668902	50.0724626	14.3968126	Pension Easy Journey				hotel				
+node	2432692172	50.0802878	14.4183714	Ragtime hostel				hotel				
+node	2432767518	50.0813770	14.4283071	Elysee Hotel				hotel	43	11000	Václavské náměstí	
+node	2435125305	50.0726704	14.4368726	Divadlo D21				theatre	21		Záhřebská	
+node	2446830166	50.1198221	14.4579455	Pension CubeNeumann				hotel	944/31		S. K. Neumanna	
+node	2453002222	50.0879800	14.4315332	Prague Marriott Hotel				hotel	8	11000	V Celnici	
+node	2455732393	50.0782356	14.3192415	Bílá hora				museum				
+node	2458536648	50.0395749	14.5517773	Hostel Milánská				hotel				
+node	2459457882	50.0881174	14.4252451	Dejavu Music Club Prague				nightclub				
+node	2462022484	50.0377131	14.5480307	Areál Na Šancích				hotel				
+node	2475659287	50.0903609	14.4405647	Davids Apartments				hotel				
+node	2486535293	50.0826491	14.4466906	Clown & Bard Hostel				hotel				
+node	2490746178	50.1280197	14.4880502	Střížkov				hotel				
+node	2494868529	50.0776326	14.4421678	Fialová cukrárna				bakery				
+node	2494978591	50.0821743	14.4485993	KAFEvPRESU				bakery				
+node	2500714289	50.0739756	14.4301348	Pension Brezina				hotel	39	12000	Legerova	
+node	2502105302	50.1457177	14.5804075	Centrum Mariapoli				hotel	667	19017	Mladoboleslavská	Vinoř
+node	2504036066	50.0935945	14.4486826	Hotel Karlin				hotel	161/71	18600	Sokolovská	
+node	2504036067	50.0824393	14.4180322	IMAGE Black Light Theatre				theatre	25	11000	Národní	
+node	2507935278	50.1071561	14.4411201	Absolutum Wellness Hotel				hotel				
+node	2513189440	50.0727839	14.4420834	Kamel				bakery				
+node	2513875066	50.0438320	14.4355470	Sporthotel Oáza				hotel				
+node	2517682988	50.0862608	14.4208187	Sex Machines Museum				museum	18	11000	Melantrichova	
+node	2528585236	50.0924652	14.4436891	Pension Florenc				hotel				
+node	2532190119	50.0925120	14.4416375	B&B Prague-City Hotel				hotel	29	18600	Prvního pluku	
+node	2532288331	50.0891187	14.4067184	Augustine				hotel	33/12	11800	Letenská	
+node	2535627294	50.0606507	14.4481339	Pekařství na Nuselské				bakery				
+node	2539297110	50.0845924	14.4252777	Black Light Theatre Srnec				theatre		11000	pasáž Černá růže	
+node	2539302900	49.9749245	14.3947963	Srnec Theatre				theatre				
+node	2562578497	50.0754824	14.4494534	Bejgl				bakery	1151/67	13000	Korunní	
+node	2578544831	50.0423042	14.3974292	Prokop				hotel				
+node	2589801457	50.0757123	14.4602148	Cukrářství čp. 1				bakery				
+node	2598483241	50.0859698	14.4213557	Arcadia Residence				hotel				
+node	2606089069	50.1001522	14.4450376	Holešovické trhy				market				
+node	2640700586	50.0887357	14.4425550	Hostel Florenc				hotel	367/2	18600	Pod výtopnou	Karlín
+node	2641510172	50.0828571	14.4187905	U Medvídků				hotel	7	11000	Na Perštýně	
+node	2652186621	50.0952555	14.3810749	Italské delikatesy				bakery				
+node	2658554461	50.0873267	14.4065971	Charles Bridge Economic Hostel				hotel	4	11800	Mostecká	
+node	2699710918	50.0702693	14.4021016	Aparthotel Angel				hotel	2	15000	Karla Engliše	
+node	2717357568	50.0640443	14.4245255	Amadeus				hotel				
+node	2734607604	50.0361704	14.4695280	Hotel Nosal				hotel	1157		U Michelského lesa	
+node	2741991883	50.0719313	14.4365755	Residence Belgická				hotel				
+node	2794213758	50.0867003	14.4353210	Hostel Jednota				hotel				
+node	2794216815	50.0865509	14.4368298	Hotel King David Prague				hotel	42	110 00	Hybernska	
+node	2798026690	50.0874459	14.4336837	Mr. Baker				bakery				
+node	2820087192	50.0882709	14.4230578	Prague Siesta				hotel	626/9;9	11000	Týnská	
+node	2821281212	50.0844832	14.4774708	Theremin				nightclub	2702	13000	Jana Želivského	Žižkov
+node	2821300437	50.0900646	14.4360616	Grandior Hotel				hotel	42	11000	Na Poříčí	
+node	2821778399	50.1445545	14.4828950	bývalá Battistova cihelna				museum	520/24	18200	U Prefy	Ďáblice
+node	2858066493	50.0761328	14.6597889	Vinotéka Nad Lesy				wine_shop				
+node	2862576409	50.0450365	14.4122948	Hotel Bohemians				hotel	1107/51	14700	Modřanská	
+node	2875815245	50.0764262	14.4313881	Life Aparthotel Mikovec				hotel				
+node	2881470271	50.0840109	14.4280223	Nyx				hotel	9	11000	Panská	
+node	2882597061	50.0909631	14.4246621	Hotel Maximilian				hotel	14	11000	Haštalská	
+node	2896209452	50.1190467	14.6340480	Hotel Čertousy				hotel				
+node	2899877793	50.0814777	14.4281568	Ramada Prague City Centre				hotel	41	11000	Václavské náměstí	
+node	2904071149	50.0874369	14.4260919	Barceló Old Town Praha				hotel	29	11000	Celetná	
+node	2917177429	50.1443749	14.4504182	U Sparťana				hotel				
+node	2953777305	50.0643145	14.4391361	Komorní Fidlovačka				theatre	13	14000	Boleslavova	
+node	2959463851	50.1244450	14.4551786	Minit				bakery				
+node	2991228286	50.0717329	14.4366537	City Bell				hotel				
+node	3000009376	50.0746618	14.4319154	Clarion Hotel Prague City				hotel	3	12000	Tylovo náměstí	
+node	3001759935	50.0760524	14.5157621	Hello				bakery				
+node	3019202976	50.0774313	14.4180691	Mosaic House Design Hotel				hotel	4	12000	Odborů	
+node	3045877440	50.0723794	14.4340567	Galileo				hotel				
+node	3053110166	50.1176950	14.4483290	Pension Karnet				hotel	5		Nad Rokoskou	
+node	3088926439	50.0931789	14.4990010	Vinofol				wine_shop				
+node	3108902032	50.1278113	14.4179782	Ječmínek				bakery				
+node	3112948757	50.0840798	14.4323990	Apartments Jeruzalemská				hotel	10	11000	Jeruzalémská	
+node	3138559580	50.0820474	14.4272883	Meran				hotel	27	11000	Václavské náměstí	
+node	3141831129	50.1160267	14.4183846	Vinotéka Trojský sklep				wine_shop				
+node	3152349031	50.0871115	14.4300883	Le-Investment, spol s r. o.				hotel	6	11000	Hybernská	
+node	3152681842	50.0810560	14.4512883	Sky Suite				hotel	1	13000	Mahlerovy sady	
+node	3152681843	50.0822371	14.4517201	Budget Apartment				hotel	40	13000	Kubelíkova	
+node	3154115672	50.0870943	14.4313367	The Grand Mark Prague				hotel	12	11000	Hybernská	
+node	3154273748	50.0873932	14.4066676	Hotel Pod Věží				hotel	2	11800	Mostecká	
+node	3154280209	50.0879819	14.4098790	Hergetův palác				hotel	2	11800	Cihelná	
+node	3154280210	50.0884276	14.4095223	U Páva				hotel	32	11800	U Lužického semináře	
+node	3154280211	50.0876980	14.4091575	Apartmány Karlův most				hotel	18	11800	U Lužického semináře	
+node	3154280213	50.0872832	14.4083180	Hotel Čertovka				hotel	2/85	118 00	U Lužického semináře	
+node	3154280219	50.0877332	14.4075334	Lokál Inn				hotel	12	11800	Míšeňská	
+node	3154280220	50.0877651	14.4067113	Hotel Bishop's House				hotel	6	11800	Dražického náměstí	
+node	3155495248	50.0399541	14.4105350	Vína srdcem				wine_shop				
+node	3164258610	50.0761018	14.4135629	Botel Matylda				hotel				
+node	3166565075	50.0978141	14.2914722	Hostel Modra				hotel	916/8	16100	K Letišti	
+node	3180875042	50.0707163	14.4362582	Hotel Ametyst				hotel	523/11	12000	Jana Masaryka	Vinohrady
+node	3217484773	50.0736877	14.4269210	Muzeum Antonína Dvořáka				museum	462/20	12000	Ke Karlovu	Nové Město
+node	3226506714	50.0863116	14.4143906	svatý Václav				museum				
+node	3227857187	50.0810014	14.4212752	Michelangelo Grand Hotel				hotel	1477/20	110 00	Vladislavova	
+node	3228788053	50.0490728	14.4381691	Panorama Hotel				hotel	1695/7	140 63	Milevská	Nusle
+node	3229526509	50.0872146	14.4542184	Hotel Seifert				hotel				
+node	3235823265	50.0907763	14.3989344	Císařská konírna				museum		11900		Hradčany
+node	3235823267	50.0906788	14.3985443	Obrazárna Pražského hradu				museum		11900		Hradčany
+node	3243798661	50.0697865	14.4345080	Le Palais				hotel	1	12000	U Zvonařky	
+node	3243966743	50.0304164	14.5256018	Ječmínek				bakery				
+node	3244368062	50.0718087	14.4385967	Hotel Orion				hotel	361/9	12000	Americká	Vinohrady
+node	3244368063	50.0719224	14.4394585	Hotel Abri				hotel	326/36	12000	Jana Masaryka	Vinohrady
+node	3247615661	50.0919924	14.4310545	Hotel CLEMENT				hotel				
+node	3247615663	50.0919942	14.4308103	Hotel Moods				hotel	2006/28	110 00	Klimentská	
+node	3261373101	50.0904125	14.4052804	Národní pedagogické muzeum a knihovna J. A. Komenského				museum	161/20	11800	Valdštejnská	Malá Strana
+node	3269062164	50.1089041	14.5774224	Ječmínek				bakery				
+node	3270484912	50.0841764	14.4277202	Mucha museum				museum	890/7	11000	Panská	Nové Město
+node	3274424038	50.0812690	14.4253203	Lucerna Music Bar				nightclub	704/36	11000	Vodičkova	Nové Město
+node	3276299082	50.0826252	14.4194298	Museum of Bricks Praha				museum	31	11000	Národní	
+node	3276527562	50.0752144	14.4428295	Divadlo Apollo				theatre	926/30	12000	Korunní	Vinohrady
+node	3277994764	50.0714853	14.4404332	Hotel Machova				hotel	513/11	12000	Máchova	Vinohrady
+node	3277994765	50.0731783	14.4417569	Kabát				bakery	792/25	12000	Francouzská	Vinohrady
+node	3278080261	50.0881809	14.4173023	Památník Jaroslava Ježka (Modrý pokoj)				museum				
+node	3278080277	50.0877830	14.4176561	Říše loutek				theatre	98/1	11000	Žatecká	Staré Město
+node	3278327071	50.0882701	14.3946770	Galerie Josefa Sudka				museum	160/24	11800	Úvoz	Hradčany
+node	3282661278	50.0303803	14.5253729	Kabát				bakery				
+node	3289594928	50.0788550	14.4503271	Antonínovo pekařství				bakery	1689/4	13000	Laubova	Vinohrady
+node	3292370900	50.0879580	14.4217128	Národní galerie v Praze - Palác Kinských				museum				
+node	3300474761	50.0872665	14.3893389	Muzeum miniatur				museum	11	11800	Strahovské nádvoří	
+node	3303681505	50.0923124	14.4286014	Poštovní muzeum				museum	1239/2	11000	Nové mlýny	Nové Město
+node	3311586821	50.0783780	14.4217057	Amato				ice_cream	673/4	11000	Vodičkova	Nové Město
+node	3312091093	50.0826602	14.4196423	Design Metropol				hotel	33	11000	Národní	
+node	3316237814	50.0860240	14.4489778	Boudnik Hostel				hotel	254/4		Dalimilova	
+node	3340258784	50.1018517	14.4263009	Pekařství Kamenická				bakery	47	17000	Kamenická	
+node	3341976495	50.0992425	14.4303193	Hotel Belvedere				hotel	479/19	17000	Milady Horákové	Holešovice
+node	3342148521	50.0868024	14.4076385	Muzeum Karla Zemana				museum	520/3	11800	Saská	Malá Strana
+node	3343392546	50.0880772	14.4199074	Asten Hotels				hotel	1	11000	Pařížská	
+node	3344091077	50.0770194	14.4289094	Boutique hotel Seven Days				hotel				
+node	3346715589	50.1171043	14.4289246	Autocamp Hajek				hotel	377/146	17100	Trojská	
+node	3346715590	50.1171146	14.4274601	Camp Fremunt				hotel	374/159	17100	Trojská	
+node	3346715592	50.1171782	14.4271570	Camp Herzog				hotel	602/161	17100	Trojská	
+node	3357371150	50.1021184	14.4254177	Kontrast Bar				nightclub	14	17000	Malířská	
+node	3373766171	50.0799049	14.4051229	Hotel Atos				hotel	13	150 00	Mělnická	
+node	3373766172	50.0799275	14.4056291	Hotel Residence Malá Strana				hotel				
+node	3376644439	50.0971101	14.4326000	Depo Vín Praha				wine_shop	15	17000	Dukelských hrdinů	
+node	3391074374	50.0845970	14.4146646	Pachtuv Palace Hotel Prague				hotel	208/34	11000	Karoliny Světlé	Staré Město
+node	3391113983	50.0657797	14.4283725	Hotel Sunflower				hotel	31	12800	Oldřichova	
+node	3391154818	50.0648930	14.4391649	Divadlo bez hranic				theatre	14	14000	Křesomyslova	
+node	3391154827	50.0664236	14.4390328	Alea Apartments House				hotel	1	14000	Na Ostrůvku	
+node	3392410400	50.0567033	14.4265943	Apartmány a ubytování Vila Barbora				hotel	22	14700	Doudova	
+node	3393503798	50.0960179	14.3442742	Tineola				theatre	6	16000	Ke Dvoru	
+node	3393525977	50.0959787	14.3639546	HC Hvězda Praha				hotel	1	16000	Na Rozdílu	
+node	3393533165	50.0989811	14.3849778	Vila Edita				hotel	6	16000	Glinkova	
+node	3393564844	50.0919491	14.4044807	Muzeum hraček				museum	11/4	11900	Jiřská	Hradčany
+node	3393564846	50.0877510	14.4047966	Residence Malostranská				hotel	24	11800	Malostranské náměstí	
+node	3393564849	50.0876839	14.4053062	The Charles Hotel				hotel	1	11800	Josefská	
+node	3393564851	50.0871882	14.4057192	U Černého orla				hotel	11	11800	Mostecká	
+node	3393564852	50.0875032	14.4059057	Muzeum pražských pověstí a strašidel				museum	18	11800	Mostecká	
+node	3393564854	50.0871900	14.4059955	Domus Balthasar				hotel	5	11800	Mostecká	
+node	3393577329	50.0874128	14.4064528	Apartmány Karlův Most				hotel	6	11800	Mostecká	
+node	3393577335	50.0886846	14.4049830	U Schnellů				hotel	2	11800	Tomášská	
+node	3393577338	50.0896667	14.4051195	U tří čápů				hotel	8	11800	Valdštejnské náměstí	
+node	3393577339	50.0894435	14.4056522	Hotel Waldstein				hotel	6	11800	Valdštejnské náměstí	
+node	3393593675	50.0902760	14.4041562	Alchymist Prague Castle Suites				hotel	8	11800	Sněmovní	
+node	3393593676	50.0907888	14.4045961	Hotel U Zlaté studně				hotel	4	11800	U Zlaté studně	
+node	3393593679	50.0914840	14.4087293	Pension Pohádka				hotel	4a	11800	Valdštejnská	
+node	3393593681	50.0889870	14.4012326	Apartmány Thunovská 19				hotel	19	11800	Thunovská	
+node	3393593682	50.0889767	14.4010958	U Zlaté růže				hotel	21	11800	Thunovská	
+node	3393593689	50.0883929	14.4005023	Gingerbread Museum				museum	9	11800	Nerudova	
+node	3393593690	50.0883830	14.4001845	Museum Montanelli				museum	13	11800	Nerudova	
+node	3393598655	50.0883919	14.3993642	Little Quarter				hotel	21	11800	Nerudova	
+node	3393598656	50.0885624	14.3988675	U Zlatého kola				hotel	28	11800	Nerudova	
+node	3393796267	50.0885960	14.3983914	U Zlaté podkovy				hotel	34	11800	Nerudova	
+node	3393796271	50.0886390	14.3977638	Green Lobster				hotel	42	11800	Nerudova	
+node	3393796273	50.0886803	14.3975975	Design Hotel Neruda				hotel	44	11800	Nerudova	
+node	3393796274	50.0884178	14.3975854	Red Lion				hotel	41	11800	Nerudova	
+node	3393796275	50.0884299	14.3974822	Bijou de Prague				hotel	43	11800	Nerudova	
+node	3393796278	50.0885439	14.3965836	Hotel Golden Star				hotel	171/48	11800	Nerudova	Hradčany
+node	3393796279	50.0885336	14.3962859	U Krále Karla				hotel	4	11800	Úvoz	
+node	3393811957	50.0885164	14.3958661	U zlatého koníčka				wine_shop	8	11800	Úvoz	
+node	3393811968	50.0871474	14.3895495	Hotel Monastery				hotel	13	11800	Strahovské nádvoří	
+node	3393811970	50.0874795	14.3906573	Hotel Questenberk				hotel	15	11800	Úvoz	
+node	3398266841	50.0728263	14.4410002	Aparthotel Susa				hotel	219/49	12000	Jana Masaryka	
+node	3406732043	50.0769772	14.3988029	Národopisné muzeum - Musaion				museum	98	15000	Petřínské sady	Smíchov
+node	3406896761	50.0646329	14.4187925	Slavín				museum				
+node	3413954373	50.0967190	14.4062198	Pension Atelier12				hotel	12	16000	Na Valech	
+node	3421166130	50.0773805	14.4268651	Archibald City				hotel	1319/33	110 00	Žitná	
+node	3445105953	50.0902761	14.4504469	Hotel Adeba				hotel				
+node	3457333995	50.0740472	14.4367331	HOLIDAY HOME - hotel, pension				hotel	425/37	12000	Americká	Vinohrady
+node	3457333996	50.0753902	14.4033095	Hotel Arbes				hotel	299/3	15000	Viktora Huga	Smíchov
+node	3457333997	50.0750348	14.4338731	Hotel Luník				hotel	609/50	12000	Londýnská	Vinohrady
+node	3461510156	50.0731869	14.4236853	Hotel 16 U Svaté Kateřiny				hotel	16	12800	Kateřinská	
+node	3461510157	50.0761993	14.4155719	La Ballerina				hotel	1942/20	12000	Dittrichova	Nové Město
+node	3461510158	50.0764644	14.4534774	Fleur de Lis Hotel				hotel	832/55	13000	Slezská	Vinohrady
+node	3461510159	50.0800846	14.4247081	The ICON Hotel & Lounge				hotel	1263/6	110 00	V Jámě	Nové Město
+node	3461510160	50.0719749	14.4185323	U Svatého Jana				hotel	28	12800	Vyšehradská	
+node	3461510161	50.0828156	14.4168472	Unitas Residence				hotel	308/9	110 00	Bartolomějská	
+node	3464728738	50.0422706	14.4466252	Vinotéka Soudek				wine_shop	1357/78	14000	Antala Staška	
+node	3469671240	50.0713259	14.4784057	Farmářské Trhy				market				
+node	3470869209	50.0841675	14.4230943	Prague Inn				hotel	15	11000	28. října	
+node	3470869212	50.0838499	14.4227309	Liberty				hotel	11	11000	28. října	
+node	3470883147	50.0826529	14.4251047	Adria				hotel	784/26	11000	Václavské náměstí	
+node	3470883153	50.0817631	14.4261722	EA ApartHotel Melantrich				hotel	36	11000	Václavské náměstí	
+node	3470883154	50.0816899	14.4263586	Old Town Prague				hotel	36	11000	Václavské náměstí	
+node	3470883155	50.0816219	14.4261601	Capital Apartments				hotel	36	11000	Václavské náměstí	
+node	3470883156	50.0816882	14.4260005	Apartments Jizera				hotel	36	11000	Václavské náměstí	
+node	3470917438	50.0815809	14.4265221	EA Hotel Rokoko				hotel	38	11000	Václavské náměstí	
+node	3470917442	50.0806572	14.4276809	Apartments Jizera				hotel	48	11000	Václavské náměstí	
+node	3470917445	50.0800574	14.4284400	Studio Dva				theatre	56	11000	Václavské náměstí	
+node	3470917446	50.0800006	14.4282777	Pekařství Křupavý rohlíček				bakery	56	11000	Václavské náměstí	
+node	3470917451	50.0784652	14.4291803	Mušketýr				hotel	13	11000	Mezibranská	
+node	3472633641	50.0515606	14.5374539	Kanárek				hotel	1284/6	10200	Proti Proudu	
+node	3474538095	50.0884948	14.3439820	Palma Můj Chlebíček				bakery	438/1	16200	Křenova	Veleslavín
+node	3475173903	50.0776096	14.4221779	Hotel Praga 1				hotel	5	110 00	Žitná	
+node	3508317688	50.0702769	14.4091658	Hotel General				hotel	1143/10	15000	Svornosti	
+node	3517926006	50.0886531	14.4262453	Central Hotel Praha				hotel				
+node	3517926007	50.0889594	14.4261490	Hotel Astoria				hotel				
+node	3519330099	50.0858919	14.4221398	Leon D'Oro				hotel	496/29	11000	Havelská	
+node	3530747566	50.0804084	14.4166657	Kolej Arnošta z Pardubic				hotel	1	11000	Voršilská	
+node	3530747572	50.0810331	14.4194512	The Madhouse Hostel				hotel	39	11000	Spálená	
+node	3530819193	50.0837448	14.4211329	Hotel Perla				hotel	1	11000	Perlová	
+node	3535207217	50.0821122	14.4188976	Old Town Apartments				hotel	24	11000	Národní	
+node	3535207218	50.0818214	14.4186106	Divadlo Minaret				theatre	20	11000	Národní	
+node	3535207221	50.0822912	14.4182136	Vagon Music Club				nightclub	961/25	11000	Národní	Staré Město
+node	3538093408	50.0895275	14.4312906	Century Old Town Prague				hotel	7	11000	Na Poříčí	
+node	3538141738	50.0772461	14.4157849	U Bubeníčků				hotel	8	12000	Myslíkova	
+node	3551356856	50.0780909	14.4236944	Mojo Inn Hostel				hotel	662/17	11000	Řeznická	
+node	3557509393	50.0422224	14.5536303	Písecká cukrárna – Mirotické pekařství				bakery				
+node	3557794198	50.0859725	14.4508892	Bily Lev				hotel				
+node	3572218215	50.0685160	14.4248411	Mapová sbírka Přírodovědecké fakulty UK				museum	6	12800	Albertov	
+node	3572222293	50.0725299	14.4241899	Hrdličkovo muzeum člověka				museum	7	12800	Viničná	
+node	3572445093	50.0981278	14.4000097	Ovocný světozor				ice_cream	306/9	16000	Dejvická	Dejvice
+node	3596305765	50.1272072	14.4696432	Obchodní dům Ládví				market				
+node	3596365231	50.0343571	14.4767575	Hotel Globus ***				hotel	2115/10	14800	Gregorova	
+node	3602336143	50.0752385	14.4287543	Legie				hotel	33	12000	Sokolská	
+node	3605851910	50.0790174	14.4168705	Best Western Hotel Pav				hotel				
+node	3615466839	50.0657083	14.4200100	U Šemíka				hotel	36	12800	Vratislavova	
+node	3615466840	50.0656154	14.4201643	Apartmán Vyšehrad				hotel	38	12800	Vratislavova	
+node	3617209519	50.0859279	14.4086969	Archibald at the Charles Bridge				hotel	15	11800	Na Kampě	
+node	3617209520	50.0858625	14.4080558	U Hroznu				hotel				
+node	3617209521	50.0860190	14.4083000	Rezidence Dvořák				hotel	3	11800	Na Kampě	
+node	3617209522	50.0860707	14.4080692	Charming Flats Hroznová				hotel	4	11800	Hroznová	
+node	3617209523	50.0861722	14.4080773	Riviera				hotel	4	11800	Hroznová	
+node	3617209524	50.0863874	14.4083669	U Zlatých nůžek				hotel	6	11800	Na Kampě	
+node	3617209525	50.0862927	14.4089973	Na Kampě				hotel	12	11800	Na Kampě	
+node	3617209527	50.0873322	14.4079941	Charles Bridge Luxury Apartments				hotel	9	11800	U Lužického semináře	
+node	3617209528	50.0873959	14.4085332	Prague Center Apartments				hotel	6	11800	U Lužického semináře	
+node	3617209529	50.0876712	14.4091931	Prague Castle Romantic Apartments				hotel	18	11800	U Lužického semináře	
+node	3617209530	50.0877968	14.4094050	Historic Centre Apartmens III				hotel	22	11800	U Lužického semináře	
+node	3617209532	50.0879121	14.4096276	Apartment Charles Bridge - View				hotel	26	11800	U Lužického semináře	
+node	3617209533	50.0881772	14.4096571	Tkalcovský dvůr				hotel	28	11800	U Lužického semináře	
+node	3617209534	50.0885540	14.4099870	Charles Bridge Apartments				hotel	3	11800	Cihelná	
+node	3617268292	50.0701838	14.4297708	City Club Prague				hotel	8	12000	Sokolská	
+node	3617270793	50.0705866	14.4300310	Royal Court Hotel				hotel	1873/6	12000	Wenzigova	
+node	3617270794	50.0708879	14.4297815	Assenzio				hotel	3	12000	Wenzigova	
+node	3617270795	50.0703559	14.4305138	Louis Leger				hotel	9	12000	Legerova	
+node	3617270796	50.0709757	14.4304601	Amigo City Centre				hotel	13	12000	Legerova	
+node	3617270797	50.0711031	14.4304467	Alqush Downtown Hotel				hotel	15	12000	Legerova	
+node	3617270798	50.0715283	14.4302160	Green Garden				hotel	4	12000	Fügnerovo náměstí	
+node	3617270799	50.0714130	14.4296796	Kent Ridge Loft 2				hotel	22	12000	Sokolská	
+node	3617270800	50.0708827	14.4315625	Modern Cozy Apartment				hotel	15	12000	Wenzigova	
+node	3617270801	50.0710514	14.4323511	Apartment Lublanska				hotel	6	12000	Lublaňská	
+node	3617270802	50.0717366	14.4319943	Old Time Hotel				hotel	27	12000	Lublaňská	
+node	3617270803	50.0719053	14.4317824	Koubkova Apartment				hotel	8	12000	Koubkova	
+node	3617270805	50.0721687	14.4317154	Apartment Koubkova 1848				hotel	1848/7	12000	Koubkova	
+node	3617270806	50.0722927	14.4308490	Prague Centre Superior				hotel	32	12000	Legerova	
+node	3617270807	50.0721825	14.4296394	Prague Centre Plaza				hotel	1	12000	Fügnerovo náměstí	
+node	3617270808	50.0728022	14.4308839	Ambiente Hotel				hotel	8	12000	Tyršova	
+node	3617270809	50.0731224	14.4311012	Apartment Prague				hotel	9	12000	Tyršova	
+node	3617305065	50.0728452	14.4314901	Praga Apartment Tyrsova				hotel	14	12000	Tyršova	
+node	3617305066	50.0733238	14.4301356	Hotel NOIR				hotel	35	12000	Legerova	
+node	3617305067	50.0731327	14.4295294	Hotel Residence Select				hotel	34	12000	Sokolská	
+node	3617305068	50.0733393	14.4289634	Anyday Apartments				hotel	9	12000	Sokolská	
+node	3617305069	50.0740451	14.4289152	Hotel City Central de Luxe				hotel	21	12000	Sokolská	
+node	3617305070	50.0739590	14.4285397	NABO Apartments				hotel	22	12000	Na Bojišti	
+node	3617305073	50.0752348	14.4268419	Miss Sophie's New Town & Wellness				hotel	3	120 00	Melounová	
+node	3617305074	50.0752139	14.4265655	Jecna Holiday Apartments				hotel	32a	12000	Ječná	
+node	3617305075	50.0756524	14.4268947	Residence Ječná 35				hotel	35	12000	Ječná	
+node	3617305077	50.0743928	14.4299827	LaNoblessa 2				hotel	45	12000	Legerova	
+node	3617305078	50.0745013	14.4305755	Hotel Raffaello				hotel	54	12000	Legerova	
+node	3617305079	50.0740141	14.4306237	Royal Bellezza Apartments				hotel	48	12000	Legerova	
+node	3617305081	50.0746992	14.4309751	Aparthotel Lublaňka				hotel	59	12000	Lublaňská	
+node	3620035645	50.0840453	14.4136614	Attractive				hotel	14	11000	Smetanovo nábřeží	
+node	3620123112	50.0858403	14.4148939	U Zlatého stromu				hotel	6	11000	Karlova	
+node	3620123113	50.0858300	14.4149664	Zlatý strom				nightclub	6	11000	Karlova	
+node	3620123115	50.0861002	14.4170209	Hotel Aurus				hotel	3	11000	Karlova	
+node	3620123116	50.0861931	14.4172435	Clementin Old Town				hotel	4	11000	Seminářská	
+node	3620123117	50.0861019	14.4171550	Golden Eagle				hotel	5	11000	Karlova	
+node	3620123119	50.0859608	14.4188153	Hotel Palác U Kočků				hotel	9	11000	Jilská	
+node	3620123122	50.0864306	14.4201537	Hotel U Prince				hotel	29	11000	Staroměstské náměstí	
+node	3620445221	50.0876227	14.4197049	Hotel Lippert				hotel	2	11000	Mikulášská	
+node	3620445231	50.0856570	14.4209891	Prague Square Hostel				hotel	10	11000	Melantrichova	
+node	3620482759	50.0852196	14.4210171	Hotel Melantrich				hotel	5	11000	Melantrichova	
+node	3620482761	50.0850757	14.4208887	Pension Corto				hotel	15	11000	Havelská	
+node	3620482762	50.0851147	14.4208210	Pension Tara				hotel	15	11000	Havelská	
+node	3620482765	50.0849139	14.4214211	Prague Golden Age				hotel	18	11000	Havelská	
+node	3620482766	50.0848074	14.4218229	Angelato Café				ice_cream	962/27	11000	Rytířská	Staré Město
+node	3620482768	50.0862339	14.4214911	Hotel Dar				hotel	12	11000	Kožná	
+node	3620539873	50.0867672	14.4212133	Grand hotel Praha				hotel	22	11000	Staroměstské náměstí	
+node	3620539874	50.0869590	14.4215518	Old Town Square Hotel				hotel	20	11000	Staroměstské náměstí	
+node	3620539876	50.0874009	14.4221753	Sklářské muzeum Moser				museum	15	11000	Staroměstské náměstí	
+node	3620539878	50.0877920	14.4220539	Černý slon				hotel	1	11000	Týnská	
+node	3621362832	50.0850582	14.4166192	King George				hotel	10	11000	Liliová	
+node	3621362833	50.0857432	14.4160988	Pension U Lilie				hotel	15	11000	Liliová	
+node	3621362834	50.0856950	14.4164609	Hotel Liliová				hotel	18	11000	Liliová	
+node	3621809577	50.0855366	14.4152700	Apartment house Anenská				hotel	7	11000	Anenská	
+node	3621809582	50.0822442	14.4145002	Apartmán Krocínova				hotel	5	11000	Krocínova	
+node	3621828328	50.0834146	14.4158333	Residence Bologna				hotel	263/5	11000	Konviktská	
+node	3621828329	50.0831564	14.4159835	Hotel Cloister Inn				hotel	14	11000	Konviktská	
+node	3625372997	50.0688099	14.4150303	Royal Standard				hotel	38	12800	Rašínovo nábřeží	
+node	3625372999	50.0685878	14.4166879	Residence NAVITONI				hotel	8	12800	Na Výtoni	
+node	3647452095	50.0929189	14.4012741	Letní shakespearovské slavnosti				theatre		11900		Hradčany
+node	3653958476	50.0763060	14.4937943	COMFORT HOTEL Prague City East				hotel	2081/14	10000	Bečvářova	
+node	3668096040	50.1155685	14.4066066	Archa				theatre		17100		Troja
+node	3669604660	50.0445217	14.4483422	Pekárna Kabát				bakery				
+node	3675041125	50.0838938	14.3638435	Hotel U Sládků				hotel				
+node	3688009384	50.0821481	14.4045632	Angelato Café				ice_cream	425/24	11800	Újezd	Malá Strana
+node	3689567199	50.0871433	14.4026655	Aria				hotel	368/9	11800	Tržiště	Malá Strana
+node	3690337048	50.0875671	14.4184658	The Emblem Hotel				hotel				
+node	3693130507	50.0846236	14.4724759	Nákladové nádraží Žižkov, kino NFA				cinema				
+node	3705283797	50.0898261	14.4282935	City Centre				hotel	1081/4	110 00	Revoluční	
+node	3707303962	49.9859527	14.3646310	Mr. Baker				bakery				
+node	3722044221	50.0723106	14.4081866	Light Music Club				nightclub	37	15000	Svornosti	
+node	3722080373	50.0856191	14.4323122	Hotel Zlatá Váha				hotel	21	11000	Senovážné náměstí	
+node	3722706143	50.0846619	14.4545691	mnam mnam				bakery				
+node	3722714297	50.0699359	14.4022324	Global Wines & Spirits				wine_shop	3211/3	15000	Karla Engliše	
+node	3726617573	50.0867718	14.4522418	Hotel Dalimil				hotel	540/2	130 00	Prokopovo náměstí	
+node	3726652803	50.0865441	14.4520553	Hotel Prokop Square				hotel				
+node	3726709835	50.0751372	14.4232516	Artharmony Hostel				hotel	12	12000	Ječná	
+node	3726736986	50.0777541	14.4177917	Petite France				bakery	22	12000	Myslíkova	
+node	3726736988	50.0777076	14.4184880	Prague Centre Apartments				hotel	3	12000	Odborů	
+node	3732517328	50.0648293	14.4476975	Mr. Baker				bakery	304	10100	Ukrajinská	Vršovice
+node	3732517330	50.0982867	14.3408828	SK Aritma Praha				hotel				
+node	3735486831	50.0877408	14.3420273	Cukrárna Sladká dílna				bakery	310/82	16200	Na Petřinách	Veleslavín
+node	3739384222	50.1011234	14.4159334	Art Hotel Praha				hotel	53	17000	Nad Královskou oborou	
+node	3740687832	50.0855625	14.4514069	Columbo				hotel				
+node	3749523736	50.0443654	14.4477878	GULE cookies				bakery				
+node	3751377586	50.1016608	14.3934357	Farmářské trhy na Kulaťáku				market			Technická	
+node	3772866057	50.1096395	14.4397370	Pekárna Kabát				bakery		17000		Holešovice
+node	3772866059	50.1096620	14.4401911	Hello				bakery		17000		Holešovice
+node	3773040598	50.1145609	14.6069353	Staročeská pekárna				bakery				
+node	3774196064	50.1068488	14.3943144	Dejvické pekařství				bakery			Jugoslávských partyzánů	
+node	3779322948	50.0855090	14.3794519	Kino Dlabačov				cinema	125/24	16900	Bělohorská	
+node	3780928025	50.0881093	14.4294148	Náměstí Republiky				market				
+node	3788071735	50.0612414	14.5564402	Hotel Mondeo				hotel			Kutnohorská	
+node	3813709628	50.0905163	14.4304300	Hotel Grand Majestic Plaza				hotel	16	11000	Truhlářská	
+node	3819787057	50.0843445	14.4244693	Hostel Ananas				hotel	846/1	110 00	Václavské náměstí	
+node	3837921300	50.0897261	14.4371905	Designhotel Elephant				hotel	29	11000	Na Florenci	
+node	3844293257	50.1225676	14.4542956	U Hofmanů				hotel				
+node	3899572132	50.0881510	14.4258555	Buddha Bar Hotel Prague				hotel	8	11000	Jakubská	
+node	3899572135	50.0800770	14.4264014	Alcron Hotel				hotel	40	11000	Štěpánská	
+node	3902578772	50.0748253	14.4379354	U Svaté Ludmily				hotel	585/1	12000	Francouzská	Vinohrady
+node	3914199485	50.0960511	14.4693840	Hotel Čechie Praha				hotel				
+node	3920219971	50.0863699	14.3898470	Strahovská obrazárna				museum	132/1	11800	Strahovské nádvoří	Hradčany
+node	3925553257	50.0329591	14.4948843	AV Penzion Praha				hotel				
+node	3926969670	50.0922573	14.4239939	Národní galerie v Praze - Klášter sv. Anežky České				museum	17	11000	U Milosrdných	
+node	3927206905	50.0893314	14.3974442	Národní galerie v Praze - Salmovský palác				museum				
+node	3927206906	50.0891148	14.3968716	Národní galerie v Praze - Schwarzenberský palác				museum	185/2	11800	Hradčanské náměstí	Hradčany
+node	3927206907	50.0902855	14.3966952	Národní galerie v Praze - Šternberský palác				museum	57/15	11800	Hradčanské náměstí	Hradčany
+node	3936836208	50.0544861	14.4371029	Hotel Oya				hotel	109	14000	Na Pankráci	
+node	3948265343	50.0830718	14.4191062	studio dva				theatre	6		Na Perštýně	
+node	3975404560	50.0856677	14.4197722	Iron Gate Hotel & Suites				hotel	436/19	11000	Michalská	
+node	3977738145	50.0689249	14.4540362	Vršovické divadlo Mana				theatre	967/34	10100	Moskevská	
+node	3977751600	50.0689456	14.4517027	Agricola				hotel	25	10100	Rostovská	
+node	3980828843	50.0717058	14.4186954	MH apartments				hotel	26		Vyšehradská	
+node	4003737333	50.0881466	14.4186356	Apartments Kaprova				hotel		110 00	Kaprova 14/13	
+node	4039234202	50.0843662	14.4230850	středověký hradební můstek				museum				
+node	4061435579	50.1087867	14.4676609	Zastávka Meteor				hotel				
+node	4103490632	50.1246327	14.4560731	Hello				bakery				
+node	4120622626	50.0710353	14.4049712	Anděl Apartments				hotel	114/60		Nádražní	
+node	4131920789	50.0840882	14.4323002	CitySpot				hotel	956/10		Jeruzalémská	
+node	4165897289	50.0331581	14.5142695	Pekařství Jan Prus				bakery	1633/4	14900	Markušova	
+node	4168056092	50.1065801	14.4358549	Minimino				hotel	1	17000	U Výstaviště	
+node	4171015386	50.0986181	14.4429154	Euphoria Music Club				nightclub	1	17000	Argentinská	
+node	4171120558	50.0859437	14.4394840	UP & DOWN				nightclub	3	13000	Seifertova	
+node	4171179393	50.1004395	14.3922630	Ječmínek				bakery				
+node	4171193197	50.1005056	14.3933090	Pekárna Kabát				bakery				
+node	4172786092	50.0920574	14.4042704	Zlatá ulička				museum				
+node	4184401866	50.0757288	14.4233848	Ječmínek				bakery				
+node	4184471421	50.0789232	14.4246113	Pension Alabastr				hotel	20	11000	Školská	
+node	4188207902	50.0744673	14.4377735	OX Club				nightclub	75/4	12000	Francouzská	
+node	4188272835	50.0772745	14.4337274	National Museum Apartments				hotel				
+node	4188276395	50.0781015	14.4321141	Royal plaza				hotel	4	12000	Římská	
+node	4192553546	50.0789892	14.4295755	Muzeum				hotel				
+node	4195844175	50.0799293	14.4304115	Occidental Praha Wilson				hotel				
+node	4197633739	50.0810579	14.4295507	Nas Chleb				bakery				
+node	4197705958	50.0835738	14.4268457	A Plus Hostel				hotel				
+node	4202099089	50.0679118	14.3995453	Rezidence Santoška				hotel	20	15000	U Santošky	
+node	4209679909	50.0841612	14.4207812	Hotel Jewel				hotel	3	11000	Rytířská	
+node	4214198534	50.0877000	14.4265631	Grand Hotel Bohemia				hotel	4	11000	Králodvorská	
+node	4214198535	50.0882618	14.4280383	Hotel Kings Court Prague				hotel	3	11000	U Obecního domu	
+node	4214305892	50.0893661	14.4239497	Mysterius Hotel Carnival				hotel	9	11000	Masná	
+node	4214864881	50.0877103	14.4145373	Four Seasons Hotel Prague				hotel	1098/2a	11000	Veleslavínova	Staré Město
+node	4214906182	50.0870685	14.3304148	Archeologický park Liboc				museum		16200		Liboc
+node	4221457707	50.1267131	14.4698438	Minit				bakery				
+node	4223445629	50.0901753	14.4281705	Aux Merveilleux				bakery				
+node	4225435397	50.0807813	14.4179018	Safestay Hostel				hotel	131/15	11000	Ostrovní	Nové Město
+node	4225959057	50.1000259	14.4465228	JATKA78				theatre		17000		Holešovice
+node	4242547981	50.0858898	14.4151005	Pension Karlova				hotel	186/8	11000	Karlova	Staré Město
+node	4246757389	50.0745977	14.4427654	Post Hostel				hotel				
+node	4257560091	50.0760699	14.4378939	Wandering Praha B&B				hotel	1357/1	12000	Slezská	
+node	4263760936	50.0797967	14.4220123	Hostel Daniela				hotel	5	11000	Jungmannova	
+node	4263760937	50.0844686	14.4491617	EA Hotel Victoria				hotel	26		Seifertova	
+node	4267961026	50.0847200	14.4054613	Mandarin Oriental Prague				hotel	459/1	11800	Nebovidská	Malá Strana
+node	4278549109	50.0914688	14.4310005	INNSiDE Prague Old Town by Mélia				hotel	25	11000	Soukenická	
+node	4280807012	50.0746312	14.4147552	Heaven-gay cinema bar				nightclub	11	12800	Gorazdova	
+node	4281070240	50.0832944	14.4188633	Ahoy! Hostel				hotel	357/10	11000	Na Perštýně	Staré Město
+node	4281070241	50.0718142	14.4464135	Czech Inn				hotel	240/76	10100	Francouzská	Vinohrady
+node	4281070242	50.0877930	14.4078242	Mango				hotel	68/8	11800	Míšeňská	Malá Strana
+node	4281070243	50.0871093	14.4335590	Onefam Home Hostel Prague				hotel	1008/22	11000	Hybernská	Nové Město
+node	4281070244	50.0889180	14.4234729	Hostel Prague Tyn				hotel	1053/19	11000	Týnská	Staré Město
+node	4281070245	50.0844497	14.4158024	Old Prague House				hotel	214/7	11000	Náprstkova	Staré Město
+node	4302276301	50.0679300	14.3489628	Trabant muzeum Praha Motol				museum	290/215b	15000	Plzeňská	
+node	4303779095	50.0918147	14.4411382	cartas				hotel				
+node	4305449389	50.0872548	14.4072443	Krusta Artisan Bakery				bakery				
+node	4316409934	50.0835775	14.3608725	Popmuseum				museum				
+node	4318023405	50.0742674	14.4375224	Prague Hostel Cathedral				hotel				
+node	4318215340	50.0894185	14.4342347	Mamaison Hotel				hotel	26	11000	Na Poříčí	
+node	4318215342	50.0896955	14.4344869	Motel One				hotel	1048/30	11000	Na poříčí	
+node	4318456020	50.0901206	14.4370618	A Plus Hostel				hotel	33	11000	Na Florenci	
+node	4319651391	50.0916934	14.4325898	Grand Gru				hotel				
+node	4326689794	50.0927001	14.3918507	Jelení dvůr				hotel	197/7		Jelení	
+node	4327347357	50.0449704	14.4481029	Minit				bakery				
+node	4328186517	50.0772102	14.4313530	Deminka Palace				hotel				
+node	4328186521	50.0772541	14.4301246	EA Hotel Downtown				hotel	53	11000	Žitná	
+node	4332318090	50.1192295	14.6187312	Prazska				hotel				
+node	4340459036	50.1259169	14.4892149	Čerstvé pečivo				bakery				
+node	4345448189	50.0861408	14.4135994	Muzeum města Prahy				museum				
+node	4346559855	50.0828944	14.4477771	City Crown				hotel	687/90	13000	Bořivojova	
+node	4352553410	50.1264017	14.4205127	Apartment				hotel				
+node	4360610699	50.0939532	14.3886736	Muzeum městské hromadné dopravy v Praze				museum		16200	Patočkova	Střešovice
+node	4382082535	50.0689363	14.4546973	Antonínovo pekařství				bakery	38	10100	Moskevská	
+node	4388857089	50.0776294	14.4266366	Hotel Andante				hotel	4		Ve Smečkách	
+node	4405041189	50.0868107	14.4501125	Victor				hotel	72	13000	Husitská	
+node	4407144589	50.0849059	14.4197907	U Staré paní				hotel				
+node	4414860603	50.0841423	14.4308190	Domus Apartments				hotel	5	11000	U Půjčovny	
+node	4434130211	50.0876083	14.3991700	Constans				hotel				
+node	4434130212	50.0874304	14.3990500	Vintage design hotel Sax				hotel				
+node	4436837557	50.0854029	14.4174682	Pension Green Garland				hotel				
+node	4437594389	50.0869733	14.4230549	Choco-Story Muzeum čokolády				museum				
+node	4440226044	50.0858712	14.4146581	Colloredo - Mansfeldský palác				museum	189/2	11000	Karlova	Staré Město
+node	4440677924	50.0747234	14.4417990	Anna				hotel	796/17	12000	Budečská	Vinohrady
+node	4440677925	50.0983807	14.4682818	Olympik				hotel	615/138	18600	Sokolovská	Karlín
+node	4440677926	50.0764787	14.4272133	1. Republic Hotel				hotel	1625/8	12000	V tůních	Nové Město
+node	4441181217	50.0951953	14.4083644	Galerie hlavního města Prahy				museum	233/1	16000	Mickiewiczova	Hradčany
+node	4441181218	50.0970732	14.4232427	Národní zemědělské muzeum				museum	1300/44	17000	Kostelní	Holešovice
+node	4446206632	50.0754502	14.4142083	Dancing House				hotel				
+node	4450210907	50.0915650	14.4360381	Hotel Merkur				hotel	1162/9	110 00	Těšnov	
+node	4451906434	50.0850893	14.4167381	Blues sklep				nightclub	247/10	11000	Liliová	Staré Město
+node	4451906441	50.0823577	14.4488616	Palác Akropolis				nightclub	1548/27	13000	Kubelíkova	Žižkov
+node	4455418739	50.0687023	14.4946940	Miriam				theatre	1000/10	10000	Ke Strašnické	Strašnice
+node	4455418740	50.0924252	14.3703281	Penzion Chaloupka				hotel	794/83	16200	Nad hradním vodojemem	Střešovice
+node	4456038205	50.0990154	14.4469308	MINT: Weekend Market				market	306/13	17004	Bubenské nábřeží	
+node	4460856130	50.0884520	14.4262493	Hotel Esprit				hotel	6	110 00	Rybná	
+node	4460955055	50.0879555	14.4242148	Metamorphis				hotel	10	11000	Týn	
+node	4460955056	50.0879282	14.4239470	Ungelt				ice_cream				
+node	4461357351	50.0865654	14.4539412	Limes Apartments				hotel				
+node	4461357352	50.0860620	14.4495974	Sir Toby's Midtown				hotel	10	130 00	Dalimilova	
+node	4467559425	50.0796174	14.4276337	K+K Hotel Fenix				hotel	30	11000	Ve Smečkách	
+node	4470511403	50.0859468	14.4149738	Good Food				bakery	3	110 00	Karlova	
+node	4472049018	50.0908974	14.3920995	Letní scéna Divadla Ungelt				theatre				
+node	4482688513	50.0374411	14.4777547	Ječmínek				bakery				
+node	4488293430	50.0851660	14.3784444	Moje Kredenc				bakery	1943/26	16900	Bělohorská	Břevnov
+node	4513920692	50.0822643	14.4299237	Grandium Prague				hotel	913/12	11000	Politických vězňů	
+node	4530727225	50.1221324	14.4999580	Pampinus				wine_shop				
+node	4534814979	50.0780993	14.4235171	PurPur				hotel	1360/15	11000	Řeznická	
+node	4534814981	50.0860049	14.4500709	Jump In				hotel				
+node	4557589465	50.0771937	14.4463499	La Fenice				hotel				
+node	4563933192	50.0876986	14.4046888	Murano				bakery	38/24	11800	Malostranské náměstí	
+node	4585024698	50.0903960	14.4718914	Kino Aero				cinema	87/31a	13000	Biskupcova	Žižkov
+node	4590640689	50.0887630	14.4216401	Pekařství v Dušní				bakery	928/1	110 00	Dušní	
+node	4590640889	50.0895280	14.4263169	Cucarnya cheap				bakery				
+node	4595253391	50.0795477	14.4178764	Hotel Koruna				hotel			Opatovická	
+node	4605937391	50.0792309	14.4297696	Pinball museum 1990				museum	558/12	11000	Celetné	
+node	4639672121	50.1155898	14.4086516	tapíři				museum				
+node	4639672124	50.1164732	14.4089684	tapíři				museum				
+node	4639672131	50.1170194	14.4103485	pandy červené				museum				
+node	4640472416	50.0856234	14.4229967	Komorní divadlo kalich				theatre				
+node	4640472417	50.0855731	14.4229322	V Rytířské				theatre				
+node	4666185413	50.1222318	14.4555209	Martin Černý				bakery				
+node	4676940692	50.0793623	14.4242764	Galerie Leica				museum	693/28	11000	Školská	
+node	4680259404	50.0507646	14.3509651	Ječmínek				bakery				
+node	4690722327	50.1256901	14.5719406	Pekařství Moravec				bakery	78/1	19015	K Radonicům	
+node	4698259789	50.1261762	14.5689743	Pension Celestýna				hotel	239/6	19015	Trabantská	
+node	4706421690	50.0688000	14.4144359	Farmářské tržiště Náplavka				market				
+node	4706879237	50.0954981	14.3471052	Hello!				bakery				
+node	4720384283	50.0915510	14.4048681	Lobkovický palác				museum				
+node	4744465964	50.0901685	14.4043629	U Fify				wine_shop	163/2		Valdštejnské náměstí	
+node	4747882003	50.0624823	14.4427722	Hostel Alia				hotel				
+node	4748580936	50.0869802	14.4207138	Staroměstský orloj				museum				
+node	4750429304	50.0843785	14.4244045	Merchants Crown Hotel				hotel				
+node	4755343922	50.0761796	14.4286710	Приют моряка				hotel				
+node	4762030696	50.0312734	14.4917870	Minit				bakery				
+node	4770171440	50.0754741	14.4242324	Hello!				bakery				
+node	4772355526	50.0822227	14.4571894	Kabát				bakery	16/24	13000	Táboritská	Žižkov
+node	4772516021	50.0693966	14.4054689	Libeřské lahůdky				bakery	33/13		Nádražní	
+node	4776243424	50.0836784	14.4225117	Gelato Aroma				ice_cream				
+node	4781920935	50.0914492	14.4330853	Oasis Prague Apartments				hotel				
+node	4785961583	50.0774150	14.4286267	Salvator Boutique Hotel				hotel	1656/45	11000	Žitná	
+node	4787480644	50.0891675	14.4227740	Food Story				market				
+node	4788134734	50.0604626	14.4091388	Minit				bakery				
+node	4788155028	50.0768094	14.4035429	U Martina				hotel				
+node	4790675022	50.0934090	14.4518449	Minit				bakery	28		Thámova	
+node	4791797957	50.1157561	14.4051870	gorily				museum				
+node	4799904802	50.0853068	14.4140363	Night Gym				nightclub				
+node	4813344965	50.1007552	14.4226414	Pečivo Šmeralka				bakery	8	17000	Šmeralova	
+node	4816399495	50.0899675	14.4320782	Cosmopolitan Hotel				hotel	3	11000	Zlatnická	
+node	4822223323	50.0638942	14.4415097	Pekařství Kvásek				bakery				
+node	4822265053	50.0713529	14.4341470	Chateau Šafaříkova				wine_shop				
+node	4822413597	50.0555139	14.4364819	Hotel Otar				hotel	8	14000	Sevřená	
+node	4822413598	50.0542886	14.4364336	Hotel Pankrác				hotel	76	14000	Na Pankráci	
+node	4822474553	50.0486095	14.4428937	Pekařství Budějovická				bakery				
+node	4825452820	50.0581064	14.4222137	Le Cakes				bakery				
+node	4842686535	50.0891571	14.4679199	Polo				bakery				
+node	4845735180	50.1256976	14.4468050	Villa Alice				hotel	2		Přemyšlenská	
+node	4849061523	50.0717250	14.4456278	KRAFIN - plant-based bakery				bakery	19		Voroněžská	
+node	4850558922	50.0790022	14.4355797	Balbin				hotel	26		Balbínova	
+node	4852064964	50.0958059	14.4281018	Artwall Gallery				museum			nábřeží Kapitána Jaroše	
+node	4853548738	50.0686757	14.4938526	Repro bar & music club				nightclub				
+node	4866279474	50.1170550	14.4286544	Autocamp Petrakova				hotel				
+node	4894375576	50.0826453	14.4069196	Huťský mlýn				museum				
+node	4916893145	50.0752846	14.4533386	Kus Koláče				bakery				
+node	4933592624	50.0850503	14.4140370	Prague Beer Museum				museum				
+node	4934950475	50.0893074	14.5786310	Český statek				hotel				
+node	4939764151	50.0865988	14.4513462	Three Crowns hotel				hotel	35		Cimburkova	
+node	4939764152	50.0865299	14.4517012	Three Crowns hotel				hotel	28		Cimburkova	
+node	4940419108	50.0752861	14.4377529	Minit				bakery				
+node	4943541066	50.0559359	14.4341867	Pekařství MAM Hostomice				bakery				
+node	4949583954	50.0677948	14.4324262	Kryt Folimanka				museum		12000	Pod Karlovem	
+node	4949858723	50.0562010	14.4647231	Plynárenské muzeum				museum	500	14000	U Plynárny	
+node	4957143457	50.0994947	14.3244588	Přírodní divadlo Divoká Šárka				theatre				
+node	4961802821	50.0836511	14.4536689	Residence Tabor				hotel				
+node	4975613437	50.0831724	14.4224998	Hotel Jungmann				hotel	2	110 00	Jungmannovo náměstí	
+node	4986978223	50.0878515	14.4300109	Muzeum komunismu				museum	1031/4	11000	V Celnici	
+node	4996188699	50.0900429	14.4716207	Laska Trva				wine_shop	1654	13000	Biskupcova	
+node	4997465840	50.0771133	14.4429056	Factory Club				nightclub				
+node	5000210163	50.0802824	14.4220207	Church Pension Husův Dům				hotel	22/9	11000	Jungmannova	Nové Město
+node	5005073021	50.0809232	14.4274391	Paul				bakery	42		Václavské náměstí	
+node	5019780521	50.0860806	14.4175223	Tradiční staropražské				bakery	165/13	110 00	Karlova	
+node	5041241653	50.0680907	14.4075851	Staropramen: Návštěvnické centrum				museum	244/9	15000	Pivovarská	
+node	5053279898	50.0867964	14.4036621	U Malého Glena				music_venue				
+node	5053279899	50.0884190	14.3988928	Golden Key				hotel				
+node	5064810855	50.0764425	14.4234078	Crystal Palace				hotel				
+node	5066343105	50.0840656	14.4326876	Exe City Park				hotel	960/33		Opletalova	
+node	5079002373	50.0703211	14.4604057	Wine Institute				wine_shop	797	10100	Kodaňská	
+node	5116818699	50.0476791	14.4540317	Cukrárna Hájek				bakery	2a	14000	Vyskočilova	
+node	5156130765	50.0344478	14.3769622	Park Café 67				bakery	792/2	15200	Tilleho náměstí	
+node	5158952351	50.0847928	14.3761613	DownTown Suites				hotel	1390/50	16900	Bělohorská	
+node	5158952843	50.0847738	14.3760218	Angelato				ice_cream	1390/50	16900	Bělohorská	Břevnov
+node	5159800345	50.0353240	14.4476563	Chateau St. Havel				hotel				
+node	5176043364	50.0850245	14.4463461	Sklep				hotel	53	13000	Seifertova	
+node	5177942026	50.0840143	14.4528994	Pečivo				bakery				
+node	5185664167	50.0907341	14.4712161	Zelenkova cukrárna				bakery				
+node	5188010991	50.0442967	14.5692080	Vinotéka				wine_shop				
+node	5188010993	50.0441749	14.5689549	Bertíkova cukrárna				ice_cream				
+node	5243468784	50.0925935	14.4897903	Nová Chmelnice				nightclub				
+node	5273869946	50.0849166	14.3769429	La Vineria				wine_shop	1394/42	16900	Bělohorská	
+node	5283468292	50.1022316	14.4332979	Vínečko				wine_shop				
+node	5293754932	50.1283268	14.4903270	Farmářské trhy Prosek				market				
+node	5303028416	50.0844771	14.3761131	DONUT worry be happy				bakery	25	16900	Bělohorská	
+node	5308677914	50.0790012	14.3849520	Hotel Coubertin Garni				hotel				
+node	5318937122	50.0364526	14.3340187	Penzion Velká Ohrada				hotel			Ohradské náměstí	
+node	5327756608	50.1298002	14.4514912	Fleapit				nightclub	1772/53	182 00	Třeboradická	
+node	5335234821	50.0844135	14.4144794	The RoadHouse Prague				hotel	275/4	11000	Náprstkova	
+node	5349850822	50.0695338	14.4496230	Aladin				hotel				
+node	5354154821	50.0767899	14.4154474	Eurostars David				hotel				
+node	5364247592	50.0436154	14.4500847	Pekárna Kabát				bakery				
+node	5416216086	50.1059408	14.4909440	Angelo				bakery				
+node	5485886229	50.0948565	14.3546654	Hotel Avion				hotel	115		KLADENSKÁ	
+node	5511701829	50.0755448	14.4549644	Grape & Sour Wine Bar				wine_shop	105	130 00	Korunní	
+node	5544792472	50.0870008	14.4621422	La Fattoria				wine_shop				
+node	5547761543	50.0872444	14.4622465	Merrion Hotel				hotel				
+node	5563780963	50.0865534	14.4595049	Žižkovská štrúdlárna				bakery	29	13000	Jeseniova	
+node	5566466940	50.0754938	14.4625595	EXCLUSIVE Cabaret Club				nightclub				
+node	5577122025	50.0797873	14.4228268	Krusta				bakery				
+node	5596379422	50.1049695	14.4871918	Hotel Harfa				hotel	1058/17		Drahobejlova	
+node	5611992642	50.1043407	14.4901511	Bohemia Wine				wine_shop				
+node	5612300940	50.1041353	14.4910113	Yobar				ice_cream				
+node	5612300943	50.1047906	14.4920740	Síň slávy českého hokeje				museum				
+node	5614223550	50.0880897	14.4230554	Muzeum hlavního města Prahy - Dům U Zlatého prstenu				museum				
+node	5627400723	50.0764247	14.4269106	Mamaison				hotel				
+node	5654640033	50.0841504	14.4288988	Muzeum smyslů				museum	939/20	11000	Jindřišská	
+node	5678915774	50.0372787	14.5151160	Music Club Jižák				nightclub				
+node	5692993049	50.1059895	14.4892344	Ubytovna U Svobodárny				hotel				
+node	5708126229	50.0754982	14.4303059	Ječmínek				bakery				
+node	5720527860	50.0817098	14.4289238	Divadlo Palace				theatre				
+node	5722751664	50.0714987	14.4049847	Tady a teď				bakery				
+node	5773708021	50.0461700	14.3037049	La Zmrzka				ice_cream	2870/3	15500		náměstí Junkových
+node	5815637131	50.0534840	14.4216474	Minihotel Vitex				hotel	619/6	14700	Pravá	
+node	5854152155	50.1129847	14.6155586	Pekařství Moravec				bakery	2012/74	19300	Běchorská	
+node	5863161609	50.0532103	14.5179813	Cavum Carolinum				wine_shop				
+node	5881495086	50.0771024	14.4953301	Víno Hruška				wine_shop			Černokostelecká	
+node	5913849195	50.0710458	14.4582554	Nofech Pâtisserie				bakery	49	10100	Kodaňská	
+node	5933190785	50.0865785	14.4269215	Divadlo Broadway				theatre	988/31	110 00	Na Příkopě	
+node	5938647606	50.0974261	14.3649430	Mučenka				bakery				
+node	5953423697	50.0838126	14.3655954	Hotel Valcha				hotel	224/107	16900	Bělohorská	
+node	5963443481	50.0660581	14.4214984	King Charles Boutique Residence				hotel	34	12800	Neklanova	
+node	5967036688	50.0760262	14.4896341	Pekařství Kvásek				bakery	57		Starostrašnická	Strašnice
+node	6063000739	50.1198329	14.4559495	Granit				hotel	1993/19	18200	S. K. Neumanna	
+node	6122312745	50.0804995	14.4475472	Venuše ve Švehlovce				theatre				
+node	6152564500	50.0911951	14.4256983	Metropolitan				hotel				
+node	6157776207	50.0853471	14.4256153	Czech Repubrick – Lego země českých památek				museum	854/14	11000	Na Příkopě	
+node	6263881347	50.1070984	14.5787468	Moravec				bakery				
+node	6266582465	50.0676274	14.5480584	Jizerské Pekárny				bakery				
+node	6277329805	50.0605680	14.4090536	Pekárna Kabát				bakery				
+node	6329351345	50.0696480	14.4069707	Aparthotel City 5				hotel	667/11	15000	Vltavská	
+node	6352548917	50.0511784	14.5232191	Cukrářství Hostivař				bakery				
+node	6358332985	50.0793584	14.4271346	Prague Dream Hostel				hotel	600/23	11000	Ve Smečkách	
+node	6420517485	50.0788262	14.4177366	Residence Pinkas Prague				hotel	10	11000	Křemencova	
+node	6435068585	50.0861442	14.4170455	bb gelato				bakery				
+node	6445841985	50.0822338	14.4230595	Národní Filmové Muzeum: NaFilm				museum	748/30		Jungmannova	
+node	6463638087	50.1056237	14.4496872	Věteníkovo				bakery				
+node	6463638185	50.1056766	14.4496915	Pekárna Polo Cafe				bakery				
+node	6467620185	50.0878029	14.4323142	Mineralia Gemstone Museum				museum	1029/3	11000	Havlíčkova	
+node	6468498189	50.0888991	14.5786656	Regionální muzeum				museum				
+node	6507728960	50.1040161	14.4473849	Colorfactory Hotel				hotel				
+node	6512300242	50.0713287	14.4400453	Marianeum				hotel				
+node	6528298943	50.0905916	14.4268625	Residence BENE				hotel	721/48	110 00	Dlouhá	
+node	6548898285	50.0786707	14.4251286	Majestic Plaza				hotel				
+node	6575482388	50.0756599	14.4594367	Náš chléb				bakery				
+node	6644348653	50.0860854	14.4293374	Boho				hotel	1254/4	110 00	Senovážná	
+node	6644392010	50.0866386	14.4270256	Paul				bakery				
+node	6644494759	50.0857833	14.4151493	Český granát				museum				
+node	6677969759	50.1089609	14.5775471	Ječmínek				bakery				
+node	6680321885	50.1090719	14.5771698	Hello!				bakery				
+node	6699708754	50.0675133	14.4707787	Slavia museum				museum	2a		U Slavie	
+node	6700000685	50.0784080	14.4213617	Invisible exhibition				museum	1/23	120 00	Karlovo náměstí	
+node	6702971421	50.0775419	14.4421492	Assaggio				wine_shop	40	12000	Budečská	
+node	6773061186	50.0877169	14.3987234	U Zeleného hroznu				hotel				
+node	6801629823	50.1010033	14.4326941	Studio hrdinů				theatre	47	170 00	Dukelských hrdinů	
+node	6811154258	50.0845087	14.4591701	Kryt civilního obyvatelstva Parukářka				museum				
+node	6812944485	50.0321146	14.4910345	Cinema City - Praha chodov				cinema				
+node	6814461195	50.0347134	14.5181333	Sova				museum				
+node	6818875585	50.0840794	14.4538337	Residence Praha				hotel				
+node	6841096585	50.0821341	14.4177411	Crème de la Crème				ice_cream	341/23	110 00	Národní	
+node	6864172561	50.0139788	14.4852122	Cukrárna No.3				bakery	104/1	14800	K Borovíčku	
+node	6879102393	50.1254714	14.5023206	Pec nám spadla				bakery	21	190 00	Lovosická	
+node	6957030344	50.0726237	14.4332497	Vinohradská pekárna				bakery				
+node	7018902318	50.0678230	14.4154978	Podskalská celnice na Výtoni				museum				
+node	7091330266	50.0579680	14.4696371	Hotel Peko				hotel				
+node	7138736685	50.0507088	14.3472841	Lahůdky Lípa				bakery				
+node	7138853488	50.0499526	14.3417678	Ječmínek				bakery				
+node	7145574649	50.0761873	14.4505203	eleven : eleven wine bar				wine_shop				
+node	7147952158	50.0763496	14.4416734	Zmrzlinář				ice_cream	2165/15		Slezská	
+node	7151718341	50.1051485	14.4846175	Film Legends Museum Prague				museum	1207/226	19000	Sokolovská	
+node	7151748485	50.1105954	14.5061491	Pekárna VITRIINA				bakery	14	19000	Kolbenova	
+node	7167606603	50.0995163	14.3998528	Fontána				hotel				
+node	7172868088	50.1255643	14.5059147	Pan Koláček				bakery				
+node	7196004694	50.0309541	14.5289357	Minit				bakery				
+node	7220995382	50.0931856	14.4469860	Antonínovo pekařství				bakery	55	18600	Sokolovská	
+node	7245467918	50.0707754	14.4452799	Puro Gelato				ice_cream				
+node	7248120361	50.1296193	14.4930965	VINOBLOK				wine_shop	8	19000	Makedonská	
+node	7258176016	50.0719312	14.3888728	Divadlo Orfeus				theatre	470/76	15000	Plzeňská	
+node	7258182767	50.0722472	14.3960805	Hotel Praga				hotel	560/29		Plzeňská	
+node	7266702666	50.1066831	14.5806793	Kollinger				bakery	775/41		Bryksova	
+node	7267351017	50.0415060	14.4595737	Kačerov				hotel				
+node	7267351019	50.0420142	14.4597682	Ovocný semafor				bakery				
+node	7296572601	50.0835827	14.3192455	Villa St.Tropez				hotel				
+node	7348396870	50.0710302	14.4094712	Augustus et Otto				hotel				
+node	7359603565	50.0858304	14.5137005	Hotel Baroko				hotel	11/13		Tomsova	
+node	7591257728	50.1172952	14.4482775	Apartments Rokoska				hotel				
+node	7837902239	50.0628888	14.3853736	Vinný sklípek U Madony				wine_shop				
+node	7937905779	50.0666377	14.4961650	Crème de la Crème				ice_cream	1939/58	10000	Průběžná	
+node	7960165702	50.0870036	14.4235086	Univerzitní hotel Opitzův dům				hotel				
+node	7966125359	50.0530643	14.2962591	Víno & Destiláty				wine_shop				
+node	7985261095	50.0885126	14.4031720	Svatováclavská rotunda				museum				
+node	8010262866	50.0565608	14.3724741	Deli Engine				bakery				
+node	8016961607	50.0897649	14.4101221	Muzeum slivovice R. Jelínek				museum				
+node	8144017003	50.0135231	14.4817740	Šabatovo Zmrzlinářství				ice_cream	4/24		K Libuši	
+node	8190070869	50.1223602	14.4555717	U Nováků				bakery				
+node	8281474283	50.0702691	14.4837939	Náš chléb				bakery	29a	10000	Na Hroudě	
+node	8311020903	50.1136468	14.4670343	Penzion Koráb				hotel				
+node	8388177317	50.0772273	14.4306759	Matoka				bakery	1	12000	Anglická	
+node	8388228417	50.0854278	14.4554137	Defidu				bakery	242/23	13000	Rokycanova	
+node	8407983046	50.0218750	14.3705187	Sloup s ukazatelem větru				park				
+node	8664418483	50.0980085	14.4053059	Crème de la Crème				ice_cream	236/2	160 00	Pod Kaštany	
+node	8679718485	50.0784847	14.6466784	Točená Zmrzlina Blatov				ice_cream				
+node	8688763686	50.0649989	14.4509403	Náš chléb				bakery				
+node	8710102033	50.0700045	14.4884625	Cukrárna Závodská				bakery	20	10000	Gutova	
+node	8847960325	50.0737893	14.4906537	Pekařství Strašnická				bakery	1103/39	10000	Starostrašnická	
+node	8923234877	50.0174412	14.3921319	Kabát				bakery				
+node	8957916996	50.1091067	14.5774925	Minit				bakery				
+node	8958310239	50.0290809	14.3642180	vinotéka srdeční záležitost				wine_shop	1075/55	15200	Voskovcova	
+node	8974468204	49.9787616	14.3943732	Muzeum zvonařství rodu Manoušků				museum	488	15600	U Národní galerie	
+node	9031689673	50.0378878	14.5041323	Cukrárna Brodského				bakery	13	14900	Brodského	
+node	9075620235	50.0019060	14.4088778	Muzeum historických nočníků a toalet				museum				
+node	9100205816	50.0803415	14.4179725	Hotel Adler Praha				hotel	13	11000	V jirchářích	
+node	9120944017	50.0789423	14.4352193	Capsule Hostel Prague				hotel	21		Balbínova	
+node	9135837493	50.0783036	14.4360586	Tresor club				nightclub	25	12000	Vinohradská	
+node	9196406517	50.0867520	14.4546221	Brix Bar & Hostel				hotel	132/15	13000	Roháčova	
+node	9316260876	50.1315403	14.4241501	U Odry				bakery				
+node	9343646769	50.0658016	14.5086956	Villa Betty				hotel	15	100 00	Královická	
+node	9343687680	50.0721348	14.5085151	Villa Marit				hotel	3186/8E	100 00	Úvalská	
+node	9356155280	50.0812547	14.4244015	Muzeum fantastických iluzí				museum	31/710	11000	Vodičkova	
+node	9387792893	50.0878103	14.3423456	Hvězda pekárna				bakery	82		Na Petřinách	
+node	9392943337	50.0709819	14.4503410	La Focacceria				bakery	185/30	10100	Krymská	
+node	9415922809	50.0913600	14.4257915	Residence Agnes				hotel	19		Hastalska	
+node	9480885156	50.1066937	14.5175596	Park Zahrádky				theatre				
+node	9542943940	50.0534859	14.5177704	Pekárna Kabát				bakery				
+node	9552360317	50.0902702	14.4203434	G'old Art Apartment				hotel	9/3		U Svatého ducha	
+node	9555859955	50.0682110	14.5082659	Minit				bakery				
+node	9595230476	50.0878054	14.4037744	Miss Sophie's Charles Bridge				hotel	28	118 00	Malostranské náměstí	
+node	9595230477	50.0847371	14.4331683	Miss Sophie's Downtown				hotel	39	110 00	Opletalova	
+node	9597827756	50.0058407	14.4182573	Vinotéka U Vojtěcha				wine_shop				
+node	9605931441	50.0815834	14.4193343	Pekarna Kabat				bakery	107/49	10700	Spálená	
+node	9605944524	50.0813792	14.4194027	Minit				bakery				
+node	9605981381	50.0845114	14.4193518	Dolce Vita Suites				hotel				
+node	9605986832	50.0845694	14.4195229	Historic Center Apartments				hotel				
+node	9621116683	50.0795865	14.4194582	Garden Court				hotel				
+node	9621135081	50.0809774	14.4187195	Kookie				bakery				
+node	9621153505	50.0861935	14.4190373	Trdelník				ice_cream				
+node	9621153506	50.0874734	14.4233280	Ventana				hotel	7	110 00	Celetna	
+node	9621155687	50.0859499	14.4148462	Pietro Gelato				ice_cream				
+node	9621171174	50.0876674	14.4256444	Oste Divino				wine_shop				
+node	9667525650	50.0781422	14.4268354	Hotel Prague Star				hotel				
+node	9676880075	50.0511602	14.3503923	Mamas Bakery				bakery	2817/11		Bucharova	
+node	9694881679	50.0753108	14.4286578	Muzeum Legií				museum	33	120 00	Sokolská	
+node	9694909190	50.0748807	14.4273853	Ibis Praha Wenceslas Square				hotel	36	12000	Kateřinská	
+node	9714566874	50.0848657	14.4313051	Edison Filmhub				cinema	1321/2	11000	Jeruzalémská	
+node	9721323355	50.0871131	14.4233784	Museum of Torture				museum				
+node	9726207995	50.0802606	14.4222138	Kalich				theatre				
+node	9726214602	50.0815692	14.4213278	Golden Crown				hotel				
+node	9726221823	50.0813682	14.4212958	Divadlo Františka Troníčka				theatre	22	11000	Vladislavova	
+node	9727073117	50.0780073	14.4322181	420welcome.inn				hotel				
+node	9727477019	50.0714660	14.4319913	Affinity				hotel				
+node	9727478419	50.0740748	14.4301154	Alfons Boutique				hotel	1821/41		Legerova	
+node	9727479719	50.0743171	14.4293414	Hotel Tivoli				hotel	1794/48	12000	Sokolská	
+node	9727480117	50.0713268	14.4304522	Legerova 19				hotel				
+node	9753012446	50.0275440	14.3642691	Víno Hruška				wine_shop			Schránilova	
+node	9758369219	50.0809765	14.4209610	Q Aurea				hotel				
+node	9758369418	50.0811141	14.4199233	Oh Deer Bakery				bakery				
+node	9782193234	50.0863280	14.4233423	Historie Karlovy Univerzity				museum				
+node	9809731672	50.0452363	14.3220972	Ječmínek				bakery				
+node	9814426200	50.0992960	14.4386181	Ječmínek				bakery				
+node	9883468464	50.0849782	14.4432054	Vinotéka sýrarna				wine_shop				
+node	9896327743	50.0920009	14.4450869	Fitzgerald				hotel	151/26	18600	Vítkova	
+node	9898501377	50.0777091	14.4166169	Artic Bakehouse				bakery				
+node	9920748192	50.0756459	14.4279272	Barley				hotel	243/39a		Ječná	
+node	9931303618	50.0815385	14.4998997	Vinotéka The Víno				wine_shop	62	10800	Počernická	
+node	9957497352	50.0852515	14.4219143	IAM Illusion Art Museum				museum	536/2	110 00	Melantrichova	
+node	9958457586	50.0575254	14.3677542	White House				hotel				
+node	9958974163	50.1271964	14.4693937	Caramelo				bakery				
+node	9964026220	50.0525394	14.3603909	Nová Hospoda				hotel	24/64	15800	Butovická	
+node	9990728514	50.1002522	14.4454819	Slovenské speciality				bakery				
+node	9993909357	50.1261997	14.4931394	Vinotéka Neubert				wine_shop				
+node	9998399017	50.0924941	14.3745157	Fairy-Tale Prague From Lev i Sova				hotel				
+node	10039771097	50.0829841	14.4451634	Sladká Monika				bakery	10		Vlkova	
+node	10043525016	50.0874274	14.3892828	Náš Chléb				bakery				
+node	10068808364	50.0843070	14.3097578	Opočenská zmrzlina Ruzyně				ice_cream				
+node	10089364518	50.0762743	14.4304742	Luma Terra				hotel	72	120 00	Legerova	
+node	10098201820	50.0876064	14.4235618	Cake Shop Prague				bakery				
+node	10135589617	50.0845813	14.4197240	Galerie u Zlatého Kohouta				museum	430/3	11000	Michalská	
+node	10147476176	50.0908185	14.4715286	Vinoteka Ohrada				wine_shop				
+node	10147476177	50.0891643	14.4663641	Vinoteka Chromych				wine_shop				
+node	10162152119	50.0897074	14.4698329	Vinoteka				wine_shop				
+node	10233047471	50.0395519	14.4103319	Zmrzlinárna				ice_cream				
+node	10244300599	50.0402640	14.4377241	Vinotéka Galerie				wine_shop				
+node	10308561358	50.0823001	14.4208272	X10				theatre	10	11000	Charvátova	
+node	10562941600	50.1070079	14.4931499	U mámy				wine_shop				
+node	10652471824	50.0786725	14.4740416	Minit				bakery				
+node	10730198805	50.0874579	14.4221617	Central Gallery				museum	15	11000	Staroměstské náměstí	
+node	10732427754	50.0870168	14.4058812	Torto				bakery				
+node	10732474685	50.0887610	14.4062764	Augistine Hotel				hotel				
+node	10732956646	50.0996082	14.4334979	Bageterie Boulevard				bakery				
+node	10743117223	50.0893405	14.4322428	마이레이디프라하				hotel	1682/15	110 00	Havlíčkova	
+node	10769224986	49.9960759	14.4678180	Cukrářství Viktoria v Písnici				bakery	2	14200	V Zákopech	
+node	10819338142	50.0700782	14.3679599	Kino Kavalírka				cinema	2576/210	15000	Plzeňská	
+node	10837346156	50.0718158	14.4475429	Na břehu Rhôny				wine_shop	246		Francouzská	
+node	10838073464	50.0955594	14.5118173	Zmrzlina Hrdlořezy				ice_cream				
+node	10848334733	50.1205645	14.4042972	gorily				museum				
+node	10888983768	50.1267400	14.4494234	Spirála				cinema				
+node	10925034833	50.0469631	14.4080518	Gruzínská pekárna BEBO				bakery	17	15200	Na Zlíchově	
+node	10951964651	50.1002460	14.4458376	Plněné taštičky				bakery				
+node	10966013772	50.1016090	14.5017671	Hello Pekařství				bakery	316/24		Českomoravská	
+node	10968605966	50.0875499	14.3981200	Dům U Velké Boty				hotel				
+node	10974065857	50.0890146	14.4612203	Matoka				bakery				
+node	10974220104	50.0787713	14.4349131	Defidu Croissanterie				bakery	17	12000	Vinohradská	
+node	10991275077	50.0864237	14.4459396	Winston Churchill Residence				hotel				
+node	11003226430	50.1174862	14.4955777	Komplexní úklidové služby				ice_cream				
+node	11003868457	50.0440909	14.4560113	Ovocný světozor				bakery				
+node	11009887652	50.0300861	14.3621874	La Zmrzka				ice_cream				
+node	11010611679	50.1037671	14.4880321	Láhve				wine_shop				
+node	11032371625	50.0440558	14.4490593	Skibi cukrárna				bakery				
+node	11039802932	50.0856283	14.4186496	Dominican				hotel				
+node	11039812304	50.1019048	14.4294671	Felicity food				bakery				
+node	11039957729	50.1044343	14.4772162	Decagram				bakery				
+node	11053074706	50.0746210	14.4036010	Salsita Club				nightclub	25	15000	Štefánikova	
+node	11062940405	50.0877498	14.4078413	Hotel Ikono				hotel	8	11800	Míšeňská	
+node	11064016144	50.0721993	14.3967954	Hotel Libero				hotel				
+node	11076980606	50.0719626	14.4520965	Vinotéka Baryk				wine_shop	451/10		Ruská	
+node	11077640201	50.0880076	14.3987256	MOOo by the Castle				hotel	8	110 00	Jánský vršek	
+node	11098860605	50.0692451	14.4141437	Loď Tajemství				theatre		120 00	Rašínovo nábřeží	
+node	11113732815	50.0698699	14.3722455	Vinotéka U Lachtana				wine_shop	251/173	15000	Plzeňská	
+node	11137236313	50.0706550	14.5076093	Točená domeček				ice_cream				
+node	11158029385	50.0267522	14.3681092	Nippan Bakery				bakery	1173/8	15200	K Barrandovu	
+node	11176047137	50.0940444	14.4508876	Pekárna Praktika				bakery				
+node	11183144918	50.0783839	14.4582879	Vinotéka Moravia				wine_shop				
+node	11185625082	50.0914182	14.4384033	Atlas				cinema	371/4	18600	Ke Štvanici	
+node	11189343237	50.0792232	14.4071813	Adam&Eva				hotel	497/50	15000	Zborovská	
+node	11205509137	50.0739783	14.4293728	Hotel S42				hotel	42/1797	12000	Sokolská	
+node	11245297335	50.0910945	14.4391990	Pekárna Kabát				bakery				
+node	11256964352	50.0676436	14.4066810	Cukrárna Hájek & Hájková				bakery				
+node	11260187560	50.0540072	14.2912363	minit				bakery				
+node	11300684922	50.0277848	14.3994371	Nudistická pláž Braník				beach				
+node	11347185004	50.0539337	14.2905737	Pekárna Kabát				bakery				
+node	11350459462	50.0761700	14.4505957	Divadlo Procity				theatre	856/74		Slezská	
+node	11383994204	50.0563057	14.4699570	Icy Smile				ice_cream	1432/64	140 00	U plynárny	
+node	11395861828	50.0808433	14.4294813	Film Legends Museum				museum				
+node	11428722076	50.0402332	14.4374774	Jarmila				bakery	104/26	14000	Antala Staška	
+node	11446193288	50.0843353	14.4148032	Moods Charles Bridge				hotel	274/6	110 00	Náprstkova	
+node	11463686969	50.0874701	14.4244042	Lumia Gallery				museum	15		Celetná	
+node	11592268274	50.1108291	14.4970278	Prosekárna				wine_shop				
+node	11609834094	50.0885047	14.4169481	Pekařství Ječmínek				bakery	19/5	11000	Kaprova	
+node	11613476941	50.0796484	14.4167637	Hotel CUBE Prague				hotel				
+node	11634149106	50.0786042	14.4293015	Hotel Museum				hotel	15/1523	11000	Mezibranská	
+node	11652593440	50.0398154	14.5178479	muflon				museum				
+node	11652593441	50.0394502	14.5178814	daněk bílý				museum				
+node	11690755469	50.0820202	14.4170691	Onefam Old Town Hostel Prague				hotel	17	11000	Národní	
+node	11750881065	50.0709851	14.3804452	William & Thomas Artisan Bakery				bakery	3378	15000	Plzeňská	
+node	11757519499	50.0600134	14.4694406	Residence Trafick				hotel	1576/23c	10100	Bohdalecká	
+node	11764387253	50.0787019	14.4193588	The Clock Inn				hotel				
+node	11815082704	50.1347286	14.5060438	Božský Trdelník				bakery				
+node	11837809069	50.0833731	14.4212917	Staročeská pekárna - cukrárna				bakery				
+node	11870118631	50.0871158	14.4362266	The Cloud One				hotel	2140/17	11000	Hybernská	Nové Město
+node	11878824531	50.0992749	14.4315687	La Vineria				wine_shop	687/10	17000	Milady Horákové	
+node	11881515962	50.1198655	14.4985846	Vinotéka U Kapličky				wine_shop				
+node	11896354794	50.0771016	14.4489453	Minit				bakery				
+node	11918479390	50.0468784	14.5557019	Víno Hruška				wine_shop	839	109 00	Milánská	
+node	11925998365	50.0859275	14.4266726	Síň slávy českého hokeje				museum	2	11000	Nekázanka	
+node	11937487226	50.1179063	14.4559817	Villa Venus				hotel				
+node	11939586369	50.0647673	14.3086679	Kabát				bakery		16300		
+node	11949902374	49.9987849	14.4046263	Býv. cukrovar Urbánek & Wágner v Modřanech				museum				
+node	11966793994	50.0898192	14.4275736	EPIC				nightclub	1003/3	110 00	Revoluční	
+node	11973294705	50.0026014	14.4066070	Zaniklý Rážův mlýn				museum				
+node	11980295903	50.0908848	14.4199738	Mansson's Bakery				bakery				
+node	12012559119	50.0642858	14.4435353	Zrnko zrnko				bakery				
+node	12045554959	50.0564611	14.3736339	U Dvou rohlíků				bakery	934/2	15800	Barvitiova	
+node	12053113534	50.0718100	14.4037646	Paul				bakery	1	150 00	Plzeňská	
+node	12055474537	50.1270350	14.4769714	TM				hotel				
+node	12069775848	50.0809772	14.4198681	Sisters Bistro ve Spálené				bakery	75/16		Spálená	
+node	12100299801	50.0155517	14.4370845	Pekárna Daspek				bakery				
+node	12117301916	50.0993805	14.4439989	SaSaZu club				nightclub	306/13	17000	Bubenské nábřeží	
+node	12119023803	50.0759104	14.4038828	Antonínovo pekařství				bakery	139	150 00	Štefánikova	
+node	12163412682	50.1008837	14.3985755	Antonínovo pekařství				bakery	729/28		Československé armády	
+node	12167745264	50.0862872	14.4552958	Pekařství a lahůdky				bakery				
+node	12186652029	50.0718388	14.4793267	Sladká Ella				bakery	1267/10		Kubánské náměstí	
+node	12193456332	50.0115416	14.6033299	Park Holiday Congress & Wellness Hotel				hotel				
+node	12236311107	50.0870316	14.4286787	CNB Visitor Centre				museum				
+node	12289037201	50.0779200	14.4183995	Hotel Czechia				hotel	26	12000	Myslíkova	
+node	12289058801	50.0764133	14.4236202	EA Hotel Crystal Palace				hotel	17	110 00	Malá Štěpánská	
+node	12312259407	50.0925847	14.3734395	Závin - sladká pekárna				bakery	51	16200	Nad Hradním vodojemem	
+node	12321091383	50.1227640	14.4561728	C'est la vie				wine_shop	1902/12	182 00	Klapkova	
+node	12408812349	50.0875583	14.4036023	Mozartovo interaktivní muzeum				museum	33	11800	Karmelitská	
+node	12427068512	50.1038077	14.4531466	Divadlo Na Maninách				theatre				
+node	12465609501	50.0989999	14.4340512	Creme de la Creme				ice_cream	978/3	17000	Strossmayerovo náměstí	
+node	12467121108	50.0916156	14.4246963	Monastery garden				hotel				
+node	12471976687	50.0596566	14.4097833	Vinotéka Smíchov				wine_shop				
+node	12474098531	50.0785199	14.4151384	Foersterova síň				music_venue				
+node	12486463451	50.1009680	14.4361231	Winegeek				wine_shop	2	17000	Řezáčovo náměstí	
+node	12488137501	50.0990164	14.4340748	Crème de la Créme				ice_cream	978		Strossmayerovo náměstí	
+node	12499088950	50.0480505	14.4538042	Zrno zrnko				bakery				
+node	12501220003	50.0299681	14.3622269	Náš chléb farmářská prodejna				bakery				
+node	12512931763	50.0850392	14.4274593	Kino Panská				cinema	856/3	11000	Panská	
+node	12514115263	50.0446260	14.4156704	Hotel Sanssouci				hotel				
+node	12587688370	50.0754653	14.4183730	Paul				bakery	10	12000	Karlovo náměstí	
+node	12593681501	50.1009659	14.4259482	Eska				bakery	42	17000	Veletržní	
+node	12593980894	50.0461608	14.3036098	Cru Wine Bar and Shop				wine_shop	2870/3	15500	náměstí Junkových	
+node	12620894294	50.0771951	14.4166768	Hostel Emma				hotel	1702/12	12000	Na Zderaze	
+node	12628317051	50.1332486	14.3777553	Cukřenka				bakery	1251/3		Brandejsovo náměstí	
+node	12637056301	50.0996245	14.4280854	Vína srdcem				wine_shop	601/41	17000	Milady Horákové	
+node	12637161895	50.0900807	14.4731859	Sladká tečka				bakery	1718/40	13000	Biskupcova	
+node	12662746005	50.0880106	14.3700202	Hotel Hormeda				hotel				
+node	12669592503	50.0792737	14.4194544	Travek&Joy				hotel				
+node	12741193377	50.0892103	14.4202098	Gorgeous Prague Rooms				hotel				
+node	12748164207	50.0797229	14.4220141	Bonvolon				hotel				
+node	12752152076	50.0908311	14.4279615	Zrno Zrnko				bakery				
+node	12782599606	50.0755724	14.4309587	Libeřské Lahůdky				bakery	675/3		Jugoslávská	
+node	12791488897	50.1098699	14.2690451	Paul				bakery				
+node	12798079739	50.0868743	14.4215690	Coffee to go				ice_cream				
+node	12847340937	50.0829638	14.4339886	Bohemia Wine				wine_shop				
+node	12866635036	50.1266406	14.4697017	Minit				bakery				
+node	12888987934	50.1190231	14.4990364	Minit				bakery				
+node	12899093794	50.0905440	14.4161965	Divadlo Na Rejdišti				theatre				
+node	12946147901	50.0764989	14.4305370	Matoka				bakery	1		Anglická	
+node	12950247941	50.1027270	14.4020744	Zavalianis Sweet				bakery				
+node	12956944401	50.0644216	14.4390560	Divadlo Debut				theatre			Boleslavova	
+node	12966526267	50.0859645	14.4303879	The Julius				hotel				
+node	12986575760	50.0883243	14.4350340	Puro Gelato				ice_cream				
+node	12994544402	50.0764543	14.4232763	Numa Prague Root				hotel	13		Malá Štěpánská	
+node	12997894211	50.0809705	14.4304994	Hostel Mandarinka				hotel	924/12	110 00	Opletalova	
+node	13026355721	50.1452082	14.4852175	U Vafle				bakery				
+node	13034667250	50.0278709	14.5079895	Vinotéka Opatov				wine_shop				
+node	13043838285	50.0996450	14.3967257	Zrno Zrnko				bakery	574/33	160 00	Dejvická	
+node	13046501012	50.0873273	14.4259915	Bohemian Muse				bakery				
+node	13057801754	50.0995777	14.4401277	Bistro Pekárna				bakery				
+node	13061589901	50.0887361	14.4425431	Drunken Monkey Hostel				hotel	2		Pod Výtopnou	
+node	13074151201	49.9889030	14.4702371	Cukrárna Perníčkovi				bakery			Libušská	
+node	13077552398	50.0392835	14.4105887	Giardino Familiare				wine_shop				
+node	13084620201	50.0884552	14.4156979	Quentin Prague Hotel				hotel				
+node	13086465051	50.0761298	14.4426189	Claris				hotel				
+node	13086720617	50.0854445	14.4292695	Hotel Essence				hotel				
+node	13087248843	50.0699661	14.4023306	Wonder Wines Bar				wine_shop				
+node	13111885033	50.0884459	14.4161849	minit				bakery				
+node	13114146529	50.0864216	14.4435638	Gregory house				hotel				
+node	13136308003	50.0295421	14.4071562	Braník				hotel				
+node	13144029501	50.0915690	14.4281013	Votre Plaisir				bakery	1246/1		Klimentská	
+node	13144850440	50.0714558	14.4553665	Cream & Dream Gelato				ice_cream			Kodaňská	
+node	13155222151	50.0981884	14.4050693	JammClub				nightclub				
+node	13172778469	50.0506076	14.3432220	Vinotéka André				wine_shop	2589/19	158 00	Petržílkova	
+node	13186077860	50.0875535	14.4009540	Alchymist Grand Hotel and Spa				hotel	303/19	118 00	Tržiště	
+node	13206875844	50.1065666	14.3762886	Pension Hanspaulka				hotel	877/9		Za Hanspaulkou	
+node	13266940526	50.0461865	14.3038912	NÁŠ CHLÉB				bakery	2870/4	15500	náměstí Junkových	
+node	13274425841	50.1106905	14.4719084	Hotel Jerabek				hotel	4	180 00	Primátorská	
+node	13305954187	50.0232350	14.4516542	vinoteka				wine_shop				
+node	13313675101	50.1058396	14.5322357	Hotel 51				hotel	253/14	19800	Konzumní	
+node	13324962103	50.0881575	14.4290152	Minit				bakery				
+node	13355051247	50.1236298	14.4526818	Pekárna Kabát				bakery				
+node	13401653741	50.0818266	14.4198453	Yogurteria				ice_cream				
+node	13401653742	50.0818323	14.4198942	Filipovo Gelato				ice_cream				
+node	13414576010	50.0802699	14.4856827	FajnWineDeli				wine_shop				
+node	13435836459	50.0876362	14.4032880	Trdlokafe				bakery				
+node	13480007676	50.0712435	14.4144611	Pekárna U kalendů				bakery				
+node	13528394145	50.0444990	14.3315284	Pekarna kabat				bakery				
+node	13541483121	50.0760244	14.4318570	Pekařství Chleba A Kafe				bakery				
+node	13541645429	50.0819294	14.4198673	Kabát Máj				bakery				
+node	13555956048	50.0536173	14.3428260	Rooms 5				hotel				
+node	13565480123	50.0499849	14.3493256	Dortové Studio				bakery				
+node	13566752517	50.0509215	14.3534570	Minit				bakery				
+node	13594080432	50.0810649	14.4049455	BonBon Chocolaterie Cafe				bakery				
+node	13594161248	50.0757405	14.4225959	Bochníček				bakery				
+node	13598256548	50.1025695	14.4366954	Vinotéka				wine_shop				
+node	13656854401	50.0855658	14.4177324	HILT black light theatre Prague				theatre				
+node	13659159961	50.0836773	14.4205560	Le Valmont				nightclub				
+node	13659184297	50.0836401	14.4206080	Vinoteka				wine_shop				
+node	13708917203	50.0871056	14.4299203	Kolacherie				bakery	4		Hybernská	
+node	13709685301	50.0801497	14.4056209	Petrin Tower Residence				hotel	8	15000	Mělnická	
+node	13734711025	49.9865619	14.4250004	Letecké muzeum Točná				museum				
+node	13775943864	50.1269840	14.4139206	Zmrzka Mazurská				ice_cream				
+node	13785710501	50.0819819	14.4186037	Black Light Theatre Srnec				theatre	20		Národní	
+node	13829077210	50.1013196	14.5018650	Minit				bakery				
+node	13846148318	50.0884413	14.3464078	Točená zmrzlina Petřiny				ice_cream				
+node	13888483227	50.0369839	14.4984796	Cafe Park 11				ice_cream				
+node	13893508784	50.0759059	14.4322977	Morning in Prague				hotel	234/120	12000	Bělehradská	
+node	13920623275	50.0866714	14.4210104	Mozart museum				museum	480/24	11000	Staroměstské náměstí	
+node	13939054992	50.0811237	14.4285142	Muzeum studené války				museum	818/45		Václavské náměstí	
+node	13946105901	50.1334746	14.5417904	Stellplatz Praha				hotel	948/24b	197 00	Toužimská	
+node	13955680359	50.0874061	14.5616405	LetemChlebem				bakery	942	198 00	Českobrodská	
+node	13957751341	50.0803563	14.4044330	Artic Bakehouse				bakery				
+node	13981181501	50.0966668	14.3753033	Residence Jana				hotel				
+node	13982702487	50.0822231	14.5602610	Cukrárna TEA				bakery	830/26	19800	U Hostavického potoka	
+node	13983811998	50.0860028	14.5623217	Ubytování Lomnická 545				hotel	545	198 00	Lomnická	
+node	13988803601	50.0789184	14.4484456	Kin & K				bakery	6		Slavíkova	
+node	13992230516	50.1291152	14.4950937	Pekařství Prosek				bakery				
+node	14029084781	50.0647543	14.4305214	BBC Hotel				hotel				
+node	14029084786	50.0649290	14.4293574	Vinotéka u Marka				wine_shop				
+node	14029141309	50.0648639	14.4250947	Dorty Všem				bakery				
+node	14074268316	50.0509164	14.4382400	Paul				bakery				
+node	14074268441	50.0678540	14.4050614	Tisse				bakery				
+node	14078725525	50.0889691	14.3964543	Myšák				bakery	2	11800	Hradčanské náměstí	
+node	14097329680	50.0212549	14.3583169	Roll&Relax				ice_cream				
+node	14101344575	50.0848023	14.4248902	Mucha Foundation Art Museum				museum				
+node	14108071502	50.1494582	14.4858876	Moveinn				hotel				
+node	14123174394	50.0977191	14.3974723	Vinárna a vinotéka U Zvonků				wine_shop	567/3	160 00	Wuchterlova	
+node	14133760801	50.0771610	14.4267913	EA hotel New Town				hotel	525/28		Žitná	
+node	14154869721	50.0731672	14.4409993	Bochníček				bakery				
+node	14159803898	50.0777371	14.4626082	Lupínek Bakery & Coffee				bakery				
+node	14159803899	50.0777036	14.4618798	Pekařství a lahůdky Honza				bakery				
+node	14174696645	50.1291971	14.5121057	WE hotel				hotel				
+node	14179699501	50.0993318	14.4703678	X Bar Prague				nightclub	1274/5	18000	Pod Plynojemem	
+node	14182389926	50.0735556	14.4034570	Libeřské Lahůdky				bakery				
+node	14190309918	50.0845369	14.4067317	Pension Dientzenhofer				hotel				
+node	14197117407	50.0845078	14.4430576	Kino Přítomnost				cinema	1839/1	13000	Siwiecova	
+node	14212942996	50.0565772	14.3415187	Odkolek				bakery				
+node	14221967156	50.0922863	14.4331470	1St Prague Capsule Hostel Old Town				hotel	5	110 00	Samcova	
+node	14221967157	50.0922679	14.4332006	Old Town Spirit				hotel	5	110 00	Samcova	
+node	14231937801	50.0869281	14.4354951	The Gold Bank				hotel	40	11000	Opletalova	
+node	14253004685	50.0809851	14.4231246	U Šuterů Boutique Hotel				hotel	722/4		Palackého	
+node	14265139839	50.0738658	14.4403531	FIJOPA				wine_shop	736/1	12000	Sázavská	
+node	14272282311	50.0849306	14.4470472	Kino Balt				cinema	575/1		Blahníkova	
+node	14277137581	50.0911129	14.4415656	The Viaduct Suites & More				hotel	354/19	18600	Za Poříčskou bránou	
+node	14316540958	50.0937305	14.4572309	CerFis wines				wine_shop	459/72	186 00	Křižíkova	
+node	14351704485	50.0839295	14.4228519	Pilsner Urquell: The Original Beer Experience				museum	377/13	11000	28. října	
+node	14353075401	50.0910277	14.4263441	Bisou Club				nightclub	37		Dlouhá	
+node	14365772529	50.1285048	14.3802726	Elio Garni				hotel				
+node	14381665901	50.0827380	14.4225305	Blaze Lounge & Club				nightclub	750/19A	11000	Jungmannovo náměstí	
+node	14391998631	50.0435045	14.4492879	Amarena				bakery				
+node	14392243042	50.0365056	14.4926246	Amedia				hotel				
+node	14406109476	50.0750390	14.4255106	Numa Prague Libusa				hotel	19	12000	Ke Karlovu	
+node	14424674704	50.0864596	14.4292652	OREA Place Seno				hotel	1394/8		Senovážná	
+node	14433836125	50.1055415	14.5545828	Hotel Diana				hotel				
+way	4053134	50.0864723	14.4113694	Karlův most				museum				
+way	4643624	50.0872215	14.4239568	Celetná				museum				
+way	4672687	50.0543817	14.4304572	Stadion Děkanka				stadium				
+way	4882812	50.0674462	14.4715047	Fortuna Arena				stadium	1540/2a	10000	U Slavie	
+way	7645355	50.0879759	14.4032039	svatý Mikuláš				museum			Malostranské náměstí	
+way	7649966	50.0790207	14.4127833	palác Žofín				museum	226	11000	Slovanský ostrov	Nové Město
+way	7649971	50.0808376	14.4135374	Národní divadlo				theatre				
+way	7652745	50.0957065	14.3634899	HC Hvězda Praha				stadium				
+way	7653078	50.0797793	14.4995496	A&O Hotel and Hostel Prague Rhea				hotel				
+way	7663781	50.0995943	14.3898529	Vienna House Diplomat Prague				hotel	15	16000	Evropská	
+way	8062297	50.1009987	14.3864909	Masarykova kolej				hotel	1	16000	Thákurova	
+way	8102319	50.0627729	14.4320484	Grand Hotel Prague Towers				hotel	1655/1	14000	Kongresová	Nusle
+way	8613216	50.1252848	14.5351297	Letecké muzeum Kbely				museum				
+way	9093338	50.0833914	14.3261983	Letohrádek Hvězda				museum				
+way	9113423	50.1069281	14.4330304	Sportovní hala Fortuna				stadium				
+way	9113426	50.1075395	14.4320930	Incheba Arena				stadium				
+way	9113427	50.1055240	14.4314742	Lapidárium Národního muzea				museum	422	17000	U Výstaviště	Bubeneč
+way	9113694	50.1080483	14.4317623	GoJa Music Hall				theatre				
+way	10107260	50.0874379	14.4450350	Armádní muzeum Žižkov				museum	1600/2	13000	U Památníku	Žižkov
+way	16941378	50.1171190	14.5159055	Ivka				hotel				
+way	17681087	50.1535656	14.5205749	Čakovický zámecký park				park				
+way	22092240	50.0739610	14.4051384	Park Portheimka				park				
+way	22540879	50.0436691	14.4395188	Occidental Praha				hotel				
+way	22634016	50.1055200	14.4275109	Planetárium				museum	233	17021	Královská obora	
+way	22908304	50.0711903	14.3970404	NH Prague City				hotel	261/1	15000	Mozartova	
+way	23607662	50.1164014	14.4128606	Troja				museum	1/4	17100	U Trojského zámku	
+way	24399672	50.1066451	14.4275203	Maroldovo panorama				museum	417	17000	Výstaviště	Bubeneč
+way	24449633	50.1016173	14.3936165	Vítězné náměstí (4. kvadrant)				park				
+way	24580556	50.0862302	14.4267745	Na Příkopě				museum				
+way	24984318	50.0749988	14.4083389	Dienzenhoferovy sady				park				
+way	24984375	50.0920344	14.4073773	Staré zámecké schody				museum				
+way	24984378	50.0887806	14.4082546	Vojanovy sady				park				
+way	25456828	50.0975335	14.4248197	Národní technické muzeum				museum	1320/42	17000	Kostelní	
+way	25550853	50.1093457	14.3931674	Hotel International				hotel	15	16000	Koulova	
+way	25696687	50.1067422	14.3990411	Generála Lázaro Cárdenase				park				
+way	25696691	50.1040143	14.3965424	Park Lotyšská				park				
+way	25715133	50.0970741	14.3785248	Strouhalák				park				
+way	25831594	50.1427579	14.5329850	Lesopark Havraňák				park				
+way	25929168	50.1318398	14.4633964	Kobyliská střelnice				museum				
+way	25997521	50.0241014	14.4461796	Alšovy sady				park				
+way	26328480	50.0922074	14.4027030	Dolní Jelení příkop				park				
+way	26376272	50.1139321	14.3891146	Penzion Paťanka				hotel	200/4	16000	Paťanka	
+way	26425781	50.0871783	14.5577466	Park Československých legionářů				park				
+way	26453735	50.1101186	14.5029747	náměstí Organizace spojených národů				park				
+way	27043732	50.1065491	14.2696326	Courtyard Prague Airport				hotel	1092/8	16100	Aviatická	Ruzyně
+way	27098411	50.0933078	14.3508476	zámek Veleslavín				museum				
+way	27124436	50.0874112	14.4266731	Seebergovský palác				museum				
+way	27124616	50.0882064	14.4274536	Hotel Paříž				hotel	1080/1	110 00	U Obecního Domu	
+way	27126933	50.1083693	14.4299235	Nová Spirála				theatre				
+way	27205001	50.0779496	14.4310287	Čelakovského sady				park				
+way	27247992	50.0811827	14.4145575	Nová scéna Národního Divadla				theatre	4	11000	Národní	
+relation	50276	50.0998070	14.4159259	epet ARENA				stadium	1066/98		Milady Horákové	
+relation	8001448	50.0642103	14.4197701	Vyšehrad				museum				
+way	27376003	50.0899756	14.4172778	Starý židovský hřbitov				museum				
+way	27437431	50.0872551	14.4268486	Celetná				museum				
+way	27581161	50.0856949	14.3918298	Velká strahovská zahrada				park				
+way	27589421	50.0861863	14.4142004	Křižovnické náměstí				museum				
+way	27624095	50.1053889	14.3977135	Bubenečská kolej				hotel				
+way	27805822	50.0811653	14.4170415	Ditrichštejnský palác				museum				
+way	27851381	50.0812456	14.4285369	Jalta				hotel	45	11000	Václavské náměstí	
+way	27851445	50.0819714	14.4302009	Sovereign				hotel	916/16	11000	Politických vězňů	
+way	27853501	50.0818618	14.4179630	Schirdingovský palác				museum				
+way	27859076	50.0875225	14.4193895	U Tří bubnů				hotel	8-10	110 00	U Radnice	
+way	27909619	50.0812331	14.4235365	MacNevenův palác				museum				
+way	27917157	50.0826162	14.4246202	Juliš				hotel	22	11000	Václavské náměstí	
+way	28081145	50.0932753	14.4925874	Park U Kněžské louky				park				
+way	28438260	50.1439756	14.5070317	Blue Orange				hotel				
+way	28517451	50.0903713	14.4208199	Španělská synagoga				museum	1		Vězeňská	
+way	28541790	50.1230407	14.4515801	Salesiánské divadlo				theatre				
+way	28552786	50.0920390	14.4206440	svatý Šimon a Juda				theatre				
+way	28552866	50.0899703	14.4384972	Muzeum Prahy				museum				
+way	28568596	50.0814632	14.3087727	Skyhotel Prague				hotel				
+way	28701632	50.0919294	14.4089772	park Holubička				park				
+way	28910779	50.0736644	14.4040539	Portheimka				museum				
+way	28921026	50.0847357	14.4047434	České muzeum hudby				museum	2	11800	Karmelitská	
+way	29169087	50.0897064	14.4093164	Windischgrätzovský palác				museum				
+way	29169153	50.0867091	14.4053676	Sterneggovský palác				museum				
+way	29169734	50.0804725	14.4329707	Státní opera Praha				theatre	57/75	11000	Legerova	Vinohrady
+way	29199147	50.0763364	14.4370934	Divadlo na Vinohradech				theatre				
+way	29208804	50.0346412	14.4990152	Chodovská tvrz				museum	86/9	14900	Ledvinova	
+way	29357436	50.0786390	14.6020622	Rubešův sad				park				
+way	29357437	50.0771620	14.5985191	Kotrbův sad				park				
+way	29994540	50.1098613	14.3795740	Klinika na Hanspaulce				hotel				
+way	30001772	50.1225835	14.3875705	Milada				hotel				
+way	30029791	50.0858647	14.3799218	Pyramida				hotel	24	16900	Bělohorská	
+way	30123520	50.0919003	14.4188726	Fairmont Golden Prague				hotel	30	11000	Pařížská	
+way	30286191	50.0828387	14.4062654	Kampa				hotel				
+way	30286751	50.0840929	14.4059626	Chotkovský palác				museum				
+way	30324625	50.0871403	14.3980768	Lobkovický palác				museum				
+way	30325077	50.0871511	14.4011620	Schönbornský palác				museum				
+way	30325783	50.0862343	14.4038028	U Tří jetelových lístků				museum				
+way	30475391	50.0824384	14.4052195	Ateliér Josefa Sudka				museum		11800	Újezd	Malá Strana
+way	30621924	50.0856899	14.4150267	Pöttingovský palác				museum	8	11000	Karlova	
+way	30632448	50.0722231	14.4006043	ibis Praha Mala Strana				hotel	14	15000	Plzenska	
+way	30657692	50.0781831	14.4025589	Kinsky Garden				hotel				
+way	30733896	50.0777986	14.4038962	Švandovo divadlo				theatre				
+way	30747630	50.0776890	14.4049767	Julián				hotel	11	15000	Elišky Peškové	
+way	30751783	50.0868153	14.4308468	K+K Hotel Central Prague				hotel	1001/10	11000	Hybernská	
+way	30789588	50.0860258	14.4072761	Hrzánský palác				museum				
+way	30790259	50.0860113	14.4049924	Turbovský palác				museum				
+way	30790265	50.0861087	14.4045315	palác Harbuval-Chamaré				museum				
+way	30790266	50.0863008	14.4043690	Thun-Hohensteinský palác				museum				
+way	30825119	50.0899119	14.4164290	Uměleckoprůmyslové muzeum v Praze				museum				
+way	30873149	50.0873350	14.4072082	U Tří pštrosů				hotel				
+way	30916102	50.0839373	14.4445361	FK Viktoria Žižkov				stadium				
+way	30917509	50.0848015	14.4507077	Eurowings Hotel				hotel	415/5	130 00	Milíčova	
+way	30927941	50.0898715	14.4047384	Aueršperský palác				museum				
+relation	38198	50.0808945	14.4170253	Deymův palác				museum				
+relation	60015	50.0897438	14.4088317	palác Thurn-Taxisů				museum				
+relation	66554	50.0839294	14.4290306	Harrachovský palác				museum				
+relation	67245	50.0835060	14.4055616	Tyršův dům				museum				
+relation	13480459	50.0838662	14.4079811	Kampa				park				
+relation	68821	50.0854827	14.4088518	Lichtenštejnský palác				museum				
+relation	14102675	50.0888634	14.4786741	Židovské pece				park				
+relation	70483	50.0851890	14.4058524	Nostický palác				museum				
+relation	71484	50.0846939	14.4146075	Palác Pachtů z Rájova				museum				
+relation	71503	50.0857525	14.4144670	Colloredo-Mansfeldský palác				museum				
+relation	73471	50.0900163	14.4057124	Valdštejnský palác				museum				
+relation	73767	50.0857002	14.4066512	Buquoyský palác				museum				
+relation	73771	50.0858458	14.4060580	Malý Buquoyský palác				museum				
+relation	73783	50.0854378	14.4048421	Ministerstvo školství, mládeže a tělovýchovy				museum				
+relation	74524	50.0865079	14.4173842	Trauttmannsdorfský palác				museum				
+way	30988449	50.0396973	14.4585086	Hotel Alpin Avion				hotel	635/69	14000	Budějovická	
+way	31001289	49.9653404	14.3892850	Sportoviště Nad parkem				stadium				
+way	31062056	50.0861586	14.3563827	Klášterní zahrada				park				
+way	31064714	50.0843706	14.3566688	Adalbert				hotel				
+way	31141675	50.1027078	14.4317078	Mama Shelter Prague				hotel				
+way	31518967	50.0782590	14.4304003	Čelakovského sady				park				
+way	31773706	50.0845009	14.4278422	Kaunický palác				museum	890/7	11000	Panská	
+way	31776845	50.0840027	14.4251636	Hotel Ambassador - Zlatá Husa				hotel	5	11000	Václavské náměstí	
+way	31777129	50.0818757	14.4317719	Esplanade				hotel	19	11000	Washingtonova	
+way	31959178	50.0907536	14.4064957	Kolovratský palác				museum				
+way	31959179	50.0910949	14.4062454	Malý Fürstenberský palác				museum				
+way	31985572	50.0925756	14.3784503	Müllerova vila				museum	642/14	16200	Nad hradním vodojemem	Střešovice
+way	32062527	50.0750368	14.4280962	Novotel Praha Wenceslas Square				hotel	38	12000	Kateřinská	
+way	32073854	50.0904326	14.4047932	Ledebourský palác				museum				
+way	32080739	50.0976164	14.3993586	Park Bachmačské náměstí				park				
+way	32081628	50.1051908	14.4014248	park Willyho Brandta				park				
+way	32082230	50.1047887	14.4055603	park Sibiřské náměstí				park				
+way	32119682	50.0894627	14.4034757	palác Lažanských				museum				
+way	32119687	50.0892141	14.4035283	Kolowratský palác				museum				
+way	32120227	50.0892702	14.4015144	Věžníkovský palác				museum				
+way	32608904	50.0704415	14.4534908	Heroldovy sady				park				
+way	32890620	50.0916010	14.3912933	Horní Lumbeho zahrada				park				
+way	32954867	50.0445261	14.4509753	Hotel ILF				hotel	743/15	14000	Budějovická	
+way	33088341	50.0933397	14.4396739	Hilton Prague Atrium				hotel	311	186 00	Pobřežní	
+relation	86200	50.0881467	14.3995957	palác Kinských				museum				
+relation	89935	50.0908189	14.4073162	Fürstenberský palác				museum				
+relation	90109	50.0907339	14.4054897	Pálffyovský palác				museum				
+relation	93057	50.0902504	14.4036667	palác Schützenů				museum				
+relation	93062	50.0896242	14.4035649	Černínský palác				museum				
+relation	93061	50.0896826	14.4029167	Thunovský palác				museum				
+relation	93078	50.0892843	14.4019263	Šelmberský palác				museum				
+way	33580145	50.0641303	14.4404212	Baštova zmrzlina				ice_cream		14000	náměstí Bratří Synků	Nusle
+way	34119298	50.0769704	14.4298047	Bohemia Plaza				hotel				
+way	34173177	50.0725507	14.4494746	Ateliér Ladislava Šalouna				museum	2499/4		Slovenská	
+way	34185001	50.0917966	14.4394969	Botanique				hotel				
+way	34433552	50.0872132	14.4260669	Celetná				museum				
+way	34882670	50.1076404	14.4715752	park Jana Podlipného				park				
+way	34963462	50.0990286	14.6780606	Přímské náměstí				park				
+way	35015406	50.0984186	14.6854418	Camping Praha Klánovice				hotel				
+way	35444865	50.1109026	14.5130503	Hostel Kolbenka				hotel				
+way	35555381	50.0959786	14.4613681	Sudkovy sady				park				
+relation	127987	50.0880894	14.4220208	palác Kinských				museum				
+relation	140575	50.0892827	14.3950445	Toskánský palác				museum				
+relation	140576	50.0884978	14.3941437	Hrzánský palác				museum	177/9	11800	Loretánská	
+relation	142232	50.0878621	14.3907941	Trčkovský palác				museum				
+relation	142251	50.0885858	14.3945293	Dietrichštejnský palác				museum				
+way	36746180	50.0887728	14.4317569	Hilton Prague Old Town				hotel	2079/7	110 00	V Celnici	
+relation	161469	50.0898353	14.4316391	Hotel Atlantic				hotel	9	11000	Na Poříčí	
+relation	161614	50.0899503	14.4327977	Imperial				hotel	15	11000	Na Poříčí	
+way	36943185	50.0731402	14.4189871	Faustův dům				museum				
+way	36988732	50.0900920	14.4263086	Design Hotel Josef				hotel	20	11000	Rybná	
+way	37052863	50.0916558	14.4205952	Myo Hotel Caruso				hotel				
+way	37690153	50.1314378	14.4488166	Tau divadlo				theatre				
+way	37971955	50.0694700	14.5069014	Hotel Skalka				hotel				
+relation	8281721	50.0611581	14.4689311	park Františka Langera				park				
+way	39381101	50.0940829	14.3417714	Krystal				hotel	2	16200	José Martího	
+way	39447270	50.0922145	14.4730417	Camp Zizkov				hotel				
+way	39481040	50.0964879	14.4298406	Expo 58				museum				
+way	40977532	50.0687949	14.4797030	Zimní stadion Eden				stadium				
+way	41138757	50.1168569	14.6265431	Nolčův park				park				
+way	41772330	50.1023136	14.4081965	Muzeum literatury				museum	44/22	16000	Pelléova	
+way	41777215	50.1034205	14.4083225	Hotel Schwaiger				hotel	59/3	16000	Schwaigerova	
+way	41779392	50.1101064	14.4021727	Stará čistírna odpadních vod;Stará čistírna odpadních vod v Bubeneči				museum				
+way	41882345	50.0644702	14.4424948	Mira				hotel	7	14000	Vlastislavova	
+way	42153150	50.1075984	14.4341557	Expo				hotel				
+way	42743057	50.0905559	14.3939319	palác Hložků ze Žampachu				museum				
+way	42743062	50.0894060	14.3943305	Martinický palác				museum				
+way	42800603	50.0645622	14.4357403	Divadlo Na Fidlovačce				theatre	625/4	14000	Křesomyslova	Nusle
+way	43188170	50.0931095	14.4530676	Galerie Royale				hotel	331/87	18600	Křižíkova	
+way	43746114	50.1112378	14.5954501	Chvalský zámek				museum				
+way	43982950	50.0867977	14.4540849	Prague City Stay				hotel	9	130 00	Roháčova	
+relation	295827	50.0900297	14.3961095	Losenovský palác				museum	61/11	11800	Hradčanské náměstí	
+relation	295829	50.0901750	14.3951040	Martinický palác				museum				
+relation	295831	50.0905005	14.3963833	Šternberský palác				museum				
+relation	295830	50.0902844	14.3973004	Arcibiskupský palác				museum				
+relation	295842	50.0902087	14.3940091	dům pážat pánů z Martinic				museum				
+relation	2403951	50.0887525	14.3898848	Černínský palác				museum				
+relation	7851139	50.0758444	14.4998394	park Na Solidaritě				park				
+relation	19657010	50.0773272	14.4899139	park Ivana Jilemnického				park				
+way	45100265	50.0912754	14.3642561	Rothmayerova vila				museum				
+way	48278747	50.0658709	14.4399553	Otakar				hotel	3	14000	Otakarova	
+way	48278756	50.0664359	14.4394628	Ostrůvek				hotel	2	14000	Na Ostrůvku	
+way	48278763	50.0672565	14.4376333	Alexis				hotel				
+way	49339665	50.0945734	14.4516604	Hotel Royal Prague				hotel	688/36	186 00	Thámova	
+way	49380488	50.0787288	14.3738376	Spiritka				hotel				
+way	49674536	50.0856017	14.4535413	Prokopka				hotel				
+way	49728038	50.0674604	14.4460359	HASA				stadium				
+way	49728049	50.0650745	14.4436305	Nabucco				hotel	575/16	14000	Ctiradova	
+way	49730931	50.0603794	14.4357884	Penzion Palouček				hotel				
+way	49731919	50.0601569	14.4392658	Hotel Květnice				hotel	10	14000	Na Květnici	
+way	49784397	50.0776963	14.4019123	Hotel Petr				hotel				
+way	49784413	50.0775985	14.4014336	Red and Blue Design Hotel				hotel				
+way	49786784	50.0744244	14.4089369	Mamaison Riverside Hotel				hotel	1115/15		Janáčkovo nábřeží	
+way	49790161	50.0689693	14.3850294	Popelka				hotel				
+way	49795323	50.0645316	14.3948508	Rambousek				hotel				
+way	49799479	50.0671508	14.3959094	bývalý Zimní stadion Nikolajka				stadium				
+way	49799544	50.0697133	14.3958296	NH Collection Prague				hotel	1566	15000	U Mrázovky	
+way	49799615	50.0667105	14.4023351	Occidental Praha Five				hotel				
+way	49799621	50.0670892	14.4022989	Anděl				hotel				
+way	49799624	50.0672240	14.4022296	Bonaparte				hotel				
+way	49803269	50.0681157	14.3294624	Hotel Energie				hotel				
+way	49848476	50.0683599	14.4759170	Hotel Slavia				hotel				
+way	50095714	50.1294898	14.4583381	Penzion Kliská				hotel				
+way	50135963	50.1208472	14.4602443	Stírka				hotel				
+way	51965814	50.1180406	14.4534206	Pawlovnia				hotel				
+way	51966060	50.1168103	14.4654765	I.interní oddělení, pneumologie a hrudní chirurgie				museum				
+way	53759690	50.0121977	14.4823517	zámek Kunratice				museum				
+way	54192870	50.0669063	14.3300441	Starý pivovar				hotel				
+way	55450450	50.1225802	14.4963352	růžový sad				park				
+relation	14236626	50.0717609	14.3769772	Klamovka				park				
+way	60180205	50.0330597	14.3864583	Hotel Smaragd				hotel				
+way	60182061	50.0417498	14.3902391	Barta a Tichý				hotel				
+way	60185365	50.0812910	14.6150395	park Běžců				park				
+way	61581582	50.0752639	14.3183655	Hotel Wertheim				hotel	51	16300	Karlovarská	
+way	61585494	50.0546514	14.4870350	Penzion u sv. Kryštofa				hotel	60/72	10600	Záběhlická	
+way	61674532	50.0201888	14.4101744	Michael				hotel	474/1	147 00	Pod lysinami	
+way	61697892	50.0528695	14.5075643	zámek Práče				museum				
+way	61787209	50.0512821	14.3686569	Motel grado				hotel	504/15	15800	Mezi Lány	
+way	62009219	50.0406735	14.4152960	Dobeška				theatre	1181/6	14700	Jasná I	
+way	62042976	50.0366965	14.4290906	Start				hotel	146	14700	Branická	
+way	62048234	50.0324921	14.4060109	Branické ledárny				museum	7/3	14700	Ledařská	Braník
+way	62048458	50.0315621	14.4282833	Zimní stadion Kobra				stadium				
+way	62075001	50.0108845	14.4034906	Viniční Domek				museum	6/1	14300	Chuchelská	
+way	62130157	50.1174874	14.4471051	Castle Residence				hotel	755	18200	Květinářská	Libeň
+way	62132427	50.1207570	14.4549532	Aida				hotel				
+way	62132463	50.1216577	14.4540676	Troja				hotel	2232/1	18200	Trojská	Libeň
+way	62139995	50.1195646	14.4632130	Antonie				hotel				
+way	62140398	50.1191846	14.4700782	Pension BERG				hotel				
+relation	966307	50.1076020	14.4711953	Libeňský zámek				museum				
+way	75307539	50.1266412	14.4731772	Hostel Praha Ládví				hotel				
+way	88564490	50.0656989	14.3192993	Fortuna West				hotel				
+way	88722049	49.9881899	14.4045044	zámek Komořany				museum				
+way	89069096	50.0504273	14.5267463	Selský dvůr				hotel	47/56	10200	K Horkám	
+relation	6830822	50.0821512	14.4238080	Františkánská zahrada				park				
+way	93558001	49.9888231	14.3513887	Squash				hotel				
+way	94100532	50.0895310	14.3964831	morový sloup Panny Marie				museum				
+way	94117986	50.0883025	14.4024657	Nejsvětější Trojice				museum				
+way	101108600	50.1211866	14.4512195	Dlážděnka				park				
+way	102781443	50.0435540	14.4627645	Paulina				hotel				
+way	106328226	50.1330465	14.5533041	amfiteátr				theatre				
+way	106429781	50.0333581	14.5562331	zámek Petrovice				museum				
+way	106430122	50.0396009	14.5555254	Hotel Fontána				hotel				
+way	107785663	50.1066248	14.4791225	Penzion Andre				hotel				
+way	111430331	50.0564117	14.4536839	I. Královský lukostřelecký klub				stadium				
+relation	7435424	50.0738219	14.3994384	Sacré Coeur				park				
+way	111801017	50.0304012	14.6041189	Uhříněves				museum				
+way	114610352	50.1164406	14.4638776	Rokoska				museum				
+way	115914612	50.1488374	14.5632621	Zámecký hotel				hotel				
+way	115914615	50.1490670	14.5646054	muzeum kočárů				museum				
+way	116028175	49.9778606	14.3918882	zámek Zbraslav				museum				
+relation	1609114	50.1493944	14.5641248	zámek Ctěnice				museum				
+way	116862397	50.1357448	14.3812919	Hotel Galaxie				hotel				
+way	119016167	50.0866272	14.4105595	Karlův most				museum				
+way	120380225	50.0911501	14.5609271	Zámek Hostavice				museum				
+relation	4036380	50.0851598	14.4609993	Parukářka				park				
+way	126920093	50.0487595	14.4458675	Attic				hotel	496/6		Hanusova	
+way	127055677	50.0847723	14.4209935	Havelské tržiště				market				
+relation	14943057	50.0569812	14.5050134	Park Malinová-Chrpová				park				
+way	130037004	50.0548389	14.5313022	Hotel garni WOLF				hotel				
+way	132361289	50.0037279	14.4665184	Lifestyle Hotel				hotel	999/1	14200	V lužích	Libuš
+way	132415117	50.0870071	14.4079506	Karlův most				museum				
+way	134256196	50.1636052	14.4833279	Frýdl				hotel				
+way	135159169	50.0629548	14.4114508	Botel Vodník				hotel				
+way	142370067	50.0522383	14.4744114	Abitohotel				hotel	1430/3a	14100	Chodovská	
+way	143504004	50.0546082	14.5295835	Pekárna KONTINUA, spol. s r. o.				bakery				
+relation	1925084	50.0863268	14.4062836	Velkopřevorský palác				museum				
+way	156258601	50.0746876	14.6830101	Ježkův park				park				
+way	157547738	50.0964151	14.5277793	Parčík u Rokytky				park				
+way	158043412	50.0410359	14.3069832	Skanzen Řepora				museum				
+way	158483012	50.0920579	14.4362734	Hotel Opera				hotel				
+way	160914519	50.0404495	14.4746458	Geopark Spořilov				park				
+way	162080897	50.1137250	14.4240528	HG Sport, s.r.o.				hotel	835/12	17000	Vodácká	
+way	164052008	50.1226577	14.5677036	Sportareál Praha - Satalice				hotel				
+relation	2216252	50.0036407	14.3265531	národní přírodní památka Cikánka Ⅰ				nature_reserve				
+relation	2216276	50.1315148	14.5265119	národní přírodní památka Letiště Letňany				nature_reserve				
+relation	2216291	50.0285683	14.3248772	národní přírodní památka Požáry				nature_reserve				
+relation	2212491	50.0321022	14.3285866	národní přírodní památka Dalejský profil				nature_reserve				
+relation	2212502	50.0340102	14.3537472	národní přírodní památka U Nového mlýna				nature_reserve				
+way	167070184	50.1256971	14.5361320	Vojenské letecké muzeum Kbely				museum				
+way	173673204	50.0874239	14.4242933	Gallery Of Steel Figures				museum				
+way	173949718	50.0896277	14.4263481	Benedikt City Center Hostel				hotel	2	11000	Benediktská	
+way	174291845	50.1220342	14.4640061	Okrouhlík				nature_reserve				
+relation	2318358	50.0865206	14.4181209	Clam-Gallasův palác				museum				
+relation	7098181	50.0874130	14.4239904	Millesimovský palác				museum				
+relation	2331271	50.1163674	14.4393118	přírodní památka Jabloňka				nature_reserve				
+relation	2331436	50.1375439	14.4660527	PP Ládví				nature_reserve				
+relation	2331579	50.1220342	14.4640061	PP Okrouhlík				nature_reserve				
+relation	2331589	49.9986774	14.3419931	přírodní památka Orthocerový lumek				nature_reserve				
+relation	2331629	50.0243298	14.5733509	přírodní památka Pitkovická stráň				nature_reserve				
+relation	2331665	50.0398167	14.3998865	přírodní památka Pod Školou				nature_reserve				
+relation	2331666	50.0441790	14.4060951	přírodní památka Pod Žvahovem				nature_reserve				
+relation	2331774	50.1234827	14.4129974	přírodní památka Salabka				nature_reserve				
+relation	2331957	50.0097741	14.4443918	přírodní památka V hrobech				nature_reserve				
+relation	2331071	50.1284777	14.5764549	přírodní památka Bažantnice v Satalicích				nature_reserve				
+relation	2331280	50.1045063	14.3528135	přírodní památka Jenerálka				nature_reserve				
+relation	2331491	50.0619826	14.3309312	přírodní památka Motolský ordovik				nature_reserve				
+relation	2331620	50.1081329	14.4054369	přírodní památka Pecka				nature_reserve				
+relation	2331692	50.1030267	14.5338394	přírodní památka Pražský zlom				nature_reserve				
+relation	2331935	49.9735053	14.4004730	přírodní památka U Závisti				nature_reserve				
+relation	2332677	50.0936833	14.5722188	přírodní rezervace V Pískovně				nature_reserve				
+relation	2331974	50.1244661	14.4258120	přírodní památka Velká skála				nature_reserve				
+relation	2331993	50.1087103	14.3380599	přírodní památka Vizerka				nature_reserve				
+relation	2332081	50.0389648	14.3956975	přírodní památka Železniční zářez				nature_reserve				
+relation	2331080	50.1366193	14.3996188	přírodní památka Bohnické údolí				nature_reserve				
+relation	2331263	49.9959696	14.3327424	přírodní památka Hvížďalka				nature_reserve				
+relation	2331667	50.1233616	14.3940812	přírodní památka Podbabské skály				nature_reserve				
+relation	2331844	50.0920431	14.3665895	přírodní památka Střešovické skály				nature_reserve				
+relation	2332036	50.1067826	14.3666449	přírodní památka Zlatnice				nature_reserve				
+relation	2331673	50.0509160	14.4187880	přírodní památka Podolský profil				nature_reserve				
+relation	2331910	50.0603533	14.3207460	přírodní památka U Hájů				nature_reserve				
+relation	2331157	50.1127391	14.5344513	přírodní památka Cihelna v Bažantnici				nature_reserve				
+relation	2332318	49.9868199	14.3384656	přírodní rezervace Klapice				nature_reserve				
+relation	2331690	50.0919071	14.6543194	přírodní památka Prameniště Blatovského potoka				nature_reserve				
+relation	2331117	50.1150333	14.4562329	přírodní památka Bílá skála				nature_reserve				
+relation	2331158	50.1410988	14.4186870	přírodní památka Čimické údolí				nature_reserve				
+relation	2331234	50.1248312	14.3600036	přírodní památka Housle				nature_reserve				
+relation	2331778	50.1385793	14.3922911	přírodní památka Sedlecké skály				nature_reserve				
+relation	2331789	50.0720608	14.3641929	přírodní památka Skalka				nature_reserve				
+relation	2332510	50.1312118	14.4002837	přírodní rezervace Podhoří				nature_reserve				
+relation	2331439	50.0678760	14.6073851	přírodní památka Lítožnice				nature_reserve				
+relation	2331460	50.0472514	14.5203760	přírodní památka Meandry Botiče				nature_reserve				
+relation	2332424	50.0169485	14.6586050	PR Mýto				nature_reserve				
+relation	2331486	49.9988422	14.4412088	přírodní památka Modřanská rokle				nature_reserve				
+relation	2327211	50.0369360	14.6006981	přírodní památka Obora v Uhříněvsi				nature_reserve				
+relation	2327246	50.1440175	14.3709229	přírodní rezervace Údolí Únětického potoka				nature_reserve				
+relation	2327197	50.1121554	14.5895952	přírodní památka Chvalský lom				nature_reserve				
+relation	2327195	49.9831798	14.4578820	přírodní památka Cholupická bažantnice				nature_reserve				
+relation	2327189	50.1188414	14.3909141	přírodní památka Baba				nature_reserve				
+relation	2327215	50.0854145	14.5894583	přírodní památka Počernický rybník				nature_reserve				
+way	174331209	50.0593232	14.5933480	Lom v Dubči				nature_reserve				
+way	174335265	50.0932868	14.4138827	Letenský profil				nature_reserve				
+relation	2327213	50.0363241	14.3529641	přírodní památka Opatřilka – Červený lom				nature_reserve				
+relation	2327290	50.1165617	14.4868152	přírodní památka Prosecké skály				nature_reserve				
+relation	2327348	50.0589539	14.3583621	přírodní památka Vidoule				nature_reserve				
+relation	2327411	50.0286012	14.4104556	přírodní památka U Branického pivovaru				nature_reserve				
+relation	2327372	50.1436990	14.4016025	přírodní památka Zámky				nature_reserve				
+relation	2327298	50.0573225	14.5884723	přírodní památka Rohožník – lom v Dubči				nature_reserve				
+relation	2327332	50.1206425	14.4380713	přírodní památka Trojská				nature_reserve				
+relation	2327486	50.1187501	14.3783077	přírodní památka Dolní Šárka				nature_reserve				
+relation	2327528	50.0509210	14.4029749	přírodní památka Ctirad				nature_reserve				
+relation	2327520	50.0663911	14.3269674	přírodní památka Kalvárie v Motole				nature_reserve				
+relation	2327499	50.1215656	14.4215075	přírodní památka Havránka				nature_reserve				
+relation	2327530	50.0041801	14.5113665	přírodní památka Hrnčířské louky				nature_reserve				
+relation	2327531	50.0993184	14.3203784	přírodní rezervace Divoká Šárka				nature_reserve				
+relation	2327467	50.0409327	14.4125594	přírodní památka Branické skály				nature_reserve				
+relation	2327623	50.1143100	14.2905727	přírodní památka Opukový lom Přední Kopaniny				nature_reserve				
+relation	2327577	50.0933625	14.4127873	přírodní památka Letenský profil				nature_reserve				
+relation	2327568	49.9654582	14.3857710	přírodní památka Krňák				nature_reserve				
+relation	2327644	50.1067082	14.4185170	přírodní památka Královská obora				nature_reserve				
+relation	2327614	50.1118678	14.3682838	přírodní památka Nad Mlýnem				nature_reserve				
+relation	2327601	50.0229244	14.5367169	přírodní památka Milíčovský les a rybníky				nature_reserve				
+relation	8306641	50.0128434	14.4498477	park U Zahrádkářské kolonie				park				
+way	179164024	50.0907603	14.4339508	Best Western Bílá Labuť				hotel	9	11000	Biskupská	
+way	179183380	50.0892563	14.4170036	Pinkasova synagoga				museum	141/1	11000	U Staré Školy	
+way	182671143	50.0887409	14.4003434	Thun-Hohenštejnský palác				museum				
+way	182828943	50.0878197	14.3972036	Šporkův palác				museum				
+way	183138867	50.0891924	14.3976253	Salmovský palác				museum				
+relation	2432483	50.0882596	14.3981699	Bretfeldovský palác				museum				
+way	191566051	50.0630023	14.5984153	Panská zahrada Dubeč				park				
+way	195140781	50.0888206	14.5715759	Hotel Svornost				hotel	284		Novozámecká	
+way	197592716	50.1140621	14.6065606	Penzion Rodos				hotel				
+relation	14897161	50.1116799	14.6147278	Park Poznání				park				
+way	201753352	50.1509214	14.5305030	Hotel Klaret Praha				hotel	144/60	19600	Cukrovarská	
+way	202633047	50.1196520	14.6322253	Zámek Čertousy				museum				
+way	210943339	50.0493726	14.4553828	Baarův Park				park				
+way	211776888	50.0669949	14.4541275	Stadion Ďolíček				stadium	31	101 00	Vršovická	Vršovice
+way	214371826	50.0917551	14.4243061	Nejmenší dům v Praze				museum				
+relation	2851001	50.0874201	14.4247585	Menhartovský palác				museum				
+relation	17078548	50.0507794	14.3152909	Panská zahrada				park				
+way	220077991	50.0681449	14.4526592	Vršovický skanzen				museum				
+way	221401368	50.1020204	14.4601064	Botel Marina				hotel	1	18000	U Libeňského mostu	
+way	221928495	50.1526928	14.4496190	Triocamp				hotel			Ústecká	
+way	222385645	50.0621339	14.3931987	park Na Pláni				park				
+relation	7078840	50.0878338	14.3730705	Kajetánka				park				
+way	225234148	50.0872422	14.4277551	Celetná				museum				
+relation	6266731	50.0807274	14.4510578	Mahlerovy sady				park				
+way	241763487	50.0883934	14.4491317	památník Jana Žižky				museum				
+relation	2434201	50.0912932	14.3956554	Horní Jelení příkop				park				
+relation	3366616	50.0866530	14.4159061	Klementinum				museum				
+way	255771323	50.0869782	14.4202816	Staroměstská radnice				museum				
+way	266232638	50.0441211	14.2819847	Pension Drusus				hotel				
+way	270463983	50.0708267	14.4112573	Botel Admirál				hotel	1714/13	15000	Hořejší nábřeží	
+relation	14596647	50.1177082	14.5011924	park Srdce				park				
+way	274617182	50.0952222	14.4363506	Fuchs 2 / Bike Jesus				nightclub	1125	17000	Ostrov Štvanice	
+way	276484548	50.0606985	14.6349280	zámek Koloděje				museum				
+way	280654546	50.1366096	14.5537948	Novákovo náměstí				park				
+relation	3775064	50.0744651	14.4485126	sady Bratří Čapků				park				
+way	295285613	50.0900358	14.4170200	Obřadní síň				museum				
+way	304290521	50.1590339	14.5162480	Finská stezka				park				
+way	310648901	49.9917375	14.4016306	Soutok				park				
+relation	4143072	50.0674706	14.4714649	Fortuna Arena				stadium	1540/2a	10000	U Slavie	Vršovice
+way	312922244	50.0773244	14.4706941	park Mileny Jesenské				park				
+way	312922247	50.0724609	14.4723397	Brázdův park				park				
+relation	2432481	50.0890593	14.4004460	palác Pánů z Hradce				museum				
+relation	13835950	50.1018893	14.4571784	Ladislavův park				park				
+way	318903085	50.0893180	14.4109258	park Cihelná				park				
+way	318910971	50.0191874	14.3564653	Camp Slivenec				hotel	25/9	15400	Pod rybníkem	
+relation	14287425	50.0700953	14.3894659	Husovy sady				park				
+relation	4460726	50.0868782	14.4232001	palác Hrzánů z Harasova				museum				
+way	327369723	50.0878263	14.4677502	park Červená skála				park				
+relation	4497002	50.0685492	14.4270144	Ztracenka				park				
+relation	14207867	50.0573742	14.4461955	Jezerka				park				
+way	332087307	50.0421474	14.4239315	park Adolfa Borna				park				
+way	332088216	50.0700721	14.4854492	U Hranic				park				
+way	332088853	50.0637184	14.4235394	Lumírovy sady				park				
+way	335907010	50.0786863	14.4755180	Don Giovanni Hotel Prague				hotel	2733/157a	130 20	Vinohradská	
+way	337435408	50.0615665	14.4139770	Caravan Park Yacht Club Císarská Louka				hotel	599	15000	Cisařská louka	
+way	338132665	50.0877773	14.5804207	Lesní divadlo				theatre				
+way	340086966	50.0874764	14.4213299	Pražský poledník				museum				
+way	340255203	50.0131391	14.4814762	Kunratická stodola				market				
+relation	14022340	50.1028837	14.3960482	Park v ulici Rooseveltova				park				
+relation	4681559	50.0885043	14.4060402	Oettingenský palác				museum				
+relation	4780308	50.0791308	14.4597220	Courtyard Prague Flora				hotel				
+relation	5012258	50.0859610	14.4236457	Stavovské divadlo				theatre	225/1	11000	Ostrovní	
+relation	17178119	50.0612117	14.2854627	park Na Prameništi				park				
+relation	7784508	50.1015169	14.4768581	Palmovecký kopec				park				
+relation	14470433	50.1127554	14.4708268	park Pod Korábem				park				
+way	365359592	50.0990260	14.3361133	Džbán				hotel	672/5	16000	Nad Lávkou	
+way	365956562	50.0553551	14.3714347	Hotel Herrmes				hotel				
+way	365967543	50.0705147	14.3950871	Bertramka				museum				
+way	366252477	50.0844677	14.4649462	park Přemysla Pittera				park				
+way	366535830	50.1073353	14.5448124	Ubytovna Areál Hloubětín				hotel				
+way	370840808	50.0858727	14.6114289	DiscGolfPark Běchovice				park				
+relation	7455188	50.0822582	14.4430499	Rajská zahrada				park				
+relation	7048685	50.1107618	14.4918472	park Podviní				park				
+relation	14220455	50.0554509	14.4193460	Antonína Engela				park				
+way	379512802	50.0877109	14.4227066	Matka Boží před Týnem				museum	110	11000	Staroměstské náměstí	
+way	379649760	50.1243746	14.4566596	Dvůr				market				
+way	380920698	50.0644657	14.4198693	Karlachovy sady				park				
+way	380983151	50.0657717	14.4173183	Štulcovy sady				park				
+way	381739710	50.1025623	14.4316401	Mama Shelter Prague				hotel				
+relation	3372268	50.0940256	14.4074161	Chotkovy sady				park				
+relation	6831074	50.0672866	14.4010187	sady Na Skalce				park				
+way	386496838	50.0663850	14.4166873	Letní scéna				theatre				Vyšehrad
+relation	11885633	50.1087428	14.4671143	Thomayerovy sady				park				
+relation	277545	50.0493434	14.4207682	Kavčí hory				park				
+way	398190440	50.0713742	14.3791108	Chrámek noci a poznání				museum				
+way	401345793	50.1078890	14.5031453	Hotel Pivovar				hotel	1/12	19000	Freyova	
+way	406802500	50.1288335	14.5296768	Areal Staré Aerovky				museum				
+way	406802737	50.1293983	14.5293730	Areal Staré Aerovky				museum				
+way	420290570	50.1171031	14.4247283	Camp Sokol Troja				hotel				
+way	421231655	50.0888020	14.5838607	Sokol Praha				hotel				
+way	421744461	50.0877810	14.3887324	Kučerův palác				museum				
+way	426294676	50.0887105	14.3934641	Trauttmannsdorfský palác				museum				
+relation	6268802	50.0881053	14.3923181	Vrbnovský palác				museum				
+relation	6268801	50.0862616	14.3897135	Strahovský klášter				museum				
+relation	6302551	50.0186684	14.5860826	Pitkovické rybníky				park				
+way	430109513	50.0851219	14.4069161	Nosticova zahrada				park				
+way	430709372	50.0400583	14.4101881	Jezerka				park				
+way	433814461	50.0553053	14.4132822	Praguecamp				hotel	162		Císařská louka	
+way	434714996	50.0941020	14.3951165	Park Marie Terezie				park				
+relation	19417892	50.0981319	14.3734276	Hadovka				park				
+relation	4489000	50.0905974	14.4383059	sady Jana Švermy				park				
+way	455043914	50.0831013	14.4847946	Park Jiřího Karena				park				
+way	456584042	50.1116351	14.4511055	Hostel Seven				hotel				
+way	457404360	50.0810214	14.4510582	Žižkovský vysílač				museum	1	13000	Mahlerovy sady	
+relation	7782974	50.0960295	14.4063486	park Charlotty Garrigue Masarykové				park				
+relation	5389879	50.0885328	14.4501830	Národní památník na Vítkově				museum				
+way	459835770	50.0676737	14.4548176	Dannerův park				park				
+way	459835778	50.0730042	14.4835445	park Ruth Bondyové				park				
+relation	8281854	50.0616213	14.4385100	Jiráskovy sady				park				
+way	468396777	50.1379908	14.3816189	Komunitní zahrada				park				
+way	469669253	50.1154582	14.4065566	Dětská zoo				park				
+way	474304857	50.1074566	14.5048076	park Krále Alexandra				park				
+way	475950957	50.0669660	14.3448325	Hotel Golf				hotel	103/215c	15000	Plzeňská	
+way	476175182	50.0140977	14.6239950	Pangejt				park		10300	U Závor	
+way	476278705	50.0905954	14.4107721	Park na Klárově				park				
+relation	7078342	50.0853345	14.3961118	Lobkovická zahrada				park				
+way	478065631	50.0874475	14.4328570	City Inn				hotel	13		Hybernská	
+way	478818778	50.0878765	14.4331439	Hello Pekařství				bakery				
+way	483876254	50.0462012	14.5500729	Zahrada Pivovaru Hostivar				park				
+way	485838889	50.0782684	14.4611922	Paul				bakery				
+way	486469564	50.0784997	14.4613861	Paul				bakery				
+way	486551887	50.0792302	14.4610575	Cinema City				cinema				
+way	486551894	50.0782505	14.4610306	Ovocný světozor				bakery				
+way	486598461	50.0791252	14.4613243	IMAX				cinema				
+way	486598464	50.0789147	14.4610191	Yogoterie				ice_cream				
+way	500260684	50.0137657	14.6269105	Dětské hřiště u pošty				park		10300	U Železnice	
+way	503528105	50.0611825	14.4087580	Minit				bakery				
+relation	2327244	50.0260587	14.4714230	přírodní památka Údolí Kunratického potoka				nature_reserve				
+relation	7455196	50.0766888	14.4464816	sady Svatopluka Čecha				park				
+relation	7502587	50.0829596	14.4136018	park Národního probuzení				park				
+relation	7340961	50.0575651	14.3757647	Park Waltrovka				park				
+relation	7351688	50.0855170	14.4306563	Andaz Prague, by Hyatt				hotel	976/31	110 00	Senovážné náměstí	
+relation	85291	50.0794183	14.4314307	Národní muzeum				museum	68	110 00	Václavské náměstí	
+way	506355634	50.0722140	14.4146743	Zítkovy sady				park				
+way	510946802	50.0949748	14.4596101	Kaizlovy sady				park				
+way	511086033	50.0666000	14.4483191	Park Jiřího Koláře				park				
+way	511086034	50.0656461	14.4471204	Park Jiřiny Haukové a Jindřicha Chalupeckého				park				
+way	512306453	50.0927877	14.4245893	zahrada Za Svatyněmi				park				
+relation	14239611	50.0815368	14.3965176	Růžový sad				park				
+relation	69193	50.0869953	14.4020502	Vratislavský palác				museum				
+relation	60019	50.0871412	14.4054284	Kounický palác				museum				
+relation	69197	50.0866324	14.4032341	Vrtbovský palác				museum				
+relation	73784	50.0863411	14.4048044	U Zlatého gryfa				hotel				
+relation	7208351	50.1062641	14.3811780	Centrální park Hanspaulka				park				
+relation	7226694	50.0722966	14.4462535	Bezručovy sady				park				
+relation	5012257	50.0851821	14.4233717	palác Hrobčických				museum				
+relation	5012259	50.0850319	14.4231549	Wimmerův palác				museum				
+way	531178824	50.1019207	14.3874950	Park Jaroslava Meda				park				
+relation	5888382	50.0657930	14.3545699	Park Cibulka				park				
+way	548174907	50.0511536	14.4148924	Botel Racek				hotel				
+relation	7096099	50.0907330	14.3872393	park Maxe van der Stoela				park				
+relation	2217099	49.9647514	14.3903660	Lesopark Belveder				park				
+way	627518567	50.1137637	14.4259528	River Camping Prague				hotel				
+way	629201841	50.0862393	14.4068151	Lennonova zeď				museum				
+way	648559720	50.0953178	14.3958240	Morávkův park				park				
+way	651204153	50.0735477	14.4028175	Paul				bakery				
+way	651217535	50.0728017	14.4024258	Amarena				ice_cream				
+way	651217537	50.0729891	14.4023926	Pekárna Kabát				bakery				
+way	651254371	50.0723364	14.4025413	Pekarna Kabát				bakery				
+way	651730197	50.0739600	14.4027471	Palace Cinemas Nový Smíchov				cinema	8	15000	Plzeňská	
+relation	8282103	50.0496000	14.4319035	Centrální park				park				
+relation	17639647	50.0103478	14.4829635	Zámecký park				park				
+way	659050747	50.1154794	14.4544233	Lesopark Bílá skála				park				
+relation	7497961	50.0835330	14.4340336	Vrchlického sady				park				
+relation	17367809	50.1510672	14.5206275	sady Husitské revoluce				park				
+relation	14239612	50.0839275	14.3997521	Petřínské sady – Seminářská zahrada				park				
+way	754276097	50.1239763	14.4667367	Park Václava Dolejška				park				
+relation	10437481	50.0878669	14.4221119	U Kamenného zvonu				museum				
+way	782984158	50.1169143	14.4277735	Autocamp Trojská				hotel				
+way	789810775	50.1121974	14.4495800	U Vody				park				
+way	790002519	50.1014222	14.5150068	Bleší trhy				market				
+relation	17712709	49.9691275	14.3869451	Sluneční náměstí				park				
+relation	17694772	49.9989560	14.4093688	Parkové muzeum Modřany				park				
+relation	2327210	50.0822877	14.3315237	přírodní památka Obora Hvězda				nature_reserve				
+relation	10507680	50.0784723	14.3981931	Kinského zahrada				park				
+way	830300421	50.1042096	14.4957128	Stages Hotel				hotel	19a	19000	Českomoravská	
+way	845016890	50.0913533	14.4776549	Ve vnitrobloku				park				
+relation	11645696	50.0996079	14.5766632	U Čeňku				park				
+way	861189403	50.0566391	14.5071319	Lupínek				bakery	2915	106 00	Topolová	
+way	863324815	50.1388063	14.4270255	Čámovka				park				
+relation	2434202	50.0923295	14.3946400	Lumbeho zahrady				park				
+relation	14130027	50.0858579	14.4480323	Kostnické náměstí				park				
+relation	14172787	50.0689170	14.4444279	Havlíčkovy sady				park				
+relation	14183303	50.0746721	14.4860532	Park Františka Suchého				park				
+relation	17510398	50.0913805	14.5598901	park Pilská				park				
+way	903579699	50.0963602	14.4151367	Letenské sady				park				
+way	903579702	50.0954816	14.4225530	Letenské sady				park				
+relation	17718920	50.0220429	14.3705004	Park Granátová				park				
+way	907363112	50.0698635	14.3961898	Mrázovka				park				
+way	911571144	50.0705825	14.4248465	Albertovské svahy				theatre				
+way	915770536	50.0641481	14.4407132	Pekárna a cukrárna Hořovice				bakery		14000	náměstí Bratří Synků	Nusle
+relation	7745236	50.0646778	14.4008803	Santoška				park				
+relation	6826241	50.0678490	14.4282710	Folimanka				park				
+relation	14239613	50.0832033	14.3955343	Park u petřínské rozhledny				park				
+way	927050063	50.0871984	14.4258147	Celetná				museum				
+way	936906389	50.0872826	14.4275015	Celetná				museum				
+way	964267854	50.1104024	14.3926404	modelová železnice				park				
+relation	17078619	50.0368876	14.3319041	Dalejský park				park				
+way	985435209	50.0760575	14.6657046	Psí plácek Újezd				park				
+way	988035420	50.0842033	14.3617758	Park Josefa Škvoreckého				park				
+way	996881712	50.1060351	14.3514322	zámek Jenerálka				museum				
+relation	1515375	50.0804845	14.3877211	Velký strahovský stadion				stadium				
+relation	17469992	50.1336244	14.5533974	Centrální park Kbely				park				
+way	1026639304	50.0864102	14.4137914	Juditin most				museum				
+way	1036898872	50.0468593	14.4147195	Pekárna Daspek				bakery				
+relation	13909097	50.1044514	14.3901981	park Indíry Gándhíové				park				
+relation	17519642	50.0692480	14.5456037	Park Hrušov				park				
+way	1075829711	50.0856009	14.3563827	Břevnovský klášter				museum				
+way	1103245378	50.0843682	14.5125258	Zámek Malešice				museum				
+way	1112989572	50.0629883	14.4757132	Apartments Eden				hotel				
+way	1115179915	50.0872686	14.4276081	Celetná				museum				
+way	1123016346	50.0512715	14.4966634	Záběhlický zámek				museum				
+relation	17694677	50.0084656	14.4140309	Park Povodňová				park				
+relation	7835590	50.1067662	14.4176621	Královská obora				park				
+relation	12271961	50.0964561	14.4278390	Letenské sady				park				
+relation	14964392	50.1302017	14.3682756	Libosad				park				
+relation	15067921	50.0712754	14.4004074	palác Křižík				museum				
+relation	75838	50.0895341	14.4042683	Thunovský palác				museum				
+relation	15317893	50.0890289	14.3967716	Schwarzenberský palác				museum				
+relation	15322190	50.1059658	14.3958753	náměstí Interbrigády				park				
+relation	14716737	50.1067204	14.5209971	Rokytka				park				
+way	1156890539	50.0870445	14.4281472	Na Příkopě				museum				
+relation	11123952	50.0896617	14.4555855	Park Vrch Vítkov				park				
+relation	14239610	50.0817028	14.4014312	Petřínské sady – zahrada Nebozízek				park				
+relation	2332750	49.9730342	14.4159506	přírodní rezervace Šance				nature_reserve				
+way	1214104106	50.0562149	14.3796425	Zleep Hotel Prague				hotel	366/156	15000	Radlická	
+way	1219593207	50.0275235	14.3992791	Nudistická pláž Braník				beach				
+relation	2332607	49.9745573	14.3348940	přírodní rezervace Staňkovka				nature_reserve				
+relation	2327294	49.9926452	14.3497534	přírodní památka Radotínské skály				nature_reserve				
+relation	2332591	49.9961481	14.3590571	přírodní rezervace Slavičí údolí				nature_reserve				
+relation	2331542	50.0060287	14.3827396	přírodní památka Nad Závodištěm				nature_reserve				
+way	1234073376	50.0867992	14.4089800	Karlův most				museum				
+relation	2212489	50.0326182	14.3978452	národní přírodní památka Barrandovské skály				nature_reserve				
+relation	2332255	50.0168523	14.3763585	přírodní rezervace Homolka				nature_reserve				
+way	1240702688	50.0906598	14.4158579	Koncertní sál Pražské konzervatoře				music_venue				
+way	1241185824	50.0532264	14.3562428	zámek Jinonice				museum				
+way	1242797130	50.0451728	14.3443216	Volcano complex				hotel				
+relation	2327628	50.0808323	14.3972991	přírodní památka Petřín				nature_reserve				
+relation	2327369	50.0069542	14.3187917	přírodní památka Zmrzlík				nature_reserve				
+relation	2332544	49.9989133	14.3135895	přírodní rezervace Radotínské údolí				nature_reserve				
+relation	2216277	50.0010140	14.3361501	národní přírodní památka Lochkovský profil				nature_reserve				
+way	1257234896	50.1265947	14.4861995	Hotel Duo				hotel	492/19	19000	Teplická	
+way	1258801576	50.0623643	14.6380031	Park Malovka				park				
+relation	8343693	50.0357660	14.4977050	Park u Chodovské vodní tvrze				park	2353/2		Donovalská	
+way	1278245745	50.0482755	14.3269961	Písčitá plážička				beach				
+relation	17469571	50.0289710	14.5329913	Park Křitinská				park				
+way	1291506234	50.0000742	14.4040108	Zaniklý Starý mlýn				museum				
+way	1296022796	50.0869464	14.4165174	Zrcadlová kaple				museum				
+relation	7689700	50.0786102	14.3596062	park Ladronka				park				
+way	1303983147	50.1095440	14.6206946	Park Houslový klíč				park				
+way	1304979771	49.9683318	14.3556549	Jezerooo				beach				
+way	1305467256	50.0804138	14.3836381	Stadion Evžena Rošického				stadium				
+way	1309356943	50.1045249	14.5130448	Park Podkovářská				park				
+relation	17955039	50.0678578	14.4083599	Angelis				hotel	597/5	15000	Pivovarská	
+relation	17078602	50.0474090	14.3296348	Centrální park				park				
+relation	14569793	50.1235819	14.4939858	park Přátelství				park				
+way	1319978998	50.0565947	14.5077729	Zelenkova Cukrárna				bakery		10600	Topolová	
+way	1324986762	50.0726977	14.4911357	Pekárna Kabát				bakery	69		V Olšinách	
+way	1341878854	50.0574734	14.4935714	Dortové studio Alina Kopynets s.r.o.				bakery				
+way	1342179707	50.1319195	14.4172504	Park Kostřínská				park				
+relation	6825893	50.1360040	14.5826371	přírodní rezervace Vinořský park				nature_reserve				
+way	1348539987	50.0877228	14.4276537	Smetanova síň				music_venue				
+way	1375964205	50.0766962	14.4300873	2night				hotel				
+way	1419624278	50.1029537	14.4028354	park Puškinovo náměstí				park				
+way	1420994294	50.1027551	14.4074202	Vila Lanna				hotel	1	16000	V Sadech	
+relation	19436465	50.0923735	14.4197172	The President				hotel	1/100	110 00	Náměstí Curieových	
+way	1445358119	50.0859661	14.3878654	Lindner Hotel Prague Castle				hotel	128	11800	Strahovská	
+way	1469606849	50.0612743	14.4088205	Hello!				bakery				
+way	1473734451	50.0823186	14.4078010	Veršomat				museum				
+way	1485307512	50.0574211	14.3875018	Social Impact 2				park				
+way	1498854498	50.0499102	14.3595791	SPM Arena				stadium				
+relation	1572504	50.0726186	14.4255458	Kateřinská zahrada				park				
+relation	7455148	50.0801793	14.4412364	Riegrovy sady				park				
+way	1530127122	50.0667976	14.4103017	Park Josefa Kohouta				park				
+way	1551766039	50.0842492	14.4977505	amfiteátr Malešický park				theatre				
+way	1554623319	50.0653425	14.3887275	Pekárna Kabát				bakery				
+relation	14688631	50.0845712	14.4990077	Malešický park				park				
+way	1560023435	50.0970080	14.4044757	Ječmínek				bakery				
+way	1564671258	50.0814088	14.4822231	Villa				hotel				
+way	1568419037	50.0981752	14.3976274	Šabachův park				park				
+way	1568419039	50.0908637	14.4005536	Katedrála svatého Víta, Václava a Vojtěcha				museum				
+way	1568419131	50.0908110	14.4016545	Pražský hrad				museum				
+way	1572307797	50.0472999	14.4207889	PP Dvorecké stráně				nature_reserve				
+relation	6311645	50.0905780	14.4016630	Starý královský palác				museum				
+relation	5651348	50.0879563	14.4040540	Grömlingovský palác				museum				
+relation	3367881	50.0915846	14.4048276	Lobkovický palác				museum				
+relation	86177	50.0881477	14.4009348	Morzinský palác				museum				
+relation	86175	50.0880748	14.4017750	Lichtenštejnský palác				museum				
+relation	86057	50.0875233	14.4019177	Hartigovský palác				museum				
+relation	74161	50.0887731	14.4039100	palác Smiřických				museum				
+relation	73235	50.0878824	14.4050319	Kaiserštejnský palác				museum				
+relation	74162	50.0887591	14.4043700	Šternberský palác				museum				
+relation	2327242	50.0954815	14.6153922	přírodní památka Xaverovský háj				nature_reserve				
+relation	2327559	50.0857807	14.6650491	přírodní rezervace Klánovický les				nature_reserve				
+relation	21812258	50.0196979	14.3851402	PR Chuchelské háje				nature_reserve				
+relation	2327482	50.0017115	14.3256863	přírodní památka Cikánka Ⅱ				nature_reserve				
+relation	21812259	50.1178819	14.4034291	PP Skály v zoologické zahradě				nature_reserve				
+relation	2327413	50.0414948	14.3745538	přírodní rezervace Prokopské údolí				nature_reserve				
+relation	6496751	50.0908340	14.6942975	přírodní rezervace Cyrilov				nature_reserve				
+relation	949871	50.1025745	14.2560810	Letiště Václava Havla Praha				airport	1019/6	16100	K Letišti	
+relation	27			Průhonice	8		CZ					
+node	365287293	50.0084393	14.5549215	Club Hotel Praha				hotel				
+node	930011955	50.0017988	14.5601085	Paloma				hotel	53	25243	Květnové náměstí	Průhonice
+node	930013386	50.0026626	14.5614513	Park Hotel Průhonice				hotel	12	25243	Uhříněveská	Průhonice
+node	3415846709	50.0008561	14.5598423	Floret (recepce)				hotel	96	25243	Květnové náměstí	Průhonice
+node	14388206037	49.9964786	14.5502383	Babiččina zahrada				hotel				
+relation	11110699	50.0004443	14.5575983	Botanický ústav AV ČR				museum				
+relation	28			Roblín	8		CZ					
+relation	2327554	49.9505662	14.2544400	přírodní rezervace Karlické údolí				nature_reserve				
+relation	29			Roztoky	8		CZ					
+node	638425820	50.1619401	14.3920650	Academic				hotel	2222	25263	Tyršovo nám.	Roztoky
+node	638426540	50.1581976	14.3994111	Středočeské muzeum v Roztokách u Prahy				museum	1	25263	Zámek	Roztoky
+node	6128608583	50.1617866	14.3944137	Pekařství				bakery				
+relation	2327225	50.1483690	14.3839704	přírodní rezervace Roztocký háj – Tiché údolí				nature_reserve				
+way	556455333	50.1610867	14.3936692	Tyršovo nám.				park				
+way	1572292976	50.1498121	14.4022539	PP Kaňon Vltavy u Sedlce				nature_reserve				
+relation	30			Rudná	8		CZ					
+node	3846373261	50.0335339	14.2303211	Vrbský				bakery				
+way	584902220	50.0339696	14.2321474	Tomáš Garrigue Masaryk				park				
+way	654219839	50.0317101	14.2232514	Lidl hřište				park				
+relation	31			Sibřina	8		CZ					
+node	11993698496	50.0583844	14.6680295	Sibrin Market				market				
+node	12083928349	50.0558206	14.6687953	Statek U Škodů				hotel				
+relation	32			Solopisky	8		CZ					
+relation	2332360	49.9651193	14.2819934	přírodní rezervace Kulivá hora				nature_reserve				
+relation	33			Strančice	8		CZ					
+node	3718232588	49.9492237	14.6784189	Cukrárna U Moučků				bakery	383	25163	Revoluční	
+relation	34			Strašín	8		CZ					
+way	1572292971	49.9876718	14.7084510	PP Louka u Vojkova				nature_reserve				
+relation	35			Světice	8		CZ					
+node	1353687689	49.9658808	14.6583155	Touha				hotel				
+relation	36			Tuchoměřice	8		CZ					
+node	9144761075	50.1262791	14.2794117	Dinosauria				museum	421	25267	Ke Kopanině	
+way	174291910	50.1438938	14.2656234	Pazderna				nature_reserve				
+relation	2331617	50.1438938	14.2656234	PP Pazderna				nature_reserve				
+relation	7824117	50.1350004	14.2791904	zámek Tuchoměřice				museum				
+relation	2331333	50.1295535	14.2763744	přírodní památka Kněživka				nature_reserve				
+relation	37			Třebotov	8		CZ					
+relation	2212313	49.9719393	14.2887605	Třebotovská tvrz				museum				
+relation	38			Velké Přílepy	8		CZ					
+node	3648900947	50.1606282	14.3121637	Kino Velké Přílepy				cinema	162	25264	Pražská	Velké Přílepy
+way	257124787	50.1568766	14.3182670	Penzion Jasoň				hotel	238	25264	Dvořákova	Velké Přílepy
+way	476605993	50.1608975	14.3101930	Centrální Park				park				
+way	476613880	50.1645819	14.3141251	Park u Bláhy				park				
+way	481297926	50.1604045	14.3179598	V Lipkách				park				
+relation	39			Veltěž	8		CZ					
+node	2338218692	50.1677847	14.4400343	Cukrárna ve Zdibech				bakery	154	250 66	Průběžná	
+relation	40			Vestec	8		CZ					
+node	4547271722	49.9838258	14.4914847	Bavorka				bakery				
+node	7983866555	49.9861921	14.4952238	Libeřské lahůdky				bakery				
+relation	41			Voděrádky	8		CZ					
+way	89536612	49.9804991	14.6323431	Voděrádky				theatre				
+relation	42			Zbuzany	8		CZ					
+node	2173286535	50.0256643	14.2866723	Automuseum Praga				museum				
+relation	43			Zdiby	8		CZ					
+node	1390504315	50.1670608	14.4455337	U Píchů				bakery				
+node	2915017236	50.1671403	14.4480077	Hostel Herzog				hotel	13	25066	Průběžná	Zdiby
+node	3609409586	50.1697474	14.4507347	Penzion Marek				hotel				
+way	152776194	50.1675978	14.4522879	Náměstí M. J. Husa				park				
+relation	44			Zeleneč	8		CZ					
+node	4548473144	50.1318201	14.6628871	Zmrzlinka				ice_cream				
+relation	45			Zlatníky	8		CZ					
+node	26861169	49.9513890	14.4750000	Oase				hotel				
+way	320850522	49.9548645	14.4837836	Aurooms				hotel	224	25241	Na Drahách	Zlatníky
+relation	46			Zvole	8		CZ					
+relation	2327370	49.9410149	14.3978914	přírodní rezervace Zvolská homole				nature_reserve				
+relation	47			Úvaly	8		CZ					
+relation	21811906	50.0666916	14.7077233	PP Králičina a Povýmolí				nature_reserve				
+relation	48			Černošice	8		CZ					
+node	929460784	49.9593413	14.3225425	Slánka				hotel	121	25228	Vrážská	Černošice
+node	12644646046	49.9587926	14.3190859	Club Kino				music_venue	263	25228	Fügnerova	
+node	12649087299	49.9497848	14.3135005	U Lucie				bakery	2073	25228	Husova	
+way	546604594	49.9629881	14.3263040	Sportpark Berounka				park				
+relation	49			Čestlice	8		CZ					
+way	51555716	50.0074659	14.5703486	Aquapalace Hotel Prague				hotel	137	25101	Obchodní	Čestlice
+relation	50			Číčovice	8		CZ					
+way	174293687	50.1447975	14.2491902	Číčovický kamýk				nature_reserve				
+relation	2331156	50.1447975	14.2491902	PP Číčovický kamýk				nature_reserve				
+relation	21681233	50.1457520	14.2376202	PP Zákolanský potok				nature_reserve				
+relation	21811907	50.1457520	14.2376202	PP Zákolanský potok				nature_reserve				
+relation	51			Řež	8		CZ					
+node	2957213711	50.1707702	14.3600423	Penzion Hudec				hotel				
+way	1157279236	50.1717820	14.3683835	Park U Pasáčka				park				
+relation	52			Říčany	8		CZ					
+node	309257247	49.9928898	14.6588299	Maka bar				nightclub				
+node	2209015844	49.9935703	14.6807776	Pavilon				hotel	222/68	25101	Bezručova	
+node	2686303787	49.9918604	14.6554464	Mariánský sloup				museum				
+node	2974359462	49.9951634	14.6618923	Na Fialce				cinema				
+node	9071674244	49.9920262	14.6586436	Benea				bakery	2214/11	25101	Olivova	
+node	9071695465	49.9932404	14.6576264	Frydrych				bakery	136/11	25101	17. listopadu	
+node	12992870104	49.9954498	14.6610810	Pekárna Okýnko				bakery				
+way	26674023	49.9948170	14.6600514	Park Antonína Švehly				park				
+way	26693966	50.0009838	14.6708823	Park na náměstí ČSL armády				park				
+way	27010071	49.9894820	14.6555275	Ragbyový stadión Josefa Kohouta				stadium				
+way	27075228	49.9906884	14.6607569	Park P. Koreše				park				
+way	28088816	49.9943577	14.6531564	Park NADIVOKO				park				
+way	28155657	49.9925516	14.6575623	Penzion Centrum				hotel				
+way	61856099	49.9928896	14.6630343	Muzeum Říčany				museum				
+way	109617471	50.0028324	14.6614111	Horizont				hotel				
+way	790201182	49.9883370	14.6582891	Merkur Ice Arena				stadium	4	251 01	Škroupova	
+way	1343716387	49.9924666	14.6547618	Kouzelná zahrada				park				
+way	1343720776	49.9898441	14.6532309	Lázeňská louka				park				
+way	1414241208	49.9928763	14.6555609	Tichá poštovní zahrada				park				
+way	1416982901	49.9928249	14.6562183	Školní zahrada všech smyslů				park				
+way	1432103338	49.9971440	14.6574030	Park Václava Havla				park				
+way	1537804111	49.9976788	14.6773513	Atletický stadion T. J. Sokol Říčany a Radošovice				stadium				
+relation	53			Šestajovice	8		CZ					
+node	4564191340	50.1152439	14.6764938	Pekařství Fetter				bakery				
+node	12168978463	50.1033393	14.6775479	Vinotéka Šestajovice				wine_shop	717	25092	Revoluční	
+node	12169124233	50.1059717	14.6810295	Zmrzlina U Lípy				ice_cream		25092	Tyršova	

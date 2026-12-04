@@ -1,0 +1,625 @@
+@type	@id	@lat	@lon	name	admin_level	postal_code	ref:INSEE	amenity	addr:housenumber	addr:postcode	addr:street	addr:place
+relation	1			Bern	8		CH					
+node	366639103	46.4934019	7.2667919	Huus Gstaad				hotel	74	3792	Schönriedstrasse	
+node	2322847045	46.4710091	7.2887175	Park				hotel				
+node	6443395186	46.4752920	7.2851379	earlybeck				bakery				
+node	8856473350	46.4734355	7.2865942	Le Caveau de Bacchus				wine_shop				
+node	9963407215	46.4898071	7.2605411	Hotel Landhaus				hotel	74	3792	Dorfstrasse	
+node	12115851442	46.4897330	7.2612306	Yehudi Menuhin Museum				museum	61		Dorfstrasse	
+node	12115851446	46.4896948	7.2600274	earlybeck				bakery	77		Dorfstrasse	
+node	13055825004	46.4902783	7.2680495	Jugendherberge Saanen-Gstaad				hotel				
+way	231341344	46.4744796	7.2861506	Rialto				hotel	54	3780	Promenade	
+way	231342875	46.4761620	7.2884643	The Alpina Gstaad				hotel	23	3780	Alpinastrasse	
+way	240465736	46.4762859	7.2836951	Hotel Christiana				hotel	26	3780	Untergstaadstrasse	
+way	245311455	46.4707314	7.2809063	Festival-Zelt Gstaad				theatre	9	3780	Sportzentrumstrasse	
+way	246130773	46.4784918	7.2817553	Bäckerei Dubi				bakery	1	3780	Dubidorfweg	
+way	246134198	46.4779664	7.2834402	Le Grand Bellevue				hotel	17	3780	Untergstaadstrasse	
+way	246135654	46.4754002	7.2845576	Hotel Bernerhof				hotel	73	3780	Promenade	
+way	246138345	46.4755253	7.2850268	Sporthotel Victoria				hotel	72	3780	Promenade	
+way	253165493	46.4732094	7.2871979	Ciné Theatre Gstaad				cinema	6	3780	Suterstrasse	
+way	253165497	46.4728085	7.2866181	Posthotel Rössli				hotel	10	3780	Promenade	
+way	253168335	46.4732644	7.2896783	Palace Gstaad				hotel	28	3780	Palacestrasse	
+way	256892911	46.4716444	7.2852531	Hotel Gstaaderhof				hotel	19	3780	Lauenenstrasse	
+way	299903509	46.4899186	7.2613829	Museum der Landschaft Saanen				museum	62	3792	Dorfstrasse	
+way	306908011	46.4898389	7.2682938	Spitzhorn				hotel	30	3792	Spitzhornweg	
+way	309397768	46.4681388	7.2832127	Hotel Restaurant Arc-en-Ciel				hotel	24	3780	Egglistrasse	
+way	310876821	46.4862592	7.2745494	Alpine Lodge				hotel	8	3792	Wyssmülleriweg	
+way	345290493	46.4888732	7.2601644	Saanen Inn				hotel	6	3792	Bahnhofstrasse	
+way	345293009	46.4890478	7.2643900	Station Saanen				museum	2	3792	Gstaadstrasse	
+way	635788249	46.4799900	7.2815664	Early Beck				bakery	103	3780	Gstaadstrasse	
+way	665161040	46.4676945	7.2413415	Gstaad - Saanen - Rougemont				ski_resort				
+way	665161895	46.4514740	7.2931002	Wispile – Gstaad				ski_resort				
+relation	9381761	46.4867888	7.2654450	Camping Saanen beim Kappeli				hotel	15	3792	Campingstrasse	
+way	799415584	46.4815383	7.2726659	Bellerive				hotel				
+relation	2			Celerina	8		CH					
+node	665976497	46.5123042	9.8592875	Grond				bakery				
+node	2740981636	46.5087115	9.8533784	Cresta Run				stadium				
+node	6349726614	46.5121953	9.8539072	Hotelino Petit Chalet				hotel				
+node	6349905453	46.5142585	9.8566759	Chalet Speciale				hotel				
+node	6349963309	46.5094503	9.8604714	Inn Lodge				hotel				
+node	10060314404	46.5107448	9.8564485	Hotel Restaurant Alte Brauerei				hotel				
+way	208919801	46.5140543	9.8630044	Chesa Rosatsch				hotel	7	7505	Via San Gian	
+way	208919802	46.5122604	9.8578532	Cresta Palace				hotel	75	7505	Via Maistra	
+way	209003767	46.5237768	9.8563471	Naturfreundehaus Cristolais				hotel	51	7505	Cristolais	
+way	799461255	46.5099532	9.8799509	TCS Camping Samedan				hotel				
+relation	3			Champfèr	8		CH					
+node	344522027	46.4798137	9.8141692	Europa				hotel				
+node	6294948142	46.4826645	9.8192424	Chesa Spuondas				hotel				
+node	7238544099	46.4849482	9.8115728	Randolins Familienresort				hotel				
+way	269108397	46.4777371	9.8265834	Camping St. Moritz				hotel				
+way	510767760	46.4775547	9.8110305	Hotel Giardino Mountain				hotel	3	7512	Via Maistra	
+way	1304223689	46.4780046	9.8244299	Camping St.Moritz				hotel				
+relation	4			Chermignon-d'en-Haut	8		CH					
+node	4391489631	46.2884875	7.4739296	Aux Bons Matins de Capella				hotel				
+relation	5			Corin-de-la-Crête	8		CH					
+node	4836350609	46.2831391	7.5022533	Cave Le Tambourin				wine_shop	16	3960	Rue du Pressoir	
+relation	6			Crans	8		CH					
+node	26860701	46.3040798	7.4806256	Camping Moubra				hotel				
+node	5149146609	46.3058309	7.4678681	Le Pacha				nightclub				
+node	5149146613	46.3064309	7.4684386	Délicatesse				bakery				
+node	5149146615	46.3063993	7.4679573	Taillens				bakery				
+node	5151401061	46.3065853	7.4684688	Léo's Bar				nightclub				
+node	5151401063	46.3081159	7.4687386	Cinecrans				cinema				
+node	9362517899	46.3074490	7.4605815	L'Etrier				hotel	31	3963	Rue du Pas de l'Ours	
+node	9362593712	46.3083725	7.4730627	Eldorado				hotel	15	3963	Route de Fleurs des Champs	
+node	9362593713	46.3082548	7.4726677	Art de Vivre				hotel	17	3963	Route de Fleurs-des-Champs	
+node	13051874112	46.3105316	7.4734849	Auberge de jeunesse Crans-Montana				hotel				
+node	13521117807	46.3097722	7.4661882	Six Senses Crans-Montana				hotel	60	3963	Route des Téléphériques	
+way	219961676	46.3078547	7.4718099	Splendide				hotel	23	3963	Route de Fleurs-des-Champs	
+way	237134116	46.3071497	7.4696733	Le Royal				hotel				
+way	257123397	46.3043737	7.4705651	Belmont				hotel				
+way	258079944	46.3068106	7.4726901	Elite				hotel				
+way	1174504428	46.3066609	7.4710265	Guarda Golf				hotel				
+relation	7			Fontenelle-Dessus	8		CH					
+node	317473808	46.0936638	7.2189529	Michellod				bakery				
+relation	8			Icogne	8		CH					
+node	14200490882	46.2970978	7.4396941	VillozRucher2				park				
+relation	19409427	46.2975287	7.4418938	Place de la Scie brûlée				park				
+relation	9			Le Châble	8		CH					
+node	988921392	46.0805557	7.2118532	Michellod				bakery				
+node	1630334903	46.0786205	7.2147332	Mont-Fort Lodge				hotel				
+node	1649192239	46.0810383	7.2137909	Le Stop				hotel				
+node	1699495173	46.0801709	7.2088377	Musée de Bagnes				museum	13	1934	Chemin de l'Eglise	
+node	5551961678	46.0796124	7.2151545	Una Lodge				hotel				
+node	10771059105	46.0796321	7.2171244	BnB Claudy et Elizabeth Michellod-Dutheil				hotel	22	1934	Route de Corberaye	
+way	880124177	46.0786906	7.2182449	A Larze				hotel	32	1934	Route de Corberaye	
+relation	10			Lens	8		CH					
+way	258779291	46.2822501	7.4480940	Fondation Opale				museum	1	1978	Route de Crans	
+relation	11			Montagnier	8		CH					
+node	2252491648	46.0742921	7.2228418	B&B Famille Maret				hotel	32	1934	Rue des Fontaines	
+relation	12			Montana	8		CH					
+node	513898343	46.3123270	7.4814968	Taillens				bakery				
+node	2524004617	46.3119684	7.4787310	Boulangerie Gerber				bakery				
+node	5147736223	46.3109700	7.4767998	Auberge Lago Lodge				hotel				
+node	5147815625	46.3123704	7.4811974	Central				hotel				
+node	5147815628	46.3116417	7.4811529	Le Mayen;Amadeus;Olympic				hotel				
+node	5149433049	46.3123825	7.4823707	Mirabeau				hotel				
+node	5151576289	46.3124896	7.4831323	Art & Collections				museum	7	3963	Avenue de la Gare	
+node	5151576290	46.3124165	7.4835209	Taillens				bakery				
+node	5616393381	46.3121291	7.4836032	Fondation Suisse des Trains Miniatures				museum	7	3963	Route du Clovelli	
+way	216264874	46.3137401	7.4811235	Faern Crans-Montana Valaisia Resort				hotel	10-12	3963	Route de Vermala	
+way	245104125	46.3108296	7.4782471	Parc d'Ycoor				park				
+way	245104137	46.3046641	7.4814903	Camping Moubra				hotel				
+way	245156449	46.3120338	7.4773240	Crans Ambassador				hotel				
+way	246155994	46.3102835	7.4835383	Helvetia Intergolf				hotel	8	3963	Route de la Moubra	
+way	257421418	46.3075002	7.4824850	La Prairie				hotel				
+way	258627745	46.3098459	7.4791097	Parc				hotel				
+way	530019738	46.3091348	7.4768099	Lac				hotel				
+way	530214532	46.3075002	7.4824850	La Prairie				hotel				
+relation	13			Noës	8		CH					
+node	12206587282	46.2823225	7.5112378	Zenhäusern				bakery				
+relation	14			Plans-Mayens	8		CH					
+node	9362517900	46.3074227	7.4598928	Hostellerie du Pas-de-l'Ours				hotel	41	3963	Rue du Pas-de-l'Ours	
+node	9362618059	46.3053867	7.4532023	Chez Elsy - Crans-Sapins				hotel	48	3963	Rue du Pas de l'Ours	
+way	259075347	46.3124902	7.4598721	Chalet Seven				hotel				
+way	530019737	46.3074348	7.4598899	Hostellerie du pas de l'Ours				hotel				
+way	589069034	46.3152440	7.4625154	Le Crans				hotel				
+way	891557723	46.3265794	7.4668852	Chetzeron				hotel	9	3963	Chemin de Cry d'Er	
+relation	15			Randogne	8		CH					
+node	927180613	46.3177903	7.4973769	Tailens				bakery				
+way	258895032	46.3165606	7.4970568	Hôtel de la Forêt				hotel	19	3963	Route de la Combaz	
+way	258895904	46.3171843	7.5010265	Mt-Paisible				hotel				
+relation	16			Sierre	8		CH					
+node	1128451854	46.2922513	7.5284979	Zenhäusern				bakery	2	3960	Avenue Mercier de Molin	
+node	1338522527	46.2936877	7.5212936	Musée de la Vigne et du Vin				museum	6	3960	Rue Sainte-Catherine	
+node	2426801335	46.2847130	7.5280549	Five Roses				nightclub	6	3960	Route de Ancien Sierre	
+node	5491224986	46.2855202	7.5295716	TLH - Théâtre les Halles				theatre	13	3960	route de l'Ancien Sierre	
+node	7447997914	46.2930858	7.5107889	Bertrand Berclaz				hotel				
+way	219052601	46.2941400	7.5213316	Château de Villa				museum				
+way	339520546	46.2876742	7.5207364	Nonanteneuf				hotel				
+way	339846350	46.2867204	7.5190560	Imesch				wine_shop				
+way	352802503	46.2940695	7.5275565	Château Mercier				museum				
+way	712612920	46.2946307	7.5277946	Parc du Château Mercier				park				
+relation	17			St. Moritz	8		CH					
+node	443419216	46.4990947	9.8417477	Kulm Hotel				hotel				
+node	443420076	46.4972479	9.8407597	Badrutt's Palace				hotel				
+node	443420077	46.4985756	9.8395286	Monopol				hotel				
+node	503501188	46.5015083	9.8455666	Hotel Bären				hotel				
+node	503501190	46.4968774	9.8380100	Hotel Schweizerhof				hotel				
+node	503501195	46.4859092	9.8373648	Laudinella				hotel				
+node	606140573	46.5013886	9.8478838	Olympia Bob Run				stadium				
+node	606140581	46.5065604	9.8492416	Olympia Bob Run				stadium				
+node	661034883	46.4873267	9.8403190	Sonne				hotel				
+node	1374488190	46.4993433	9.8276692	Salastrains				hotel				
+node	1413647427	46.4987087	9.8459869	Grace La Margna				hotel				
+node	1652085303	46.4890092	9.8354856	Hotel Piz St.Moritz				hotel				
+node	1659360487	46.4888334	9.8356081	Bad				bakery				
+node	1862160353	46.4843543	9.8387303	Stahlbad				hotel				
+node	2061980103	46.4876084	9.8411965	Casa Franco				hotel				
+node	3299476476	46.5007977	9.8425995	Cresta Run				stadium				
+node	4204716627	46.4991069	9.8401102	Hotel Arte				hotel		7500		
+node	4294130731	46.4845651	9.8346834	Hotel San Gian				hotel		7500		
+node	4369689039	46.4892918	9.8462174	Jugendherberge St. Moritz				hotel				
+node	5306206146	46.4810642	9.8291931	River Inn				hotel				
+node	5306206147	46.4825997	9.8311720	Pitsch				hotel				
+node	5426370364	46.4984157	9.8403992	Eden				hotel				
+node	5532890868	46.4974640	9.8560318	Mili Weber				museum				
+node	5532890884	46.4980716	9.8499558	Dimlej Apartments				hotel				
+node	5533002346	46.5004885	9.8432995	Central Apartment				hotel				
+node	5533075191	46.5012681	9.8417523	Chesa Ilaria				hotel				
+node	5533075192	46.5020273	9.8419402	Splendida				hotel				
+node	5533201659	46.4980616	9.8422654	Terra Vino				wine_shop				
+node	5533540619	46.4953645	9.8366491	Hotel Soldanella				hotel				
+node	5539556683	46.4939637	9.8352421	Museum Engiadinais				museum				
+node	5539950230	46.4974602	9.8378897	Hotel Cafe Hauser				hotel				
+node	5539950235	46.4979441	9.8386210	Crystal Hotel				hotel				
+node	5540506723	46.4985596	9.8407648	Hotel Languard				hotel				
+node	6158560009	46.4998341	9.8420290	Pur Alps				wine_shop				
+node	6349703095	46.4887030	9.8459105	Sporthotel Stille				hotel				
+node	6349720736	46.4820615	9.8327084	Kempinski Residences & Suites				hotel				
+node	6349860575	46.4844602	9.8328014	Hotel Nolda				hotel				
+node	6349885411	46.4854788	9.8319153	Hotel Cervus				hotel				
+node	6349900727	46.4895173	9.8438219	Chesa Albris				hotel				
+node	11983684090	46.4994677	9.8412491	Scala Cinema				cinema				
+way	210184140	46.4851278	9.8117654	Hotel Randolins				hotel	2	7500	Via Curtins	
+way	223124522	46.4971487	9.8490718	Waldhaus am See				hotel	6	7500	Via Dimlej	
+way	239178446	46.4849394	9.8355743	Reine Victoria				hotel	18	7500	Via Rosatsch	
+way	250746858	46.4999174	9.8464388	Carlton Hotel St. Moritz				hotel	11	7500	Via Johannes Badrutt	
+way	268146958	46.4848454	9.8200465	Suvretta House				hotel	1	7500	Via Chasellas	
+way	268152258	46.4926977	9.8333092	Segantini Museum				museum				
+way	320374324	46.4821026	9.8336002	Kempinski Grand Hotel des Bains				hotel				
+way	441570584	46.4963920	9.8378920	Berry Museum				museum	32	7500	Via Arona	
+way	642474968	46.5076170	9.8193125	Corviglia				ski_resort				
+relation	12602454	46.4997343	9.8413187	Schiefer Turm				museum				
+way	1304223690	46.4783061	9.8252837	Gelateria di Berna				ice_cream	23	7500	Via Islas	
+relation	18			Venthône	8		CH					
+node	13923154702	46.3055506	7.5293510	Hotel Bellevue Venthône				hotel	12	3973	Rte de Sierre	
+relation	19			Verbier	8		CH					
+node	303944088	46.0953192	7.2313190	Les Chamois				hotel				
+node	310596233	46.1036123	7.2241990	Le Chalet d'Adrien				hotel	91	1936	Route des Creux	
+node	312348278	46.0961610	7.2278981	Boulangerie de la poste				bakery				
+node	312353271	46.0959839	7.2282944	L'Ermitage				hotel	18	1936	Place Centrale	
+node	317473321	46.0955988	7.2294318	Cinéma de Verbier				cinema				
+node	370431762	46.0943918	7.2318898	Michellod				bakery				
+node	1055370661	46.0944291	7.2313970	Le Chalet de Flore				hotel				
+node	1628213480	46.0961944	7.2261173	Experimental Chalet				hotel				
+node	1650211303	46.0973825	7.2297877	Aux Croquignoles				bakery				
+node	1650227360	46.0952905	7.2286527	Vanessa				hotel				
+node	1651613495	46.0953867	7.2302105	Hotel de la Poste				hotel	12	1936	Rue de Médran	
+node	1699495145	46.0962250	7.2259557	Farm club				nightclub				
+node	1700022537	46.0958890	7.2294519	Casbah				nightclub				
+node	1700022544	46.0962526	7.2295039	Central				hotel				
+node	1700022575	46.0959779	7.2295606	Le Farinet				hotel				
+node	1700022583	46.0950320	7.2319529	Mirabeau				hotel				
+node	1722256946	46.0966943	7.2294446	Bristol				hotel				
+node	1736583063	46.0969779	7.2337241	Le Ti				hotel	33a	1936	Chemin de Clambin	
+node	1740530671	46.0908585	7.2328239	Bois Gentil				hotel	4b	1936	Chemin de Plénadzeu	
+node	1749584700	46.0967587	7.2278135	Phenix				hotel	4	1936	Rue de la Poste	
+node	2098305352	46.0980726	7.2235534	La Cordée des Alpes				hotel				
+node	2574827343	46.0923491	7.2332172	W Verbier				hotel	70	1936	Rue de Médran	
+node	4535746490	46.1043540	7.2369037	Chalet Les Attelas				hotel				
+node	4535746692	46.0953933	7.2350840	Djabo				hotel	30	1936	Chemin de Clambin	
+node	4535778489	46.0961648	7.2301937	Les Charleys				hotel				
+node	4535778490	46.0960006	7.2303057	La Volga				hotel				
+node	4539710691	46.1064900	7.2368884	Chalet Du Bonheur				hotel				
+node	4539710692	46.1024470	7.2356314	Loco				hotel				
+node	4539732689	46.0950608	7.2272083	Chalet Lussy				hotel				
+node	4539732789	46.0916704	7.2313579	Grand Soleil				hotel				
+node	4539732790	46.0933515	7.2303544	Le Sagittaire				hotel				
+node	4539732791	46.0947144	7.2301423	Palasui				hotel				
+node	4539732889	46.0952500	7.2281619	Cimerose				hotel				
+node	4539732890	46.0950547	7.2261847	Beau Vallons				hotel				
+node	4539732891	46.0981969	7.2320810	Chalet d'Amont				hotel				
+node	4539732989	46.0944290	7.2301832	Ivouette				hotel				
+node	4539732990	46.1041131	7.2269041	Annelies				hotel				
+node	4539733089	46.0990314	7.2315101	Marmotte				hotel				
+node	4539823792	46.1087347	7.2276273	Chalet Alpin Roc				hotel				
+node	4539892092	46.1032179	7.2251231	Chalet La Corniche				hotel				
+node	4539920191	46.1088884	7.2279589	Chalet Tramontana				hotel				
+node	4539922593	46.1089523	7.2255184	Chalet Nyumba				hotel				
+node	4539925290	46.1017429	7.2292002	Chalet Daray				hotel				
+node	4540158392	46.0964735	7.2252434	Valentine & Victoria				hotel				
+node	4540242089	46.0969313	7.2255564	Valentine & Victoria				hotel				
+node	4540903791	46.0975803	7.2283493	Chalet Hickory				hotel				
+node	4540986089	46.0927696	7.2338373	Place Blanche				hotel	73	1936	Rue de Médran	
+node	4540986189	46.0898996	7.2318122	Sorojasa				hotel				
+node	4540986190	46.0996431	7.2272916	Chalet Sherwood				hotel				
+node	4540986289	46.1016895	7.2268314	N°14				hotel				
+node	4540986291	46.1030617	7.2233242	Chalet Chouquis				hotel				
+node	4540986293	46.1019155	7.2199656	Chalet Pierre Avoi				hotel				
+node	4541197740	46.0923688	7.2346398	Rendez Vous				hotel				
+node	4541211902	46.0918222	7.2320806	Eclat de Soleil				hotel				
+node	4541228717	46.0923296	7.2349589	Cupidron				hotel				
+node	4541228718	46.0920106	7.2317419	Joli Soleil				hotel				
+node	4542031391	46.0992953	7.2290350	La Dranse				hotel				
+node	4542031392	46.1009931	7.2257870	Trois Flocons				hotel				
+node	4542031393	46.0998863	7.2124811	Truffe Blanche				hotel				
+node	4542055789	46.1001209	7.2285356	Ker Praet				hotel				
+node	4542055889	46.1007296	7.2112566	La Vigne				hotel				
+node	4542908781	46.0977886	7.2244433	13 Etoiles				hotel	20		Rue du Centre Sportif	
+node	4542915390	46.1025955	7.2247712	Residences Entre Ciel et Terre				hotel	38b		Rue de la Velle	
+node	4542929590	46.0946221	7.2364538	Milou				hotel				
+node	4545181889	46.0971117	7.2337866	Bella Coola				hotel				
+node	4545181890	46.0943289	7.2372502	Tesseln				hotel				
+node	4545181891	46.0911320	7.2327723	Amadouvier				hotel				
+node	4545181892	46.0976458	7.2341391	Le Sittelle				hotel				
+node	4545181893	46.1091205	7.2278984	Sirocco				hotel				
+node	4545181989	46.0967414	7.2371104	Les Lutins				hotel				
+node	4545182089	46.0992166	7.2329764	Jasmine				hotel				
+node	4546804095	46.1101318	7.2280879	Bibi				hotel				
+node	4546804096	46.1029878	7.2239371	Alhena				hotel				
+node	4546834290	46.0946828	7.2337689	Le Darbay				hotel				
+node	4546855990	46.1022509	7.2342639	Delorme				hotel	22	1936	Rue de la Bérarde	
+node	4546856690	46.1033546	7.2223223	Bouquetin				hotel				
+node	4546856691	46.1023195	7.2286706	Le Sayeu				hotel				
+node	4546856692	46.1026071	7.2384643	Katarina				hotel				
+node	4546856693	46.0902636	7.2316204	Boissières				hotel				
+node	4546857389	46.0912344	7.2323050	Hiver				hotel				
+node	4546857589	46.1062714	7.2279734	Toundra				hotel				
+node	4546857590	46.1077143	7.2232631	Nuits Blanche				hotel				
+node	4546857689	46.0949217	7.2305956	Vallee Blanche				hotel				
+node	4547142589	46.0975294	7.2263913	Graheme				hotel				
+node	4551159692	46.0972064	7.2320558	Pierre Avoi				hotel				
+node	4553910692	46.0955377	7.2343908	Valdiva				hotel				
+node	4559012491	46.0977008	7.2346568	Marais Rouge				hotel				
+node	4598295190	46.0952859	7.2286145	le Vanessa				hotel	1	1936	Chemin des Vernes	
+node	4606110289	46.1015866	7.2230251	Sabline				hotel				
+node	4726909591	46.0910413	7.2331858	Bonvernier				hotel	2	1936	Chemin de Plénadzeu	
+node	4763891424	46.1038881	7.2295777	Ch				hotel				
+node	5290234721	46.1040370	7.2374542	Aurora				hotel				
+node	5290477722	46.1075280	7.2244167	Reda Chalaby				hotel				
+node	5294684521	46.1061541	7.2232319	Sagarmata				hotel	5		Chemin de Planalui	
+node	5294689421	46.0961491	7.2351723	Petiti/Nora				hotel	15	1936	Chemin de Daboné	
+node	5294695821	46.0952174	7.2367219	La Pineta				hotel	11a		Chemin du Scex	
+node	5295614023	46.1036939	7.2300096	Aline				hotel	54	1936	Chemin des Fées	
+node	5295620021	46.0923418	7.2338588	Place Blance I & II				hotel				
+node	5295818823	46.0986271	7.2200212	La Siesta				hotel				
+node	5305103124	46.0928267	7.2339626	Agate				hotel	73	1936	Rue de Médran	
+node	5314549121	46.1067391	7.2278039	Etrennes				hotel				
+node	5314549124	46.0973172	7.2239172	Gai Torrent				hotel				
+node	5324377221	46.0938781	7.2308687	Les Chevreuits				hotel	60	1936	Chemin de Médières	
+node	5336819823	46.0938157	7.2308079	Chevreuils				hotel				
+node	5382723222	46.0938903	7.2360828	L'isiere				hotel	41	1936	Chemin de la Tinte	
+node	5406839723	46.1061750	7.2232372	Sagamartha				hotel				
+node	5418645922	46.0972482	7.2217104	L'Argousier				hotel				
+node	6252646785	46.0954767	7.2313926	Romantica				hotel	9b	1936	Rue de Médran	
+node	7729088786	46.1051025	7.2222636	Cassiopeia				hotel				
+node	8124124620	46.0974551	7.2195873	Montpelier				hotel				
+node	11149861140	46.0958487	7.2288799	Hôtel de Verbier				hotel	2	1936	Place Centrale	
+node	11750127332	46.1010283	7.2217947	Les Etoiles				hotel				
+node	11750127333	46.1063944	7.2225661	Roche aux loups				hotel				
+node	11750127334	46.1074778	7.2259239	Laska				hotel				
+node	11751320933	46.1084258	7.2292238	Pae				hotel				
+node	11751320934	46.0993915	7.2100337	Grand Tavé				hotel				
+node	11751320942	46.0973939	7.2379243	Canard				hotel				
+node	13731805328	46.0948146	7.2368598	Tzeuderon				hotel				
+node	13731805329	46.0948479	7.2359085	Moustache Rochette Pierrier				hotel				
+node	13731807290	46.0953891	7.2353775	Les Ailes				hotel				
+node	13731807543	46.0950470	7.2360626	Le Botzat				hotel				
+node	13731807544	46.0959644	7.2324510	La Floconnerie				hotel				
+node	13731807661	46.0957058	7.2373993	Le Mayen				hotel				
+node	13731809957	46.0951138	7.2357035	Le Petit Dézaley				hotel				
+node	13731809958	46.0960426	7.2321003	Les Lupins				hotel				
+node	13731810768	46.0958014	7.2316923	Rosablanche				hotel				
+node	13731811068	46.0942376	7.2366167	Black Pearl				hotel				
+node	13731814048	46.0946332	7.2357821	La Rockette				hotel				
+node	13731814261	46.0959784	7.2341643	L'Ecrin				hotel				
+node	13731816732	46.0962808	7.2318579	La Barmettaz				hotel				
+node	13731818302	46.0940209	7.2364499	Mon Chez Moi				hotel				
+node	13731819128	46.0963534	7.2333699	Le Marronnier				hotel				
+node	13731821354	46.0959240	7.2344687	Teddy Bear				hotel				
+node	13731823358	46.0964597	7.2339280	L'Aurore				hotel				
+node	13731823359	46.0949408	7.2356046	Le Petit Orage				hotel				
+node	13731823360	46.0961268	7.2316704	Four Seasons				hotel				
+node	13731826104	46.0948304	7.2366125	COCO				hotel				
+node	13731826621	46.0960904	7.2375430	Taigh a Chluarain				hotel				
+way	208295306	46.0942195	7.2336817	Le Concorde				hotel				
+way	208295329	46.0939899	7.2336959	Pado				hotel				
+way	208340534	46.0957772	7.2287214	Hôtel de Verbier				hotel	2	1936	Place Centrale	
+way	1132539994	46.1035194	7.2241490	Chalet d'Adrien				hotel	91	1936	Route des Creux	
+relation	20			Villette	8		CH					
+node	913855301	46.0832922	7.2103766	Forge Oreiller				museum	1	1934	Chemin des Condémines	
+node	989014531	46.0821530	7.2118979	Ancienne demeure				museum	2	1934		
+relation	21			Zermatt	8		CH					
+node	665053809	46.0228955	7.7513185	Hotel National				hotel	39	3920	Matterstrasse	
+node	676201489	46.0224439	7.7506989	Bäckerei Fuchs				bakery	24	3920	Getwingstrasse	
+node	677637272	46.0185856	7.7485663	Fuchs				bakery				
+node	680090260	46.0189504	7.7439132	Hotel Sonne				hotel	35	3920	Metzggasse	
+node	983696289	46.0138780	7.7467868	Reka				hotel				
+node	997963580	46.0188368	7.7488454	Astoria				hotel				
+node	1385837071	46.0197686	7.7464574	Matterhorn Museum				museum		3920	Kirchplatz	
+node	1539783092	46.0235497	7.7540704	Holiday				hotel	4	3920	Gryfelblatte	
+node	1658851253	46.0173175	7.7440883	Alpenblick				hotel	106	3920	Oberdorfstrasse	
+node	1658851256	46.0165037	7.7434187	Alpenrose				hotel	79	3920	Oberdorfstrasse	
+node	2011303404	46.0243709	7.7487609	Hotel Bahnhof				hotel	54	3920	Bahnhofplatz	
+node	2011306245	46.0189522	7.7484618	Hotel de la Couronne				hotel	15	3920	Kirchstrasse	
+node	2432262820	46.0185788	7.7490207	Bellerive Zermatt				hotel	3	3920	Riedstrasse	
+node	2470508406	46.0232414	7.7466078	Best Western Butterfly				hotel	21	3920	Bodmenstrasse	
+node	2635064931	46.0193658	7.7437566	La Vue				hotel	64	3920	Metzggasse	
+node	3156995861	46.0191275	7.7490248	Chesa Valese				hotel				
+node	4058058592	46.0140009	7.7425865	Matterhorn FOCUS				hotel	131	3920	Schluhmattstrasse	
+node	4058067184	46.0201555	7.7462059	Monte Rosa				hotel	80	3920	Bahnhofstrasse	
+node	4238927489	46.0228176	7.7467225	Haus Theodul				hotel	18	3920	Brantschenhaus	
+node	4360621746	46.0165704	7.7480655	Haus Solvay				hotel				
+node	4663120290	46.0218068	7.7481098	Le Petit Cervin				hotel				
+node	5426361267	46.0219587	7.7472166	Hotel Testa Grigia				hotel	21	3920	Bahnhofstrasse	
+node	5462488899	46.0280462	7.7558219	Chalet Conthey				hotel				
+node	5462488900	46.0279878	7.7553829	Elysian Collection				hotel				
+node	5462488901	46.0282232	7.7552724	A La Casa				hotel	152	3920	Vispastrasse	
+node	5462488902	46.0273815	7.7556491	Top View				hotel				
+node	5462488903	46.0274068	7.7546954	Viscaria				hotel				
+node	5462488904	46.0273454	7.7544194	Huas Salix				hotel				
+node	5462488905	46.0272151	7.7541575	Patricia				hotel				
+node	5462488906	46.0272299	7.7536337	Viscaria Studio				hotel				
+node	5462488907	46.0267015	7.7546494	Collinetta				hotel				
+node	5462488908	46.0264387	7.7549278	Susanna				hotel				
+node	5462488909	46.0260774	7.7554052	Gadi				hotel				
+node	5462488910	46.0261663	7.7546621	Millennium				hotel				
+node	5462488916	46.0259442	7.7542278	Power Snow				hotel				
+node	5462488917	46.0256767	7.7538846	Primavista				hotel				
+node	5462488918	46.0246531	7.7550707	Belmont				hotel				
+node	5462489634	46.0244099	7.7541276	Hotel Carina				hotel				
+node	5462489635	46.0240044	7.7541974	Primavera				hotel				
+node	5462489637	46.0231789	7.7544607	House Aster				hotel				
+node	5462489650	46.0236560	7.7532235	Haus Domino				hotel				
+node	5462489658	46.0233087	7.7535829	Colosseo				hotel				
+node	5462525100	46.0231707	7.7530260	Haus St Bernhard				hotel				
+node	5462525105	46.0224441	7.7530156	Matthiol				hotel				
+node	5462527933	46.0217890	7.7525599	Schönegg				hotel	35	3920	Riedweg	
+node	5462527942	46.0215512	7.7527981	Alpenroyal				hotel	96	3920	Riedweg	
+node	5462527954	46.0211910	7.7523922	Chalet Waidmannsheil				hotel				
+node	5462560510	46.0205164	7.7507251	Parkhotel Beau Site				hotel	9	3920	Brunnmattgasse	
+node	5462560519	46.0189872	7.7507207	Ambiance				hotel				
+node	5462560821	46.0191320	7.7505089	Capricorn				hotel				
+node	5462560824	46.0184745	7.7495514	the rex				hotel	9	3920	Riedstrasse	
+node	5462560829	46.0182705	7.7489996	Welcome				hotel	4	3920	Riedstrasse	
+node	5462578418	46.0190473	7.7476634	Hotel Antika				hotel	42	3920	Kirchstrasse	
+node	5462578621	46.0191162	7.7475518	Hotel Allalin				hotel	40	3920	Kirchstrasse	
+node	5463412908	46.0186946	7.7472763	Annex Antika				hotel	52	3920	Bachstrasse	
+node	5464205537	46.0278591	7.7573955	Chalet Bergheim				hotel	175	3920	Riedweg	
+node	5464205539	46.0279101	7.7547465	Sonnhalde B				hotel				
+node	5464205540	46.0268598	7.7556531	Alpenlodge				hotel				
+node	5464205541	46.0265301	7.7556557	Belle Epoque Chalet				hotel				
+node	5464205550	46.0245076	7.7535373	Phoenix				hotel	11	3920	Untere Wiestistrasse	
+node	5464205551	46.0243364	7.7537664	Casa Della Luce Appartments				hotel	8	3920	Untere Wiestistrasse	
+node	5464205557	46.0247621	7.7557753	Haus Zenith				hotel	210	3920	Wiestistrasse	
+node	5464205562	46.0245255	7.7554840	Haus Verona				hotel				
+node	5464246212	46.0241558	7.7555756	Haus St. Martin				hotel	192	3920	Wiestistrasse	
+node	5464246213	46.0238252	7.7554960	Haus Kondor				hotel	19	3920	Gryfelblatte	
+node	5464246214	46.0240225	7.7551323	Weras				hotel	17	3920	Gryfelblatte	
+node	5464246215	46.0233045	7.7554158	Haus Monal				hotel	44	3920	Gryfelblatte	
+node	5464299952	46.0237237	7.7544451	Pauschalen				hotel	158	3920	Wiestistrasse	
+node	5464299953	46.0241436	7.7552925	Haus Casa Blanca				hotel				
+node	5464299954	46.0239589	7.7546088	Haus Roc				hotel	172	3920	Wiestistrasse	
+node	5464299959	46.0247501	7.7539418	Haus Alouette				hotel	17	3920	Untere Wiestistrasse	
+node	5464299960	46.0230178	7.7542860	Zermatt Cervino Paradise				hotel				
+node	5464300000	46.0241606	7.7522515	La Ginabelle				hotel	52	3920	Vispastrasse	
+node	5464344883	46.0219370	7.7543013	Cervo				hotel	156	3920	Riedweg	
+node	5464344886	46.0204566	7.7547159	Arnold				hotel	71	3920	Oberehäusern	
+node	5464344887	46.0198853	7.7537284	Chalet Le Gros Caillou				hotel		3920		
+node	5464344888	46.0198226	7.7522265	Shangri La				hotel	14	3920	Riedweg	
+node	5464784614	46.0230851	7.7539205	Les Mélèzes C				hotel	12	3920	Gryfelblatte	
+node	5464784615	46.0228606	7.7536516	Cresta				hotel	130	3920	Wiestistrasse	
+node	5464793533	46.0209649	7.7525366	Apartment Oberhäusern				hotel	25	3920	Oberehäusern	
+node	5464793534	46.0204130	7.7521843	Chalet Aendry				hotel	20	3920	Oberhäusern	
+node	5464793536	46.0197118	7.7514217	La Bohème				hotel	4	3920	Riedweg	
+node	5464793537	46.0203395	7.7513738	Alpine				hotel	17	3920	Brunnmattgasse	
+node	5464793538	46.0204349	7.7512346	Apartments Julen Zermatt				hotel	19	3920	Brunnmattgasse	
+node	5464793539	46.0208120	7.7514353	Hotel Bella Vista				hotel	15	3920	Riedweg	
+node	5464793557	46.0188223	7.7510503	Adona Apartments				hotel	90	3920	Riedstrasse	
+node	5464793558	46.0185842	7.7509672	Haus Bergfried				hotel	88	3920	Riedstrasse	
+node	5464793563	46.0186081	7.7505137	Basecamp				hotel				
+node	5464793564	46.0184890	7.7504173	Chalet Agade				hotel	78	3920	Riedstrasse	
+node	5464793572	46.0179784	7.7501722	Jolimont				hotel	9	3920	Flecksteinweg	
+node	5464793573	46.0175896	7.7502150	Malteserhaus				hotel	26	3920	Flecksteinweg	
+node	5464793577	46.0174544	7.7506269	Diamant				hotel	60	3920	Riedstrasse	
+node	5464793578	46.0173833	7.7502800	Amaryllis				hotel	62	3920	Riedstrasse	
+node	5464793579	46.0172646	7.7498046	Belaie Haus				hotel				
+node	5464793580	46.0170158	7.7495048	Apartment Lani				hotel	9	3920	Schanze	
+node	5464793581	46.0169474	7.7487278	Jägerhof Hotel				hotel	85	3920	Steinmattstrasse	
+node	5464793587	46.0166161	7.7483669	Albatros				hotel	96	3920	Steinmattstrasse	
+node	5464793588	46.0161902	7.7483865	Chalet Aria				hotel				
+node	5464793589	46.0163533	7.7488473	Chalet Larchenheim				hotel	12	3920	Schanze	
+node	5464793591	46.0156960	7.7492469	Kisseye				hotel	11	3920	Am Stalden	
+node	5464793592	46.0148155	7.7494898	Chalet Nepomuk				hotel	35	3920	Am Stalden	
+node	5464817945	46.0159769	7.7476645	Parrot				hotel	6	3920	Staldenstrasse	
+node	5464817950	46.0158422	7.7478653	Solewerk Apartments				hotel				
+node	5464817958	46.0153980	7.7485187	Angelina Apartment				hotel	33	3920	Staldenstrasse	
+node	5464817986	46.0147032	7.7482282	Haus Fleckstein				hotel				
+node	5464817999	46.0144938	7.7486040	Mia				hotel	53	3920	Staldenstrasse	
+node	5464818000	46.0140713	7.7484956	Lizi				hotel	67	3920	Staldenstrasse	
+node	5464818005	46.0135166	7.7481197	Bielti				hotel	87	3920	Staldenstrasse	
+node	5464818017	46.0134060	7.7474071	Pablo				hotel	95	3920	Staldenstrasse	
+node	5464818223	46.0135415	7.7472309	Matterland				hotel	115	3920	Staldenstrasse	
+node	5466573128	46.0179142	7.7497018	Europe				hotel	18	3920	Riedstrasse	
+node	5466573129	46.0172079	7.7491420	Caprea				hotel	77	3920	Steinmattstrasse	
+node	5466573130	46.0176081	7.7492162	Narnia				hotel	83	3920	Steinmattweg	
+node	5466573131	46.0167300	7.7481100	Chalet Abacus				hotel	86	3920	Steinmattstrasse	
+node	5466573133	46.0171160	7.7480539	Chalet Valaisien				hotel	3	3920	Luchernstrasse	
+node	5466573134	46.0164479	7.7475216	Esplanade				hotel	84	3920	Steinmattstrasse	
+node	5466573139	46.0168549	7.7473154	Little Dream House				hotel	11	3920	Luchernstrasse	
+node	5466573142	46.0168148	7.7470699	Adonis				hotel	31	3920	Luchernstrasse	
+node	5466573147	46.0178214	7.7486147	Haus Bellide				hotel	75	3920	Steinmattweg	
+node	5466573151	46.0186913	7.7482147	Bristol				hotel				
+node	5466573154	46.0182393	7.7478459	Myzermatt				hotel	15	3920	Schluhmattstrasse	
+node	5466573162	46.0180634	7.7475415	Albana Real				hotel	19	3920	Schluhmattstrasse	
+node	5466925745	46.0173886	7.7474496	Chalet Lydia				hotel	12	3920	Luchernstrasse	
+node	5466925746	46.0172797	7.7478237	Olympia				hotel	6	3920	Luchernstrasse	
+node	5466925748	46.0173106	7.7460606	Marimba				hotel	53	3920	Schluhmattstrasse	
+node	5466925752	46.0169918	7.7455618	Firefly				hotel	55	3920	Schluhmattstrasse	
+node	5466925761	46.0168571	7.7460348	Haus Balma				hotel	37	3920	Luchernstrasse	
+node	5466925762	46.0161800	7.7469207	Casa Delle Stelle				hotel	12	3920	Staldenstrasse	
+node	5466925763	46.0140647	7.7477504	Haus Bergere				hotel	70	3920	Staldenstrasse	
+node	5466925764	46.0142451	7.7475727	Apartment Richemont				hotel	9	3920	Wiestiboden	
+node	5466925765	46.0144904	7.7467477	Alex Lodge				hotel	45	3920	Wiestibodenweg	
+node	5466925766	46.0146480	7.7465265	Strahlhorn				hotel	70	3920	Wiestibodenweg	
+node	5466925776	46.0158386	7.7456183	Zermatt Paradies				hotel	69	3920	Schluhmattstrasse	
+node	5466925784	46.0168794	7.7452203	Bolero				hotel	59	3920	Schluhmattstrasse	
+node	5466925808	46.0159030	7.7443891	Chalet Les Ecureuils				hotel				
+node	5466926431	46.0159656	7.7435248	Sun Valley Lodge				hotel				
+node	5466926439	46.0156695	7.7431803	Hotel Antares				hotel				
+node	5466926442	46.0149888	7.7445630	Berghaus				hotel				
+node	5466926443	46.0152214	7.7429588	Juliana				hotel	117	3920	Schluhmattstrasse	
+node	5466926444	46.0142905	7.7438175	Cortina				hotel	41	3920	Winkelmattenweg	
+node	5466926445	46.0147168	7.7433533	Berghof Hotel				hotel	18	3920	Winkelmattenweg	
+node	5467038575	46.0142107	7.7451328	Alpoase				hotel		3920	Bielaweg Scheibenwaldweg	
+node	5467038576	46.0139936	7.7449483	Leopold				hotel	29	3920	Bielaweg	
+node	5467038577	46.0138231	7.7448246	Weidersehn				hotel	10	3920	Bielaweg Scheibenwaldweg	
+node	5467038578	46.0136801	7.7444541	Perren Apaerments				hotel				
+node	5467038579	46.0136156	7.7442569	Chalet Bergidyll				hotel	76	3920	Winkelmattenweg	
+node	5467038587	46.0130528	7.7442821	Casa Pia				hotel	14	3920	Binna	
+node	5467038588	46.0131865	7.7449739	Ulysse				hotel	112	3920	Staldenstrasse	
+node	5467038598	46.0130065	7.7448809	Sonnmatten				hotel	96	3920	Winkelmattenweg	
+node	5467038608	46.0131920	7.7460401	Huwi				hotel	7	3920	Wichjeweg	
+node	5467038609	46.0130562	7.7464208	La Vallee				hotel	11	3920	Wichjeweg	
+node	5467271484	46.0125310	7.7473097	Gamma				hotel	29	3920	Wichjeweg	
+node	5467271485	46.0127836	7.7483599	Biner Apartments				hotel	39	3920	Wichjeweg	
+node	5467271486	46.0129660	7.7489771	Alpharmonie				hotel	85	3920	Wichjeweg	
+node	5467271487	46.0122685	7.7482997	Casa Dela Vita				hotel	75	3920	Wichjeweg	
+node	5467271489	46.0121100	7.7484256	Marico				hotel	67	3920	Wichjeweg	
+node	5467271511	46.0122702	7.7478856	Windward				hotel	35	3920	Wichjeweg	
+node	5467271512	46.0121564	7.7476716	Chalet d'Amore				hotel	33	3920	Wichjeweg	
+node	5467271517	46.0119080	7.7467090	Ferienwohnung Lauber				hotel	32	3920	Wichjeweg	
+node	5467271518	46.0121706	7.7465904	Sunrise				hotel				
+node	5467271519	46.0123238	7.7468926	Schwalbennest				hotel	20	3920	Wichjeweg	
+node	5467271520	46.0123836	7.7461312	Z`Wichjehues				hotel	229	3920	Schluhmattstrasse	
+node	5467273030	46.0118681	7.7455836	Abusitz River Haus				hotel	2	3920	Moosstrasse	
+node	5467273031	46.0120966	7.7454679	Cinderella				hotel	6	3920	Moosweg	
+node	5467397740	46.0135017	7.7432205	Anita				hotel	54	3920	Winkelmattenweg	
+node	5467397741	46.0135585	7.7431568	Hotel Bijou				hotel	52	3920	Winkelmattenweg	
+node	5467397751	46.0125169	7.7426362	Mountain Paradise				hotel	130	3920	Schluhmattstrasse	
+node	5467397756	46.0133536	7.7420082	Kronig				hotel				
+node	5467397757	46.0135532	7.7420531	Liliane				hotel	141	3920	Schluhmattstrasse	
+node	5467397760	46.0138836	7.7419180	Plateau Rosa				hotel	76	3920	Schluhmattstrasse	
+node	5467397761	46.0144604	7.7418866	Zubriggen				hotel				
+node	5467397762	46.0146773	7.7420804	Telemark				hotel	64	3920	Schluhmattstrasse	
+node	5467397763	46.0148732	7.7423645	Allegra				hotel	60	3920	Schluhmattstrasse	
+node	5467397781	46.0108783	7.7468609	Altesse				hotel				
+node	5467397798	46.0109694	7.7456322	Talisman				hotel				
+node	5467397799	46.0110703	7.7452866	Chalet Style				hotel				
+node	5467465921	46.0112821	7.7449898	Shalimar				hotel	20	3920	Moosweg	
+node	5467465927	46.0107878	7.7442986	Monte Cristo				hotel		3920	Moosstrasse	
+node	5467465947	46.0111512	7.7431994	Tuftra				hotel				
+node	5467465948	46.0114981	7.7447003	Felice				hotel	3	3920	Untere Tuftra	
+node	5467465949	46.0116512	7.7444893	Amber				hotel	7	3920	Untere Tuftra	
+node	5467465952	46.0114845	7.7430648	Hemizeus				hotel	11	3920	Untere Tuftra	
+node	5467465955	46.0113869	7.7425552	Galileo				hotel	91	3920	Untere Tuftra	
+node	5473216759	46.0105709	7.7385074	Aroleid Chalet				hotel				
+node	5473217139	46.0095611	7.7395928	Gornergorge				hotel	27	3920	Aroleit	
+node	5473339532	46.0287712	7.7536305	Biner				bakery				
+node	5475129032	46.0245666	7.7516697	Sunstar Hotel Zermatt				hotel	50	3920	Untere Mattenstrasse	
+node	5475129033	46.0247328	7.7516602	Haus La Perle				hotel	25	3920	Untere Mattenstrasse	
+node	5475129040	46.0245630	7.7513699	Chalet Dossen				hotel	34	3920	Untere Mattenstrasse	
+node	5475129041	46.0244879	7.7510273	Imperial				hotel	22	3920	Unterer Mattenweg	
+node	5475129042	46.0242541	7.7511054	Haus Fis				hotel	18	3920	Unterer Mattenweg	
+node	5475204059	46.0248203	7.7507710	Chalet Medi				hotel	22	3920	Untere Mattenstrasse	
+node	5475204070	46.0250985	7.7501368	Mirabeau				hotel				
+node	5475447364	46.0259445	7.7506804	Solebad Arca				hotel	42	3920	Spissstrasse	
+node	5475447409	46.0250855	7.7496767	Ambassador				hotel	10	3920	Spissstrasse	
+node	5475447412	46.0248257	7.7490538	Matterhorn Bäckerei				bakery				
+node	5475447414	46.0244312	7.7502199	Breithorn				hotel	17	3920	Unterer Mattenweg	
+node	5475447415	46.0242650	7.7505076	Julez				hotel	11	3920	Unterer Mattenweg	
+node	5475447443	46.0240251	7.7492519	Hotel Sarazena				hotel	14	3920	Bahnhofplatz	
+node	5475447444	46.0240778	7.7496979	Schloss Hotel				hotel	18	3920	Bahnhofplatz	
+node	5475488806	46.0233703	7.7479699	Hotel Gornergrat Dorf				hotel	1	3920	Bahnhofstrasse	
+node	5475657246	46.0233480	7.7500036	Chalet Felderhof				hotel	10	3920	Getwingstrasse	
+node	5475657249	46.0230860	7.7501677	Hotel Garni CIMA				hotel	5	3920	Seilerwiesenstrasse	
+node	5475862588	46.0210313	7.7470589	Mont Cervin Palace				hotel	31	3920	Bahnhofstrasse	
+node	5475862602	46.0219788	7.7478391	Backstage Boutique Hotel				hotel	4	3920	Hofmattstrasse	
+node	5475862611	46.0214020	7.7485392	Hotel Elite				hotel	3	3920	Hofmattweg	
+node	5475862618	46.0211569	7.7481885	Atlanta				hotel				
+node	5475875357	46.0209423	7.7488573	Excelsior				hotel	38	3920	Hofmattstrasse	
+node	5475875358	46.0210441	7.7484124	Haus Mischabel				hotel	20	3920	Hofmattstrasse	
+node	5475977256	46.0203517	7.7480432	Matterhorn Lodge				hotel	11	3920	Englischer Viertel	
+node	5475977258	46.0203825	7.7476070	Alpina				hotel	5	3920	Englischer Viertel	
+node	5475977269	46.0203682	7.7471073	Tannenhof				hotel	3	3920	Englischer Viertel	
+node	5475977274	46.0205752	7.7483775	Chalet Z'Gogwargji				hotel	80	3920	Hinterdorfstrasse	
+node	5475977287	46.0207939	7.7473686	Old Heim				hotel	38	3920	Hinterdorfstrasse	
+node	5477520046	46.0207236	7.7466295	Unique Hotel Post				hotel	41	3920	Bahnhofstrasse	
+node	5477626365	46.0189783	7.7477751	Hotel Beau Rivage				hotel	44	3920	Kirchstrasse	
+node	5477626385	46.0190526	7.7458311	Weisshorn				hotel	6	3920	Am Bach	
+node	5477800561	46.0171390	7.7442668	Haus Bonatti				hotel	114	3920	Bachstrasse	
+node	5477800585	46.0174960	7.7449631	Backstage - Luxury Loft				hotel	110	3920	Bachstrasse	
+node	5477800586	46.0177416	7.7456330	Maryland				hotel	100	3920	Bachstrasse	
+node	5477800587	46.0178871	7.7458773	Astral				hotel	88	3920	Bachstrasse	
+node	5477800588	46.0180133	7.7456823	Haus Gornera				hotel	90	3920	Bachstrasse	
+node	5478095820	46.0236181	7.7471177	Alex				hotel				
+node	5478095930	46.0239791	7.7466517	Hilburgs-domizil				hotel	20	3920	Bodmenstrasse	
+node	5478095971	46.0227598	7.7463081	Simi				hotel	20	3920	Brantschenhaus	
+node	5478204654	46.0223492	7.7468392	Continental				hotel	3	3920	Brantschenhaus	
+node	5478204655	46.0225091	7.7465795	Alphubel				hotel	7	3920	Brantschenhaus	
+node	5478204656	46.0225975	7.7463598	Bergkristall				hotel	37	3920	Brantschenhaus	
+node	5478204657	46.0227926	7.7460660	Meric Superior				hotel	26	3920	Brantschenhaus	
+node	5478204677	46.0219072	7.7445541	Zer Schmittu				hotel	16	3920	Bodmen	
+node	5478204678	46.0216497	7.7447388	Bodmen				hotel	5	3920	Bodmen	
+node	5478204689	46.0222106	7.7471468	Pollux				hotel	28	3920	Bahnhofstrasse	
+node	5478204691	46.0220078	7.7469784	Walliserhof				hotel				
+node	5480141212	46.0211118	7.7456970	Romantica				hotel				
+node	5480144023	46.0213803	7.7454962	Haus Graven				hotel				
+node	5480144036	46.0205215	7.7453631	The Omnia				hotel		3920	Auf dem Fels	
+node	5480144037	46.0205943	7.7449507	Haus Triftbach				hotel	42	3920	Triftweg	
+node	5480144038	46.0205975	7.7448746	Studio Layra				hotel	42	3920	Triftweg	
+node	5480144039	46.0202685	7.7441951	Chalet Zermat Peak				hotel	47	3920	Triftweg	
+node	5480144040	46.0202364	7.7444168	Kolibri				hotel	25	3920	Triftweg	
+node	5480144041	46.0201286	7.7445806	Chalet Schneefink				hotel				
+node	5480144049	46.0205999	7.7463455	Helvetia				hotel	72	3920	Bahnhofstrasse	
+node	5480144052	46.0205077	7.7462322	Hotel Sonne Zermatt				hotel				
+node	5480440792	46.0192461	7.7450553	Apartment Diana 2				hotel	30	3920	Oberdorfstrasse	
+node	5480440798	46.0195538	7.7446796	Le Petit Hotel				hotel				
+node	5480440806	46.0187230	7.7453134	Schirle				hotel				
+node	5480440812	46.0184335	7.7451816	Mayi's Gädi				hotel	72	3920	Oberdorfstrasse	
+node	5480440813	46.0175419	7.7443424	Ferienwohnung Attila				hotel				
+node	5480483267	46.0169680	7.7437200	Haus Loree				hotel	116	3920	Oberdorfstrasse	
+node	5480483269	46.0166942	7.7429201	Coeur des Alpes				hotel	134	3920	Oberdorfstrasse	
+node	5480483270	46.0168865	7.7428686	View Hause				hotel	134	3920	Oberdorfstrasse	
+node	5480483271	46.0168307	7.7425122	Alpenschloss				hotel	72	3920	Lauberweg	
+node	5480483277	46.0168132	7.7415610	Gemini				hotel				
+node	5480483278	46.0159241	7.7423089	Chalet Alaska				hotel				
+node	5480483279	46.0160377	7.7418663	Zen				hotel				
+node	5480483280	46.0156875	7.7415042	La Cordée				hotel				
+node	5975815285	46.0192551	7.7491475	Casa Lusitania				bakery				
+node	6221079467	46.0234145	7.7522573	Christiania Mountain & SPA				hotel	7	3920	Wiestistrasse	
+node	8487355825	46.0123340	7.7448608	Gloria				hotel	200	3920	Schluhmattstrasse	
+node	8759403025	46.0109565	7.7466303	Casa Obri Tuftra				hotel				
+node	8931054688	46.0208794	7.7491508	Le Mazot				hotel				
+node	9887891167	46.0185213	7.7493976	Eden Wellness				hotel	5	3920	Riedstrasse	
+node	9887891168	46.0183557	7.7499672	Appartements Elan				hotel	17	3920	Riedstrasse	
+node	9887891170	46.0185161	7.7499377	Chalet St. Anton				hotel				
+node	11258526626	46.0224943	7.7522389	Welschen				hotel				
+node	12980469099	46.0191852	7.7474401	Matterhornblick				hotel	38	3920	Kirchstrasse	
+node	13055830459	46.0159843	7.7486504	Jugendherberge Zermatt				hotel				
+node	13125312501	46.0111637	7.7462127	Haus Vira, Matterhorn-Home Apartments				hotel	11	3920	Obere Tuftra	
+node	13446597446	46.0163824	7.7496670	Legendär				hotel	38	3920	Schanze	
+way	30952475	46.0200407	7.7468268	Grand hotel Zermatterhof				hotel	55	3920	Bahnhofstrasse	
+way	30952476	46.0229633	7.7483066	Schweizerhof				hotel				
+way	208043983	46.0157276	7.7488853	Artist Apartments & Hotel Garni				hotel	9	3920	Staldenweg	
+way	228752446	46.0116261	7.7680938	Chalet Träumli				hotel				
+way	228752455	46.0114897	7.7684896	Chalet Ruth				hotel				
+way	239782736	46.0183598	7.7487398	Julen				hotel	2		Riedstrasse	
+way	239782739	46.0176292	7.7483808	Rhodania				hotel	71	3920	Steinmattstrasse	
+way	249622443	46.0195768	7.7496707	Aristella				hotel	7		Steinmattweg	
+way	249622444	46.0193477	7.7495004	Hotel Daniela				hotel	39		Steinmattstrasse	
+way	249627878	46.0219759	7.7512203	Mama				hotel	23, 25	3920	Matterstrasse	
+way	294872698	46.0261859	7.7518186	Alpen Resort Hotel				hotel	52	3920	Spissstrasse	
+way	295840124	46.0212411	7.7503223	Hotel Perren				hotel	10	3920	Vispastrasse	
+way	295840319	46.0170880	7.7452254	The Matterhorn				hotel	32		Schluhmattstrasse	
+way	295840387	46.0215622	7.7498652	Hotel Metropol & Spa				hotel				
+way	295840485	46.0223922	7.7511283	Cheminee				hotel	31	3920	Matterstrasse	
+way	295840494	46.0234674	7.7511777	Hotel Alpenhof				hotel	43	3920	Matterstrasse	
+way	295840537	46.0188701	7.7502238	Dufour				hotel	35		Riedstrasse	
+way	295848805	46.0259100	7.7516817	Alpen Resort Hotel				hotel	52	3920	Spissstrasse	
+way	295849005	46.0254269	7.7512807	Fleurs de Zermatt				hotel	41	3920	Unterer Mattenweg	
+way	295875971	45.9932424	7.7530209	Riffelhaus 1853				hotel				
+way	569323858	46.0261504	7.7501124	Camping Zermatt				hotel	17	3920	Spisstrasse	
+way	795127606	46.0164287	7.7430165	Cassa Vanessa				hotel	130	3920	Oberdorfstrasse	
+way	991546040	46.0192974	7.7436745	La Vue				hotel				

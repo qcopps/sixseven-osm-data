@@ -1,0 +1,2022 @@
+@type	@id	@lat	@lon	name	admin_level	postal_code	ref:INSEE	amenity	addr:housenumber	addr:postcode	addr:street	addr:place
+relation	1			Abanilla	8		ES-MC					
+node	5033106217	38.2077605	-1.0384839	Castillo de Abanilla				museum				
+node	10244503048	38.2072342	-1.0530098	Castillo de Santa Ana				museum				
+way	29176754	38.4261535	-1.1708039	Parque Regional de Sierra del Carche				nature_reserve				
+way	515340191	38.2028960	-1.0430509	Plaza del 1º de Mayo				park				
+way	515365895	38.2076819	-1.0429236	Auditorio Municipal				theatre				
+way	1261781940	38.2073826	-1.0399714	Parque Corazón de Jesús				park				
+relation	4463977	38.6882023	-1.1523750	Zona de Especial Protección para Aves Estepas de Yecla				nature_reserve				
+relation	2			Abarán	8		ES-MC					
+node	5036798168	38.2055578	-1.4005604	Mercado de Abastos				market				
+node	5038960660	38.2184383	-1.3626326	Hotel Mesón del Oro				hotel				
+node	11778446398	38.2394054	-1.3386961	Mercadillo Semanal Hoya del Campo				market				
+way	515552683	38.2024761	-1.4013004	Plaza de Juan Belmonte				park				
+way	515591562	38.2026636	-1.3989676	Plaza de Jesús García Candel				park				
+way	515613867	38.2072361	-1.3938089	Parque Barranco del Judío				park				
+way	515613893	38.2071817	-1.4030457	Parque de las Norias				park				
+way	515618255	38.2046370	-1.4016589	Parque Paseo de la Ermita				park				
+way	515623841	38.2014761	-1.4042779	Parque Municipal				park				
+way	515826597	38.2058904	-1.3961588	Plaza de Toros de Abarán				stadium				
+way	515849276	38.2054898	-1.3972007	Teatro Cervantes				theatre				
+way	516127205	38.2018384	-1.3943095	Parque Presa del Jarral				park				
+way	607719863	38.2060075	-1.3977216	Parque Hermanos Carrasco				park		30550	Calle José Templado Fernández	
+way	607719865	38.2059448	-1.3972572	Parque Jose Templado Fernandez				park		30550	Calle José Templado Fernández	
+relation	3			Albudeite	8		ES-MC					
+way	210452930	38.0331898	-1.3927021	Albergue de Albudeite				hotel				
+way	516464113	38.0289708	-1.3804477	Parque "Mirador del Arte"				park				
+way	953824640	37.8379704	-1.3403257	Torre de Ínchola				museum				
+relation	4			Alcantarilla	8		ES-MC					
+node	1151662531	37.9722704	-1.2155411	Pensión Franco				hotel			Calle Estación	
+node	1151679633	37.9697726	-1.2121898	Centro Cultural Infanta Elena				theatre				
+node	12178922202	37.9617360	-1.2150111	Pastelería Alpaso				bakery				
+node	12840842992	37.8897862	-1.4906041	Panadería David				bakery				
+node	14208380978	37.9766335	-1.2123643	Auditorio Parque del Acueducto				theatre				
+way	33844053	37.9768855	-1.2114597	Museo Etnológico de la Huerta				museum				
+way	108313747	37.9702447	-1.2222758	Plaza de las Tres Culturas				park				
+way	108364568	37.9678188	-1.2226891	Plaza de la Libertad				park				
+way	108364572	37.9664609	-1.2169368	Plaza Félix Rodríguez de la Fuente				park				
+way	140052861	37.9775002	-1.2122366	Noria de Alcantarilla				museum				
+way	197765518	37.9623228	-1.2197036	Paseo Obispo Manuel Ureña				park				
+way	197765520	37.9630122	-1.2182552	Plaza Nuestra Señora de Lourdes				park				
+way	197766702	37.9618465	-1.2164673	Plaza de Don Quijote de la Mancha				park				
+way	207599480	37.9672209	-1.2193076	Plaza Campoamor				park				
+way	207657438	37.9707271	-1.2255467	Jardín Manos Unidas				park				
+way	207658344	37.9694512	-1.2137552	Plaza de la Constitución				park				
+way	207719499	37.9719356	-1.2071296	Plaza Escultor José Planes				park				
+way	207719501	37.9696959	-1.2077960	Plaza Escritor Gabriel Celaya				park				
+way	207719502	37.9719547	-1.2064042	Plaza Miguel Ángel Blanco				park				
+way	207719503	37.9702350	-1.2070445	Plaza Poeta Miguel Muñoz Hidalgo				park				
+way	207747669	37.9764778	-1.2121025	Parque del Acueducto				park				
+way	207748699	37.9714064	-1.2175079	Plaza Pepe de la Pequeña				park				
+way	214852856	37.9790894	-1.2130191	parque agua salada				park				
+way	489453183	37.8892899	-1.4899384	Bajo el Cejo				hotel		30848	Calle el Paso	
+way	546383614	37.9730453	-1.2071909	Plaza de España				park				
+way	546383618	37.9729844	-1.2075111	Parque correos				park				
+way	546383621	37.9728460	-1.2072255	Parque correos				park				
+way	551232004	37.9747225	-1.2096469	Parque de la inmaculada				park				
+way	551232013	37.9723669	-1.2082394	Plaza del beato Andres				park				
+way	870856789	37.8552591	-1.5119982	Casa Forestal Fuente de Rubeos				museum				
+way	1145434864	37.8691674	-1.5211270	Zona de Acampada La Perdiz				hotel				
+way	1145438804	37.8550797	-1.5198978	Zona de Acampada Campamento de Exploradores				hotel				
+way	1239982554	38.1601309	-1.2053888	Plaza San Isidro Labrador				park				
+way	1561659293	37.9767903	-1.2114821	Museo de la Huerta de Alcantarilla				museum			avenida princi	
+relation	5			Aledo	8		ES-MC					
+node	1795151807	37.6002412	-1.6619156	Hotel Hacienda Real Los Olivos				hotel				
+node	3905513457	38.0367228	-1.8848949	Cueva Negra del Estrecho del Río Quípar				museum				
+node	3955252067	37.5841866	-1.6179422	Castillo de Felí				museum				
+node	4401884173	37.7916366	-1.5735477	Picota de Aledo				museum				
+node	4587890901	37.7950721	-1.5726803	Auditorio de Aledo				cinema				
+node	4587890909	37.7914352	-1.5732600	Castillo de Aledo				museum				
+node	6344621265	37.6469896	-1.8836287	cortijo de los cabreras				park				
+node	6344621836	37.6538373	-1.8790727	cortijo de la bodega				park				
+node	6344639983	37.6385715	-1.8809012	cortijo de las cañadas				park				
+node	6344641451	37.6405092	-1.8872708	cortijo de garrancho				park				
+node	6344647643	37.6579170	-1.8940369	cortijo de las pulgas				park				
+node	6344653662	37.6269348	-1.8598569	cortijo los guebarsa				park				
+node	6344660200	37.6388416	-1.8622242	cortijo de los marucos				park				
+node	9568555094	37.8007603	-1.5569333	Jardines de la Santa				hotel				
+node	10247405970	37.7359819	-1.8359882	Castillo de Puentes				museum				
+way	152263927	37.8008221	-1.5578527	Casa Rural Corredor de Santiago				hotel				
+way	174514337	37.9257939	-1.8387982	Plaza de Doña Inés				park				
+way	182705656	37.7966493	-1.5726907	Parque Juan Pablo II				park				
+way	183291009	37.7916902	-1.5730116	Iglesia Santa María La Real				museum		30859	Plaza del Ayuntamiento	
+way	461405407	37.7940089	-1.5716637	El Cejo				park				
+way	461405414	37.7958213	-1.5745013	Parque de los columpios				park				
+way	463516707	37.7976178	-1.5730791	Jardín Juan Pablo II				park				
+way	569136693	37.7984621	-1.5748565	Paseo de Nuestros Mayores				park				
+way	877672232	37.8416580	-1.8761047	Parque Centro Salud				park				
+way	877674779	37.8439908	-1.8764687	Plaza Iglesia				park				
+relation	6			Alguazas	8		ES-MC					
+node	6274849566	38.0507195	-1.2418499	Panaderia Loli				bakery				
+node	10543003712	38.0448339	-1.2271053	Museo Etnográfico				museum				
+way	210215874	38.0521997	-1.2454295	Albergue de Alguazas				hotel				
+way	210220204	38.0522610	-1.2452855	Mercado Semanal de Alguazas				market				
+way	217689212	38.0448793	-1.2271319	La Torre Vieja				museum				
+way	513052579	38.0502117	-1.2441992	Cine-Teatro ''IV Centenario''				theatre	28	30560	Calle Comandante Lozano	
+way	545086197	38.0499046	-1.2427110	Plaza del Doctor Sánchez Cañas				park				
+way	557040202	38.0524982	-1.2535038	Parque del Cementerio				park				
+way	557040860	38.0536200	-1.2487294	Plaza de la Molineta				park				
+way	682831158	38.0530988	-1.2394429	Parque Europa				park				
+way	682831301	38.0558156	-1.2526656	Parque del Reloj de Sol				park				
+way	682839583	38.0519915	-1.2487036	Plaza de Paco Serna				park				
+way	682851063	38.0518171	-1.2507151	Plaza de la Libertad				park				
+way	737850727	38.0536082	-1.2533661	Parque Natural La Pinada				park				
+way	737853969	38.0578149	-1.2524184	Parque de la Constitución				park				
+way	797376779	38.0518338	-1.2407720	Parque del Tirachinas				park				
+way	904713954	38.0501180	-1.2424438	Plaza del Misionero Fernando Bermúdez				park				
+way	1131164286	38.0503376	-1.2411486	Iglesia Parroquial San Onofre				museum				
+way	1571595906	38.0538150	-1.2419533	Parque del Doctor Joaquín Chazarra Fuster				park				
+way	1571595924	38.0514155	-1.2413499	Plaza del Presidente Adolfo Suárez				park				
+way	1571749342	38.0500218	-1.2444312	Plaza de la Purísima				park				
+relation	7			Alhama de Murcia	8		ES-MC					
+node	8694232974	37.8472415	-1.4262409	Rosi				bakery				
+node	8774028428	37.8494941	-1.4274690	Heladería Artesana La Rambla				ice_cream				
+node	8774028435	37.8514771	-1.4259731	Confitería Pastelería Fernando				bakery				
+node	8774028439	37.8510714	-1.4294624	Panadería Carreño				bakery				
+node	8778786532	37.8443205	-1.4272884	Panadería Repostería El Chicharra				bakery				
+node	8792582847	37.8510459	-1.4231338	Heladería Garrigós				ice_cream				
+node	9079200973	37.8538457	-1.4239873	Castillo de Alhama				museum				
+node	9205439887	37.8491236	-1.4258440	Dulce Maribel				bakery				
+node	9205439891	37.8508173	-1.4245621	Panadería Carreño				bakery				
+node	9205439901	37.8508146	-1.4246500	Panadería Pastelería Rosi				bakery				
+node	9341095886	37.8526363	-1.4246956	Baños Termales de Alhama				museum				
+node	10271042595	37.6371107	-1.4304952	Castillo de La Majada				museum				
+node	10791254332	37.8526210	-1.4248615	Museo Arqueológico Los Baños				museum				
+node	12324046339	37.8476872	-1.4194585	Vicente				bakery	29		Calle Numancia	
+way	127723669	37.8501957	-1.4260306	Parque Municipal La Cubana				park				
+way	127723692	37.8495360	-1.4238379	Jardín de Los Pinos				park				
+way	127727723	37.8513901	-1.4245830	Jardín de los Patos				park				
+way	127727724	37.8511919	-1.4191800	Jardín de la Ermita de El Calvario				park				
+way	127727725	37.8518124	-1.4283900	Plaza de las Américas				park				
+way	127728648	37.8536159	-1.4195974	Jardín de Cervantes				park				
+way	127733928	37.8520155	-1.4274579	Paseo de los Mártires				park				
+way	127736774	37.8481975	-1.4296095	Jardín de San Cristóbal				park				
+way	212503122	37.8506299	-1.4246047	Mercado de Abastos				market				
+way	294796910	37.8533056	-1.4159324	Jardín Simón García				park				
+way	427985683	37.8422592	-1.4318996	Plaza del Madroño				park				
+way	510475426	37.8531533	-1.4261241	Plaza Vieja				park				
+way	510530892	37.8558460	-1.4286538	Plaza de Fernán Núñez				park				
+way	510734055	37.8512085	-1.4261696	Plaza de la Constitución				park				
+way	511012851	37.8504336	-1.4333600	Jardín de la Boquera				park				
+way	511117800	37.8438524	-1.4290283	Plaza del Ral				park				
+way	511260731	37.8511535	-1.4370364	Jardín Nueva Espuña				park				
+way	511321454	37.8498318	-1.4270649	Jardín de las Menas				park				
+way	511329934	37.8532910	-1.4267074	Plaza de El Rasico				park				
+way	511329943	37.8563487	-1.4358371	Plaza del Santo Ángel				park				
+way	511329946	37.8549031	-1.4328002	Jardín de la Fuente de Nochebuena				park				
+way	511332369	37.8463776	-1.4205494	Paseo de las Vías				park				
+way	511336386	37.8559200	-1.4091994	Jardín de las Ramblillas				park				
+way	511477328	37.8514738	-1.4249718	Teatro Cine Velasco				theatre				
+way	511548565	37.8469235	-1.4233048	Hotel Julián				hotel	35-37	30840	Avenida de Ginés Campos	
+way	511548566	37.8503807	-1.4273478	Hotel Los Bartolos				hotel				
+way	1001068061	37.8469326	-1.4306555	Jardín del Voluntariado				park				
+way	1001164391	37.8448579	-1.4314581	Jardín de Paco Rabal				park				
+way	1001177200	37.8418358	-1.4280818	Jardín del Dragón				park				
+way	1002257806	37.8549773	-1.4309176	Jardín Santa Bárbara				park				
+way	1003289482	37.8463629	-1.4275907	Jardín de Manuel el del Pino				park				
+way	1004043345	37.8507181	-1.4177850	Jardín del Palmeral				park				
+way	1007629561	37.8524166	-1.4243526	Iglesia de San Lázaro Obispo				museum				
+way	1037713486	37.8671736	-1.4245682	Sierra de la Muela				nature_reserve				
+relation	4451777	37.7965085	-1.4029329	Zona de Especial Protección para Aves Saladares del Guadalentín				nature_reserve				
+relation	12663573	37.8484982	-1.4245637	Jardín de Santa Gema				park				
+relation	13517903	37.8887979	-1.4933444	Camping Sierra Espuña				hotel		30848	Juan Bautista	
+way	1087442879	37.9010815	-1.4540810	El Mirador de Gebas				hotel				
+way	1113400709	37.8492572	-1.4346320	Jardín del Olmillo				park				
+relation	15776669	37.8983318	-1.4073347	Paisaje Protegido de Barrancos de Gebas				nature_reserve				
+relation	8			Archena	8		ES-MC					
+node	673449258	37.9214642	-1.2914840	Hotel-Restaurante Entresierras				hotel				
+node	5769186162	38.1275859	-1.3032082	Hotel Levante				hotel				
+node	5769186163	38.1278391	-1.3031868	Hotel Termas				hotel				
+node	5769186164	38.1283708	-1.3041255	Hotel León				hotel				
+node	6992302244	38.1177372	-1.3058994	Parque La Chula				park				
+node	8386481391	38.1132337	-1.2946707	Parque del Río				park		30600	Paseo del Río	
+node	10186601010	38.1142909	-1.2988804	Parque Plaza Ayuntamiento				park				
+node	10186651568	38.1124151	-1.3013521	PARQUE DE JUEGOS INFANTIL				park				
+node	10289944023	38.1243490	-1.2996188	Castillo del Cabezo del Ciervo				museum				
+way	143753940	38.1211994	-1.2936878	Museo de Archena				museum				
+way	143753945	38.1211361	-1.2933248	Plaza del Museo				park				
+way	152265253	38.1133774	-1.3091948	Parque Monolito				park				
+way	152271967	38.1178715	-1.3090050	Plaza Valle de Ricote				park				
+way	152409023	38.1136102	-1.3006504	Mercado de Abastos				market				
+way	153469059	38.1128241	-1.2973099	Jardines de Juan Pablo II				park				
+way	153904272	38.1176026	-1.3060901	Plaza La Chula				park				
+way	154035828	38.1193303	-1.3036075	Plaza de Europa				park				
+way	154153966	38.1181605	-1.2974123	Cine de Verano				cinema				
+way	154153984	38.1176951	-1.2979297	Jardinillo				park				
+way	155197739	38.1067178	-1.2870704	Plaza de la Cierva				park				
+way	155197740	38.1077662	-1.2831828	Parque La Cañada				park				
+way	155736446	38.1256758	-1.3138530	Caserío El Cobi				hotel				
+way	155736447	38.1262931	-1.3139716	Caserío El Cobi				hotel				
+way	210452605	38.0523503	-1.5750876	Albergue La Luz - Mula				hotel				
+way	657061365	38.1179468	-1.2984398	Plaza 1º de Mayo				park				
+way	657063677	38.1153536	-1.2925152	Parque el Otro Lao				park				
+way	657063684	38.1130087	-1.2952299	Parque junto a Paseo del Rio				park				
+way	657068301	38.1239195	-1.2965058	Parque polideportivo				park				
+way	657084046	38.1239408	-1.2953044	Parque polideportivo				park				
+relation	4464026	38.1625284	-1.5835862	Zona de Especial Protección para las Aves Sierra del Molino, Embalse del Quípar y Llanos del Cagitán				nature_reserve				
+way	1121683636	38.1143581	-1.2986298	Parque Plaza de España				park				
+way	1368053253	38.1176852	-1.2981621	Museo del Esparto de Archena				museum				
+relation	9			Beniel	8		ES-MC					
+node	666142937	37.8239308	-1.0011337	DoubleTree by Hilton La Torre Golf & Spa Resort				hotel	6	30709	Calle Anchoa	
+node	5319271256	38.0455636	-0.9994679	fuente de luz				park				
+node	5646641889	38.0489227	-0.9992553	Parque del Cementerio				park				
+node	5646642858	38.0465022	-1.0046484	Parque del dragón				park				
+node	5646643889	38.0468070	-1.0049333	pista futbol parque del dragon				park				
+node	5646649177	38.0492774	-0.9985547	Cancha de Tenis Parque Cementerio				park				
+node	14086240101	37.7698605	-0.7471527	San Marcos				bakery	16	30380	Gran Vía de La Manga	
+way	217857097	37.8170505	-0.9558347	Parque de Antonio Guillén Inglés				park				
+way	226559111	37.8181754	-0.9590254	Parque de la Constitución				park				
+way	327545002	38.0466553	-1.0013892	Plaza Ramón y Cajal				park				
+way	372154545	38.0476776	-1.0018226	Teatro Pujante				theatre		30130	Calle Juan Díaz	
+way	372936690	38.0483686	-0.9998631	Plaza de Europa				park				
+relation	8357004	38.0469263	-0.9962726	jardin nueva estacion				park				
+way	405308471	37.7978456	-1.0067107	Plaza del Belén				park				
+way	405397590	37.7952487	-1.0079672	Jardín Enrique Garcerán Pedreño				park				
+way	437995276	37.8007345	-0.9952123	Plaza de Colón y Balboa				park				
+way	439198025	38.0455982	-0.9995049	parque estación				park				
+way	478799430	37.7729195	-0.7423620	Playa del Pudrimel				beach				
+way	533554097	37.7625455	-0.7478681	Playa Chica				beach				
+way	550886917	37.7762855	-0.7425482	Playa del Pudrimel (norte)				beach				
+way	582046390	38.0447722	-0.9996915	Parque antigua estación				park				
+way	594311565	38.0436513	-1.0026800	Parque Rodríguez de la Fuente				park				
+way	594372095	38.0397309	-1.0097365	Plaza 11 de Marzo				park				
+way	607826970	37.7554961	-0.7428877	Playa Ensenada del Esparto				beach				
+way	902108566	37.7534403	-0.7422187	Playa Chica				beach				
+relation	10			Blanca	8		ES-MC					
+node	2433714044	38.1782741	-1.3760861	Museo y Centro de Arte de Blanca (M.U.S.A.C.)				museum				
+node	2433734092	38.1807738	-1.3788128	Zona de Baño "El Arenal"				beach				
+node	2433866803	38.1808882	-1.3783665	Zona de Baño "Las Escanales"				beach				
+node	5054283517	38.1777829	-1.3764100	Fundación Pedro Cano				museum				
+node	10458211854	38.1815714	-1.3774323	Castillo de Blanca				museum				
+way	235304861	38.1770313	-1.3743295	Museo de la Luz y el Agua				museum				
+way	235306757	38.1789449	-1.3649075	Auditorio				theatre				
+way	517758672	38.1768869	-1.3777671	Plaza de las Flores				park				
+way	517940236	38.1797521	-1.3733882	Hospedería "Conde la Vallesa"				hotel				
+way	517947442	38.1771571	-1.3684747	Parque de las Cuevas				park				
+way	517952625	38.1788112	-1.3774390	Parque Municipal				park				
+way	517952628	38.1782420	-1.3727167	Parque "La Amistad"				park				
+way	518051155	38.1795482	-1.3753382	Teatro Victoria				theatre				
+relation	11			Bullas	8		ES-MC					
+node	3647733849	38.0388530	-1.9552104	Las Tosquillas				park				
+node	4707174659	38.0195582	-1.9471531	Productos La Fuente				bakery				
+node	4707174671	38.0214979	-1.9435509	Panadería Sebastian				bakery				
+node	4707174672	38.0212982	-1.9439626	La Artesana				bakery				
+node	7743349287	38.0368030	-1.9964343	Hostal El Álamo				hotel				
+node	9160856236	38.0534401	-1.6531192	Discobar La Fortaleza				nightclub				
+node	9790620202	38.0712534	-1.9477712	Molino del Río				hotel				
+node	10182528283	38.0490486	-1.6695232	Mercado de Abastos de Bullas				market				
+node	10290061011	38.0238567	-1.6682294	Fortaleza el Castellar				museum				
+node	10737314120	38.0499295	-1.6696249	Bodegas Rosario				wine_shop	4	30180	Avenida de Murcia	
+node	10737499799	38.0483656	-1.6703642	Confitería La Torrija				bakery	2	30180	Camino Real	
+node	10737688010	38.0460163	-1.6706143	Panadería Artesanía Bollería Manolo				bakery	63	30180	Camino Real	
+node	10737698944	38.0467884	-1.6746072	Trigo y Miel				bakery	110	30180	Avenida de Cehegín	
+node	12816844318	38.0545474	-1.9630054	Hotel El Zorro				hotel		30412	Calle Paraje la Loma	
+node	13372401024	38.0496698	-1.6698582	Casa Museo de D. Pepe Marsilla				museum		30180	Calle del Rosario	
+node	13372401025	38.0509783	-1.6698512	Bodega de la Balsa y Consejo Regulador D.O. Bullas				museum	26	30180	Calle La Balsa	
+way	180399017	38.0498894	-1.6682069	Jardín Municipal "Adolfo Suárez"				park				
+way	180581775	38.0489397	-1.6727652	Jardín Puerta Ginesa				park				
+way	180589472	38.0499964	-1.6708074	Casa de la Cultura				theatre				
+way	210455467	38.0349399	-1.6695550	Albergue de Bullas				hotel				
+way	253170334	38.0458053	-1.9674985	Museo de la Música Étnica de Barranda				museum				
+way	405049519	38.0536437	-1.6585752	Jardín Don José Escribano				park				
+way	462304023	38.0500923	-1.6635898	Jardín de los Donantes de Sangre				park				
+way	462304025	38.0510874	-1.6645872	Museo del Vino				museum		30180	Avenida de Murcia	
+way	462304030	38.0359234	-1.6705949	Camping La Rafa				hotel				
+way	470062533	38.0481099	-1.6659447	Jardín Avenida de La Paz				park				
+way	550810154	38.0412166	-1.6701328	Parque de la Murta				park				
+way	550816124	38.0495512	-1.6590536	Jardín "8 de Marzo"				park				
+way	584868830	38.0453609	-1.6661947	Parque pista de baloncesto				park				
+way	754186116	38.0390331	-1.9553871	Las Tosquillas				park				
+way	1112901243	38.0802851	-1.6604827	Parque de La Copa				park				
+way	1120555945	38.0658930	-1.6738357	Palacete de Fuente La Higuera				museum				
+way	1309852929	38.0260733	-1.6734212	Monumento Natural Salto del Usero				nature_reserve				
+relation	12			Calasparra	8		ES-MC					
+node	1849715244	38.2309986	-1.6945895	Museo Arqueológico La Encomienda				museum				
+node	5062790161	38.2313691	-1.6963635	Museo del Arroz				museum				
+node	5062790172	38.2309282	-1.6943870	Sala de Exposiciones "El Comendador"				museum				
+node	5067338455	38.2309646	-1.6948924	Hotel Constitución				hotel				
+node	5067338456	38.2254074	-1.7159783	Hotel Primavera				hotel				
+node	5067338457	38.2290181	-1.6993380	Apartamentos El Corralazo				hotel				
+node	7422325394	38.2661596	-1.9815700	Castillo de Benízar				museum				
+node	10102274654	38.2301056	-1.6971658	Mercado Semanal				market				
+node	10249028919	38.2321588	-1.6929849	Castillo de San Juan				museum				
+way	79652195	38.2318133	-1.7027883	Plaza de Toros La Caverina				stadium				
+relation	4463981	38.2459767	-1.9427809	Zona de Especial Protección para las Aves Sierra de Moratalla				nature_reserve				
+relation	4464101	37.9812370	-1.7171302	Zona de Especial Protección para Aves Sierras de Burete, Lavia y Cambrón				nature_reserve				
+way	518073903	38.2303657	-1.7090997	Plaza de Clara Campoamor				park				
+way	518904757	38.2299134	-1.6976970	Plaza de Emilio Pérez Piñero				park				
+way	518913110	38.2351209	-1.6944830	Plaza del Esparragal				park				
+way	519119473	38.2338918	-1.6965362	Plaza de los Santos				park				
+way	519121668	38.2335690	-1.6937705	Teatro Abierto "El Castillo"				theatre				
+way	519126823	38.2311308	-1.6925706	Plaza de la Luna				park				
+way	519126827	38.2313399	-1.6934539	Plaza de la Orden de Malta				park				
+way	519126829	38.2280063	-1.7091335	Plaza de la Paz				park				
+way	519131440	38.2297851	-1.7051855	Parque del Prendimiento				park				
+way	519136609	38.2310981	-1.6937491	Iglesia de San Pedro Apóstol				museum				
+way	519136620	38.2273776	-1.6955001	Parque Enrique Tierno Galván				park				
+way	519138940	38.2310026	-1.6977372	Plaza de la Corredera				park				
+way	519138943	38.2308247	-1.7019616	Parque Biblioteca				park				
+way	519141379	38.2251848	-1.7041850	Parque de la Daya - Prudencio Rosique Robles				park				
+way	519149720	38.2298443	-1.6969047	Auditorio Municipal				theatre				
+way	519149721	38.2301470	-1.6980222	Auditorio "Cine Rosales"				theatre				
+way	519310749	38.2321903	-1.7091958	Parque de la Paz				park				
+way	550901735	38.2320862	-1.7019109	Parque Los Pinos				park				
+way	572390931	38.2281452	-1.7070883	Parque Médicos				park				
+way	1068617793	38.2552854	-1.7188992	Los Viveros				hotel				
+relation	13			Campos del Río	8		ES-MC					
+node	9708785227	38.0396721	-1.3538458	Juan				bakery				
+way	210449753	38.0402760	-1.3545802	Albergue de Campos del Río				hotel				
+relation	14			Caravaca de la Cruz	8		ES-MC					
+node	965896104	38.1058288	-1.8603554	Hotel Central				hotel				
+node	2532894641	38.2050738	-2.1545930	El Nevazo				hotel				
+node	3751449869	38.1066623	-1.8592262	Museo Carrilero				museum				
+node	4848220135	38.3631952	-1.7737073	EcoCenajo				hotel				
+node	5257298566	38.1099768	-1.8612207	Museo de la Fiesta				museum				
+node	6773874551	38.1057801	-1.8600429	Jijonenca				ice_cream				
+node	6773903225	38.1078874	-1.8586907	Museo de la Vera Cruz				museum				
+node	10247856074	37.9157254	-2.1300837	Castillo Poyos de Celda				museum				
+node	10297036938	38.2964709	-2.0418088	Castillo de Priego				museum				
+node	12068579138	38.1118430	-1.8614460	Plaza de Toros				stadium				
+node	12333907575	38.1034014	-1.8611844	Todopan				bakery				
+node	12398649602	38.1048391	-1.8616761	La Casa del Huerto				hotel	19		Calle Rafael Tejeo	
+node	13372400818	38.1078414	-1.8622527	Casa Museo Caballos del Vino				museum	21	30400	Calle Gregorio Javier	
+way	79659285	38.1051840	-1.8584444	Parque Ciudad Jardín				park				
+way	81420964	38.1937341	-2.1237692	Complejo Rural El Salero				hotel				
+way	136286032	38.1083956	-1.8608116	Iglesia Parroquial de El Salvador				museum	2	30400	Calle Mayor	
+way	136286033	38.1090760	-1.8603523	Teatro Thullier				theatre				
+way	210455964	38.1027520	-1.8533854	Albergue de Caravaca de la Cruz				hotel				
+way	210456127	38.1017882	-1.8783612	Albergue de Las Fuentes del Marqués				hotel				
+way	235663479	38.1112102	-1.8615667	Parque del Egido				park				
+way	333831123	38.1032211	-1.8789873	Fuentes del marqués				park				
+way	371581875	38.1066151	-1.8593133	Plaza Escultor José Carrilero				park				
+way	371581876	38.1027824	-1.8600501	Plaza de Los Templarios				park				
+way	372228530	38.1019048	-1.8589684	Plaza Cardiólogo Martínez Elbal				park				
+way	547739702	38.1125537	-1.8587302	Parque Cementerio Viejo				park				
+way	550879207	38.1111736	-1.8638193	Parque María Federa				park				
+way	550904108	38.1045728	-1.8627114	Plaza San Juan de la Cruz				park				
+way	551067586	38.1100357	-1.8613245	Museo de la Fiesta				museum				
+way	551163938	38.0954909	-1.8903473	Hotel El Llano				hotel				
+way	551415585	38.1081626	-1.8599403	Museo Arqueológico La Soledad				museum				
+way	599651474	38.1003228	-1.8643736	Plaza Meny				park				
+way	599651812	38.1002055	-1.8669947	Parque Malecón				park				
+relation	10002157	38.1078568	-1.8585010	Santuario de la Vera Cruz				museum	9	30400	Cuesta del Castillo	
+way	881581332	38.0987723	-1.8635393	Pedro García Esteller				park				
+way	1019960540	38.1032579	-1.8637121	Plaza Huerto de los Frailes				park				
+way	1019960547	38.1036977	-1.8625945	Parque Juan Pablo II				park				
+way	1120734370	38.1092249	-1.8651024	Auditorio de Caravaca				theatre				
+way	1309856012	38.0762673	-1.8784384	Monumento Natural Capa Negra de Caravaca de la Cruz				nature_reserve				
+way	1568217942	38.1056515	-1.8724430	Parque de Mayrena				park				
+way	1568230621	38.1074471	-1.8624729	Huertos del Vicario				park				
+relation	15			Cartagena	8		ES-MC					
+node	499413163	37.6820706	-1.1474493	Hakuna Matata				hotel				
+node	621469604	37.6164159	-0.9823554	Neocine Mandarache				cinema				
+node	1310518044	37.7484305	-0.7387386	Luabay Abity Spa				hotel				
+node	1344530299	37.5820508	-0.9781805	Batería de Santa Ana Acasamatada				museum				
+node	1494174400	37.6044626	-0.9913168	Nuevo Teatro Circo				theatre			Calle Tolosa Latour	
+node	1830437406	37.6478914	-0.7161229	Hotel Los Delfines				hotel				
+node	1875062651	37.6471483	-0.7172122	Hotel Las Gaviotas				hotel				
+node	2126831616	37.6050256	-0.9859124	Museo de Artillería				museum				
+node	2126831619	37.5978121	-0.9872294	Museo Naval				museum				
+node	2306953554	37.6262798	-0.9503653	Neocine Espacio Mediterráneo				cinema				
+node	2349317414	37.5989044	-0.9853505	Museo del Teatro Romano				museum	9	30201	Plaza del Ayuntamiento	
+node	2463679662	37.6142774	-0.9953144	Escudo de Cartagena				museum				
+node	2531448979	37.6288084	-1.0406669	Panadería Hnos. Heredia				bakery				
+node	2531485641	37.6295423	-1.0451099	Casa de Cultura - AVV Molinos Marfagones				theatre				
+node	2531487890	37.6265440	-1.0337342	Hotel El Cielo				nightclub				
+node	2661189164	37.6539041	-0.8897816	Campomar				hotel				
+node	2692606529	37.6678760	-0.7325435	Ona Marina Arpón				hotel	48	30380	Polígono Calnegre	
+node	2769465195	37.6218692	-0.9994563	Manolo				hotel				
+node	2771181520	37.6020652	-0.9874834	Llaollao				ice_cream	7	30201	Calle Puerta de Murcia	
+node	2771181525	37.6003800	-0.9863524	smöoy				ice_cream	22	30201	Calle Mayor	
+node	2784433301	37.6021040	-0.9831087	Augusteum				museum				
+node	2787840276	37.6111185	-0.9897817	Jijonenca				ice_cream				
+node	2810777608	37.6510130	-1.1150744	Museo Etnográfico del Campo de Cartagena				museum				
+node	2861187117	37.6307551	-0.7075234	Mercadillo de Cabo de Palos				market		30370		Explanada CC Las Dunas
+node	2950016079	37.6041592	-0.9907700	Hotel B&B Cartagonova				hotel				
+node	3018448897	37.6501482	-0.7171123	Pedregal				bakery				
+node	3018448898	37.6499816	-0.7169889	Pedregal				bakery				
+node	3054942796	37.6918198	-1.0711038	Llampos				bakery				
+node	3065041016	37.5810550	-1.0185903	Batería de la Parajola				museum				
+node	3065041017	37.5878567	-1.0405093	Batería de Roldán				museum				
+node	3065082021	37.5857491	-0.9857317	Centro de Interpretación de la Arquitectura Defensiva de Cartagena				museum				
+node	3065082026	37.5840976	-0.9899374	Cuartel defensivo y baterías General Fajardo				museum				
+node	3065085318	37.5877301	-0.9752121	Batería de San Leandro				museum				
+node	3350597017	37.6124640	-0.9881146	San Fulgencio				bakery				
+node	3354193441	37.6141344	-0.9911940	Ciudad Jardín				bakery				
+node	3377993606	37.6049970	-0.9911159	Panadería Pedregal				bakery			Calle Tolosa Latour	
+node	3378083776	37.6024232	-0.9873758	Confitería Pani				bakery			Calle Morería Baja	
+node	3378083778	37.6021133	-0.9849055	Pensión Balcones Azules				hotel	12	30201	Calle Balcones Azules	
+node	3469680783	37.6283731	-0.9516740	Sala Budokan				nightclub				
+node	3628671121	37.6340857	-0.7077689	Cabo Palos Club				nightclub				
+node	3670661574	37.6065367	-0.9860688	Mr. Baker Café				bakery			Paseo de Alfonso XIII	
+node	3672042409	37.6019111	-0.9873447	Rivareno Gelato				ice_cream	3	30201	Calle Puerta de Murcia	
+node	3905429443	37.6326277	-0.8207837	Cueva Victoria				museum				
+node	3922173073	37.6003277	-0.9821226	Centro de Interpretación de la Historia de Cartagena y de la Cartagena Medieval				museum				
+node	3922173074	37.6005629	-0.9840383	Sala 101				nightclub				
+node	4227093289	37.7167752	-0.9204115	Panadería Escudero				bakery			Calle la Iglesia	
+node	4229640136	37.6296665	-0.9874790	Panadería La Campesina				bakery	93		Vereda de San Félix	
+node	4244746689	37.6191308	-0.9946784	El horno de San Miguel				bakery				
+node	4325558525	37.6000063	-0.9861472	Reina Sofía				ice_cream	14	30201	Calle Mayor	
+node	4326656036	37.6033091	-0.9877708	Las Tartas de Julita				bakery	4	30201	Calle Santa Florentina	
+node	4327071940	37.6092971	-0.9831119	Panadería Loli				bakery	38		Calle Tierno Galván	
+node	4718797331	37.6268804	-0.9228524	Museo Etnológico Municipal				museum				
+node	4722829089	37.5596683	-1.1703717	Casa de la paera				hotel	2	30868	carretera a la azohia	
+node	4808145124	37.6479842	-0.7161418	Tesy II				hotel				
+node	4956566983	37.6812865	-0.8298772	Hotel Restaurante Sol y Mar				hotel				
+node	4956570994	37.6841187	-0.8315965	Confitería Heladería Hermanos Pedregal				ice_cream				
+node	5000411934	37.6028797	-0.9804605	Panadería Maestre				bakery	12		Calle San Diego	
+node	5091934805	37.6456594	-0.8679977	Confitería Panadería Bastida				bakery				
+node	5256620761	37.6523007	-1.0139346	Avenida				ice_cream				
+node	5256620763	37.6521567	-1.0159067	La Artesana				bakery				
+node	5402670197	37.7457205	-0.7259396	Faro del Estacio				museum				
+node	5517791132	37.6816506	-0.7343363	Aparthotel Londres				hotel				
+node	5634899825	37.6314233	-0.6998213	Busquets				ice_cream				
+node	5634899826	37.6319395	-0.6995846	Busquets				bakery				
+node	5639565223	37.6318546	-0.6999235	Busquets				bakery				
+node	5639569821	37.6327347	-0.7039356	Smooy				ice_cream				
+node	5642403424	37.6317744	-0.6986874	La CDC				wine_shop				
+node	6820851005	37.6142412	-0.9892829	Panadería Gallego				bakery			Calle Almirante Baldasano	
+node	7320205485	37.6171335	-0.9919831	Panadería La Campesina II				bakery	59	30204	Calle Carmen Conde	
+node	7669689585	37.6221076	-1.0793151	Molino Viejo de Zabala				museum				
+node	9834264411	37.5747741	-1.2121882	Méndez Madrid				bakery				
+node	10102293269	37.6022556	-0.9825813	Panadería Davó				bakery				
+node	10175272463	37.6037700	-0.9845548	San Vicente				bakery				
+node	10262846221	37.6025841	-0.9786160	Castillo de Despeñaperros				museum				
+node	10268054549	37.6012092	-0.9736244	Castillo de los Moros				museum				
+node	10268205066	37.5815339	-0.9658393	Castillo de San Julián				museum				
+node	10308925017	37.6025788	-1.0087694	Castillo de la Atalaya				museum				
+node	11170767949	37.6032559	-0.9879907	Gofren Manneken.pis				ice_cream				
+node	11296234985	37.5995881	-0.9855240	Le Chaton				bakery	3	30202	Calle del Cañón	
+node	11341338869	37.6536631	-0.7207185	El Horno de Benito				bakery				
+node	11363827866	37.6036405	-0.9874916	Gelateria Tiramisu				ice_cream	14		Calle Santa Florentina	
+node	11435363298	37.6066056	-0.9858670	Paseo Panadería Artesanal Cartagena				bakery	16		Paseo de Alfonso XIII	
+node	11659739786	37.6107738	-0.9896904	Maype Horno				bakery				
+node	12071409906	37.6018499	-0.9850604	La Casa De Las Flores				hotel	21		Calle Honda	
+node	12209098311	37.6773168	-0.8285167	The store Mar de vinos Vinoteca				wine_shop				
+node	12771732693	37.6058414	-0.9755423	Tortas Pan				bakery	2	30203	Calle Tirso de Molina	
+node	13128379073	37.6096487	-0.9904207	La Colegiala				bakery				
+node	13144836131	37.6043636	-0.9870016	Balbino Lopez				bakery				
+node	13188991070	37.6145223	-0.9911848	Sweets pompom sin gluten				bakery				
+node	13361552148	37.6027965	-0.9841601	Museo del Foro Romano				museum				
+node	13453188801	37.6902693	-1.0813985	El Mastil Camper Park				hotel				
+node	13465179195	37.7179502	-0.9203723	Puebla Nueva				bakery				
+node	13902516007	37.6038543	-0.9971721	Up! Obrador				bakery	7	30205	Calle General Barceló	
+node	13904408201	37.7129845	-0.9986591	Parque María Teresa Bastida Sáez (Maite Defruc)				park				
+node	13904408202	37.7142248	-0.9982076	Plaza de los Ginelos				park				
+node	13978184294	37.6039336	-0.9873251	Cavite				bakery				
+node	14006110101	37.6326896	-0.7039727	Jijonenca				ice_cream				
+node	14132077717	37.6314932	-0.6996591	Alpina				ice_cream				
+way	33778854	37.6128312	-0.9846457	Parque de Educación Vial				park				
+way	34108919	37.6108479	-0.9875044	Parque de Los Juncos				park				
+way	48683512	37.6031191	-0.9837061	Real Basílica de Nuestra Señora de la Caridad				museum				
+way	48683516	37.6059628	-0.9877566	Mercado de Santa Florentina				market		30201	Calle Juan Fernández	
+way	48774733	37.6026770	-0.9818982	Cine Central				cinema				
+way	48979271	37.6096698	-0.9761683	Campo de Fútbol Mundial 82				stadium				
+way	50824436	37.5856205	-0.9857942	Fuerte de Navidad				museum				
+way	56061892	37.5983155	-0.9884478	Sala Isaac Peral - Museo Naval				museum				
+way	56061897	37.5990138	-0.9863601	Hotel NH Cartagena				hotel				
+way	56061901	37.6021583	-0.9844385	Casa Maestre				museum				
+way	56061902	37.6014709	-0.9864202	Gran Hotel				museum				
+way	56061903	37.6032163	-0.9885289	Casa Pedreño				museum				
+way	56061935	37.6148084	-0.9703481	Torre Ciega				museum				
+way	56061968	37.6190740	-0.9938210	Plaza de Galicia				park				
+way	56061969	37.6191997	-0.9932359	Plaza de Galicia				park				
+way	57816681	37.6158954	-0.9777700	Plaza Alcalde Cendra Badía				park				
+way	57816921	37.6321623	-0.9809025	Plaza Láguena				park				
+way	57816922	37.6322428	-0.9793755	Plaza Misino				park				
+way	57816929	37.6317413	-0.9810203	Plaza Níspola				park				
+way	57816931	37.6325681	-0.9810888	Plaza Indina				park				
+way	57816932	37.6318378	-0.9791997	Plaza Ontura				park				
+way	57816934	37.6326763	-0.9792773	Plaza Jaldares				park				
+way	66020543	37.6490788	-1.0020243	Polideportivo Municipal San Cristóbal				stadium				
+way	66021320	37.5841581	-1.0731461	Playa de El Portús				beach				
+way	68242706	37.6081873	-1.0386534	Plaza de los Álamos				park				
+way	68242767	37.6095581	-1.0351335	Plaza Laurel				park				
+way	68242854	37.6084838	-1.0377129	Plaza Palmeras				park				
+way	68242953	37.6149481	-1.0249468	Plaza del Maestro Eugenio Sánchez Montoro				park				
+way	68243293	37.6142978	-1.0207769	Plaza de Iberoamérica				park				
+way	75757467	37.5970536	-0.7683853	Playa Parreño				beach				
+way	75757539	37.5970381	-0.7708476	Playa Parreño				beach				
+way	75757584	37.5967493	-0.7717404	Playa Parreño				beach				
+way	77213190	37.6268518	-0.9820293	Campo Municipal Barrio Peral - Lapuerta				stadium				
+way	77213278	37.6327965	-0.9982056	Plaza Leoncio Sánchez Sáez				park				
+way	77213510	37.6371974	-1.0030001	Plaza de Juan Calero				park				
+way	77213599	37.6212351	-1.0068206	Parque Juan Carlos I Rey de España				park				
+way	77213623	37.6310223	-0.9959383	Parque Antoñares				stadium				
+way	77213739	37.6182943	-0.9927534	Campo Municipal Ciudad Jardín				stadium				
+way	77213755	37.6308744	-0.9964705	Parque Antoñares				park				
+way	77519661	37.6190708	-1.0009633	Plaza Juana I de Castilla				park			Plaza Juana I de Castilla	
+way	77519671	37.6349230	-1.0133796	Plaza Pineda de Mar				park				
+way	77519812	37.6239961	-0.9889250	Plaza Sánchez Domenech				park				
+way	77519828	37.6008651	-0.9715350	Plaza Mayor				park				
+way	77519928	37.6510290	-1.0079806	Plaza de Bari				park				
+way	78326612	37.6155695	-0.9804670	Plaza Santa Rita				park				
+way	79308334	37.5875031	-0.7925714	Cala del Barco				beach				
+way	79321191	37.6010014	-0.7774600	Albergue Casa Roja				hotel				
+way	79439766	37.5912301	-0.7880775	Las Cañas				beach				
+way	79439804	37.5901577	-0.7885979	Cala Golera				beach				
+way	80650011	37.6333226	-0.6897632	Cala Fría				beach				
+way	83250587	37.6030346	-0.9807555	Palacio de Aguirre				museum				
+way	84541113	37.6001760	-0.9865352	Palacio de Casa Tilly				museum				
+way	84541151	37.5977975	-0.9782987	Auditorio y Palacio de Congresos El Batel				theatre				
+way	106365130	37.7091195	-0.9972479	Parque del Puente				park				
+way	106365924	37.7100046	-0.9917664	Plaza San Pedro				park				
+way	106366543	37.7052967	-0.9870300	Plaza Milano				park				
+way	111417884	37.6442428	-1.0009114	Plaza de la Balsa				park				
+way	111417945	37.6446709	-1.0022962	Plaza del Aloe				park				
+way	113960372	37.6223069	-0.9901259	Parque de la Roca				park				
+way	115321814	37.7042291	-1.0502704	Plaza de Rosario Pedreño Clemente				park				
+way	116160762	37.7413660	-0.7380178	Mercadillo de Tomás Maestre				market				
+way	118711448	37.5773083	-0.8765941	Playa de El Gorguel				beach				
+way	118711454	37.6069117	-1.0748853	Plaza de María Andua				park				
+way	121534521	37.6360631	-0.7069771	Plaza de las Galeotas				park				
+way	121534572	37.6425754	-1.0105856	Plaza Puerto Rico				park				
+way	124540464	37.5840594	-1.0679057	TAIGA Costa Cálida				hotel				
+way	130546897	37.6052337	-0.7264732	Cala Arturo				beach				
+way	131391529	37.6104310	-1.0112745	Plaza Marqués de Villalba				park				
+way	132533967	37.6096854	-0.9960487	Estadio Municipal Cartagonova				stadium				
+way	133150552	37.6416379	-1.0019703	Calle Blanes				park				
+way	133622466	37.5922382	-0.7866920	Cala del Cuervo				beach				
+way	144828823	37.6186911	-1.0010031	Plaza Doña Urraca				park				
+way	144828825	37.6260824	-1.0032496	Plaza San Valentín				park				
+way	148054082	37.5794938	-1.0327696	Playa de Fatares				beach				
+way	148054110	37.5806479	-1.0125230	Playa de la Parajola				beach				
+way	150009423	37.5410756	-1.1523208	Cala Cerrada				beach				
+relation	399402	37.5988694	-0.9826973	Servicios Generales de la Armada				museum				
+relation	1895545	37.6440818	-1.0115358	Plaza de la Infanta Doña Cristina				park				
+way	167956766	37.6412194	-0.7642772	Cine Sirena				cinema				
+way	170516784	37.6636242	-0.7208718	Hotel Servigroup Galúa				hotel				
+way	177062323	37.5487652	-1.1268391	Cala Salitrona				beach				
+way	177065439	37.6034055	-1.0003255	Jardín subida a la mina				park				
+way	181831676	37.6685090	-0.9564400	Plaza Romería del Pasico				park				
+way	184767246	37.5948875	-0.7801366	Cala de Huncos				beach				
+way	188507109	37.6501731	-0.7193148	Cine IMF La Manga				cinema				
+way	211244200	37.6299613	-0.8489223	Mina Blanca				museum				
+way	211244973	37.6318227	-0.8548939	Mina Las Matildes				museum				
+way	216269479	37.6641233	-0.7341228	Gollerón				beach				
+way	220967215	37.6089630	-0.9734886	Parque García Pagán				park				
+way	221608838	37.6184600	-0.9871417	Plaza Antonio Piñana Segado				park				
+way	222138472	37.6477073	-0.7810139	Plaza Celacanto				park				
+way	222139222	37.6472969	-0.7768911	Plaza Virgen del Rocío				park				
+way	222139498	37.6483447	-0.7831085	Plaza del Pescador				park				
+way	223002266	37.5537470	-1.1263387	Cala del Pozo de la Avispa				beach				
+way	223002267	37.5622099	-1.1200986	Cala del Bolete Grande				beach				
+way	223141789	37.5658184	-1.1137243	Cala del Bolete				beach				
+way	223141791	37.5422399	-1.1641890	Cala Muñoz				beach				
+way	223141792	37.5418193	-1.1610560	Cala Tocino				beach				
+way	223141794	37.5439055	-1.1676006	Cala del Carracón				beach				
+way	223412454	37.6192602	-1.0169885	Parque Bda. San José Obrero				park				
+way	223858697	37.6172257	-0.9554395	Posadas de España				hotel		30353	Avenida de Luxemburgo	
+way	224093424	37.6347375	-1.0018737	Plaza Cánovas del Castillo				park				
+way	224093425	37.6344285	-1.0054921	Palacio de los Marqueses de Fuente Sol				museum				
+way	224162264	37.6030971	-0.9808599	M.U.R.A.M.				museum				
+way	224234386	37.6121684	-0.9764369	Hotel NH Campo de Cartagena				hotel				
+way	224287064	37.6022923	-0.9828397	Residencia Universitaria Calle Caballero				hotel				
+way	224491297	37.6430134	-0.7117788	Hotel Entremares				hotel				
+way	224933275	37.6493770	-0.8657108	Teatro Circo Apolo				theatre				
+way	224968006	37.6061403	-0.9826432	Sercotel Carlos III				hotel				
+way	224968007	37.6064845	-0.9826302	Best Western Alfonso XIII				hotel				
+way	224969271	37.6033848	-0.9787284	Hotel Los Habaneros				hotel				
+way	224971164	37.6016964	-0.9864104	Hotel Cartagenera				hotel				
+way	224971166	37.5993318	-0.9867014	Pensión Isabelita				hotel				
+way	224971167	37.6017049	-0.9856836	Palacio Molina				museum				
+way	224982627	37.6186637	-0.9975942	Pensión la Purísima				hotel				
+way	224984783	37.6048567	-0.8029181	Hotel La Manga Club Príncipe Felipe				hotel		30389		
+way	225751429	37.6071508	-0.9907681	Casa Zapata				museum				
+way	225787569	37.6025372	-0.9964579	Parque de Luis Acosta Muñoz				park				
+way	226000065	37.6000820	-0.9808623	Museo-Refugio de la Guerra Civil				museum				
+way	226855245	37.6000284	-0.9863849	Casa Cervantes				museum				
+way	228056131	37.6780569	-1.0243190	Plaza Juan Cegarra Saura				park				
+way	228056136	37.6768856	-1.0243849	Plaza Isidoro Valverde				park				
+way	228056156	37.6784464	-1.0232878	Plaza Cruz Gloriosa				park				
+way	228433687	37.6272844	-0.8366597	Estadio Ángel Celdrán				stadium				
+way	228600558	37.6025439	-0.9131604	Campo Municipal El Secante				stadium				
+way	232438275	37.6284809	-1.0435462	Plaza Puerto Leda				park				
+way	232438277	37.6311680	-1.0463679	Plaza Puerto Paniza				park				
+way	232438278	37.6284065	-1.0446405	Plaza Puerto Príncipe				park				
+way	232454208	37.6319088	-1.0426583	Campo Municipal de Fútbol José Samper				stadium				
+way	232483704	37.6903599	-1.0728199	Plaza Luis Guasch				park				
+way	232835517	37.6900082	-1.0657747	Plaza de la Purísima				park				
+way	232835562	37.6891100	-1.0670450	Plaza de la Suiza				park				
+way	232835585	37.6926392	-1.0684216	Plaza de Ginés Hernández Otón				park				
+way	236475915	37.6168539	-1.0247917	Campo Municipal La Vaguada				stadium				
+way	236554733	37.6203839	-0.9914922	Parque de La Rosa				park				
+way	236558070	37.6221429	-0.9973928	Parque José Cano				park				
+way	237157410	37.6207053	-0.7091057	Cala del Descargador				beach				
+way	238127736	37.6643371	-1.0100649	Plaza Aparejos				park				
+way	238382550	37.7205504	-0.9191497	Plaza la Capellana				park				
+way	238382561	37.7197733	-0.9222708	Plaza de los Pañeros				park		30395	Calle Geógrafo	
+way	238382576	37.7176611	-0.9226074	Plaza Vicente López Meseguer				park				
+way	240618071	37.6864992	-0.9584727	Calle Tilo				park				
+way	242869721	37.6023863	-0.9852460	Barrio del foro Romano				museum				
+way	243284499	37.6562317	-1.0143199	Parque Exploradores de la Región de Murcia				park				
+way	243348149	37.6355014	-1.0105970	Plaza de la Hispanidad				park				
+way	243348948	37.6489527	-1.0078634	Huerto de Las Bolas				park				
+way	243494454	37.6000483	-0.9819707	Parque Torres				park				
+way	245359002	37.6266180	-0.9983700	Parque Trece de Septiembre				park				
+way	259648144	37.6046549	-0.9125439	Parque de Zaraíche				park				
+way	259648145	37.6076510	-0.9136570	Plaza del Doctor D. José Gutiérrez Meca				park				
+way	261676929	37.6047234	-0.9905226	Casa Dorda				museum				
+way	261676930	37.6001172	-0.9850139	Casa Clares				museum				
+way	263063351	37.5810071	-1.1964706	Camping Los Madriles				hotel				
+way	263845940	37.5984964	-0.9771627	Jardines del Auditorio				park				
+relation	2115920	37.6489814	-0.7198416	Puerto Bello				beach				
+relation	3653832	37.6673028	-0.7259838	Playa Calnegre				beach				
+relation	3234628	37.5696793	-1.0982251	Islas e Islotes del Litoral Mediterráneo				nature_reserve				
+way	268278973	37.6311102	-0.9908033	Parque Diego Calvo Clemente				park				
+way	268615427	37.6281809	-0.9872043	Plaza Constitución				park				
+way	269051315	37.6285276	-0.9920377	Plaza Buhardilla				park				
+way	269192008	37.6032720	-0.9854541	Parque Arqueológico El Molinete				park				
+way	272173745	37.6251167	-0.9867747	Villa Esperanza				museum				
+way	273158456	37.6075803	-0.9431595	Plaza Reyes Católicos				park				
+way	273166151	37.6639329	-1.0075912	Plaza de los Reyes Godos				park				
+way	273175466	37.5986336	-0.9699722	Museo del Vidrio				museum				
+way	273482253	37.6898418	-1.0707618	Plaza de los Bernales				park				
+way	273482945	37.6908596	-1.0709294	Plaza de la Iglesia				park				
+way	273536390	37.6924920	-0.9628343	Plaza Andrés Imbermón				park				
+way	273615594	37.6028967	-0.9790708	Loop INN				hotel				
+way	273679465	37.6153778	-0.9938408	Museo Arqueológico Municipal Enrique Escudero de Castro				museum				
+way	273716363	37.6662828	-0.9543315	Plaza Beethoven				park				
+way	273741829	37.6666779	-0.9569085	Plaza Pedro Martínez Garre				park				
+way	273859720	37.5991343	-0.9845306	Catedral de Santa María				museum				
+way	275251406	37.6356677	-1.0000792	Plaza de la Trinidad				park				
+way	276459278	37.6507992	-1.1148904	Conjunto Escénico Los Puertos				theatre				
+way	277922757	37.6088663	-0.9825026	Parque Sauces				park				
+way	282181427	37.6339385	-0.6954265	La Galera - Isla del Pato				beach				
+way	282181691	37.6299301	-0.6956967	El Cañonero				beach				
+way	282181693	37.6300437	-0.6943750	Cala Botella				beach				
+way	282183801	37.6265516	-0.7115552	Cine Cabo de Palos				cinema				
+way	289893793	37.5819534	-1.0684942	Playa de La Morena				beach				
+way	289991560	37.5977286	-0.9809189	Museo Nacional de Arqueología Subacuática				museum				
+way	289993002	37.6559802	-0.7226089	Hotel Cavanna				hotel				
+way	293764441	37.6182827	-0.7141213	Cala Reona				beach				
+way	294012524	37.6838614	-0.8309491	Playa de Los Urrutias				beach				
+way	300560856	37.6111930	-0.9968575	Parque La Rambla				park				
+way	303811415	37.6040954	-0.9786579	Centro de Interpretación de la Muralla Púnica				museum				
+way	303960793	37.6051997	-0.9839990	Plaza Doctor Vicente García Marcos				park				
+way	304116559	37.6033774	-0.9671755	Parque de los Olivos				park				
+way	305418234	37.6132520	-0.9827624	Parque Ensanche				park				
+way	320711255	37.6048198	-0.9866596	Parque Maestranza de Artillería				park				
+way	330036682	37.6732858	-0.8233556	Playa Perla de Levante				beach				
+way	331680022	37.6896716	-1.0776746	Estadio Luis Guarch				stadium				
+way	331682656	37.6213267	-0.7736098	Campo Municipal Los Belones				stadium				
+way	331684096	37.6153295	-0.9814240	Campo Municipal López Belmonte				stadium				
+way	345583204	37.6127594	-0.9891667	Plaza de las Salesas				park				
+way	350221547	37.6643053	-1.0050360	Plaza Azadón				park				
+way	350221549	37.7166787	-1.0521807	Plaza de las Mujeres				park				
+way	351704120	37.6214432	-0.8357644	Plaza Rodríguez de la Fuente				park				
+way	356629414	37.6546999	-0.7202015	Parque Jessica				park				
+way	357514388	37.6262812	-0.7168868	Trips Summer Club				nightclub				
+way	358506218	37.5686709	-1.1024090	Cala Aguilar				beach				
+way	359424073	37.6074286	-0.7198801	Cala de los Dentoles				beach				
+way	359427729	37.6124752	-0.7172470	Cala Cocón				beach				
+way	367853460	37.6013296	-0.9814224	Mercado Gisbert				market				
+way	369387310	37.6001061	-0.9752036	Plaza del Pescador				park				
+way	369431930	37.5981073	-0.9727042	Plaza de La Marina				park				
+way	369710046	37.6252347	-0.9964471	Plaza del Hospital				park				
+way	369935881	37.6251196	-1.0021612	Plaza de los Propietarios				park				
+way	370438682	37.6338069	-0.9988676	Parque de Escipión				park				
+way	371892792	37.6658666	-0.9558399	Plaza Pedro Lloris Roca				park				
+way	374809438	37.6356412	-1.0038699	Plaza Ángel Valverde				park				
+way	376557894	37.6049076	-0.9925560	Plaza del Aprendiz				park				
+way	388553468	37.6650877	-0.9555244	Plaza de la Virgen				park				
+relation	1795778	37.5983116	-0.7533303	Playa Larga				beach				
+relation	2902373	37.6668294	-0.7325584	Cala del Pino				beach				
+relation	3974792	37.6394727	-0.7078768	Amoladeras				beach				
+relation	3974803	37.6613627	-0.7298258	Isla del Ciervo				beach				
+relation	4470392	37.5706788	-1.0416901	ZEPA Isla de Las Palomas				nature_reserve				
+relation	3974827	37.6443050	-0.7220177	El Vivero				beach				
+relation	5326786	37.6730525	-0.7288534	Playa Banco del Tabal				beach				
+relation	5334611	37.6851628	-0.7376741	Playa Lebeche				beach				
+relation	5334612	37.6689944	-0.7330808	Playa de la Isla				beach				
+relation	5596650	37.6372405	-1.0063734	Plaza Virgen de los Dolores				park				
+way	400786202	37.5737070	-1.2091220	La Caleta				beach				
+way	401099395	37.5753227	-1.2175714	Playa del Corral				beach				
+way	402868991	37.5740486	-1.1995255	IMAS Las Colonias				hotel				
+way	417695892	37.6247811	-0.9919613	Plaza de Nicomedes Gómez Sánchez				park				
+way	422736349	37.6646804	-1.0075550	Plaza de Diego Bruno Coneja				park				
+way	456257386	37.7118677	-0.9949149	Plaza Mayor				park				
+way	458730344	37.7079572	-0.9939261	PLAZA DE LA ARENA				park				
+way	462321068	37.5400655	-1.1206149	Batería de Castillitos				museum				
+way	475190005	37.6891507	-0.9583994	Plaza José Mora Hernández				park				
+way	481913409	37.6088230	-0.9423506	Plaza de Francisco Abellán Caravaca				park				
+way	487657009	37.5530828	-1.1699659	Plaza de Juan Paredes				park		30868	Plaza de Juan Paredes	
+way	488673790	37.5740945	-1.2094068	Plaza del Mar				park				
+way	489466133	37.6928255	-1.0669234	Centro de Tradiciones Rurales				museum				
+way	495380026	37.6124231	-0.8079776	Las Lomas Village				hotel		30389		
+relation	4470299	37.5712862	-0.9132142	Zona de Especial Protección para Aves Sierra de La Fausilla				nature_reserve				
+relation	2116181	37.6651279	-0.7243982	Playa de Monteblanco				beach				
+way	550871503	37.6816613	-1.0293709	Plaza de la Iglesia				park				
+way	551079835	37.6781343	-0.7339035	Plaza De Castillos De Mar				park				
+way	551147524	37.6884395	-0.7374620	Poseidón La Manga Hotel & Spa				hotel				
+way	552167135	37.7390648	-0.7385586	Parque del Paquebote				park				
+way	552462461	37.6787614	-0.7324500	Plaza Urbanización Castillos de Mar				park				
+way	552462793	37.6814636	-0.7356101	Plaza Urbanización Eurovosa				park				
+way	552463532	37.6711558	-0.7311204	Plaza del Zoco				park				
+way	560688523	37.5994348	-0.9832227	Auditorio Parque Torres				theatre				
+way	610043997	37.6126041	-1.0091231	Parque Antonete Galvez				park				
+way	628535416	37.6919508	-1.0636165	Parque Marco Polo				park		30390	Calle Marco Polo	
+way	650719807	37.7153123	-0.9962480	PLAZA DON PEDRO FRUCTUOSO (La Brújula)				park				
+way	650719972	37.7078501	-0.9882017	PLAZA GARZA				park				
+way	650753400	37.7095344	-0.9979571	PLAZA DE LA OCA				park				
+way	650760841	37.7115011	-0.9968685	PLAZA DEL CENTENARIO				park				
+way	650762116	37.7108464	-0.9929925	PLAZA ENAMORADOS				park				
+way	650763697	37.7109611	-0.9968978	Plaza del Taibilla				park				
+way	650938588	37.7116977	-0.9928082	PLAZA DE LA IGLESIA				park				
+way	651091412	37.7049799	-0.9885390	PLAZA ANADE				park				
+way	651093063	37.6947588	-0.9928513	Plaza de la Loma				park				
+way	651220683	37.7108912	-0.9966257	PLAZA DE LA BIBLIOTECA				park				
+way	669821159	37.7058895	-1.0011518	PLAZA ESTADIO RAFAEL GARCÍA				park				
+way	670070521	37.6996645	-1.0044210	PLAZA DE LAS CASAS NUEVAS				park				
+way	684365709	37.7123359	-0.9943652	PLAZA DE LA VIRGEN				park				
+way	684366004	37.7105883	-0.9902918	plaza arami				park				
+way	684366225	37.7102521	-0.9900501	PLAZA COLIRROJO				park				
+way	706933874	37.6415688	-0.7592551	Hotel El Secreto del Agua Rooms & Suites				hotel				
+relation	9357245	37.6777283	-0.8294363	Plaza de los Navegantes				park				
+way	779193986	37.6167289	-0.9943478	Plaza Ciudad de Mula				park				
+way	820419428	37.6151609	-1.0236097	Parque de Andrés Bernabé Ballesteros				park				
+way	915769399	37.6430891	-0.7147162	Plaza Acapulco				park				
+way	992923333	37.5982038	-0.9858073	Monumento a los Héroes de Cavite y Santiago de Cuba 1898				museum				
+way	992924060	37.6001433	-0.9820366	Castillo de la Concepción				museum				
+way	1007714676	37.5970957	-0.8062354	La Quinta				hotel				
+relation	13134996	37.6405560	-0.7640708	Parque del Cine				park				
+relation	14229031	37.5896208	-0.9948206	Castillo de Galeras				museum				
+way	1180479433	37.5994087	-0.9839125	Parque de la Cornisa				park				
+way	1190574166	37.6557811	-0.7198940	Aparthotel La Mirage				hotel		30380	Urbanización Copacabana II	
+way	1239764335	37.5952518	-0.7747809	Cala del Reventón				beach				
+way	1299052977	37.6122350	-0.8103381	Ona Las Lomas Village				hotel		30389	Capa de Ponce	
+relation	1795779	37.5977374	-0.7613056	Playa Negrete				beach				
+relation	4470279	37.5909470	-1.1181602	Parque Regional Sierra de la Muela, Cabo Tiñoso y Roldán				nature_reserve				
+way	1311978534	37.6932939	-0.8378813	Playa de Punta Brava				beach				
+way	1353525179	37.6702114	-0.8240976	Occidental Mar Menor / Edificio principal				hotel		30368	Calle Ría de Noia	
+way	1371155024	37.5744377	-1.2112464	Playa Maestro Romero				beach				
+way	1371155026	37.5754407	-1.2136247	Cala Tabaco				beach				
+way	1371155027	37.5752303	-1.2148904	Cala del Contrabando				beach				
+way	1427360405	37.6131448	-1.0462672	Plaza de Ronda				park				
+way	1444006396	37.6116241	-0.9776658	Parque de San Ginés				park				
+way	1456905548	37.6029106	-0.9859425	Parque Arqueológico El Molinete				park				
+way	1456905549	37.6030554	-0.9850747	Parque Arqueológico El Molinete				park				
+relation	18169350	37.6003415	-0.7832872	Parque Regional Calblanque, Monte de las Cenizas y Peña del Águila				nature_reserve				
+way	1465121394	37.6248076	-0.9919669	Mercado de Barrio Peral				market				
+way	1465123653	37.6026774	-0.9993747	Plaza Margarita Ruiz				park				
+way	1552402703	37.6387170	-1.1205471	La Casona de Piedra				hotel				
+way	1558399181	37.6695876	-0.8256695	Occidental Mar Menor / edificio anexo				hotel		30368	Calle Ría de Noia	
+way	1561273147	37.5371610	-1.1150130	Batería del Jorel				museum				
+way	1561310658	37.5413861	-1.1301505	Batería del Atalayón				museum				
+relation	16			Cehegín	8		ES-MC					
+node	2408955563	38.0930548	-1.7967509	Don Dámaso				bakery	9	30430	Calle Carmen Conde	
+node	4840028804	38.1998807	-2.1046156	Casa Pernias				hotel				
+node	5932697368	38.0909229	-1.8006906	Parque Juan Carlos I				park				
+node	7830347242	38.0954389	-1.7972236	Escuela del Vino				wine_shop				
+node	7830971499	38.0910649	-1.7967631	Pensión España				hotel	55	30430	Carretera de Murcia	
+node	10101798474	38.0953532	-1.7954827	Heladería El Parque				ice_cream	27	30430	Gran Vía	
+node	10101798475	38.0938123	-1.7969525	Noguerol				bakery	20	30430	Gran Vía	
+node	10101798477	38.0937081	-1.7970663	Martín				bakery	18	30430	Gran Vía	
+node	10101798478	38.0935001	-1.7973158	Heladería La Jijoneca				ice_cream	14	30430	Gran Vía	
+node	10101798480	38.0935666	-1.7972474	Molokay				nightclub	14	30430	Gran Vía	
+node	10102082565	38.0927452	-1.7993275	Bodegas Carreño				wine_shop	31	30430	Carretera de Murcia	
+node	10102264593	38.0899588	-1.7959354	Panadería Del Molino				bakery	79	30430	Carretera de Murcia	
+node	10102288221	38.0906324	-1.7952050	MurciaSabor				wine_shop	31	30430	Calle del Convento	
+node	10181567904	38.0948149	-1.7939752	Mercado Semanal Cehegín				market				
+node	10238128210	38.0903959	-1.7974345	Pan Durán				bakery	1B	30430	Calle Santa Isabel	
+node	10238227010	38.0955314	-1.7956909	Panadería-Bollería Sanchezpan				bakery				
+node	10302693240	38.0614803	-1.7890924	Castillo de Alquipir				museum				
+node	10764258605	38.0974239	-1.8000949	Gorta				museum	9	30430	Calle Mayor	
+way	141910482	37.8442742	-1.8784930	Plaza Juan Carlos I				park				
+way	180737975	38.0944930	-1.7935521	Parque Ginés Ibáñez				park				
+way	180738042	38.0955208	-1.7942110	Parque Juan Carlos I				park				
+way	197078823	38.0393021	-1.7554958	Albergue Coto Real				hotel		30430	Cruce de la carretera de La Paca	
+way	210455647	38.0861934	-1.7914120	Albergue de Cehegín				hotel				
+way	236769349	38.0937792	-1.7982615	Mercado de Abastos de Cehegín				market	3	30430	Calle Ciudad de Mataró	
+way	317131739	38.0874247	-1.7717532	Yacimiento Arqueológico de Cabezo Roenas - Ruinas de Begastri				museum				
+relation	4464130	38.0266627	-2.0766706	ZEPA Sierra de Mojantes				nature_reserve				
+way	722155165	38.0976531	-1.7994385	Jardín El Coso				park				
+way	776821876	38.0925889	-1.7842476	Parque San Antonio				park				
+way	838750460	38.0913523	-1.7969890	Plaza de la Verja				park				
+way	842366734	38.0922425	-1.7947111	Casa de la Cultura				theatre	7	30430	Calle Begastri	
+way	843987080	38.0902101	-1.7953463	Parque en honor a la Familia Plasencia				park				
+way	843996971	38.0902526	-1.7946427	Jardín del Convento				park				
+way	877674775	37.8627566	-1.8921607	Tornajo				park				
+relation	4463988	37.8690024	-1.5574888	Parque Regional de Sierra Espuña				nature_reserve				
+way	1112353239	38.0977941	-1.8005563	Palacio de los Fajardo				museum				
+way	1112353244	38.0976239	-1.8004652	Museo Arqueológico de Cehegín				museum	1	30430	Plaza de la Constitución	
+way	1112688059	38.0949721	-1.7972042	Casa Europa				hotel	20	30430	Calle Pérez Villanueva	
+relation	17			Ceutí	8		ES-MC					
+node	5079571836	38.0779311	-1.2734314	Heladería Paquita				ice_cream				
+node	6947740179	38.0822173	-1.2727532	Parque Las Palmeras				park				
+node	6947768030	38.0828447	-1.2718261	Parque Legazpi				park				
+node	6947812725	38.0850962	-1.2685732	Parque Villa				park				
+node	6973019482	38.0822613	-1.2728328	Parque las Palmeras				park				
+node	7011253897	38.0850264	-1.2685792	Parque Villa				park				
+node	7011253898	38.0850272	-1.2686524	Parqque Villa				park				
+node	7059563921	38.0819033	-1.2764028	Parque La Tejera				park				
+node	7116349433	38.0883323	-1.2775830	Parque Troya				park				
+node	7116359872	38.0851126	-1.2683467	Parque Villa				park				
+node	10186615186	38.0822452	-1.2726865	PALMERAS				park				
+way	167040740	38.0993996	-1.2798596	Plaza de Europa				park				
+way	167048592	38.0765220	-1.2688488	Plaza de San Isidro				park				
+way	167048868	38.0745500	-1.2722651	Plaza de España				park				
+way	167064240	38.0783065	-1.2783082	Parque de la Constitución				park				
+way	403264937	38.0861546	-1.2742652	Plaza de América				park				
+way	486663780	38.0824316	-1.2833382	Parque de El Mirador				park				
+way	494295540	38.0820184	-1.2848382	Parque de la Ermita				park				
+way	520630573	38.0823460	-1.2728249	Parque Plaza de las Palmeras				park				
+way	520776356	38.0761852	-1.2695089	Plaza del Generalife				park				
+way	520834113	38.0883617	-1.2778726	Parque de la Eneida				park				
+way	520855048	38.0811905	-1.2862569	Parque Natural de Ceutí				park				
+way	520864785	38.0813441	-1.2770744	Parque del Mercado				park				
+way	520870211	38.0721027	-1.2650394	Parque del Desierto				park				
+way	520976537	38.0788705	-1.2747272	Plaza del Sauce				park				
+way	520976539	38.0790867	-1.2756492	Prque de La Alhambra				park				
+way	520986509	38.0782249	-1.2778238	Auditorio al Aire Libre				theatre				
+way	520986530	38.0807863	-1.2717415	Parque de los Municipios				park				
+way	520992084	38.0787529	-1.2702124	Casa-Museo "Antonio Campillo"				museum				
+way	521042076	38.0777738	-1.2750433	Parque "Juan Carlos I"				park				
+way	521042090	38.0792661	-1.2818897	Parque de Educación Vial				park				
+way	521051815	38.0790165	-1.2687791	Centro de Arte Contemporáneo "La Conservera"				museum				
+way	521059797	38.0847478	-1.2685100	Hotel-Restaurante Villa Ceutí				hotel				
+way	521059798	38.0794904	-1.2727684	Museo de la Conserva Vegetal y las Costumbres "Siete Chimeneas"				museum				
+way	732598171	38.0741962	-1.2729601	Cancha de basket				park				
+way	732598499	38.0742771	-1.2731796	Campo fútbito				park				
+way	732600741	38.0851308	-1.2684397	Parque Villa				park				
+way	732601398	38.0813795	-1.2667919	Paque caravanas				park				
+way	742119487	38.0828087	-1.2718714	Parque la Casica				park				
+way	1130693591	38.3225896	-1.4321222	Fortaleza del Mayorazgo de Ascoy				museum				
+relation	18			Cieza	8		ES-MC					
+node	2433484964	38.5489822	-1.2839603	Hostal Los Badenes				hotel				
+node	5859089085	38.5495274	-1.2831772	Bodegas Delampa				wine_shop		30520	Ctra. Jumilla - Yecla, km. 79’3	
+node	9963589640	38.2369471	-1.4172855	Valencianísimos				ice_cream				
+node	9963589641	38.2388457	-1.4230225	Valencianísimos				ice_cream		30530	Plaza de España	
+node	9963589642	38.2373655	-1.4227672	Valencianísimos				ice_cream				
+node	10334327828	38.2265701	-1.4251113	Castillo de la Atalaya				museum				
+node	13372400819	38.2375324	-1.4268953	Museo de la Semana Santa				museum	7	30530	Cánovas del Castillo	
+node	13372401113	38.2367740	-1.4239411	Museo de Siyâsa				museum	17	30530	Calle San Sebastián	
+way	234365415	38.2417518	-1.4155213	Parque Príncipe de Asturias				park		30530	Avenida Diego Jiménez Castellanos	
+way	302868545	38.2386477	-1.4229464	Plaza de España				park				
+way	302882497	38.2380385	-1.4249558	Plaza Nueva				park				
+way	302893851	38.2372347	-1.4200834	Jardín del Partido				park				
+way	302893852	38.2373715	-1.4199611	Mercado Municipal de Abastos Nº2				market				
+way	302893853	38.2376526	-1.4137243	Parque de la Bola				park				
+way	302893854	38.2360941	-1.4118806	Parque de Sanz Orrio				park				
+way	303005579	38.2384586	-1.4232958	Mercado de Abastos				market				
+way	303033065	38.2391925	-1.4188713	Plaza Cortes Españolas				park				
+way	337417265	38.2367550	-1.4291061	Placeta del Santo				park				
+way	338003369	38.2417643	-1.4252045	Jardín del Amparo				park				
+way	557140531	38.2406397	-1.4220244	Museo del Esparto				museum				
+way	557141177	38.2416473	-1.4222545	Parque Medina Siyasa				park				
+way	557141178	38.2417159	-1.4221141	Auditorio Gabriel Celaya				theatre				
+way	557142846	38.2360532	-1.4331599	Museo Molino de Teodoro				museum				
+way	557382397	38.2395991	-1.4277943	Área Recreativa El Cauce				park				
+way	557382536	38.2328780	-1.4121664	Plaza del Pueblo Saharaui				park				
+way	557805858	38.2452498	-1.4363018	Parque Fluvial "La Presa"				park				
+way	561630460	38.2368417	-1.4293065	Balcón del Muro				park				
+way	561632335	38.2322367	-1.4195298	Parque Fluvial El remolino				park				
+way	566408467	38.2397205	-1.4177791	Paseo José Antonio Camacho				park				
+way	650636942	38.2397794	-1.4228834	Teatro Capitol				theatre				
+way	753353020	38.2368525	-1.4272658	Basílica Nuestra Señora de la Asunción				museum				
+way	822832542	38.2345613	-1.4168940	Jardín del Realejo				park				
+way	1024059155	38.1743331	-1.7515347	Hotel Argos				hotel				
+way	1311837731	38.6925325	-1.2918565	Monumento Natural Monte Arabí				nature_reserve				
+way	1491513539	38.2440329	-1.4087042	B&B Hotel				hotel				
+way	1491513547	38.2444045	-1.4065695	Valencianísimos				ice_cream				
+relation	19			Fortuna	8		ES-MC					
+node	4484173551	38.2085348	-1.1117746	Hotel España				hotel				
+node	5767920676	38.2077202	-1.1117363	Hotel Victoria				hotel				
+node	5767920749	38.2082061	-1.1114626	Hotel Balneario				hotel				
+node	5783619963	38.2070643	-1.1072344	Alojamientos Turísticos El Saladar				hotel		30620	Baños de Fortuna	
+node	10537548227	38.2069739	-1.1660662	Castillico de las Peñas				museum				
+relation	4461194	38.1500604	-1.1042266	Humedal de Ajauque y Rambla Salada				nature_reserve				
+relation	4464088	38.1424799	-1.4031010	Zona de Especial Protección para Aves Sierra de Ricote y La Navela				nature_reserve				
+way	521609413	38.1834238	-1.1284508	Plaza de la Cruz				park				
+way	521630000	38.1807795	-1.1216839	Plaza de la Región Murciana				park				
+way	521636870	38.1799378	-1.1221947	Plaza de la Reina Sofía				park				
+way	521636889	38.1799314	-1.1203395	Plaza de San Roque				park				
+way	521901364	38.1806336	-1.1271455	Salón de Actos Municipal				theatre				
+way	522459242	38.1821166	-1.1324812	Parque de las Palmeras				park				
+way	544194300	38.1821481	-1.1324635	Parque Nuevo				park				
+way	1099807027	38.2058613	-1.1075963	La Fuente				hotel		30620	Camino de la Bocamina	
+way	1196755391	38.1792886	-1.1269588	Plaza de Cazaubón				park				
+relation	20			Fuente Álamo	8		ES-MC					
+node	11681268077	37.7192999	-1.1716983	Panadería-cafetería El Campillo				bakery				
+way	179044361	37.5115495	-1.4006263	Playa de Puntas de Calnegre				beach				
+way	200076862	37.4834817	-1.4622428	Cala Blanca				beach				
+way	231515846	37.5090059	-1.4036069	Albergue Puntas de Calnegre				hotel				
+way	231718989	37.4924457	-1.4499690	Cala de la Gruta				beach				
+way	324101981	37.7003024	-0.7412248	Playa de Poniente				beach				
+way	512028027	37.7224394	-1.1698972	Plaza del Pósito				park				
+way	512028035	37.7226671	-1.1696080	Plaza de la Fuente				park				
+way	512028046	37.7238412	-1.1695107	Plaza de San Agustín				park				
+way	512364053	37.7142876	-1.1718993	Plaza del Olmo				park				
+way	512937662	37.7253773	-1.1693362	Plaza del Agua				park				
+way	512937663	37.7251354	-1.1692508	Casa del Agua				museum				
+way	512942207	37.7171963	-1.1745414	Parque de los Tres Bancos				park				
+way	512942215	37.7156341	-1.1777371	Parque de los Gallos				park				
+way	513047892	37.7224303	-1.1714955	Plaza de San José				park				
+way	513069235	37.7285909	-1.1682835	Museo Municipal de Fuente Álamo de Murcia				museum				
+way	513090543	37.7209125	-1.1704617	Auditorio Municipal				theatre				
+way	1122712292	37.6995204	-1.2461958	Horno de Leña				bakery				
+way	1300871179	37.7610770	-1.1910238	Ona Hacienda del Álamo				hotel	11	30320	Avenida Hacienda del Álamo	
+way	1324155380	37.4934860	-1.4480106	Cala Junquera				beach				
+way	1325618877	37.5195818	-1.3985342	Camping Playa Parazuelos				hotel				
+way	1343064079	37.5157463	-1.3977655	Playa de Puntas de Calnegre				beach				
+relation	21			Jumilla	8		ES-MC					
+node	2432124876	38.4728076	-1.3305768	Hotel Monreal				hotel	6	30520	Calle Doctor Fleming	
+node	2432134092	38.4795333	-1.3336748	Castillo de Jumilla				museum				
+node	2446965215	38.4745860	-1.3233868	Hermanos Gil				bakery				
+node	2523032651	38.4734455	-1.3223730	Naber				bakery	24		Calle Juan Ramón Jiménez	
+node	3344943364	38.4754900	-1.3216902	Los Chilines				wine_shop				
+node	3346072082	38.4741271	-1.3254807	Sala Saoko				nightclub				
+node	3358145300	38.4754916	-1.3246576	El Colchonero				bakery				
+node	3358155897	38.4745010	-1.3299736	Horno Panaderia Bolleria Arenas				bakery	28	30520	Calle Cánovas del Castillo	
+node	5319326964	38.4754006	-1.3334315	Museo Jesús Nazareno				museum		30520	Plaza de Arriba	
+node	6211190606	38.4785877	-1.3213461	Pio XII				hotel			Calle Ortega y Gasset	
+node	6564236586	38.5144794	-1.2792998	Casa Del Mar				hotel				
+node	9757851101	38.4749401	-1.3314491	Museo Etnográfico Jerónimo Molina				museum	3	30520	Plaza de la Constitución	
+node	11813339103	38.4753773	-1.3319628	Casa solariega de Pérez de los Cobos				museum				
+way	80567040	38.4782881	-1.3197390	Jardín de San Juan				park				
+way	80567102	38.4734328	-1.3285304	Jardín del Rey Don Pedro				park				
+way	80567106	38.4759764	-1.3344443	Iglesia de Santiago				museum				
+way	80567120	38.4748745	-1.3178990	Plaza de Pablo Picasso				park				
+way	80567122	38.4747437	-1.3313308	Plaza de la Constitución				park				
+way	80567142	38.4764749	-1.3216424	Jardín del Caracol				park				
+way	80595606	38.4748678	-1.3262816	Jardín de La Glorieta				park				
+way	226447373	38.4726488	-1.3274867	Plaza Guzmán Ortuño				park				
+way	226447385	38.4721095	-1.3278964	Paseo Poeta Lorenzo Guardiola				park				
+way	227324131	38.4763014	-1.3361600	Plaza de los Gastos				park				
+way	286676476	38.4745495	-1.3139201	Jardín de la 104				park				
+way	287757462	38.4780256	-1.3181584	Mercado Barrio San Juan				market				
+way	324547202	38.4768609	-1.3349496	Jardín de la Acerica				park				
+way	327614137	38.4745408	-1.3267735	Teatro Vico				theatre				
+way	382501240	38.4613508	-1.3337584	Jardín Botánico				park				
+way	550747576	38.4814808	-1.3230932	Plaza Reverendo Juan Paco Baeza				park				
+way	550750795	38.4634017	-1.3355228	Jardín de la Estacada				park				
+way	550750978	38.4634261	-1.3342369	Jardín pequeño junto al velódromo				park				
+way	613382863	38.4757398	-1.3181087	Jardín Molino de Vapor				park				
+way	613384157	38.4694188	-1.3324830	Parque de niños				park				
+way	685218176	38.4736244	-1.3267855	Mercado de Abastos				market		30520	Avenida de Levante	
+way	822305267	38.4806858	-1.3178484	Plaza de Gloria Fuertes				park				
+way	1024663945	38.4759446	-1.3336547	Museo Arqueológico Jerónimo Molina				museum		30520	Plaza de Arriba	
+way	1259350774	38.4733808	-1.3329099	Parqu infantil				park				
+way	1266215437	38.4703181	-1.3310357	Parque infantil				park				
+relation	22			La Unión	8		ES-MC					
+node	3120851624	37.6153589	-0.8729000	Centro de Interpretación Parque Minero				museum				
+node	6307723884	37.6172176	-0.8783099	Museo Minero				museum				
+node	10549082460	37.5932839	-0.8536305	Museo Arqueológico de Portman				museum				
+way	118711440	37.5802115	-0.8431715	Playa del Lastre				beach				
+way	133620398	37.5799529	-0.8657466	Playa Cola de Caballo				beach				
+way	155285317	37.6192768	-0.8827242	Plaza Arquitectos Cerdán y Beltrí				park				
+way	216256722	37.6173225	-0.8782202	Casa del Piñón				museum				
+way	216256725	37.6163130	-0.8755435	Mercado Público de La Unión				theatre				
+way	228945424	37.6370244	-0.9062900	Parque ambiental "Huerto Pío"				park				
+way	371542765	37.6293800	-0.8941718	Parque Enrique Morente				park				
+way	371542769	37.6261808	-0.8922741	Plaza Concejal José Torrente				park				
+way	508485648	37.5920748	-0.8559281	Plaza Pi y Margall				park				
+relation	23			Las Torres de Cotillas	8		ES-MC					
+node	4087651817	38.0058608	-1.2353726	Albergue Turístico de las Torres de Cotillas				hotel	100A	30565	Av. Parque Tercera Avenida	
+way	252976614	38.0156842	-1.2436256	Jardín Paco Rabal				park				
+way	252977342	38.0215441	-1.2438799	Parque Gimnasia Centro de Dia				park				
+way	252977463	38.0262886	-1.2437485	Parque de la Constitución				park				
+way	373585326	38.0229834	-1.2443912	Parque de la residencia				park				
+way	373585527	38.0196991	-1.2376099	Parque Iglesia				park				
+way	529760117	38.0166137	-1.2343447	Parque Ciudad real				park				
+way	529778842	38.0185713	-1.2352091	Parque Pulpites				park				
+way	530370700	38.0291678	-1.2410380	Plaza de la Constitución				park				
+way	530376868	38.0277905	-1.2477790	Buendia				park				
+way	530376871	38.0271106	-1.2479420	Unamuno				park				
+way	530379751	38.0261377	-1.2435744	Auditorio Municipal "Juan Baño"				theatre				
+way	530636589	38.0324904	-1.2428818	Parque Portugal				park				
+way	531084119	38.0198307	-1.2526934	Parque de la Paja				park				
+way	531324628	38.0234239	-1.2380693	San vicente				park				
+way	531527631	38.0174801	-1.2397555	Parque Valencia				park				
+way	535789916	37.9527160	-1.5080116	La Almoloya				museum				
+way	590686716	38.0215653	-1.2407634	Parque Andrés Segovia				park			Calle Andrés Segovia	
+way	900744941	37.9387233	-1.5310941	Casa de la Muela				hotel				
+way	918168968	38.0165311	-1.2380655	Parque Golden				park		30565	Calle Castellón	
+way	1053932902	38.0060020	-1.2355105	Recinto del Albergue				park				
+relation	24			Librilla	8		ES-MC					
+node	672708414	37.8872245	-1.3534486	Confitería Alegría				bakery				
+node	679671821	37.8874171	-1.3510639	Hermanos Almagro				bakery		30892	Calle Servado Garía	
+node	11268906070	37.9148959	-1.6073486	Hopedería Casas Nuevas				hotel				
+way	53499806	37.8910358	-1.3551545	Cruz del Calvario				park				
+way	53836043	37.8848580	-1.3537218	Parque del Sagrado Corazón				park				
+way	203593399	37.7302862	-1.6148302	Parque de la Salud				park				
+way	472103226	37.6745434	-1.3434121	Camposol parque				park				
+way	900449459	37.8973520	-1.6174127	Casa del Calderero				hotel				
+way	1026051760	37.6707402	-1.3565629	Hotel Sensol				hotel				
+relation	4469031	37.8076267	-1.6393510	Zona de Especial Protección para Aves Llano de las Cabras				nature_reserve				
+relation	13457393	37.8859518	-1.3580973	Auditorio Municipal de Librilla				theatre				
+relation	25			Lorca	8		ES-MC					
+node	1282685720	37.6777640	-1.6965519	Museo de Bordados del Paso Blanco				museum				
+node	1282685785	37.6784586	-1.6967312	Museo Arqueológico Municipal				museum				
+node	1282695385	37.6748833	-1.6963318	Hotel Alameda				hotel				
+node	1391223669	37.6550501	-1.7112905	Hotel Amaltea				hotel				
+node	1391223777	37.6701786	-1.6934752	Hotel Jardines de Lorca				hotel				
+node	1652907052	37.6430775	-1.9480460	El Zorro				hotel				
+node	1769053548	37.6824175	-1.6848271	Hotel Félix				hotel				
+node	1783489239	37.6347417	-1.6988977	Cine Acec Almenara				cinema				
+node	1831404221	37.6778096	-1.7045624	Parador Castillo de Lorca				hotel				
+node	2478807711	37.6884064	-1.9855115	Castillo de Xiquena				museum				
+node	2490323069	37.6446274	-1.6952443	Polipan				bakery				
+node	2498695468	37.6818080	-1.6856289	Casa Juan				hotel				
+node	3068086933	37.7923631	-1.9799615	Casa Iglesias				hotel			La Culebrina	
+node	5935507978	37.6736044	-1.6960436	Plaza de la constitución				park		30800	Alameda de la Constitución	
+node	10247528147	37.7056437	-1.9831523	Castillo de Tirieza				museum				
+node	10273256139	37.7918014	-1.9467956	Torre de Luchena				museum				
+node	10273286923	37.7026197	-1.6626987	Castillo de Carraclaca				museum				
+node	13065055457	37.6571462	-1.7099620	Sala Tropical				nightclub				
+node	13372388634	37.6729864	-1.6995974	Museo Azul de la Semana Santa				museum	2	30800	Calle Cuesta de San Francisco	
+node	13372401408	37.6711817	-1.7006185	Museo de Bordados del Paso Morado				museum				
+way	80424113	37.6776626	-1.7056813	Castillo de Lorca				park				
+way	80429318	37.6672588	-1.7042466	Parque Pepe Plazas y María Carrillo				park				
+way	112938644	37.6771231	-1.7000456	Plaza Cardenal Belluga				park				
+way	112955659	37.6774438	-1.6994418	Plaza Coros y Danza de Lorca				park				
+way	112955671	37.6763685	-1.6972209	Plaza San Vicente				park				
+way	112956367	37.6711777	-1.6988139	Plaza del Óvalo				park				
+way	112956582	37.6685645	-1.7026038	Plaza de San José				park				
+way	112962449	37.6646171	-1.7056413	Plaza de Antonio Navarro				park				
+way	112962453	37.6647569	-1.7059066	Plaza de Paco Juan Sánchez				park				
+way	112964923	37.6629461	-1.7075662	Parque de La Viña				park				
+way	112969730	37.6750778	-1.6974411	Plaza Concha Sandoval				park				
+way	112971080	37.6782834	-1.6962409	Plaza Virgen de la Amargura				park				
+way	112972463	37.6736352	-1.6983287	Plaza Calderón de la Barca				park				
+way	124433698	37.6809061	-1.6866372	Plaza del Pueblo Saharaui				park				
+way	124435017	37.6722585	-1.6949895	Parque Pediatra Diego Pallarés				park				
+way	124445842	37.6645368	-1.6961896	Plaza de la Policía Nacional				park				
+way	124455165	37.6726101	-1.6989528	Plaza de Colón				park				
+way	124462938	37.6716807	-1.6929723	Plaza Alcalde Fernando Chuecos				park				
+way	124467964	37.6798486	-1.6920552	Parque Casa Mata				park				
+way	124469548	37.6682846	-1.6869258	Plaza del Rey Sabio				park				
+way	124470689	37.6828571	-1.6839207	Plaza de los Ángeles				park				
+way	124476873	37.6679879	-1.6973660	Parque Alameda Cervantes				park				
+way	124538958	37.6764115	-1.6998915	Ayuntamiento de Lorca				museum	1	30800	Plaza de España	
+way	124538982	37.6631677	-1.6947246	Plaza Fernando Roldán Soler				park				
+way	124539367	37.6817296	-1.6955884	Plaza de la Estrella				park				
+way	124777700	37.6732372	-1.6985971	Teatro Guerra				theatre				
+way	124779627	37.6876832	-1.6902487	Campo Alfonso Embarre				stadium				
+way	124812938	37.6703587	-1.7042129	Plaza de Domingo Munuera Rico				park				
+way	125207949	37.6781491	-1.6976342	Plaza Ibreño				park				
+way	141894622	37.6388248	-1.7351812	Estadio Francisco Artés Carrasco				stadium				
+way	141909017	37.6855325	-1.6954106	Parque Diario La Verdad				park				
+way	164939190	37.6639784	-1.7024036	Plaza República de Ecuador				park				
+way	164941988	37.6695744	-1.7044274	Plaza Antonio Mota Piñero				park				
+way	165401007	37.6741911	-1.6990585	Edificio de la Comunidad de Regantes de Lorca				museum				
+way	165912916	37.6627584	-1.6955943	Plaza Escultor Dimas Morales				park				
+way	166010309	37.6818112	-1.6960959	Plaza Santísimo Cristo de la Sangre				park				
+way	169120110	37.4467068	-1.4825298	Playa del Hoyo				beach				
+way	169121410	37.4730756	-1.4686731	Playa de la Galera				beach				
+way	169121755	37.4689809	-1.4711755	Cala de las Pulgas				beach				
+way	169122908	37.4616132	-1.4764194	Playa del Pocico del Animal				beach				
+way	169122909	37.4576064	-1.4775061	Playa de la Rambla de Elena				beach				
+way	169123679	37.5054745	-1.4186540	Playa Baño de las Mujeres				beach				
+way	172709896	37.6455909	-1.7318273	Estadio Mundial 82				stadium				
+way	174245516	37.6444618	-1.7298260	Estadio de La Torrecilla				stadium				
+way	174246264	37.6431037	-1.7305329	Velódromo				stadium				
+way	178647360	37.6643333	-1.7050797	Plaza Virgen del Alcázar				park				
+way	190358697	37.6527684	-1.7128835	Discoteca Élite				nightclub				
+way	191390617	37.6585214	-1.7122678	Parque de San Antonio				park				
+way	200998402	37.6652931	-1.6972200	Plaza de las Artes Escénicas				park				
+way	234007621	37.6777130	-1.6970261	Plaza Saavedra				park				
+way	235966192	37.6760144	-1.6955867	Palacio Huerto Ruano				museum				
+relation	2647533	37.6749078	-1.6975589	Palacio de Guevara				museum				
+relation	2727632	37.6795714	-1.6968175	Antiguo Convento de la Merced				museum				
+way	402893585	37.5877777	-1.4211594	Área de Recreo				park				
+way	530662490	37.4694056	-1.7796694	La Molineta				nightclub				
+way	538859240	37.9260335	-1.5827400	Albergue de Montaña Casas Nuevas				hotel				
+way	628663865	37.6750017	-1.7040374	Parque de la Mujer				park		30800	Calle Sor Matilde García	
+way	628666501	37.6770096	-1.6981976	Plaza de Santiago				park		30800	Calle Don Juan II	
+way	628667739	37.6736327	-1.6959795	Plaza alameda de la constitución				park		30800	Alameda de la Constitución	
+way	941644128	37.6608046	-1.7087264	Parque 11 de mayo				park				
+way	1015042076	37.6866799	-1.7024278	Plaza Corazón de María				park				
+way	1123321943	37.6832090	-1.7465831	Yacimiento Arqueológico Villa Romana de la Quintanilla				museum				
+relation	3049390	37.6822848	-1.6991721	Parque de La Peñica				park				
+way	1317467846	37.6773517	-1.6980055	Plaza Hermandad de la Curia				park				
+way	1324155379	37.4677337	-1.4725911	Playa del Pozo de las Huertas				beach				
+way	1420032507	37.6788344	-1.6938258	Plaza Pintor Francisco Salinas Correas				park				
+relation	26			Lorquí	8		ES-MC					
+node	7238438456	38.0765134	-1.2440211	Museo Etnográfico Carlos Soriano				museum				
+node	10824730464	38.2994642	-1.1674020	Zona de Acampada Fuente de la Higuera				hotel				
+way	167585635	38.0795361	-1.2591747	Parque de la Constitución				park				
+way	167588349	38.0789345	-1.2516642	Plaza del Doctor Marañón				park				
+way	168013033	38.0810960	-1.2489812	Zona Verde Polacas				park				
+way	168738826	38.0855339	-1.2509760	Plaza de Miguel Hernández				park				
+way	523275229	38.0804409	-1.2559543	Plaza de Juan Carlos I				park				
+way	523278151	38.0782952	-1.2507855	FINde				park				
+way	523365628	38.0809822	-1.2503385	Plaza Altos Moros				park				
+way	523687581	38.0881462	-1.2493513	El Descanso				park				
+way	523707569	38.0883376	-1.2475385	Zona Verde				park				
+way	523711295	38.0860419	-1.2546328	Zona Verde Noria				park				
+way	524033973	38.0883161	-1.2539831	Zona de Descanso				park				
+way	524033979	38.0872143	-1.2526560	Parque La Noria				park				
+way	524033985	38.0859930	-1.2549334	Noria De Lorqui				park				
+way	524037352	38.0786030	-1.2532660	Parque de la Gimnasia				park				
+way	524049748	38.0806172	-1.2568482	Plaza del Ayuntamiento				park				
+way	524375092	38.0977166	-1.2290450	Plaza de la Virgen del Rosario				park				
+way	524619401	38.0807731	-1.2548294	Plaza Victimas del Terrorismo				park				
+way	754087620	38.0847555	-1.2500380	Alcatraz				park				
+way	754333879	38.0828889	-1.2487139	Espacio Joven				park				
+way	754339835	38.0828566	-1.2523289	Plaza Milagros				park				
+way	754351072	38.0789307	-1.2463585	Zona de Paseo Rosales				park				
+way	755650880	38.0791698	-1.2471798	Los Rosales				park				
+way	978187217	38.0809682	-1.2579142	Plaza Virgen del Rosario				park				
+way	983032338	38.0835396	-1.2481601	Espacio Joven				park				
+way	983057410	38.0858257	-1.2483837	El Saladar				park				
+way	983057456	38.0821657	-1.2467335	Zona de paseo				park				
+relation	27			Los Alcázares	8		ES-MC					
+node	1252663770	37.7543596	-0.8462314	Hotel 525				hotel				
+node	1257866916	37.7574482	-0.8397987	Hotel Los Narejos				hotel				
+node	1393704465	37.7567116	-0.8331187	Avileses				bakery				
+node	1393704471	37.7567859	-0.8332127	Jijonenca				ice_cream				
+node	2058604989	37.7377241	-0.8517088	Pension San Diego				hotel				
+node	2424874615	37.7586460	-0.8376212	Baly Club				nightclub				
+node	2424874617	37.7589100	-0.8380815	Varazú				nightclub				
+node	4802997278	37.7407013	-0.8512635	Confitería Bastida				bakery				
+node	4967427398	37.7386223	-0.8499383	Mont Mer's				ice_cream				
+node	4967430321	37.7385495	-0.8506485	González Jiménez Juan Antonio				bakery				
+node	4967431989	37.7383977	-0.8499757	Jijonenca				ice_cream				
+node	9670372458	37.7386370	-0.8514369	Atrio del Mar				hotel				
+node	10795039128	37.7386718	-0.8528060	Pensión El Cordobés				hotel				
+node	12345679201	37.7610476	-0.8366770	Mercadillo de Los Alcazares				market				
+node	13465196368	37.7360319	-0.8542223	Museo Aeronáutico				museum				
+node	13913104304	37.7385309	-0.8505242	La Tercia				ice_cream				
+way	110221678	37.7667534	-0.8419970	s. n.				park				
+way	110692701	37.7545205	-0.8414191	Hotel Costa Narejos				hotel	2		Calle Rio Dobra	
+way	125483230	37.7562141	-0.8293829	Los Narejos				park				
+way	125483738	37.7556992	-0.8335853	Hotel Welcome Suite				hotel				
+way	128920564	37.7432905	-0.8516348	Parque de Peñas Huertanas				park				
+way	329919477	37.7464553	-0.8563200	Parque La Dorada				park				
+way	435835496	37.7336337	-0.8578560	Parque Stargate				park				
+way	435841655	37.7504641	-0.8465487	Parque Lo Sola				park				
+way	513932671	37.7555113	-1.1039416	Plaza de la Purísima				park				
+way	550879159	37.7443857	-0.8479327	Plaza Virgen de la Asunción				park				
+way	734426977	37.7511238	-0.8528164	Plaza del Sol				park				
+way	734431788	37.7529831	-0.8517629	Plaza del Parque				park				
+way	734433618	37.7489013	-0.8473472	Parque Lo Sola				park				
+way	734435588	37.7400315	-0.8578870	Parque del Polideportivo				park				
+way	734437080	37.7551040	-0.8381920	Parque de la Iglesia				park				
+way	734438346	37.7637235	-0.8470652	Euroroda				park				
+way	734438534	37.7621840	-0.8467682	Parque de Euroroda				park				
+way	1103952627	37.7520899	-0.8546894	Abril private park for the residents				park		30710	Calle Isla Espardell	
+relation	28			Mazarrón	8		ES-MC					
+node	3102782251	37.5666875	-1.2616452	Mercado central				market				
+node	4301561790	37.6010141	-1.3124802	Panadería Miguel y Ana				bakery	59	30870	Calle La Vía	
+node	4301565896	37.5942435	-1.3205054	Panadería Miguel y Ana				bakery	14	30870	Cañadica	
+node	4426112891	37.6384910	-1.3224247	Casa Koot				hotel	36-1		calle Dilligencia	
+node	5031882011	37.5980967	-1.3145867	Hotel Costa				hotel				
+node	5031882012	37.5988874	-1.3133728	Hotel Guillermo II				hotel				
+node	5031882020	37.5964604	-1.3115888	Copo de Oro				ice_cream				
+node	6643798686	37.5598304	-1.2728895	Hotel Alborán				hotel				
+node	7747229866	37.5658346	-1.2617245	Pensión Los Cisnes				hotel				
+node	8397829316	37.5624370	-1.2758767	Panadería-Pasteleria López				bakery				
+node	8399633310	37.5672497	-1.3051263	Amapola				hotel				
+node	8399633312	37.5671353	-1.3052813	Hotel Playasol				hotel				
+node	9010358211	37.5656443	-1.2627411	Pensión Egea II				hotel				
+node	9064660154	37.5702572	-1.2557305	Residencia El Peñasco - IMAS				hotel				
+node	10245022692	37.5340879	-1.5952840	Castillo de Chuecos				museum				
+node	10245100859	37.5081168	-1.6231991	Castillo de Tébar				museum				
+node	11364532175	37.5656977	-1.2588157	Dimi - Helados Artesanos desde 1982				ice_cream				
+node	13314274303	37.5708644	-1.2581277	La Artesana				bakery				
+way	79499192	37.5598805	-1.2656510	Playa de la Isla				beach				
+way	79513260	37.5629823	-1.2785320	Plaza Mar de Alborán				park				
+way	79592547	37.5581902	-1.2749871	Playa de Bahía				beach				
+way	157230728	37.5947233	-1.3212978	Plaza de Mariana Pineda				park				
+way	165474070	37.7066842	-1.5961317	Parque de La Hoya				park				
+way	245898800	37.5590317	-1.2747842	Hotel Bahía				hotel				
+way	245898801	37.5676289	-1.2652312	Ramada Resort				hotel				
+way	305627406	37.5666396	-1.2616606	Plaza de Abastos				market				
+way	307367311	37.5618240	-1.3068017	Playa de Bolnuevo				beach				
+way	313250222	37.5957231	-1.3146161	Parque Municipal				park				
+way	339182530	37.5570628	-1.3410844	Cala Desnuda				beach				
+way	339182531	37.5556332	-1.3436419	Playa del Barranco Ancho				beach				
+way	339182532	37.5574517	-1.3398560	Cala Leño				beach				
+way	345892077	37.5629588	-1.3026472	Camping Playa de Mazarrón				hotel				
+relation	4470399	37.5567737	-1.3280320	ZEPA Isla Cueva de Lobos				nature_reserve				
+way	402842804	37.5757223	-1.2948810	Laguna de Gravera				nature_reserve				
+way	402845689	37.5667047	-1.2572495	Playa del Puerto				beach				
+way	402848824	37.5610330	-1.2632995	Centro de Interpretación Barco Fenicio				museum				
+way	402890329	37.5607454	-1.2953243	Playa de las Moreras				beach				
+way	456754408	37.5617266	-1.2588222	Museo Arqueológico Municipal				museum				
+way	479699803	37.5657552	-1.3043330	Parque de la Sabana Africana				park				
+way	514001013	37.5958555	-1.3147026	Torre del Molinete				museum				
+way	514297233	37.5921673	-1.3186248	Plaza de Victoria Monche				park				
+way	514297245	37.5971773	-1.3172365	Castillo de los Vélez				museum				
+way	514305854	37.5982695	-1.3172076	Plaza de Ramón y Cajal				park				
+way	514471146	37.5991856	-1.3120789	jardin de la venecia				park				
+way	514471167	37.5975683	-1.3101408	Plaza de Miguel Ángel Blanco				park				
+way	514546212	37.5981416	-1.3140367	Jardín de la Purísima				park				
+way	514557945	37.5983903	-1.3131370	Mercado de Abastos "Cresta del Gallo"				market				
+relation	14399432	37.5782602	-1.2960068	Antigua Depuradora				nature_reserve				
+way	547909505	37.5649747	-1.2604841	Plaza Toneleros				park				
+way	669383680	37.5532048	-1.3500281	Playa del Jondón				beach				
+way	903920775	37.5607633	-1.2730312	Hotel Dos Playas (30° Hotels)				hotel				
+way	904307295	37.5599905	-1.2878704	Playa Grande				hotel				
+relation	14399377	37.5691833	-1.2603701	Parque de San Isidro				park				
+way	1228390825	37.5727000	-1.3418919	Paisaje Protegido de Sierra de las Moreras				nature_reserve				
+way	1242458387	37.6029631	-1.3722647	Casa Colorá				hotel				
+way	1248298996	37.5695923	-1.2814766	Camping Bahía Mazarrón				hotel				
+way	1309834135	37.5648018	-1.3133762	Monumento Natural Gredas de Bolnuevo				nature_reserve				
+way	1317329297	37.5978923	-1.3159264	Casino (Ateneo Cultural)				museum				
+way	1451747472	37.5715682	-1.2500607	El Gachero				beach				
+relation	29			Molina de Segura	8		ES-MC					
+node	3450442386	38.0536455	-1.2140058	Heladería				ice_cream				
+node	13320257755	38.0530779	-1.2128258	El Gourmet panaderia y cafereria				bakery	6	30500	Calle Jara Carrillo	
+way	27297575	38.0547753	-1.2146410	Parque de la Compañía				park				
+way	27427982	38.2612638	-1.2314553	Parque Regional de Sierra de la Pila				nature_reserve				
+way	27931929	38.0513273	-1.2114383	Plaza de la Región Murciana				park				
+way	27951231	38.0518511	-1.2129652	Plaza del Presidente Adolfo Suárez				park				
+way	191293817	38.0619473	-1.1951552	Paque de ocio Los Juncos				park				
+way	198810843	38.0607434	-1.2158098	Plaza 1 de mayo				park				
+way	232903166	38.0603670	-1.2014519	Parque Cañada de las Eras				park				
+way	232903167	38.0616141	-1.2021399	Parque Cañada de las Eras				park				
+way	232907031	38.0508793	-1.2126121	Plaza de Cristo Rey				park				
+way	265752918	38.0562837	-1.2113986	Plaza de Europa				park				
+way	265755713	38.0520125	-1.2144501	Plaza de la Molinera				park				
+way	265817779	38.0526308	-1.2119110	Plaza del Teatro				park				
+way	337627821	38.0568865	-1.2075811	Teatro Villa de Molilna				theatre				
+way	337649143	38.0585734	-1.2024430	Plaza de Ramón Martinez García				park				
+way	337649144	38.0591290	-1.2028348	Plaza de Miguel Ángel Blanco				park				
+way	480388119	38.2759609	-1.1788296	Albergue Cabezo de Turra				hotel				
+way	550857569	38.0889153	-1.2135508	Parque de el Romeral				park		30509	Avda de la Hermita	
+way	551024784	38.0622476	-1.2110663	Parque La Conserva				park				
+way	551026295	38.0618784	-1.2119332	Parque Infantil de Tráfico				park				
+way	551028181	38.0647977	-1.2054103	Plaza Pedro Gómez Palazón				park				
+way	551492583	38.0663039	-1.2030976	Plaza San José				park				
+way	734440108	38.0518974	-1.2108052	Plaza de la Cruz				park				
+way	734441075	38.0478272	-1.2100896	Parque San Roque				park				
+way	734441962	38.0444504	-1.2001357	Parque Los Vientos				park				
+way	734442351	38.0427884	-1.1959802	Parque Los Vientos				park				
+way	734451878	38.0617620	-1.2055340	Parque Sagrada Familia				park				
+way	734454244	38.0577622	-1.2143416	Plaza de San Vicente Mártir				park				
+way	734454563	38.0582251	-1.2116703	Parque Serrerías				park				
+way	734455580	38.0543750	-1.2146967	Parque Fuente de la Compañía				park				
+way	734456687	38.0563306	-1.2156436	Plaza de Pedro Zerolo				park				
+way	734459029	38.0560558	-1.2142414	Plaza de Santa Bárbara				park				
+way	734460301	38.0501591	-1.2108174	Plaza de Eduardo Linares				park				
+way	734461951	38.0508770	-1.2107627	Plaza de la Constitución				park				
+way	734462704	38.0509591	-1.2146193	Dama de Molina				park				
+way	734462864	38.0542052	-1.2071207	Plaza de la Iglesia				park				
+way	734462987	38.0528103	-1.2073241	Plaza Pío XII				park				
+way	734743540	38.0540407	-1.2017638	Jardín de San Miguel				park				
+way	734744912	38.0554018	-1.2000432	Parque San Miguel				park				
+way	734747565	38.0666887	-1.2038551	Parque El Pilar				park				
+way	734747883	38.0587180	-1.2040036	Parque San Antonio				park				
+way	755471452	38.0635755	-1.2206499	Hotel Villa Segura				hotel				
+way	769260784	38.0580600	-1.2158757	Área Infantil Plaza de la Cerámica				park				
+way	1155040100	38.0511749	-1.2141807	MUDEM - Museo del Enclave de la Muralla de Molina de Segura				museum				
+way	1196745474	38.0748033	-1.1795433	Plaza de Apolo				park				
+way	1341823752	38.0480237	-1.2112751	Parque Paraíso				park				
+way	1514038731	38.0510728	-1.2163609	Parque Santa Rita				park				
+relation	30			Moratalla	8		ES-MC					
+node	1495492910	38.1914185	-1.8942497	Castillo de Moratalla				museum				
+node	2523296723	38.2077698	-1.8998259	Casas Rurales Los Cuatro Vientos				hotel				
+node	5291670380	38.1779064	-1.9230776	Centro de Interpretación de Arte Rupestre Casa Cristo				museum				
+node	5626414446	38.1875406	-1.8920611	Helados Garrigos				ice_cream				
+node	10047078630	38.1792436	-2.1699360	Casa Rura El Zorro				hotel				
+node	11396787241	38.2006057	-1.9052056	El Retiro				hotel				
+node	13372388640	38.1922814	-1.8930562	Museo de Tambores				museum	35	30440	calle Soledad	
+way	39345470	38.1873703	-1.8916666	La Glorieta				park				
+way	39345473	38.1859041	-1.8927696	Parque Eugenio Ruiz de Amoraga				park				
+way	39348877	38.1853574	-1.8949408	Plaza Miguel Ángel Blanco				park				
+way	39542132	38.2114038	-1.9480161	Camping La Puerta				hotel			Carretera La Puerta	
+way	81309578	38.1275387	-2.2259066	Ermita Santuario Virgen de La Rogativa				museum				
+way	219289143	38.1842963	-1.8893488	Casa Rural Los Guindos				hotel				
+way	462554362	38.0312859	-2.2786213	Plaza de la Cruz				park				
+way	503224677	38.1840756	-1.8919344	Parque de Los Guindos				park				
+way	503224678	38.1899301	-1.8916634	Parque Dra. M. Eugenia Moreno Martínez				park				
+way	503224680	38.1898757	-1.8921070	Plaza del Pueblo Saharaui				park				
+way	546214076	38.1837546	-1.8941729	Cruz del Humilladero				park				
+way	547131973	38.1891768	-1.8922205	Plaza Virgen de la Rogativa				park				
+way	550631028	38.1871716	-1.8920454	Teatro Trieta				theatre				
+way	550631031	38.1888876	-1.8916303	Plaza de Abastos				market				
+way	589222643	38.1917866	-1.8944126	Las Torres				park				
+relation	31			Mula	8		ES-MC					
+node	5122372187	38.0398064	-1.4911890	Archivo Municipal				museum				
+node	5122577180	38.0408884	-1.4894945	Museo Cristóbal Gabarrón				museum				
+node	5124676878	38.0408160	-1.4882501	Museo Ciudad de Mula				museum				
+node	5124676880	38.0409834	-1.4882886	Museo de Arte San Miguel				museum				
+node	6810268874	37.8347154	-1.5790444	Albergue y Aula de la Naturaleza "Las Alquerías"				hotel				
+node	9429552438	38.0311096	-1.4383906	Castillo de Alcalá				museum				
+node	10732973032	37.8344343	-1.5806070	Zona de Acampada Las Alquerías				hotel				
+way	525027624	38.0393550	-1.4983179	Parque Antonio León Martínez Campos				park				
+way	525027636	38.0389959	-1.4986640	Chimenea Villa de Bullas				park				
+way	525027641	38.0398848	-1.4969276	Parque de la Mancomunidad de Municipios Comarca Río Mula				park				
+way	525421818	38.0406957	-1.4952644	Plaza del Olmo				park				
+way	525421823	38.0411909	-1.4939459	Plaza de los Soportales				park				
+way	526270839	38.0417660	-1.4907245	Plaza del Ayuntamiento				park				
+way	526275881	38.0406098	-1.4889761	Paseo de la Glorieta de Juan Carlos I				park				
+way	526560039	38.0360354	-1.4943141	Plaza de Gonzalo Piñero "El Sacristán"				park				
+way	526569399	38.0388490	-1.4948565	Plaza de Sebastián Zapata Alcázar				park				
+way	526569411	38.0390393	-1.4925063	Pista Verde				park				
+way	526765554	38.0391361	-1.4874189	Parque Familia Sánchez Gil				park				
+way	526855259	38.0403146	-1.4905661	Museo de Arte Íbero "El Cigarralejo"				museum				
+way	526855260	38.0409644	-1.4894969	Casa Pintada de Mula				museum				
+way	527072618	38.0442543	-1.4918536	Castillo de los Vélez				museum				
+way	527072623	38.0421867	-1.4902776	Iglesia de San Miguel				museum				
+way	527072635	38.0308076	-1.4978104	Hotel Alcázar				hotel				
+way	527088333	38.0368159	-1.4968678	Parque de los Scout				park				
+way	696435216	38.0372148	-1.4899962	Parque Cristobal Gabarron				park				
+way	697762482	38.0337755	-1.4990257	Parque Cofrusa				park		30170	Calle Músico Juan del Baño Bast	
+way	1103570369	38.0419870	-1.4905785	Torre del Reloj				museum				
+way	1130956679	38.0428634	-1.4909248	Ermita de Nuestra Señora del Carmen				museum				
+relation	32			Murcia	8		ES-MC					
+node	251517971	37.9940887	-1.1417642	Hotel Legazpi				hotel				
+node	314392489	38.0203977	-1.0976336	Castillo de Monteagudo				museum				
+node	472276534	37.8694937	-1.1292370	Hotel-Restaurante Venta el Puerto 1				hotel		30155		Baños y Mendigo
+node	566682810	37.9822009	-1.1301830	Museo los Molinos del Río				museum				
+node	674869708	37.9232998	-1.1939356	Campo de Fútbol El Mayayo				stadium				
+node	701016061	37.9890406	-1.1351770	Sercotel Amistad				hotel				
+node	729586005	37.9799958	-1.1286600	Catalonia Conde de Floridablanca				hotel				
+node	778670232	38.0312023	-1.1499468	NeoCine Thader				cinema				
+node	779939866	38.0402729	-1.1498213	Cinesa Nueva Condomina				cinema				
+node	924023105	37.8273476	-1.2110613	La Panedería				bakery				
+node	924023115	37.8275510	-1.2113725	La Murteñica				bakery				
+node	924184916	37.8296653	-1.1589239	Alfonso				bakery				
+node	1189998788	37.9354807	-1.1604184	Apartamentos Arrixaca				hotel				
+node	1209343712	37.9418726	-1.1616186	Confitería San Francisco				bakery				
+node	1209343715	37.9386240	-1.1711137	La Gloria				bakery				
+node	1216273332	37.9839425	-1.1267414	Hotel Murcia Rincón de Pepe Affiliated by Meliá				hotel	34	30001	Calle de los Apóstoles	
+node	1274675122	37.9849406	-1.1247693	Muralla de Santa Eulalia				museum				
+node	1277066653	37.9725607	-1.1360710	San José				bakery				
+node	1336876619	37.9843216	-1.1311629	Hesperia Murcia Centro				hotel	4	30004	Calle Madre de Dios	
+node	1523589151	37.9940226	-1.1159787	Antigua discoteca Teatre				nightclub				
+node	1665458978	37.8310410	-1.1561454	Antonio				bakery				
+node	1732744098	37.9857283	-1.1377252	Horno Alcázar				bakery				
+node	1908147368	38.0096400	-1.1483374	Hotel JC1				hotel				
+node	2156093958	37.9260139	-1.2076633	centro cultural				theatre				
+node	2318280536	37.9902817	-1.1254544	Confitería Maite				bakery				
+node	2318292281	37.9919658	-1.1294404	Maite				bakery				
+node	2318303127	37.9922811	-1.1282951	Máiquez				bakery				
+node	2318304670	37.9902927	-1.1278264	Cines Centrofama				cinema				
+node	2318313880	37.9929308	-1.1285292	El Churra				hotel				
+node	2321587986	37.9920825	-1.1165630	Hotel Azarbe				hotel				
+node	2321679195	37.9943667	-1.1322858	Maite				bakery				
+node	2378766984	37.9781262	-1.1290282	Plaza de Abastos El Carmen				market				
+node	2378770613	37.9755847	-1.1291885	Panadería Jorge Ros				bakery				
+node	2491000685	37.9860245	-1.1939260	Rueda de La Ñora				museum				
+node	3168443845	37.9759573	-1.1317815	Pensión Campoy				hotel	32	30002	Calle Diego Hernández	
+node	3471161621	37.9829393	-1.1271986	Baklava				bakery				
+node	3571588450	37.9409722	-1.1617771	Nuestra Sra. del Rosario				bakery				
+node	3915001002	37.9807479	-1.1307496	Casa Emilio				hotel				
+node	4164074595	38.0115499	-1.1502902	Hotel Campanile Murcia				hotel	77		Avenida Juan Carlos I	
+node	4350846174	38.0054288	-1.0716373	Confitería Maty				bakery				
+node	4350846176	38.0058153	-1.0706931	Panadería Pichota				bakery				
+node	4352510643	38.0161019	-1.0378204	Panadería Portales				bakery				
+node	4365966097	37.9777064	-1.1262605	La Casa del Celiaco				bakery	35		Calle Torre de Romo	
+node	4594155191	37.9901859	-1.1277512	Sala R.E.M.				music_venue	33	30008	Calle Puerta Nueva	
+node	4648208794	38.0005810	-1.1452321	Sala Spectrum				nightclub	2	30009	Avenida Ciclista Mariano Rojas	
+node	4648208796	38.0012394	-1.1445757	Garaje Beat Club				nightclub	45	30009	Avenida Miguel de Cervantes	
+node	4777196656	37.9862481	-1.1294116	The Cathedral Hostel				hotel	19	30001	Calle Trapería	
+node	4781478481	37.9842522	-1.1289500	Museo de la Catedral				museum				
+node	4814180034	37.9872069	-1.1342259	El Pan de San Miguel				bakery				
+node	4918686259	37.9788324	-1.1342338	Museo de la Universidad de Murcia				museum				
+node	4918686261	37.9783609	-1.1351430	Museo de Moros y Cristianos				museum				
+node	4947482731	37.9780311	-1.1052834	Confitería Guillén				bakery				
+node	4947482766	37.9767540	-1.1062268	La Volata				ice_cream				
+node	5206200851	37.9454159	-1.1965629	Torrecobijo				hotel				
+node	5252449649	37.9790162	-1.0731066	La Colegiala				bakery	27	30570	Avenida Fabian Escribano	
+node	5284467896	37.9752488	-1.1208878	Confitería Pipo				bakery		30011	Calle Pintor Almela Costa	
+node	5360466728	37.9841257	-1.1373196	Panateria Ambato				bakery			Calle Antonio Sánchez Maurandi	
+node	5361081441	38.0472276	-1.0157065	Parque de El Raal				park		30139	Carretera Raal	
+node	5479185303	38.0085661	-1.0914071	Panadería Juanico El Sierras				bakery				
+node	5479185309	38.0097512	-1.0902680	Panadería La Huertana				bakery				
+node	5523839496	37.9973728	-1.1311117	La Colegiala				bakery				
+node	5641075343	37.8521967	-1.0317472	Hotel Valle del Sol				hotel				
+node	5659125162	38.0506249	-1.1672570	Murcia Hot Rally				nightclub				
+node	5677740024	37.9820636	-1.1878492	Campo Municipal de La Raya				stadium				
+node	5677926842	37.9764801	-1.1782346	Mercado Semanal de La Raya				market				
+node	5792974933	38.0047992	-1.0704423	Panadería Ascensión				bakery				
+node	5917709047	37.9850804	-1.1285545	Cetina				hotel	3		Calle Radio Murcia	
+node	6126604839	37.9314362	-1.1299477	Castillo de la Luz				museum				
+node	6454341891	37.8189344	-1.0806384	Museo Cartago Colección				museum				
+node	6456599285	37.9847068	-1.1297212	Filmoteca Regional Francisco Rabal				cinema				
+node	6463060085	37.9852039	-1.1326356	Museo Ramón Gaya				museum				
+node	6466488762	37.9870076	-1.1255427	Sala Revólver				nightclub	36	30003	Calle Victorio	
+node	6466535685	38.0076542	-1.1070261	Sala Gamma				nightclub				
+node	6820778445	38.0018061	-1.0199368	Camper Park Casablanca				hotel		30588	Ctra. RM-F16, s/n	
+node	6845347825	38.0239842	-1.1240998	Plaza de Abastos				market				
+node	7383560225	38.0201423	-1.0977255	Cristo de Monteagudo				museum				
+node	7383560479	38.0231881	-1.1015800	Castillejo de Monteagudo				museum				
+node	7731671296	38.0192301	-1.0979933	Centro de Visitantes de Monteagudo				museum				
+node	7787297840	37.9754485	-1.0573027	Pan Moreno				bakery				
+node	8379769205	37.9545600	-1.1754882	Panadería Noguera				bakery	68	30169	Avenida San Ginés	
+node	8533384319	38.0113353	-1.1030395	Monteagudo				hotel	9	30160	Avenida de Alicante	
+node	9017623869	37.9857347	-1.1282412	Hotel La Huertanica				hotel				
+node	9017623870	37.9794678	-1.1297187	Museo de la Archicofradía de la Sangre				museum	25		Calle Sacerdotes Hermanos Cerón	
+node	9034642713	37.9888078	-1.1810139	Molino Viejo de la Pólvora				park				
+node	9142785108	38.0014168	-1.1489680	Ibis Budget Huerta De Murcia				hotel				
+node	9142785109	37.9993925	-1.1479541	La Cruz				bakery				
+node	9520012474	37.9842479	-1.1304130	Obrador Convento San Antonio				bakery				
+node	9520174006	37.9862313	-1.1292978	Viena				bakery				
+node	9651314950	38.0112257	-1.1308656	Rotonda de los cubos				museum				
+node	9721044826	38.0066321	-1.3381096	Venta Baños				hotel				
+node	9834664690	37.9848591	-1.1331823	Pastelería Bonache				bakery		30004	Plaza de las Flores	
+node	10238825215	37.9577344	-1.0922289	Panadería Maribel				bakery				
+node	10249654613	37.9575904	-1.0924461	Pina				bakery				
+node	10277995531	37.9012810	-1.1512269	Castillo de la Asomada				museum				
+node	10278054658	38.0271665	-1.1093536	Castillo de Larache				museum				
+node	10278111506	37.9976423	-1.0177749	Castillo de Tabala				museum				
+node	10278170815	37.9099357	-1.1605838	Castillo del Portazgo Superior				museum				
+node	10278192037	37.9083570	-1.1612771	Castillo del Portazgo Inferior				museum				
+node	10280296155	37.9508051	-1.0890868	Castillo de los Garres				museum				
+node	10314604866	37.9578064	-1.0915385	Panadería Purita				bakery	3	30158	Calle Antonio Díaz	
+node	10577510919	37.9916847	-1.1314355	Masamadre				bakery	7		Plaza circular	
+node	10598340514	37.9913607	-1.1253109	La Colegiala				bakery				
+node	10789329072	37.9938180	-1.1155366	Punta Cana Murcia y Cachimbas				nightclub	5	30007	Calle Isla Cristina	
+node	10881168103	37.9940441	-1.1342815	Mercadillo de Santa María de Gracia				market			Calle Auditorium	
+node	11063580627	37.9841821	-1.1292874	Borgonesse				ice_cream				
+node	11279222120	37.9822599	-1.1309271	Sala Caballerizas				museum				
+node	11465435869	37.9940827	-1.1281398	Morote				bakery	6		Calle Poeta Vicente Medina	
+node	11739640192	37.9831269	-1.1280571	Conjunto Monumental San Juan de Dios				museum				
+node	12097100804	37.9913019	-1.1309128	Vinalium				wine_shop				
+node	12097963101	37.9886223	-1.1296295	Martonela				ice_cream				
+node	12097974901	37.9878868	-1.1295578	Chambi				ice_cream				
+node	12097975002	37.9889600	-1.1300708	Sirvent				ice_cream				
+node	12097989701	37.9907053	-1.1303992	smöoy				ice_cream				
+node	12098007102	37.9902522	-1.1316531	Panadiario				bakery				
+node	12100315402	37.9907275	-1.1276012	San Pablo				bakery				
+node	12102052002	37.9869109	-1.1320303	Sirvent				ice_cream				
+node	12103396201	37.9941464	-1.1270276	La Colegiala				bakery				
+node	12463514501	37.9915822	-1.1357407	El horno de Ana María				bakery				
+node	12463514504	37.9916486	-1.1345303	La Colegiala				bakery				
+node	12463581504	37.9931689	-1.1301521	La Colegiala				bakery				
+node	12463581506	37.9919714	-1.1292345	1968 de Maite				bakery				
+node	12465239002	37.9909944	-1.1347264	Granier				bakery				
+node	12465271201	37.9902459	-1.1342187	Snoopy				ice_cream				
+node	12466871302	37.9928842	-1.1220525	Panadería confitería Panadú				bakery				
+node	12467710537	37.9923863	-1.1222374	TeaTres				theatre	8-10	30008	Paseo Virgen de la Fuensanta	
+node	12468640102	37.9871412	-1.1284976	Martonela				ice_cream				
+node	12468640301	37.9872560	-1.1280243	La Colegiala				bakery				
+node	12468673911	37.9861147	-1.1292571	Temperato				ice_cream				
+node	12468673913	37.9864889	-1.1293443	Huele a Gofre - Gofres, helados, crepes				ice_cream				
+node	12468867806	37.9849524	-1.1290638	Malvón				bakery				
+node	12468867807	37.9851274	-1.1289855	Sabor a España				bakery				
+node	12468868101	37.9841571	-1.1302243	El horno de Belluga				bakery				
+node	12468910404	37.9904842	-1.1277587	Luminata				nightclub				
+node	12469634801	37.9979745	-1.1313653	Confitería - Cafetería El artesano				bakery	48	30007	Avenida Marqués de los Vélez	
+node	12820387917	38.0735866	-1.1567098	Panadería Altorreal				bakery	60	30506	Avenida Reino de Murcia	
+node	13086449718	37.9786301	-1.1308090	Espinosa				bakery	3	30002	Calle Floridablanca	
+node	13115327728	37.9877024	-1.1345049	Pan Moreno				bakery				
+node	13179874601	37.9715389	-1.1268151	Media Luna				bakery	9		Calle del Renacimiento	
+node	13204994501	37.9850955	-1.1265986	Los 36				hotel				
+node	13540512485	37.9365178	-1.1508405	Luis Miguel				bakery				
+node	13647381801	38.0012222	-1.1373297	La Colegiala				bakery		30007	Plaza Dentistas Murcianos	
+node	13799513282	37.9704072	-1.1338988	Madame Noisete				bakery				
+node	13799513283	37.9702020	-1.1339666	Pepita				bakery				
+node	13799513290	37.9694829	-1.1323182	Bendy				bakery				
+node	13801759911	37.9884576	-1.1300646	Museo de Santa Clara				museum				
+node	13859717039	37.9856907	-1.1277956	Levaduramadre				bakery	9	30001	Calle Alejandro Seiquer	
+node	13902181602	38.0014406	-1.1459582	Guru Dance Club				nightclub	56	30009	Avenida Ciclista Mariano Rojas	
+node	13912076263	38.0138345	-1.0353133	Masabia				bakery	26	30580	Calle Cura Jiménez	
+node	13950797460	38.0315639	-1.1496317	+ Q Fresas (Más Que Fresas)				ice_cream				
+node	14088305301	37.9557829	-1.1535659	PANADERÍA-BOLLERÍA SÁNCHEZ ORTS.				bakery	17	30152	Plaza de España	
+node	14089624601	38.0407301	-1.1484693	Luis Miguel				bakery	760	30110	Autovía del Mediterráneo	
+node	14178169375	37.9881635	-1.1950081	Confitería Rubens				bakery	6	30830	Calle Arrabal	
+way	23145629	37.9805434	-1.1299037	Jardín de Floridablanca				park				
+way	23145632	37.9883836	-1.1405665	Jardín de la Seda				park				
+way	23145637	37.9885242	-1.1242387	Jardín de la Constitución				park				
+way	27865724	37.9861646	-1.1214047	Estadio de La Condomina				stadium				
+way	27907763	37.9873391	-1.1306447	Teatro Romea				theatre				
+way	28396073	37.9402541	-1.1703012	Plaza Pintor José María Párraga				park				
+way	28515799	37.9968722	-1.1271461	Jardín de los Álamos				park				
+way	29066946	38.0004341	-1.1269218	Jardín Ciclista Antonio Sánchez Belando				park				
+way	29066948	37.9994306	-1.1243267	Jardín Deportista Francisco Sánchez Jover				park				
+way	39968530	37.9835139	-1.1135884	Auditorio y Centro de Congresos Víctor Villegas				theatre				
+way	53510592	37.9291392	-1.2130062	Jardín Eugenio Espín "Maestro Relojes"				park				
+way	53511255	37.9321465	-1.2104514	Plaza Joaquín Ros Funes				park				
+way	53512068	37.9300616	-1.2059680	Jardín Vicente Vera				park				
+way	53512084	37.9302816	-1.2054208	Jardín Vicente Vera				park				
+way	54046806	37.9754087	-1.1325006	Parque Viudes				park				
+way	54736812	37.9804984	-1.1334202	Museo de la Ciencia y el Agua				museum				
+way	54849156	37.9758556	-1.1272939	Plaza Pintor Pedro Flores				park				
+way	54851061	37.9777592	-1.1274917	Plaza Pintor Mariano Ballester				park				
+way	54852475	37.9951116	-1.1345074	Parque de Fofó				park				
+way	55128893	37.9825076	-1.1361546	Jardín Botánico del Malecón				park				
+way	55144623	37.9908640	-1.1289065	Jardín de la Fama				park				
+way	55148720	37.9819567	-1.1261172	Jardín Chino				park				
+way	55166440	37.9858559	-1.1232420	Plaza del Obispo Frutos				park				
+way	55785259	37.9887298	-1.1276711	Plaza Puerta Nueva				park				
+way	55807012	37.9903870	-1.1383825	Plaza San Francisco Javier				park				
+way	55807122	37.9917042	-1.1388549	Plaza Abderramán II				park				
+way	56016311	37.9976999	-1.1347661	Parque Infanta Cristina				park				
+way	56024198	37.9961751	-1.1246091	Jardin Isidoro Valcárcel Medina				park				
+way	56036580	37.9958738	-1.1462954	Jardín Alcalde José Méndez Espino				park				
+way	56037120	37.9964995	-1.1486971	Jardín Bendamé Menor				park				
+way	56040256	37.9982633	-1.1437789	Jardín Manos Unidas				park				
+way	56198527	37.9971907	-1.1408569	Plaza Bohemia				park				
+way	56198581	37.9957511	-1.1419828	Plaza del Doctor José María Aroca				park				
+way	56199342	37.9920107	-1.1349666	Plaza de Santa Marta				park				
+way	56199387	37.9937076	-1.1393557	Parque Dalias				park				
+way	56199715	37.9961179	-1.1392941	Plaza Ortega y Gasset				park				
+way	56202835	37.9955257	-1.1321968	Plaza Camilo José Cela				park				
+way	56203517	37.9929425	-1.1275054	Plaza Mariano el Churra				park				
+way	57701590	37.9872684	-1.1405467	Jardín Mariano Montesinos				park				
+way	57844499	37.9716516	-1.1232225	Jardín Santa Rosa				park				
+way	58104907	38.0013414	-1.1273108	Jardín Acequia de Zaraiche				park				
+way	59468558	37.9924292	-1.1229341	Paseo Virgen de la Fuensanta				park				
+way	59468564	37.9922537	-1.1201580	Jardín de Isaac Peral				park				
+way	59484250	37.9874621	-1.1168737	Parque Infantil de Tráfico				park				
+way	59617921	37.9833912	-1.1359554	Parque Plano San Francisco				park				
+way	62192035	37.9754414	-1.1303223	Plaza Pintor José María Párraga				park				
+way	62192426	37.9785135	-1.1320987	Plaza Actor Cecilio Pineda				park				
+way	63563664	37.9384927	-1.1424634	Plaza de Abastos				market				
+way	63564577	37.9426196	-1.1463143	Parque auditorio				park				
+way	63637603	37.9420608	-1.1374205	Parque de las tres Fuentes				park				
+way	63644084	37.9413046	-1.1350703	Parque de skate Verdolay				park				
+way	63666518	37.9423214	-1.1319127	Plaza del Charco				park				
+way	63754506	37.9852238	-1.1268372	Cine Rex				cinema				
+way	105621297	37.9830742	-1.1267094	Hotel Palacio de San Juan				hotel	10		Plaza Ceballos	
+way	106462818	38.0031913	-1.1426269	Hotel AC Murcia				hotel				
+way	108312643	37.9912510	-1.1960684	Parque Cipriano Galea				park				
+way	112046890	37.9855034	-1.1287091	Real Casino de Murcia				museum				
+way	115626197	37.9257389	-1.1400126	Albergue Juvenil El Valle				hotel				
+way	119027993	38.0025020	-1.1463654	Jardín Villa Carmen				park				
+way	128669258	37.9354163	-1.1629783	Pensión Campoy II				hotel				
+way	131897216	38.0288467	-1.1492824	Auditorio Thader				theatre				
+way	131913324	37.9548370	-1.2611967	Camping La Paz				hotel				
+way	136298601	37.9372372	-1.1620459	Jardín de San Roque				park				
+way	136325899	37.9415812	-1.1651988	Teatro Bernal				theatre				
+way	136333331	37.9381640	-1.1699403	Jardín Pintor Pedro Cano				park				
+way	138716508	37.9416439	-1.1462021	Plaza Raiguero				park				
+way	141121945	37.9897296	-1.1365656	Jardín del Salitre				park				
+way	142176332	37.9557315	-1.1533183	Paseo Francisco Rabal				park				
+way	142698640	38.0011068	-1.1699858	Jardín Huertano				park				
+way	150495794	38.0236007	-1.1728580	Parque Calistenia				park				
+relation	1901731	37.9357871	-1.1636380	Jardín de la Fuente				park				
+relation	1835958	37.9401715	-1.1665657	Jardín de los Chorletes				park				
+way	155579977	37.8032803	-1.1254960	Aeropuerto Internacional de la Región de Murcia				airport				
+way	158668802	38.0021120	-1.1603571	Parque de los Olivos				park				
+way	158669054	38.0040597	-1.1570809	Plaza Open Futura				park				
+way	158669310	38.0035199	-1.1613427	Parque Metropolitano Joven Futura				park				
+way	182264851	37.9198827	-1.1782267	Plaza de Nicolás de las Peñas				park				
+way	190965525	38.0167413	-1.1681039	Estadio Monte Romero				stadium				
+way	192942164	37.9898476	-1.1163850	Hotel Nelva				hotel				
+way	192942165	37.9915990	-1.1174869	Hotel Agalia				hotel			Avenida Arquitecto Miguel Ángel Beloqui	
+way	206117717	37.9591113	-1.0786140	Plaza Iglesia				park				
+way	206679610	38.0189872	-1.1829784	Jardín de Noya y Vigo				park				
+way	206679611	38.0181387	-1.1821920	Jardín de Pontevedra y Betanzos				park				
+way	206680737	38.0203861	-1.1801860	Parque Samuel Sánchez				park				
+way	207379327	37.9965751	-1.2183233	La Contraparada				park				
+way	221837814	38.0233621	-1.1227291	Jardín de la Constitución				park				
+way	221837815	38.0268588	-1.1259453	Parque Pedáneo Antonio Zomeño Valverde				park				
+way	230412968	37.9762621	-1.1290757	Plaza Zarandona				park				
+way	233643654	37.9259173	-1.2076350	Jardín Centro Cultural				park				
+way	249192441	37.9641048	-1.1191907	Las Ranas				park				
+way	253530381	37.9810513	-1.1322553	Plaza Fundadora Santa María Josefa				park				
+relation	1894498	38.0069511	-1.1520462	Parque Infatil Scout				park				
+relation	2817293	38.0131588	-1.1604832	Jardín de Tirocosa				park				
+relation	51986	37.9743910	-1.1176961	Jardín Cantante Mari Trini (Jardín del Lago)				park				
+way	274787040	37.9883953	-1.1375526	Museo de la Ciudad de Murcia				museum	7	30005	Plaza de Las Agustinas	
+way	274929891	37.9866703	-1.1384503	Museo Salzillo				museum	3	30005	Plaza San Agustín	
+way	277626391	37.9890227	-1.1368921	Club Taurino de Murcia-Museo				museum				
+way	280539663	37.9733987	-1.0692394	Parque de Monteazahar				park				
+way	282932482	37.9363461	-1.1690706	Jardín Plaza de la Democracia				park				
+way	305139800	37.9404447	-1.1692959	Plaza Pintor Almela Costa				park				
+way	306508072	37.9400569	-1.1389425	Parque de la Fuente				park		30150	Plaza de la Fuente	
+way	313995040	37.9414571	-1.1370960	Plaza Federico García Lorca				park				
+way	314485978	37.9821381	-1.1241987	Occidental Murcia Siete Coronas				hotel	3	30003	Paseo de Garay	
+way	321048158	37.9827668	-1.1315845	Puente Viejo				museum				
+way	334665432	37.9400080	-1.1717969	Plaza de La Constitución				park				
+way	350920538	38.0033506	-1.1380287	Parque Regulares de Melilla				park				
+way	352006806	37.9728840	-1.1297476	Parque de Nuestro Grandísimo Hugh Jackman				park				
+way	356570032	37.9929479	-1.1231095	Plaza de la Flota				park				
+way	358186460	37.7278858	-0.7400040	Playa Matasgordas				beach				
+way	405778457	37.7929501	-1.0040208	Jardín Vicente Álvarez				park				
+way	419860469	37.9783357	-1.1341073	Jardín Cuartel de Artillería				park				
+way	437256664	38.0069728	-1.0728049	Plaza Juan Hernández Pardo				park				
+way	446872876	38.0422514	-1.1447315	Estadio Enrique Roca de Murcia				stadium				
+way	488727376	37.9946020	-1.1347274	Auditorio del Parque de Fofó				theatre				
+way	501442740	38.0062576	-1.1302987	Jardín de las Matronas				park				
+way	503979131	38.0052247	-1.1352798	Área Infantil Avenida Academia de Infantería				park				
+way	503979133	38.0037336	-1.1355896	Jardín Real Murcia C.F.				park				
+way	503979146	38.0046396	-1.1373063	Plaza Brigada Paracaidista				park				
+way	503979162	38.0046260	-1.1260074	Jardín de Caliche				park				
+way	503979163	38.0090590	-1.1243470	Palmeral de Zaraiche				park				
+way	503979178	38.0064970	-1.1280459	Jardín de la Mujer Trabajadora				park				
+way	507089462	37.9788821	-1.1105113	Jardín Abogados de Oficio				park				
+way	541898585	37.9971193	-1.1361059	Parque Principe de Asturias				park				
+way	541898943	37.9724990	-1.0733411	Plaza José Palma Moraga				park				
+way	542631931	37.9719608	-1.0735941	Auditorio Y Centro De Artés Escénicas de Beniaján Sebastián Gálvez Arce				theatre	6	30570	Calle Antonia Maymon	
+way	543201186	37.9707588	-1.1230776	Jardín Margarita Sánchez				park				
+way	543849838	38.0099948	-1.1604376	Parque del Calvario				park				
+way	544314011	37.9647881	-1.2264780	Parque de los abetos				park				
+way	544487028	38.0077675	-1.1583225	Parque de la Peña del Jamón				park				
+way	544570227	38.0132782	-1.1524278	Parque Infantil El Puntal				park				
+way	546556136	37.9970203	-1.1336727	Parque Streetworkout				park				
+way	546563148	37.9869160	-1.1215294	Jardines La Colonia				park				
+way	546582999	37.9937463	-1.1378256	Plaza Triangular				park				
+way	546686113	38.0064648	-1.1145261	Jardín Los Geranios				park				
+way	546930980	37.9847896	-1.1257956	Plaza Pintor José María Falgas				park				
+way	547979475	38.0060158	-1.1143086	Plaza Zarandona				park				
+way	550639838	37.9749333	-1.1261100	Jardín del Callejón del Conde				park				
+way	550900369	37.9504199	-1.1246768	Parque entrada exposición de bellas artes.				park				
+way	550908349	37.9495621	-1.1269755	El marmol				park				
+way	550910200	37.9504933	-1.1253369	Parque de la huerta				park				
+way	550910380	37.9507932	-1.1235057	Pradera natural				park				
+way	550915558	37.9486739	-1.1231525	La huerta				park				
+way	550917163	37.9506176	-1.1242796	Los limoneros				park				
+way	550922730	37.9418605	-1.1161400	Parque Saavedra Fajardo				park				
+way	550924414	37.9412715	-1.1134764	San Roque				park				
+way	550924481	37.9445293	-1.1135724	La Rosaleda				park				
+way	550927003	37.9338162	-1.1265493	Parquecito De la Luz				park				
+way	550928324	37.9407557	-1.1292263	Jardín Los Naranjos				park		30151	Calle del Naranjo	
+way	550930891	37.9547889	-1.0927491	Parque residencial				park				
+way	552128532	37.9728276	-1.1342277	Jardín de la Yesera				park				
+way	553336333	37.9425760	-1.1124162	Plazeta Iglesia San Roque				park				
+way	554278590	37.9943302	-1.2190441	parque del carrascoy				park				
+way	554885454	37.9452876	-1.1057037	Parque La Basílica				park				
+way	554886484	37.9413297	-1.1146997	Parque Urbanizaciones				park				
+way	555725773	38.0448683	-1.0185437	Plaza Maestro Enrique Martínez Pérez				park		30139	Plaza Norte	
+way	557638557	37.9811489	-1.1423977	Jardín de las Cuatro Piedras				park				
+way	557930841	37.9615112	-1.1276936	Plaza de la Iglesia.				park				
+way	557952164	37.9939004	-1.1432776	Parque San Basilio el Grande				park				
+way	560397417	37.9914340	-1.1855501	Plaza Juan Pablo II.				park				
+way	560411600	37.9912677	-1.1853963	Claustro UCAM				park				
+way	560412681	37.9919996	-1.1850194	Pérgolas UCAM				park				
+way	560412735	37.9910404	-1.1844200	Pérgolas de Medicina				park				
+way	560414238	37.9905062	-1.1855553	Mirador				park				
+way	566974195	37.9915728	-1.2025586	Plaza Padre Hellín Las Heras				park				
+way	568209530	37.9410203	-1.1400023	Plaza del Casino				park				
+way	568232717	37.9475620	-1.1261793	El Buda				park				
+way	570258679	37.9691854	-1.1279993	Parque Mesa del Castillo				park				
+way	586208724	38.0222858	-1.1351027	Jardín Reyes Magos				park				
+way	586208730	38.0266467	-1.1307623	Parque Geógrafo Alejandro Fenollar				park				
+way	587938805	37.9774027	-1.1797480	Panadería Manzano				bakery				
+way	594673062	37.9824907	-1.1879458	Parque Campo de Fútbol de La Raya				park				
+way	594673082	37.9757143	-1.1807869	Orilla La Acequia				park				
+way	621597054	37.9801720	-1.1385960	Jardín de la Alameda				park				
+way	626719603	37.9837993	-1.1342603	Mercado de Verónicas				market				
+way	626837784	37.9954767	-1.1435972	Plaza Profesor Tierno Galván				park				
+way	677300516	38.0022066	-1.1731867	Parque de la Libertad				park				
+way	677300520	37.9996700	-1.1741882	Parque de la Tirolina				park				
+way	688734896	37.9868374	-1.1297007	Palacio Almodóvar				museum				
+way	723867052	37.9841823	-1.1335279	RH Murcia Centro				hotel		30004	Plaza de San Pedro	
+way	724151843	37.9867926	-1.1270259	Mercado Saavedra Fajardo				market				
+way	724156031	37.9868236	-1.1238959	Museo de Bellas Artes de Murcia				museum				
+way	724407597	38.0219328	-1.1195597	Auditorio Municipal				theatre				
+way	725092216	37.9865336	-1.1395881	Mercado de San Andrés				market				
+way	725969031	37.9801832	-1.1318415	Hotel Pacoche Murcia				hotel	30	30002	Calle Cartagena	
+way	730859060	38.0233571	-1.1204104	Parque de "Los Enamorados"				park				
+relation	7563312	37.9896679	-1.1306860	Museo Arqueológico de Murcia				museum	7	30008	Alfonso X El Sabio	
+relation	7907676	37.9833481	-1.1295083	Palacio Episcopal de Murcia				museum	1	30001	Plaza del Cardenal Belluga	
+way	739781851	38.0218998	-1.1707292	Museo de Rocas al aire libre de la Universidad de Murcia				museum				
+way	744908806	37.9840794	-1.1393518	Parque Maestro Ildefonso Méndez				park				
+way	745689837	37.9947643	-1.1393916	Plaza Ciudad Jardín				park				
+way	745691311	37.9944555	-1.1396331	Plaza Santa María				park				
+way	748955615	37.9874414	-1.1161834	Jardín Huerto de las Palmeras				park				
+way	748955736	37.9881021	-1.1281183	Teatro Circo				theatre				
+way	748969619	37.9847652	-1.1187695	Mercado de Vistabella				market				
+way	749234741	37.9942694	-1.1364787	Plaza José Barnés				park				
+way	749537178	37.9942402	-1.1462591	Pupaclown				theatre				
+way	749626532	38.0025424	-1.1428899	Hotel Ibis Murcia				hotel			Calle Madre Paula Gil Cano	
+way	790366473	37.9802155	-1.1313203	Hotel Universal Pacoche				hotel				
+way	790700069	38.0053103	-1.1305679	Jardín Asociación Española contra el Cáncer				park				
+way	801863470	37.9836557	-1.1397431	Parque Gran Pez				park		30004	Calle Gran Pez	
+way	801864550	37.9839061	-1.1404288	Parque Maestra Delia Bosque				park			Calle Maestra Delia Bosque	
+way	808202234	37.9760603	-1.1833909	Parque del Gallo				park				
+way	891592805	37.9922418	-1.1014874	Jardín José Pardo Cano				park				
+way	895641251	37.9182146	-1.3734667	Albergue de Los Forestales				hotel				
+way	928984559	38.0316506	-1.1512977	B&B Hotel Murcia				hotel				
+way	950202044	37.9703301	-1.1731447	Parque Peña El Pimiento				park				
+way	1033813332	37.9925674	-1.1322773	Antigua Prisión Provincial				museum				
+way	1039818659	38.0005036	-1.1418194	Jardín Carrefour Zaraiche				park				
+way	1049893183	38.0114669	-1.1502108	Campanile				hotel				
+relation	10330719	37.9921830	-1.1321539	Centro de Cultura Contemporánea Cárcel Vieja				museum				
+way	1084711735	37.9893822	-1.1381822	Jardín del Rocío				park				
+way	1110838509	37.9813484	-1.1358573	Auditorio Murcia Parque				theatre				
+way	1119445265	37.9541766	-1.0906839	Parque del cementerio				park				
+way	1119445266	37.9548717	-1.0901847	Parque del cementerio				park				
+way	1120650010	37.9546699	-1.0944804	Jardín Francisco González Ortiz				park				
+way	1120650040	37.9536705	-1.0924694	Jardín Maestro Joaquín Vicente López				park				
+way	1208336274	37.9392512	-1.1292023	Jardín				park		30151		
+way	1301550110	38.0184025	-1.0548032	Jardín de las Palmeras				park				
+relation	16466299	37.9861237	-1.1325102	Jardín de Santa Isabel				park				
+relation	4464155	37.8720813	-1.2075897	Parque Regional El Valle y Carrascoy				nature_reserve				
+way	1499256551	38.0370748	-1.0777155	Parque Maestra Mariola Sanz Rodríguez				park				
+relation	33			Ojós	8		ES-MC					
+node	4042791462	38.1469887	-1.3422893	Bizcochería Artesana				bakery			Calle del Sargento Melgarejo	
+way	650623374	38.1463899	-1.3400748	Jardín de las Tres Culturas				park				
+relation	34			Pliego	8		ES-MC					
+node	5136116326	37.9905409	-1.5079249	Disco-Pub Milenium				nightclub				
+node	10272224565	37.9910071	-1.4980419	Castillo de Pliego				museum				
+way	182896044	37.9858579	-1.5063728	Parque del Juncal				park				
+way	190663841	37.9498777	-1.8078961	Playa artificial de Coy				beach				
+way	300757900	37.9903545	-1.5060939	Parque de la Glorieta				park				
+way	528217406	37.9882707	-1.5062178	Plaza de la Constitución				park				
+way	528509461	37.9891480	-1.5042083	Parque de las Cañadas				park				
+way	528509463	37.9897119	-1.5029600	Parque de las Cañadas				park				
+way	528509467	37.9892749	-1.5025407	Auditorio al Aire Libre				theatre				
+way	528525702	37.9933350	-1.5053076	Parque del Carretero				park				
+way	528534964	37.9940482	-1.5035619	Castillo de las Paleras				museum				
+way	528534965	37.9913032	-1.5052453	Museo de la Almazara Santiaguista				museum				
+way	528534969	37.9913536	-1.5055894	Iglesia de Santiago Apóstol				museum				
+way	540286446	37.9878067	-1.5033415	Parque de las Piscinas				park				
+way	660135053	37.9468703	-1.8126134	Albergue Casa Grande				hotel				
+way	1309847976	37.9765190	-1.5011220	Monumento Natural Sima de la Higuera				nature_reserve				
+relation	35			Puerto Lumbreras	8		ES-MC					
+node	1088898207	37.4341292	-1.4977401	Hotel Mayarí				hotel	14	30889	Calle Rio de Janeiro	
+node	1593382942	37.4347271	-1.5036288	Pastelería Katy				bakery	4	30889	Calle Gaviota	
+node	1602183279	37.4344607	-1.5033959	Hotel El Paraíso				hotel				
+node	4980337328	37.5594038	-1.8112677	Colección Museográfica de Grafología "Augusto Vels"				museum				
+node	6344747341	37.5500653	-1.8703842	casas hondas				park				
+node	6780415079	37.5603202	-1.8137971	Museos Casas Cueva				museum				
+node	12518840742	37.5675393	-1.8034263	Pensión del Sol				hotel				
+way	178165037	37.5569732	-1.8143448	Plaza de la Cañada				park				
+way	178170357	37.5569580	-1.8101501	Parque Reina Sofía				park				
+relation	4469751	37.7549879	-1.8622778	Zona de Especial Protección para Aves Sierras del Gigante-Pericay, Lomas del Buitre-Río Luchena y Sierra de La Torrecilla				nature_reserve				
+way	427484129	37.4342451	-1.5035379	Plaza Francisco Carrillo				park				
+way	480884925	37.5591804	-1.8733870	Albergue Juvenil Cabezo de La Jara				hotel				
+way	507548905	37.5534816	-1.8177405	Jardín de la Mujer Trabajadora				park				
+way	507625400	37.5547736	-1.8160668	Plaza de la Cañada del Majo				park				
+way	507739784	37.4343554	-1.5033366	Hotel El Paraíso				hotel				
+way	507997322	37.5591336	-1.8094965	Jardines de San Rafael				park				
+way	508011540	37.5517703	-1.8139003	Plaza de Buenaventura Romera				park				
+way	508013534	37.5580160	-1.8091780	Plaza de los Donantes de Sangre				park				
+way	508241764	37.5598763	-1.8137810	Castillo de Nogalte				museum				
+way	508248819	37.5641287	-1.8117036	Plaza del Barranco de la Venta				park				
+way	508248820	37.5638974	-1.8115439	Plaza del Barranco de la Venta				park				
+way	508410460	37.5642978	-1.8020452	Plaza de Nogalte				park				
+way	508412246	37.5714077	-1.7979773	Plaza del Policía Diego Torrente Reverte				park				
+way	508419922	37.5690577	-1.8042994	Plaza del Practicante Andrés Robles Navarro				park				
+way	508470272	37.5630172	-1.8094259	Plaza de la Constitución				park				
+way	508478543	37.5629184	-1.8073625	Plaza de la Región de Murcia				park				
+way	508478550	37.5627243	-1.8064284	Parque Municipal				park				
+way	508486382	37.5648300	-1.8061400	Jardín de Paco Rabal				park				
+way	508787933	37.5655740	-1.8011286	Sala Etnográfica de la Agricultura y la Ganadería				museum				
+way	508787935	37.5592944	-1.8115523	Casa-Museo de las Cofradías de Semana Santa				museum				
+way	508787936	37.5590337	-1.8117372	Museo-Centro Folklórico "Virgen del Rosario" (en construcción)				museum				
+way	508787955	37.5705536	-1.7978957	Teatro-Auditorio Municipal de Puerto Lumbreras (en construcción)				theatre				
+way	607806690	37.4351956	-1.5072820	Parquecito de calabardina				park				
+way	823096463	37.5759833	-1.8017925	Hotel Riscal				hotel				
+way	1328195291	37.4347096	-1.4839773	Playa Ensenada de la Fuente				beach				
+relation	36			Ricote	8		ES-MC					
+node	10272289954	38.1546574	-1.3565688	Castillo de Ricote				museum				
+way	529234505	38.1527446	-1.3641300	Jardín del Huerto de Celestino				park				
+way	529246867	38.1535846	-1.3656828	Jardín del Escritor Sánchez Moreno				park				
+way	529246890	38.1524251	-1.3650575	Plaza de Abastos				market				
+way	529246897	38.1559523	-1.3647743	Parque "Mirador del Algezar"				park				
+relation	37			San Javier	8		ES-MC					
+node	2058422847	37.7959363	-0.8037135	La Ribeira				hotel				
+node	2058422861	37.7952455	-0.8037774	La Obrera				hotel	7	30720	Calle Zarandona	
+node	2058422866	37.7961656	-0.8038799	El Marino				hotel				
+node	2058615941	37.7979297	-0.8039651	Bastilla Playa				ice_cream				
+node	2087452756	37.7990605	-0.8096842	Hotel Mar Menor				hotel				
+node	2087452765	37.7987600	-0.8096360	Hotel Trabuco				hotel				
+node	5352361764	37.8023456	-0.8111376	Mar Mediterráneo				hotel				
+node	6776201233	37.8193827	-0.8138448	Neocine Dos Mares				cinema				
+node	11302406069	37.7963368	-0.8042087	Tomas & Zapata				bakery				
+node	11336192669	37.8039217	-0.8304221	Panes				bakery				
+node	12321146904	37.7948776	-0.8039447	Apartmentos Pegán				hotel				
+node	12321146906	37.7957643	-0.8058763	Albohera				hotel				
+node	12321146907	37.7958386	-0.8056908	José Antonio				bakery				
+node	12321146910	37.7959290	-0.8040165	Madrid				hotel				
+node	12345678701	37.8123181	-0.8268544	Mercadillo de San Javier				market				
+node	14129604304	37.7978897	-0.8098445	Syldavia				nightclub			Avenida Bartolomé Paños Pérez	
+node	14242817901	37.8374786	-0.8327835	Jacarandas				hotel			Los Lorcas	
+way	109774853	37.7692584	-0.8152052	Camping Mar Menor				hotel				
+way	195856164	37.7987163	-0.8134793	Plaza del Segura				park				
+way	198268861	37.8093927	-0.8310606	Estadio Pitin				stadium				
+way	198501057	37.8033202	-0.8336947	Auditorio municipal				theatre				
+way	217834634	37.8015833	-0.9069692	Paisaje Protegido Cabezo Gordo				nature_reserve				
+way	245115459	37.8044565	-0.8403365	Plaza de Murcia				park				
+way	259025123	37.8086051	-0.8080932	Parque Canino				park				
+way	394946408	37.7756246	-0.8339692	autocine				market				
+way	456552799	37.7966426	-0.8075595	Parque Príncipe de Asturias				park				
+way	543109408	37.7985043	-0.8030191	Playa de El Pescador				beach				
+way	543109409	37.7962492	-0.8032062	Playa de Barnuevo				beach				
+way	544142806	37.8040568	-0.7998387	Playa de Colón				beach				
+way	554902252	37.7950067	-0.8029917	Parque Patrulla Aguila				park				
+way	560218505	37.6965986	-0.7404076	AluaSun Doblemar				hotel		30380	Gran Vía de La Manga	
+way	570429816	37.8043665	-0.8126716	Parque Infantil Romería de San Blas				park				
+way	724819856	37.8089596	-0.8382494	Parque de la Concordia				park				
+way	725218801	37.8161769	-0.8936115	Plaza de Santa Águeda				park				
+way	1329683245	37.8010989	-0.8071628	Mercadillo de Santiago de la Ribera				market				
+way	1378411119	37.8075293	-0.8454472	Camping San Javier				hotel				
+relation	19221307	37.8006359	-0.8127431	Plaza Virgen de la Fuensanta				park				
+way	1553820134	37.8086370	-0.8279299	Parque de Seguridad Vial				park				
+relation	38			San Pedro del Pinatar	8		ES-MC					
+node	720654313	37.8374183	-0.7785449	Thalasia				hotel				
+node	1029543741	37.8272179	-0.8045045	Casa Lucrecia				hotel				
+node	1400268669	37.8372260	-0.7927679	Mercadillo de San Pedro del Pinatar				market				
+node	1459233700	37.8237500	-0.7577873	Playa de la Torre Derribada				beach				
+node	2428274686	37.8209360	-0.7772751	Apartamentos Aguas Salinas				hotel		30740	Crucero Baleares	
+node	3016622706	37.8176033	-0.7862701	Pasteleria/Panaderia José Antonio				bakery				
+node	3103305009	37.8240149	-0.7860449	Apartahotel Bahía				hotel	4	30740	Calle Mar Adriático	
+node	3945876490	37.7586907	-1.0355526	Panadería Hnos. Sánchez				bakery				
+node	4274293320	37.8204711	-0.7765636	Hotel Los Molinos				hotel	1	30740	Avenida del Puerto	
+node	4882896683	37.8438899	-0.7698635	Albergue Juvenil San Pedro del Pinatar				hotel				
+node	5439772122	37.8185363	-0.7572485	San Pedro Del Pinatar				hotel			Calle de Puerto	
+node	9376447450	37.8349529	-0.7906397	cine moderno				cinema				
+node	9524962715	37.8349783	-0.7963820	Panaderia, confiteria Agustin				bakery				
+node	9524963339	37.8342940	-0.7914784	Museo del Mar				museum				
+node	11215000237	37.8201817	-0.7822155	Hotel Alaska				hotel				
+node	12320357001	37.8346337	-0.7915634	Heladeria cafetaria Angelitos				ice_cream				
+node	12351093201	37.8320756	-0.7892911	Pedrin				bakery				
+node	12351141201	37.8241572	-0.7865696	Traīña				hotel				
+node	12361885601	37.8204505	-0.7864522	Santa Cruz				wine_shop				
+node	13173349871	37.8378212	-0.7929409	Palacio barón de benifayó				museum		30740	Av. Orihuela, sn	
+way	126678036	37.8179985	-0.7917968	Estadio José Antonio Pérez				stadium				
+way	132660093	37.8371800	-0.7785469	Thalasia Costa de Murcia				hotel	327-329	30740	Avenida del Puerto	
+way	133990506	37.8157147	-0.7854849	Parque del Mar - Reyes de España				park				
+way	220361625	37.8372732	-0.7919025	Parque Condesa Villar de Felices				park				
+way	220362619	37.8312125	-0.7910200	Parque San José				park				
+way	223006658	37.8353302	-0.7989959	Paseo Alcalde José Ballester González				park				
+way	266079903	37.8292553	-0.7864339	Parque Alcalde José Sánchez				park				
+way	266188853	37.8438179	-0.7636849	Parque Infantil El Mojón				park				
+way	391366935	37.7625918	-1.0376143	Jardín Consuelo Roca Meroño				park				
+way	428312258	37.8191271	-0.7757073	Playa La Mota				beach				
+way	438331079	37.8152233	-1.0302488	Casa Valderas				museum				
+way	544338962	37.8141215	-0.7875435	Playa La Puntica				beach				
+way	545813397	37.8198171	-0.7791549	Playa Las Charcas				beach				
+way	545834240	37.7984887	-0.7527122	Playa de La Llana				beach				
+way	1224488642	37.8258628	-0.7763267	Lodomar				hotel	1		Calle Río Bidasoa	
+relation	2902375	37.8135866	-0.7628615	ZEPA Salinas y Arenales de San Pedro del Pinatar				nature_reserve				
+relation	39			Santomera	8		ES-MC					
+node	3541370155	38.0638022	-1.0514559	Galería Cube				nightclub				
+node	13913875076	38.0636247	-1.0541355	Confitería Buendía				bakery		30140	Avenida del Poeta Julián Andúgar	
+node	13919721010	38.0631189	-1.0466623	Hotel Santos				hotel	12	30140	Calle Sánchez Laorden	
+node	13919874967	38.0632380	-1.0486741	Confitería Salmerón				bakery	26	30140	Calle Alboraya	
+node	13919874971	38.0634029	-1.0513329	La Colegiala				bakery		30140	Calle Severo Ochoa	
+node	13920049793	38.0602390	-1.0480399	Heladería Roma				ice_cream	2	30140	Calle de la Iglesia	
+way	199209247	38.0583461	-1.0495496	Jardín de las Palmeras				park				
+way	246347422	38.0654984	-1.0473154	Jardín Tío Pepe el Ireno				park				
+way	246347423	38.0655819	-1.0489361	Jardín del Todí				park				
+way	261237487	38.0596978	-1.0514810	Plaza del Corralón				park				
+way	384072384	38.0691069	-1.0256829	Plaza del Príncipe				park				
+way	554646708	38.0614557	-1.0496760	Plaza de los Espinosas				park				
+way	677083781	38.0597954	-1.0456844	Parque Manolo del Jardín				park				
+way	677532828	38.0650896	-1.0446385	Jardines de la Mota				park				
+way	726514627	38.0638904	-1.0460076	Plaza de la Constitución				park				
+way	1526794698	38.0615165	-1.0476603	Plaza Alfonso XIII				park			Calle Alfonso XIII	
+relation	40			Torre-Pacheco	8		ES-MC					
+node	1941483506	37.7368897	-0.9150770	Hotel Spa Torre Pacheco				hotel				
+node	3966002940	37.7455626	-0.9625137	Juan García				bakery				
+node	4038117182	37.7443159	-0.9600601	Bastida				bakery				
+node	4055648089	37.7464733	-0.9513124	Olmos				bakery				
+way	79484748	37.5778162	-1.2274478	Camping Los Delfines				hotel				
+way	201788726	37.5779575	-1.2390380	Negra				beach				
+way	226588526	37.5899376	-1.2291190	Camping Las Torres				hotel				
+way	247814094	37.7400238	-0.9527980	Jardín Paco Maravillas				park				
+way	247814097	37.7408081	-0.9494387	Jardín del Carmen				park				
+way	247814099	37.7405070	-0.9485150	Jardín Pract. Juan Tomás				park				
+way	247814121	37.7402821	-0.9521727	Plaza Nuestra Señora de los Dolores				park				
+way	247814135	37.7412240	-0.9505786	Jardín del Carmen				park				
+way	247814138	37.7399552	-0.9487025	Jardín Cabo José Méndez				park				
+way	247814160	37.7395135	-0.9484319	Jardín Andrés Méndez				park				
+way	258508179	37.7418965	-0.9608691	Jardín del Recuerdo				park				
+way	258508205	37.7422861	-0.9635282	Jardín del Voluntariado				park				
+way	258508207	37.7378880	-0.9508931	Jardín Sra. Fátima				park				
+way	258510045	37.7474189	-0.9551636	Plaza Emilio Garcerán Sánchez				park				
+way	258510048	37.7425346	-0.9535167	Plaza Don Amalio Fernández Delgado				park				
+way	261846994	37.7538027	-0.9634199	Plaza Juana Borrero				park				
+way	261847009	37.7560761	-0.9629929	Juego de Bolos Virgen del Pasico				park				
+way	267836715	37.7500064	-0.9611052	Plaza de la Literatura				park				
+way	267836735	37.7456388	-0.9530550	Jardín A. Garrido				park				
+way	267836739	37.7459350	-0.9567889	Parque de la Constitución				park				
+way	267836761	37.7457752	-0.9542180	Jardín Juan Porta				park				
+way	311091864	37.7433859	-0.9474557	Jardín Matrona María Portas				park				
+way	311091869	37.7400226	-0.9474131	Jardín Manuel V. Montalbán				park				
+way	311532646	37.7369604	-0.9303535	Plaza Francisco Manzanares				park				
+way	340642979	37.7482171	-0.9464055	Plaza Ramón Arcas				park				
+way	391366962	37.7497001	-0.9654042	Jardín Virgen del Pasico				park				
+way	391401375	37.7398202	-0.9545183	CAES				theatre				
+way	391401380	37.7429827	-0.9536706	Plaza de la Iglesia				park				
+way	391401411	37.7453148	-0.9605606	Plaza de España				park				
+way	391413048	37.7445985	-0.9532053	Plaza Calvo Sotelo				park				
+way	391441243	37.7445786	-0.9538579	Plaza de la Libertad				park				
+way	391441268	37.7488383	-0.9618610	Plaza Ana Rosetti				park				
+way	391441269	37.7482306	-0.9604036	Plaza Nuria Amat				park				
+way	391526853	37.7489051	-0.9434221	Plaza Ramón González Pardo				park				
+way	391526861	37.7486475	-0.9450424	Plaza Fabián Saura y Julia Gal				park				
+way	391574148	37.7465490	-0.9536355	Jardín M. Doña Araceli				park				
+way	391574163	37.7391984	-0.9503132	Plaza de los Martínez				park				
+way	391574172	37.7358895	-0.9501593	Plaza Alcalde Mariano Iniesta				park				
+way	391574173	37.7357860	-0.9513039	Plaza Alcalde Gregorio Pérez Zapata				park				
+way	391599723	37.7348339	-0.9511018	Plaza Alcalde Tomás Carrión				park				
+way	391619808	37.7344535	-0.9603704	Casa Fontes				museum				
+way	391690318	37.7382661	-0.9545348	Plaza Joaquín Ferrándiz				park				
+way	391690328	37.7388520	-0.9588241	Jardín Fontes				park				
+way	391750974	37.7529753	-0.9625753	Plaza María Raquel Adler				park				
+way	391750975	37.7506154	-0.9625765	Plaza Rosa María Cajal				park				
+way	391750976	37.7517848	-0.9618219	Plaza Josefina Carabias				park				
+way	391750977	37.7511754	-0.9603464	Plaza Luisa Carnes				park				
+way	391750979	37.7477208	-0.9615744	Jardín Juan Carrión				park				
+way	391750980	37.7483583	-0.9577103	Jardín Doña Lali y Doña Lolín				park				
+way	391750981	37.7458660	-0.9551405	Jardín Tatono				park				
+way	391750982	37.7486599	-0.9559069	Plaza B. Pérez Casas				park				
+way	391750983	37.7478077	-0.9629903	Plaza Santiago				park				
+way	391750985	37.7441632	-0.9613606	Plaza Jerónimo Gea				park				
+way	391750986	37.7333634	-0.9541351	Jardín Enrique Saura				park				
+way	391750987	37.7349282	-0.9541087	Jardín Antonio Pagán				park				
+way	391750988	37.7383771	-0.9495190	Jardín José Marín Soto				park				
+way	391750991	37.7442977	-0.9547680	Jardín Gregorio Madrid				park				
+way	391750995	37.7433130	-0.9570606	Plaza Isidro Madrid				park				
+way	392766246	37.7439447	-0.9149730	Ona Mar Menor - Golf Resort & Spa				hotel		30700	Calle Ceiba	
+way	393398625	37.7448226	-0.9589858	Plaza de Herminio Alcaraz Romero				park				
+way	398485216	37.7352845	-0.9531878	Jardín Francisco Manzanares Martínez				park				
+way	398485217	37.7354650	-0.9541943	Jardín Tomás Martínez				park				
+way	399372319	37.7352452	-0.9307786	Hermanos Galindo Conesa				bakery				
+way	401497466	37.7491353	-0.9601520	Plaza Soledad Puértolas				park				
+way	402132609	37.7467661	-0.9493373	Plaza San Antonio				park				
+way	402132610	37.7465928	-0.9495465	Plaza San Antonio				park				
+way	402132611	37.7475913	-0.9500484	Plaza Arquitecto Pedro Cerdán				park				
+way	402136677	37.7470953	-0.9487797	Plaza J. Sánchez "Raspinegro"				park				
+way	402619974	37.7485850	-0.9473436	Plaza Dr. Ramón Arcas				park				
+way	1500095293	37.8144945	-0.8974005	Parque de las flores				park		30592	Calle Sol	
+relation	41			Totana	8		ES-MC					
+node	539525623	37.7760715	-1.4563291	Hotel Olimpia				hotel				
+node	539525662	37.7750529	-1.4536821	Executive Sport Totana				hotel				
+node	1963244109	37.7623164	-1.5617901	Yacimiento Arqueológico "La Bastida"				museum				
+node	4301555395	37.5543598	-1.3809416	Panadería Miguel y Ana				bakery	59	30876	Camino Real (Cañada de Gallego)	
+node	10273830163	37.5380694	-1.4981706	Castillo de Amir				museum				
+node	10290426150	37.5624902	-1.4620212	Castillo de Ugéjar				museum				
+way	402669655	37.5256223	-1.3889221	Playa del Palomarico				beach				
+way	402670012	37.5280082	-1.3840188	Playa de Las Minas				beach				
+way	411472703	37.5394077	-1.3681259	Playa Cobaticas				beach				
+way	477040404	37.5488762	-1.6912968	Cine Las Oliveras				cinema				
+way	477042019	37.5469973	-1.6917138	Panadería Valera				bakery				
+way	609957443	37.7599285	-1.5604136	Yacimiento Arqueológico La Bastida				museum				
+way	669388854	37.5451829	-1.3623576	Playa del Cabezo de La Pelea				beach				
+way	768845439	37.7719855	-1.5097010	Jardín Del Cañico				park				
+way	769152263	37.7711587	-1.4989860	Plaza de Juan de la Cierva				park				
+way	769468797	37.7700486	-1.4927476	Parque Antonio Buero Vallejo				park				
+way	769468798	37.7729183	-1.4914859	Jardín de don Ginés Cánovas				park				
+way	769468810	37.7695865	-1.4981867	Parque de Marcos Ortiz				park				
+way	769471883	37.7674531	-1.4984835	Plaza de Narciso Yepes				park				
+way	769482968	37.7706590	-1.4985314	Glorieta del Convento				park				
+way	769483928	37.7711258	-1.4975670	Parque azul				park				
+way	769777950	37.7617936	-1.5061916	Parque de Don Diego Manzano				park				
+way	769998309	37.7608465	-1.5005970	Parque del Comarcal				park				
+way	770072890	37.7780675	-1.4936116	Parque el Charquito				park				
+way	770072900	37.7777794	-1.4939356	Jardines Eduardo Chillida				park				
+way	770075893	37.7767240	-1.4958929	Jardín de Tierno Galván				park				
+way	770080175	37.7760894	-1.5009885	Parque de la cruz				park				
+way	770080184	37.7766960	-1.5019069	SkatePark la cruz				park				
+way	770081647	37.7736262	-1.5043948	Plaza de San Roque				park				
+way	775631361	37.7621996	-1.5035772	Plaza de la cruz roja				park				
+relation	42			Ulea	8		ES-MC					
+way	155839690	38.1366830	-1.3331546	Plaza del Poeta Vicente Medina				park				
+way	155839701	38.1372936	-1.3335603	Plaza del Baño de la Santa Cruz				park				
+way	532352641	38.1380245	-1.3313843	Teatro Municipal de Ulea				theatre				
+way	532352642	38.1405213	-1.3300129	Plaza de la Cultura				park				
+relation	43			Villanueva del Río Segura	8		ES-MC					
+way	155660146	38.1376833	-1.3242069	Jardín de la Inmaculada				park				
+way	155681662	38.1326753	-1.3228603	Plaza del Doctor Matías Jiménez Ayala				park				
+way	532339904	38.1420528	-1.3205815	El Gurugú				park				
+way	1570906698	38.1323038	-1.3259519	Plaza de las Hijas de la Caridad de San Vicente de Paul				park				
+relation	44			Yecla	8		ES-MC					
+node	6753729630	38.6164826	-1.1194678	Heladería Ibense III				ice_cream				
+node	10185848470	38.6137013	-1.1150672	Palacio de Justicia				museum				
+node	10563159433	38.5951441	-1.0797648	Yacimiento Arqueológico Los Torrejones				museum				
+node	10821034474	38.6102752	-1.1200402	Casa Rural el Castillico				hotel			Camino del Castillo	
+node	10825925274	38.6413098	-1.1175788	Casa Rural el Olivar de las Pepians				hotel		30510	Camino de la Boca del Cántaro	
+node	10826143106	38.6146457	-1.1141978	Hotel Avenida				hotel	3	30510	Calle San Pascual	
+node	11383639203	38.6088692	-1.1032438	Yecla wine cooperative La Purisima				wine_shop				
+node	11422542942	38.6087228	-1.1131097	Panadería Zenón				bakery				
+node	12739643694	38.6125365	-1.1089715	Juan José Ortuño				bakery				
+node	12739664969	38.6130163	-1.1106297	Maria Muñoz				bakery				
+node	12739674454	38.6112961	-1.1117407	Francesa				bakery				
+node	13372400820	38.6094232	-1.1207193	Museo Mariano				museum		30510		
+way	195130103	38.6075197	-1.1091289	Parque Garcia Lorca				park				
+way	195712364	38.6098729	-1.1076943	Plaza 8 de marzo				park				
+way	310982059	38.6163126	-1.1245595	Plaza Alcalde José Martínez				park				
+way	544133971	38.6123353	-1.1113689	Plaza San Cayetano				market		30510	Calle San Cayetano	
+way	544133972	38.6148173	-1.1053069	Parque del Cespín				park		30510	Avenida de la Feria	
+way	544133973	38.6135618	-1.1158183	Plaza España				park		30510	Calle España	
+way	555941555	38.6167293	-1.1277194	Plaza de las Pencas				park				
+way	562088379	38.6181862	-1.1190217	Jardín J. Azorín "Morterico"				park				
+way	659347612	38.6087920	-1.1133309	La Fuente				park				
+way	672396417	38.6137134	-1.1240287	Plaza Músico Oliver				park				
+relation	45			Águilas	8		ES-MC					
+node	1139324859	37.4102140	-1.5637080	Multicines El Hornillo				cinema				
+node	1596660625	37.4042744	-1.5844162	Venezia				ice_cream				
+node	1598952626	37.4208023	-1.5703493	Mercado Semanal de los sábados				market				
+node	1755954460	37.4045824	-1.5826120	Museo Arqueológico				museum				
+node	2804351619	37.4111869	-1.5759474	Hotel El Paso				hotel	12	30880	Calle Cartagena	
+node	2804451626	37.4029654	-1.5802028	Casa de la Cultura Francisco Rabal				theatre				
+node	8945050955	37.3848361	-1.6206394	Albergue Juvenil Calarreona				hotel				
+node	9918865784	37.4115961	-1.5863571	Ole tu pan				bakery				
+node	9918865789	37.4107059	-1.5865453	La balsica				bakery				
+node	9918865814	37.4085277	-1.5868315	Panaderia campos				bakery				
+node	9918883433	37.4104443	-1.5841502	Panaderia pilar				bakery				
+node	10273320142	37.6260872	-1.5413891	Castillo de la Alquería de Beas				museum				
+way	98575073	37.4112415	-1.5597809	Playa del Hornillo				beach				
+way	98635075	37.4283370	-1.5253056	Playa del Arroz				beach				
+way	98886952	37.4053957	-1.5802666	El Placetón				park				
+way	146012863	37.4031227	-1.5816978	Plaza de Abastos				market				
+way	146372756	37.4041870	-1.5900603	Estadio El Rubial				stadium				
+way	147143175	37.4076041	-1.5879639	Plaza de la Virgen de los Dolores				park				
+way	147150064	37.4166485	-1.5731626	Paseo de las Víctimas del Terrorismo				park				
+way	147150065	37.4176643	-1.5725674	Paseo de las Víctimas del Terrorismo				park				
+way	147151216	37.4086232	-1.5831468	Plaza Doctor Calero				park				
+relation	1992466	37.4054735	-1.5918629	Plaza del Doctor Clemente García Pérez				park				
+way	164043658	37.4086929	-1.5599963	Embarcadero del Hornillo				museum				
+way	164048182	37.4118287	-1.5494577	Playa Amarilla				beach				
+way	164051173	37.4034695	-1.5797417	Plaza Alfonso Escámez				park				
+way	164054461	37.3871221	-1.6110644	Playa de la Herradura				beach				
+way	164054468	37.3887206	-1.6108365	Playa de Matalentisco				beach				
+way	164054482	37.3845427	-1.6151603	Cala de las Tortugas				beach				
+way	164054483	37.3921194	-1.6099598	Camping Bellavista				hotel				
+way	167620159	37.4152107	-1.5611670	Parque Jesús Fernández Martínez				park				
+way	167789639	37.4179056	-1.5557299	Hostel Isla del Fraile				hotel				
+way	168095591	37.4255835	-1.5678491	Hotel Don Miguel				hotel				
+way	233139402	37.4013423	-1.5795961	Castillo de San Juan de las Águilas				museum				
+way	275771379	37.4030555	-1.5802479	Plaza de Asunción Balaguer				park				
+way	612010041	37.4158467	-1.5772588	Plaza de Pablo Casals				park				
+way	685322013	37.4056764	-1.5959488	Parque Inclusivo Maestra Mari Collado				park				
+way	1198782187	37.4064170	-1.5634967	Centro de Interpretación del Mar CIMAR				museum				
+way	1251209976	37.3824477	-1.6319237	Paisaje Protegido Cuatro Calas				nature_reserve				
+way	1458555582	37.3999421	-1.5930718	Playa de Poniente				beach				
+way	1459077373	37.4062598	-1.5921108	Plaza de Rafael Nadal				park				
+way	1459077404	37.3968104	-1.6003156	Bea Beah Hostel				hotel				
+way	1459077537	37.3926276	-1.6063252	Playa Cañada del Negro				beach				
+way	1459077552	37.4041210	-1.5816394	Plaza de España				park				
+way	1461334855	37.3997042	-1.5959902	Glorieta de Fernando Rey				park				
+way	1471431482	37.4051991	-1.5969479	Jardín de la Memoria				park				
+way	1471447828	37.3970151	-1.5993575	Hotel Puerto Juan Montiel Spa & Base Náutica				hotel	1	30880	Avenida del Puerto Deportivo	
+way	1512404313	37.4226795	-1.5484039	Parque Los Geráneos				park	1	30889	Calle Ángeles Romero	
+way	1559858077	37.4093109	-1.5725209	Plaza Miguel Losilla				park				
+way	1563901163	37.4063033	-1.5971775	Parque Forestal Explorador Felipe López López				park				
+way	1564542976	37.4035990	-1.6019182	Parque de Juan Montiel y Beatriz García				park				
+way	1564543009	37.4028385	-1.5913402	Plaza de Gutiérrez Mellado				park				
+way	1565281093	37.4187551	-1.5712331	Parque del Historiador Pedro Javier López				park				
+way	1565281117	37.4136235	-1.5748996	Plaza de Montcada i Reixach				park				

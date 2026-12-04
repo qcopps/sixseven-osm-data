@@ -1,0 +1,2452 @@
+@type	@id	@lat	@lon	name	admin_level	postal_code	ref:INSEE	amenity	addr:housenumber	addr:postcode	addr:street	addr:place
+relation	1			Bielawa	8		PL					
+way	979422042	52.1090203	21.1437707	Wawa Camp				hotel				
+relation	2			Blizne Jasińskiego	8		PL					
+way	1006557114	52.2474240	20.8793205	ApartHostel S8				hotel	4A	05-082	Stefana Żeromskiego	
+relation	3			Ciszyca	8		PL					
+relation	20627151	52.1079073	21.1951406	Plaża w Ciszycy				beach				
+relation	4			Dawidy	8		PL					
+node	12031869623	52.1319020	20.9727573	Grzybki				bakery				
+relation	5			Dziekanów Leśny	8		PL					
+node	11834742187	52.3478719	20.8659889	Lody Tradycyjne				ice_cream				
+relation	6			Dąbrowa	8		PL					
+node	3812035068	52.3201874	20.8634308	Atomowa Kwatera Dowodzenia				museum				
+relation	7			Falenty	8		PL					
+node	14248056711	52.1366906	20.9230176	Elgrom				hotel				
+way	124771239	52.1395551	20.9197784	Pałac w Falentach				museum	3	05-090	Aleja Hrabska	
+way	220650175	52.1404189	20.9261056	Green Garden Hotel				hotel	50	05-090	Droga Hrabska	
+relation	11564879	52.1430675	20.9162156	Rezerwat Stawy Raszyńskie				nature_reserve				
+relation	8			Janki	8		PL					
+node	3609104087	52.1276812	20.8950680	Margo				hotel				
+way	1368679541	52.1362941	20.8918913	Cinema City				cinema	3c	05-090	Mszczonowska	
+relation	9			Janów	8		PL					
+relation	2124821	52.2606253	20.8646277	Rezerwat Łosiowe Błota				nature_reserve				
+relation	10			Jaworowa	8		PL					
+way	927713453	52.1519428	20.9520814	E-Wita				hotel				
+relation	11			Julianów	8		PL					
+way	1503272402	52.1000392	21.0615980	Mistrz Piekarz				bakery				
+relation	12			Józefosław	8		PL					
+way	1087160181	52.1048768	21.0540234	Quick				ice_cream	20a		Wilanowska	
+relation	13			Józefów	8		PL					
+node	6373062211	52.1498173	21.2221091	Chlebolubni				bakery	20A	05-410	Marszałka Józefa Piłsudskiego	
+node	6875389064	52.1476252	21.2239150	Lody z Michalina				ice_cream				
+node	8696859573	52.1260927	21.2349679	Good Lood				ice_cream	146	05-420	3 Maja	
+node	9145831389	52.1378420	21.2342135	Babcia Hela				ice_cream				
+node	9801557441	52.1375166	21.1898187	Revita Hotel				hotel				
+node	11469015800	52.1261152	21.2341249	Wanda				bakery	148		3 Maja	
+node	12110796901	52.1129716	21.2305834	Camping Świder				hotel		05-402		
+node	12457399258	52.1379900	21.2382203	Gromulski				bakery	14	05-420	Marii Skłodowskiej-Curie	
+node	12772144383	52.1381466	21.2369297	Putka				bakery				
+way	210264900	52.1378771	21.2682092	Ośrodek konferencyjno-szkoleniowy Straży Granicznej				hotel				
+way	339797526	52.1242309	21.2375015	Plaża Miejska Otwock				beach				
+way	399071756	52.1241376	21.2360104	Morsowisko				beach				
+way	422509498	52.1455477	21.2196238	Wanda				bakery				
+way	422864940	52.1484146	21.2357319	park przy kościele				park				
+way	604579151	52.1361295	21.2352086	Skwer Świętego Jana Pawła II				park				
+way	655433370	52.1234546	21.2337631	Holiday Inn Warszawa Józefów				park				
+way	1172612510	52.1123479	21.2301668	Z-Hotel				hotel				
+relation	14			Kiełpin	8		PL					
+node	12104466249	52.3534632	20.8731498	Stacja Pistacja				ice_cream				
+relation	15			Kiełpin Poduchowny	8		PL					
+way	109797527	52.3581780	20.8755382	Rezerwat Ławice Kiełpińskie				nature_reserve				
+way	158703125	52.3615438	20.8735053	Rezerwat Jezioro Kiełpińskie				nature_reserve				
+relation	16			Klaudyn	8		PL					
+node	1325271261	52.2771973	20.8644250	Stawisko				hotel				
+way	158703129	52.2724670	20.8684831	Rezerwat Kalinowa Łąka				nature_reserve				
+way	408591552	52.2762620	20.8609772	Apartamenty w Klaudynie				hotel	21C	05-080	Pułkownika Aleksandra Krzyżanowskiego	
+relation	17			Kobyłka	8		PL					
+node	5238301229	52.3352131	21.1949118	Gregory				hotel				
+node	8948885017	52.3415270	21.2124527	Tajskie Lody				ice_cream	84	05-230	Księdza Marcina Załuskiego	
+node	10653945397	52.3268614	21.1913934	Kalinka				bakery				
+node	12139308092	52.3316656	21.1939119	Grzybki				bakery				
+node	12698900018	52.3419318	21.2158216	Grzybki				bakery				
+node	13021668496	52.3321217	21.1697751	Cukiernia Leszek Wiśniewski				bakery				
+node	13426528425	52.3238442	21.1668218	Gromulska				bakery	62	05-230	Szeroka	
+node	14427141619	52.3476208	21.1663327	Grzybki				bakery				
+way	314161269	52.3387722	21.1968342	Plac 15 Sierpnia				park				
+way	430079364	52.3211022	21.2133326	Hotel Przybyszówka				hotel	32	05-230	Gabriela Narutowicza	
+way	430178538	52.3500229	21.1946247	Muzeum Oręża i Techniki Użytkowej				museum	23	05-230	Leszka	
+way	796418803	52.3262813	21.2118578	Ulubiona				ice_cream				
+way	1155340469	52.3378826	21.1968885	Ulubiona				ice_cream	31	05-230	Księdza Franciszka Marmo	
+relation	18			Kępa Oborska	8		PL					
+way	408678488	52.1353139	21.1685817	Rezerwat Wyspy Zawadowskie				nature_reserve				
+relation	19			Leśniakowizna	8		PL					
+relation	6059525	52.2932660	21.2611351	Rezerwat Mosty Kalińskie				nature_reserve				
+relation	20			Majdan	8		PL					
+way	269183924	52.2081261	21.2620782	Mercure Wiazowna Brant				hotel	20	05-462	Równa	
+relation	21			Marki	8		PL					
+node	1612191859	52.3322922	21.1033426	Inter-Europol Piekarnia Szwajcarska				bakery	22		Słoneczna	
+node	2856894449	52.3348658	21.1116193	TenisHouse				hotel				
+node	4352584890	52.3372649	21.1156152	Zajazd Śpioch				hotel	123B	05-270	Aleja Marszałka Józefa Piłsudskiego	
+node	5328210833	52.3207192	21.1034536	Piekarnia Sobańscy				bakery				
+node	6743050885	52.3411441	21.1304501	Cicha 23				hotel	23		Cicha	
+node	7569653383	52.3395091	21.1189084	Cukiernia Różana				bakery	2	05-270	Lipowa	
+node	7598781964	52.3414577	21.1190950	Pod Kasztanami				hotel	143C	05-270	Aleja Marszałka Józefa Piłsudskiego	
+node	8617812802	52.3212474	21.0874345	Pieczywo Ciastka				bakery				
+node	8848080312	52.3446661	21.1239154	Deda's Chinkali Piekarnia Gruzińska				bakery				
+node	8848080316	52.3454946	21.1242802	Piekarnia Cukiernia Grzybki				bakery				
+node	9904824420	52.3475187	21.1132228	Słodka Budka				ice_cream		05-270	Edwarda Rydza-Śmigłego	
+node	11129499180	52.3266213	21.1004095	Piekarnia Cukiernia Putka				bakery	16	05-270	Okólna	
+node	12053804991	52.3270689	21.1105722	Lodziarnia Ulubiona				ice_cream	7	05-270	Generała Józefa Zajączka	
+node	13069480300	52.3236173	21.0973771	Bracia Kowalscy				bakery				
+node	13232767277	52.3264062	21.0918884	Mistrz Piekarz				bakery				
+node	13633681035	52.3206288	21.0942766	Putka				bakery				
+node	14058819584	52.3249341	21.1219079	Mistrz Piekarz				bakery				
+way	87989625	52.3222967	21.1068238	Park Miejski				park				
+way	158703734	52.3632207	21.0813676	Rezerwat Łęgi Czarnej Strugi				nature_reserve				
+way	160405609	52.3270843	21.1078490	Skwer Żołnierzy Wyklętych				park				
+way	403642403	52.3200097	21.1041880	Targowisko Miejskie				market	1	05-270	Ignacego Jana Paderewskiego	
+way	404876395	52.3294468	21.1086437	Hotel Mistral				hotel	1	05-270	Słoneczna	
+way	437320683	52.3202531	21.1033891	Skwer Pamięci Narodowej				park				
+way	551277853	52.3308585	21.1050940	Słodki Zakątek				bakery	3D	05-270	Słoneczna	
+way	551743040	52.3196445	21.1018805	Cukiernia				bakery	39A	05-270	Aleja Marszałka Józefa Piłsudskiego	
+way	845309763	52.3264990	21.1095622	Park Wolontariuszy				park				
+way	1111029320	52.3586069	21.1351179	Skwer Księdza Bronisława Markiewicza				park				
+way	1175704554	52.3248999	21.0989741	Lodziarnia Torino				ice_cream				
+way	1200759743	52.3246662	21.1092092	Piekarnia Cukiernia Grzybki				bakery	6	05-270	Sportowa	
+relation	22			Michałowice	8		PL					
+node	8017926095	52.1738335	20.8820072	Pych				bakery				
+node	8842997472	52.1749155	20.8810465	Grzybki				bakery				
+node	8842999806	52.1749607	20.8808813	Cremovy Zakątek				ice_cream				
+node	13670026517	52.1669662	20.8897987	Cukiernia Olsza				bakery				
+way	431578466	52.1740937	20.8813170	Domowa Cukiernia				bakery	17	05-816	Jesionowa	
+way	1421381899	52.1678862	20.8877571	Kuli				ice_cream				
+relation	23			Michałowice-Wieś	8		PL					
+node	12012334969	52.1543880	20.8907010	Camping Warszawa				hotel				
+relation	24			Michałów-Grabina	8		PL					
+node	2716636938	52.3655338	21.0286405	Cukiernia Marcepan				bakery	2		Wąska	
+relation	25			Mory	8		PL					
+way	125287646	52.2153177	20.8603419	ibis Styles Warszawa West				hotel	33	05-850	Poznańska	
+relation	26			Mysiadło	8		PL					
+node	13321941565	52.1007319	21.0201415	Putka				bakery	56C	05-500	Puławska	
+node	13522952106	52.1018627	21.0196793	Wanda				bakery	56D	05-500	Puławska	
+node	13522952107	52.1019671	21.0196729	Koneser				wine_shop	56D	05-500	Puławska	
+node	13522952127	52.1015141	21.0197011	Cukiernia Sowa				bakery	56E	05-500	Puławska	
+relation	27			Nadma	8		PL					
+node	390308015	52.3647949	21.1386132	Mark				hotel				
+way	813699537	52.3612087	21.1453484	Teren rekreacyjny przy leśniczówce				park				
+relation	28			Nowe Grocholice	8		PL					
+node	9872586945	52.1586427	20.9093131	Hotelik Gold				hotel				
+relation	29			Ossów	8		PL					
+way	377040764	52.3090220	21.2189640	Park Kulturowy Ossów Wrota Bitwy Warszawskiej 1920 roku				museum				
+relation	30			Otwock	8		PL					
+node	4516126394	52.1047156	21.2640922	Grzybki				bakery				
+node	4591421717	52.1078558	21.2606866	Piekarnia Wanda				bakery				
+node	4591422796	52.1116464	21.2627150	Oskroba				bakery				
+node	5742889997	52.1026535	21.2631870	Piekarnia Wanda				bakery				
+node	5742907843	52.1027495	21.2637694	Piekarnia Gromulski				bakery				
+node	5744969820	52.1042426	21.2670991	Piekarnia Wanda				bakery				
+node	5746472274	52.1039350	21.2646717	Oskroba				bakery				
+node	5746473650	52.1041289	21.2644269	Piekarnia Putka				bakery				
+node	5912101226	52.1068539	21.2624415	Soplicowo				bakery				
+node	7004200378	52.1082236	21.2620328	Wielgolas				bakery				
+node	7572004192	52.1077427	21.2618704	Piekarnia Gruzińska				bakery				
+node	9780209285	52.1059043	21.2641103	Vaniliove				ice_cream				
+node	13877382002	52.1067123	21.2632413	Stacja Akacja				ice_cream				
+way	314161812	52.1065156	21.2637569	Skwer VII Pułku Ułanów				park				
+way	546379907	52.1046275	21.2673738	Teatr im. Stanisława Jaracza				theatre	4	05-400	Armii Krajowej	
+way	579913885	52.1086508	21.2623840	Rampa				market				
+way	626254263	52.1058113	21.2606044	Galeria tortów				bakery	2/6	05-400	Wawerska	
+way	935106870	52.1066885	21.2527793	Leśny Park „Wiejska”				park				
+way	991679782	52.1036771	21.2468516	Lody Wanda				ice_cream				
+relation	31			Piastów	8		PL					
+node	13158062724	52.1901954	20.8547035	Otrębusy				bakery	3		Warszawska	
+way	119477153	52.1710875	20.8503291	Park im. Ludwika Trylskiego				park				
+way	135777153	52.1854864	20.8574722	Plac Zgody				park				
+way	300699948	52.1824393	20.8635827	Villa Maryś I				hotel	67	05-820	Dworcowa	
+way	1568937968	52.1904227	20.8554867	Pączkownia Smak Sprzed Lat				bakery				
+relation	32			Podolszyn Nowy	8		PL					
+node	6093702406	52.1217163	20.9523224	Pokoje pod Warszawą Guesthouse				hotel	3	05-090	Długa	
+relation	33			Puchały	8		PL					
+node	510855103	52.1527894	20.8901136	Venecia Palace				hotel				
+relation	34			Raszyn	8		PL					
+node	2441846102	52.1638543	20.9198797	Hotelik u Pałczyńskich				hotel	1A	05-090	Bolesława Prusa	
+node	8935721443	52.1521727	20.9242165	Pieczywko				bakery				
+node	9356564591	52.1560376	20.9220382	Kazimierz Bała				bakery				
+node	10101955961	52.1587563	20.9216200	Tudel				bakery				
+node	11907727013	52.1526351	20.9199303	Astral				hotel				
+node	13961744901	52.1595937	20.9254094	Parrot				hotel				
+node	14189093655	52.1591239	20.9275792	Piekarnia Moni				bakery				
+way	35496840	52.1496807	20.9294273	KS Raszyn				stadium	30	05-090	Sportowa	
+way	236125440	52.1636645	20.9198577	Hotel Amber				hotel	49	05-090	Mieczysława Słowikowskiego	
+way	431534912	52.1610313	20.9141402	Hotelik Korona				hotel	51	05-090	Pruszkowska	
+way	781554956	52.1504889	20.9159285	Kościół pw. Świętego Szczepana i Świętej Anny				museum	3	05-090	Aleja Krakowska	
+way	849908042	52.1550312	20.9278064	Skwer Rotmistrza Witolda Pileckiego				park				
+relation	35			Reguły	8		PL					
+node	10011864177	52.1709304	20.8610921	Raszczyk				bakery				
+node	13097013514	52.1808906	20.8672493	Sirena Gelato				ice_cream				
+relation	36			Rembelszczyzna	8		PL					
+node	13261635937	52.3687884	21.0296214	Grzybki				bakery				
+relation	37			Rybie	8		PL					
+node	8928813607	52.1555605	20.9311591	Kwatery pracownicze				hotel				
+way	111528832	52.1487510	20.9254577	Park im. Magdaleny Abakanowicz				park				
+way	952449716	52.1579055	20.9448426	Bloom Hotel				hotel	49	05-090	Na Skraju	
+relation	38			Sokołów	8		PL					
+node	12978653923	52.1428300	20.8625496	Marani				wine_shop				
+relation	39			Sulejówek	8		PL					
+way	96412214	52.2435516	21.2676903	Park im. Mariana Jonkajtysa				park				
+way	355803408	52.2471436	21.2674781	Muzeum Józefa Piłsudskiego w Sulejówku				museum	5	05-070	Oleandrów	
+way	440834095	52.2444066	21.2633134	Skwer im. Żołnierzy Wyklętych				park				
+way	759419459	52.2466284	21.2664112	Budynek główny Muzem Józefa Piłsudskiego				museum	29	05-070	Aleja Józefa Piłsudskiego	
+relation	40			Sękocin Stary	8		PL					
+node	1439700495	52.1104775	20.8881386	Hotel Groman				hotel	76	05-090	Aleja Krakowska	
+relation	41			Sękocin-Las	8		PL					
+node	2207887203	52.1048197	20.8863747	Via Appia				hotel				
+relation	42			Turów	8		PL					
+node	3066856011	52.3126674	21.1893595	Hotel Trylogia				hotel				
+relation	43			Warszawa	8		PL					
+node	31156693	52.2710016	20.9548929	Galeria Wypieków Lubaszka				bakery	5		Zbigniewa Romaszewskiego	
+node	248197976	52.2315835	21.0125319	Atlantic				cinema	33	00-021	Chmielna	
+node	248212391	52.2449411	20.9996291	Kino Muranów				cinema	5	00-147	Generała Władysława Andersa	
+node	254289842	52.2480330	21.0307911	Pomnik Kościuszkowców				museum				
+node	254337367	52.2167360	21.0165767	Remont				nightclub	12A	00-631	Ludwika Waryńskiego	
+node	262769437	52.1712181	21.0729133	Hotel Wilanów				hotel				
+node	263796901	52.2189944	21.0171498	Współczesny				theatre	13		Mokotowska	
+node	263810162	52.2371963	21.0329060	Ateneum				theatre	2	00-378	Stefana Jaracza	
+node	263810164	52.2280534	21.0265631	Studio Buffo				theatre	6		Marii Konopnickiej	
+node	263810168	52.2358793	21.0086898	Teatr Kwadrat				theatre	138		Marszałkowska	
+node	263810170	52.2313293	21.0074971	Teatr Dramatyczny				theatre	1		Plac Defilad	
+node	263810174	52.2327432	21.0116281	Hybrydy				nightclub	9		Złota	
+node	264588401	52.2274112	21.0078118	Teatr Muzyczny "Roma"				theatre	49	00-695	Nowogrodzka	
+node	273624103	52.1733205	21.0210430	Putka				bakery	48A	02-739	Wałbrzyska	
+node	275037625	52.2551124	21.1032167	Relax				hotel	1A	04-317	Dudziarska	
+node	282387571	52.2251822	21.0263233	Pomnik Państwa Podziemnego i AK				museum				
+node	311852674	52.2242426	21.0009680	Klub Medyka				nightclub	1A	02-007	Wojciecha Oczki	
+node	312892882	52.2186851	21.0189131	Luna				cinema	28	00-639	Marszałkowska	
+node	312892952	52.2381491	21.0121665	Muzeum Etnograficzne				museum	1	00-056	Kredytowa	
+node	315403559	52.2333979	21.0550004	Grycan				ice_cream	16		Francuska	
+node	316120167	52.2164477	21.0220793	Syrena				theatre				
+node	316120170	52.2150311	21.0210451	TR Warszawa				theatre	8	00-590	Marszałkowska	
+node	322232705	52.1425186	21.0556965	Putka				bakery				
+node	327614614	52.2411374	21.0029871	Teatr Capitol				theatre	115	00-102	Marszałkowska	
+node	332021994	52.2386181	21.0185873	Flaner				hotel	4		Krakowskie Przedmieście	
+node	333111931	52.2464837	21.0973603	Putka				bakery				
+node	333136526	52.2213883	21.0164138	Hotel MDM				hotel	1	00-647	Plac Konstytucji	
+node	333136766	52.2230758	21.0199344	Słodki Słony				bakery	45	00-551	Mokotowska	
+node	338509152	52.2443274	21.0027696	Żydowski Instytut Historyczny				museum				
+node	338509175	52.2515313	21.0085201	Muzeum Marii Skłodowskiej-Curie				museum	16		Freta	
+node	338509179	52.2499728	21.0113893	Muzeum Warszawy				museum	42		Rynek Starego Miasta	
+node	338509181	52.2502252	21.0123863	Muzeum Literatury				museum	20		Rynek Starego Miasta	
+node	338509200	52.2432594	21.0093710	Muzeum Teatralne				museum	1		Plac Teatralny	
+node	338664858	52.2337872	21.0206517	Teatr Sabat				theatre	16	00-372	Foksal	
+node	339073253	52.1903034	21.0241573	Grzybki				bakery	142		Puławska	
+node	343292162	52.2176184	21.0236508	Mauzoleum Walki i Męczeństwa				museum				
+node	343601014	52.2439670	21.0091784	Geodezja Europejska				museum				
+node	344553642	52.1870541	21.0616152	Cinema City IMAX Sadyba				cinema				
+node	348943434	52.3023121	21.0577228	Multikino				cinema	15	03-287	Głębocka	
+node	369549823	52.2333872	20.9811100	Muzeum Nurkowania				museum	88		Grzybowska	
+node	410506533	52.2115818	20.9132847	Victory Home				hotel				
+node	410622696	52.2466863	21.0046525	Metalowcy				hotel	29		Długa	
+node	410747543	52.2331230	21.1197626	Ibis Warszawa Ostrobramska				hotel	36		Ostrobramska	
+node	410796122	52.1889387	20.9584826	Matylex				hotel				
+node	416577847	52.2361786	21.0107646	Noclegi Centrum				hotel	22		Jasna	
+node	426709850	52.2216671	21.0099561	Stand up Lokal				theatre	16		Stanisława Noakowskiego	
+node	447986193	52.2489570	21.0125142	Celibar				ice_cream	27/29		Świętojańska	
+node	448025906	52.2501266	21.0109031	W. Hoduń				ice_cream	9		Nowomiejska	
+node	448025912	52.2502133	21.0112369	Scena Letnia w Lapidarium				theatre				
+node	448025917	52.2492724	21.0096184	Mały Powstaniec				museum				
+node	448025939	52.2497656	21.0104493	Muzeum Cechu Rzemiosł Skórzanych				museum	10		Szeroki Dunaj	
+node	448093779	52.2493352	21.0136810	Kanonia Hostel				hotel	2	00-281	Jezuicka	
+node	448435616	52.2524956	21.0346245	Baj				theatre	28		Jagiellońska	
+node	448435678	52.2520786	21.0362103	Hetman				hotel	36	03-717	Księdza Ignacego Kłopotowskiego	
+node	457281528	52.2490905	21.0114523	Muzeum Farmacji				museum				
+node	457281559	52.2484982	21.0107815	Muzeum Rzemiosł Artystycznych i Precyzyjnych				museum	20		Piekarska	
+node	457300456	52.2451615	21.1144587	Zakład Hotelowy Monika				hotel	44a		Kwatery Głównej	
+node	461166206	52.2335172	21.0542980	Galeria Wypieków Lubaszka				bakery	15		Francuska	
+node	469982446	52.2314340	21.0547238	El Catador				wine_shop				
+node	561287492	52.2375102	21.0510442	Grzybki				bakery	49		Francuska	
+node	561287501	52.2374112	21.0513474	Good Lood				ice_cream	49	03-905	Francuska	
+node	566725213	52.2343416	21.0028942	Galeria Wypieków Lubaszka				bakery	32	00-116	Świętokrzyska	
+node	569488289	52.2437796	21.0936481	Cukiernia Kowalscy				bakery				
+node	571842709	52.2529339	21.0361483	Galeria Wypieków Lubaszka				bakery	63		Targowa	
+node	587282867	52.2285899	21.0086432	Fotoplastikon Warszawski				museum				
+node	588708759	52.2305729	21.0058739	Narodowe Muzeum Techniki				museum	1		Plac Defilad	
+node	588708775	52.2314997	21.0049699	Sala Kongresowa				music_venue	1		Plac Defilad	
+node	588729545	52.2326368	21.0067376	Teatr Studio				theatre	1		Plac Defilad	
+node	588807906	52.2293815	21.0018301	Multikino				cinema	59	00-120	Złota	
+node	595709968	52.2383185	21.0208324	Helvetia				hotel	36/40		Mikołaja Kopernika	
+node	602168005	52.1257336	21.0188790	American House				hotel	529		Puławska	
+node	613500884	52.2389787	20.9888002	Gromulski				bakery	32		Ogrodowa	
+node	618122636	52.2107922	20.9860198	Muzeum Geologiczne				museum	93	02-089	Żwirki i Wigury	
+node	618122763	52.2301949	21.0145669	Galeria Wypieków Lubaszka				bakery	31		Aleje Jerozolimskie	
+node	659107885	52.2454683	21.0851016	Rurki z Wiatraka				bakery	210/212		Grochowska	
+node	678963604	52.2433382	21.0141890	Kino Kultura				cinema	21/23	00-071	Krakowskie Przedmieście	
+node	704803547	52.2329170	21.0065368	Teatr Lalka				theatre	1	00-901	Plac Defilad	
+node	746513276	52.2391885	21.0175663	Galeria Wypieków Lubaszka				bakery	16/18		Krakowskie Przedmieście	
+node	766916571	52.2041402	21.0193928	Scena Przodownik				theatre	21		Olesińska	
+node	775917471	52.2496641	21.0704122	SPC				bakery				
+node	778433221	52.3179458	20.9527490	Piekarnia Szwajcarska				bakery	41	03-144	Światowida	
+node	785377266	52.2442597	21.0777207	Żona Piekarza Pop-up				bakery	3	04-005	Siennicka	
+node	790999393	52.3174337	20.9520142	Putka				bakery				
+node	848376306	52.2457954	21.0723672	Łasuch cukiernia i piekarnia				bakery	273		Grochowska	
+node	899399687	52.2327790	21.0189532	High Heels				nightclub	27A		Nowy Świat	
+node	952192984	52.2495189	21.0380832	Zając w Kapuście				bakery	4		Jagiellońska	
+node	976569991	52.3451586	20.9520564	Fort Hotel				hotel	310/312	03-152	Modlińska	
+node	979671460	52.2377503	21.0325416	Logos				hotel	31/33	00-379	Wybrzeże Kościuszkowskie	
+node	981721461	52.2364733	21.0229197	Muzeum Fryderyka Chopina				museum	1	00-368	Okólnik	
+node	994186564	52.2612970	20.9910567	Gorąco Polecam				bakery				
+node	1008701200	52.2554333	21.1116869	Teatr Akt				theatre	9	04-316	Łaziebna	
+node	1084344519	52.2489646	21.0404527	Zając w Kapuście				bakery	7		Karola Marcinkowskiego	
+node	1102851556	52.2396532	21.0173195	Indeks				nightclub	24	00-325	Krakowskie Przedmieście	
+node	1118690429	52.2548945	21.0370029	Magia d'italia				ice_cream	72		Targowa	
+node	1126305819	52.1805924	21.0264589	Oskroba				bakery	12		Bukowińska	
+node	1161940237	52.1934229	20.9032834	Grzybki				bakery	1	02-495	Skoroszewska	
+node	1222850425	52.2021861	21.0230708	Grzybki				bakery	52	02-559	Puławska	
+node	1250588907	52.1411038	21.0703953	Mieszko I				museum				
+node	1254357728	52.2024125	21.0352052	Cukiernia Cieślikowski				bakery	2A		Belwederska	
+node	1280179709	52.2414929	20.9933293	Galeria Wypieków Lubaszka				bakery	119/125		Aleja „Solidarności”	
+node	1286207737	52.1318527	21.0662228	Putka				bakery	1		Melchiora Wańkowicza	
+node	1313258929	52.1805478	21.0265185	Putka				bakery	12		Bukowińska	
+node	1325674912	52.2441639	21.0840119	Olczak i Syn				bakery	4/8		Giuseppe Garibaldiego	
+node	1330725592	52.2339435	21.0211133	Moon Hostel				hotel	16		Foksal	
+node	1353092273	52.2080428	21.0202034	Reytan				hotel	6	02-516	Tadeusza Rejtana	
+node	1360890567	52.2928548	21.0461881	Grzybki				bakery	41	03-286	Ludwika Kondratowicza	
+node	1367780480	52.2906391	21.0481465	Cukiernia Mocca				ice_cream	18	03-285	Ludwika Kondratowicza	
+node	1407459427	52.3319805	20.9407460	Piekarnia Szwajcarska				bakery				
+node	1417376022	52.2307885	20.9988509	Mur Getta Warszawskiego				museum				
+node	1493460050	52.1439981	21.0607514	Piekarnia Wawerska				bakery				
+node	1493519898	52.2089518	20.9740570	Trimar				bakery	108		Grójecka	
+node	1505749727	52.2295877	21.0683902	Sękacz				bakery				
+node	1505791033	52.1854876	21.0621932	Gieryszewski				bakery	88		Świętego Bonifacego	
+node	1507287760	52.2068648	21.0050686	SPC				bakery	45	02-528	Rakowiecka	
+node	1528979322	52.3608554	21.0365488	Piekarnia Szwajcarska				bakery	12	03-043	Żeglugi Wiślanej	
+node	1564068508	52.2391687	21.1093139	Piekarnia-cukiernia S.J.				bakery				
+node	1576826557	52.2056504	21.0224005	Krzosek				bakery	28		Puławska	
+node	1576826562	52.2065792	21.0220337	Marukyan				bakery	24A		Puławska	
+node	1692912933	52.2119101	21.0210307	Galeria Wypieków Lubaszka				bakery	7/9	02-515	Puławska	
+node	1710660463	52.1531905	21.0404648	Grycan				ice_cream				
+node	1750111455	52.2429735	21.0852297	Gromulski				bakery	72	04-036	Aleja Stanów Zjednoczonych	
+node	1750111456	52.2431620	21.0855833	Oskroba				bakery	72	04-036	Aleja Stanów Zjednoczonych	
+node	1750701706	52.2680558	20.9846068	Camargo				bakery	27	01-562	Adama Mickiewicza	
+node	1760524825	52.2330962	21.0944164	Cukiernia Sowa				bakery	41	04-125	Generała Augusta Emila Fieldorfa „Nila”	
+node	1775905856	52.2300613	21.0197161	Galeria Wypieków Lubaszka				bakery	5		Bracka	
+node	1777837438	52.2715736	20.9713848	Genatsvale				bakery				
+node	1777837440	52.2716544	20.9710149	Piwoński				bakery				
+node	1777913771	52.2236311	21.0159249	Polonia				theatre	56		Marszałkowska	
+node	1779515863	52.2522431	21.0381314	Galeria Wypieków Lubaszka				bakery	2		Ząbkowska	
+node	1783541744	52.2935153	21.0333504	Putka				bakery	23	03-242	Ludwika Kondratowicza	
+node	1784393634	52.2482209	21.0138155	Fiesta				ice_cream	2		Świętojańska	
+node	1793158014	52.2380987	20.9912880	Piekarnia Szwajcarska				bakery	2/18		Chłodna	
+node	1793261691	52.2824300	20.9307370	Piekarnia Patrycja				bakery				
+node	1793614691	52.2741762	20.9969981	Muzeum Sportu i Turystyki				museum	4	01-531	Wybrzeże Gdyńskie	
+node	1795354140	52.2227430	20.9863580	Galeria Wypieków Lubaszka				bakery	18/20		Grójecka	
+node	1803272506	52.2537783	21.0075278	Mamaison Hotel Le Regina Warsaw				hotel	12		Kościelna	
+node	1805912969	52.2026354	21.0350105	Putka				bakery	4		Belwederska	
+node	1806072236	52.1931157	21.0133026	Lubaszka				bakery	46		Antoniego Malczewskiego	
+node	1821256473	52.1783389	21.0510978	Cukiernia Radosław Wisiński				bakery				
+node	1824763153	52.2281611	21.1404765	iSee				bakery	74		Płowiecka	
+node	1824763294	52.2280411	21.1398288	Wawerska				bakery	403		Trakt Lubelski	
+node	1846013889	52.2216011	21.0848236	Explosion				nightclub	646		Wał Miedzeszyński	
+node	1899009403	52.2185654	20.9078153	Centrum Hotelowo-Konferencyjne WALD				hotel	52	01-337	Połczyńska	
+node	1991155574	52.1277700	21.0960113	Lodowy Zakątek				ice_cream				
+node	1997540270	52.1733817	21.0205135	Cukiernia Cieślikowski				bakery				
+node	2025162953	52.2191520	21.1716689	Prudentia Apartaments Anin				hotel	11/2	04-627	Zgorzelecka	
+node	2025276752	52.1799522	21.0123892	Słodko nam				bakery				
+node	2025277924	52.2288386	20.9025316	Retri				hotel	2f		Karabeli	
+node	2025290850	52.2366893	20.9403284	Putka				bakery	34	01-111	Jana Olbrachta	
+node	2025570688	52.2267422	21.0231138	Klub SPATiF				nightclub	45	00-536	Aleje Ujazdowskie	
+node	2025572062	52.2231129	21.0199578	Good Lood				ice_cream	43	00-551	Mokotowska	
+node	2025632438	52.2332888	20.9877700	Platinum Residence				hotel	61	00-844	Grzybowska	
+node	2025674809	52.1940915	20.9585917	Giełda Kwiatowa				market	8		Bakalarska	
+node	2055313002	52.1316108	21.0568071	Galeria Wypieków Lubaszka				bakery				
+node	2055313004	52.1320175	21.0573051	Putka				bakery				
+node	2071503216	52.1803544	20.9477740	Piekarnia Gruzińska				bakery				
+node	2077307500	52.3036223	21.0575081	Grycan				ice_cream				
+node	2096125794	52.2313226	21.0064611	Kinoteka				cinema	1	00-110	Plac Defilad	
+node	2158038219	52.1322984	21.0715612	SPC				bakery				
+node	2161559162	52.2446361	21.0640937	Vip Park & Stadium Apartment				hotel	75/44	03-846	Stanisława Augusta	
+node	2179827481	52.3245983	21.0553255	Galeria Wypieków Lubaszka				bakery	12A/11	03-287	Leona Berensona	
+node	2242877695	52.3193058	20.9522824	Galeria Wypieków Lubaszka				bakery				
+node	2242877700	52.3191610	20.9522025	Otrębusy				bakery				
+node	2262468353	52.2747931	20.9382735	Galeria Wypieków Lubaszka				bakery	12	01-842	Aleja Władysława Reymonta	
+node	2272639028	52.1861839	21.0055636	Druga Strefa				theatre	14a	02-652	Magazynowa	
+node	2278084553	52.1852896	21.0659543	Liliput				bakery	30/32		Powsińska	
+node	2281855477	52.2723281	20.9353395	Warszawska Okręgowa Izba Pielęgniarek i Położnych				hotel				
+node	2290650535	52.2847966	21.0215986	Kino Świt				cinema	11	03-371	Piotra Wysockiego	
+node	2306394932	52.2343353	20.9901881	Leonardo Royal Hotel Warsaw				hotel	45		Grzybowska	
+node	2334888832	52.2200050	21.0165638	Grzybki				bakery	4		Nowowiejska	
+node	2340571315	52.2423949	21.0167091	Dom Spotkań z Historią				museum	20	00-324	Karowa	
+node	2341878681	52.2187470	20.9638836	Hostel Zachodni				hotel	144	02-305	Aleje Jerozolimskie	
+node	2343559272	52.1996166	20.9959584	Lokumed				hotel				
+node	2358699312	52.2871579	21.0329065	SPC				bakery				
+node	2361440015	52.2367343	20.9878805	Winosfera Chłodna				wine_shop	31		Chłodna	
+node	2453439797	52.2176270	21.0054501	Muzeum Andrzeja Struga				museum				
+node	2460317246	52.2432284	20.9985792	Teatr Kamienica				theatre				
+node	2468994661	52.2371014	21.1431029	Grzybki				bakery				
+node	2469023417	52.2295090	21.1393114	Zajazd Napoleoński				hotel	83		Płowiecka	
+node	2475059248	52.3247082	20.9381421	otrębusy				bakery	4		Odkryta	
+node	2489401092	52.2274907	21.0026027	R. Gajewski				bakery				
+node	2536373033	52.1478373	21.0478548	Putka				bakery	57		Aleja Komisji Edukacji Narodowej	
+node	2547511857	52.2357538	20.9391861	Ludziarnia Lody naturalne				ice_cream				
+node	2547866117	52.1319548	21.0564688	Lodo Faza				ice_cream				
+node	2567077053	52.1602431	21.0728884	Gorąco Polecam				bakery	17		Franciszka Klimczaka	
+node	2612861840	52.2549970	20.8955340	Kino Akademickie				cinema	25a	01-476	Generała Sylwestra Kaliskiego	
+node	2617749906	52.2900369	20.9303408	Putka				bakery				
+node	2669202538	52.2355255	21.0111258	Spotkania z Europą				museum	14/16A	00-041	Jasna	
+node	2681744175	52.3127461	21.0628512	Gorąco Polecam				bakery				
+node	2686021222	52.2435597	20.9628195	Putka				bakery				
+node	2715362614	52.1840811	21.1881389	Oskroba				bakery				
+node	2769866179	52.1929627	21.0124712	Grzybki				bakery	52	02-622	Antoniego Malczewskiego	
+node	2776062577	52.3137002	21.0663617	Cukiernia Mocca				bakery	77		Głębocka	
+node	2780090274	52.2039698	21.0145818	Przystanek Piekarnia				bakery				
+node	2784843781	52.2197234	21.0170334	Klub Komediowy				theatre	1	00-643	Nowowiejska	
+node	2833357054	52.1755256	21.0007751	U Piekarza				bakery	7A		Obrzeżna	
+node	2847735380	52.1315315	21.0075763	Villa Jeziorki 71				hotel	71	02-863	Jeziorki	
+node	2855852924	52.1928677	21.0081770	Putka				bakery				
+node	2887555162	52.2806399	20.9510052	Grzybki				bakery				
+node	2911529878	52.3183418	20.9458704	Elite Cake				bakery	113	03-128	Świderska	
+node	2917911253	52.1315444	21.0572950	Przystanek Piekarnia				bakery				
+node	2934124990	52.2570333	20.9847275	Cinema City				cinema	82	00-175	Aleja Jana Pawła II	
+node	2943366220	52.2417033	20.9327746	Multikino				cinema	124	01-460	Górczewska	
+node	2967859021	52.2315407	21.0551490	Darwina.pl				wine_shop	23		Zwycięzców	
+node	2975521950	52.1585582	21.0718394	Muzeum Jana Pawła II i Prymasa Wyszyńskiego				museum				
+node	2975543506	52.2675508	20.9840931	Muzeum Jerzego Popiełuszki				museum				
+node	2975991309	52.2282068	21.0262487	Muzeum Harcerstwa				museum	6		Marii Konopnickiej	
+node	2975993772	52.2064824	20.9858781	Muzeum Historii Medycyny				museum				
+node	2976004742	52.2426951	21.0053653	Teatr Żydowski				theatre	35	00-099	Senatorska	
+node	2976422240	52.2335931	21.0119722	Muzeum Historii Spółdzielczości w Polsce				museum	1	00-013	Jasna	
+node	2980111364	52.2213603	21.0406926	Muzeum Legii Warszawa (w remoncie)				museum	3	00-449	Łazienkowska	
+node	2980133530	52.1638246	21.0444657	Muzeum SGGW				museum	161	02-787	Nowoursynowska	
+node	2980136379	52.2952446	20.9599765	Muzeum Uniwersytetu Kardynała Stefana Wyszyńskiego				museum				
+node	2980139744	52.2403663	21.0168882	Muzeum Uniwersytetu Warszawskiego				museum				
+node	2984153268	52.1885028	20.9571388	Smart2Stay U Jakuba				hotel	236	02-214	Aleja Krakowska	
+node	2984154326	52.1876264	20.9564376	Smart2Stay Pod Lipami				hotel	228	02-219	Aleja Krakowska	
+node	2999186278	52.2618614	20.9943722	Olczak i syn				bakery	1/3	01-523	Śmiała	
+node	3011096266	52.1348688	21.0630213	Kosmos				ice_cream				
+node	3024266333	52.2211194	21.0107579	Trimar				bakery	10		Stanisława Noakowskiego	
+node	3024524223	52.2765008	20.9171575	Piekarnia Jan Sobański				bakery	6a		Wojciecha Bogusławskiego	
+node	3025327099	52.2295365	21.0548925	Cukiernia Irena				bakery				
+node	3068885604	52.2773235	20.9590090	Bake&cake				bakery				
+node	3076872510	52.2270238	20.9347471	Polegli Niepokonani				museum				
+node	3087999081	52.2742032	20.9613782	Piwoński				bakery	4		Leopolda Staffa	
+node	3097517058	52.2662501	20.9882220	Kuncer				ice_cream	27		Adama Mickiewicza	
+node	3123531780	52.2359869	21.0110410	Królik				nightclub	18		Świętokrzyska	
+node	3129302636	52.2482160	21.0139399	Castle Inn				hotel	2	00-288	Świętojańska	
+node	3137240335	52.2278836	20.9897384	Muzeum Woli				museum	12	00-810	Srebrna	
+node	3149061115	52.2765343	20.9530787	Putka				bakery	6		Stefana Żeromskiego	
+node	3149115285	52.2693665	20.9870724	Kukułka				bakery	10	01-615	Zygmunta Krasińskiego	
+node	3149262411	52.2696015	20.9853561	W. Czubak				bakery	4		Plac Thomasa Woodrowa Wilsona	
+node	3153823975	52.2070615	21.0456103	Putka				bakery	26/28		Czerska	
+node	3156287075	52.2590956	21.0370317	Skład Butelek				nightclub	22		11 Listopada	
+node	3161664791	52.1848332	21.0518461	Putka				bakery				
+node	3182653072	52.2625306	20.9926126	U Jabłonowskich				bakery	18A		Adama Mickiewicza	
+node	3183068161	52.2512093	21.0359556	Burek & Pita				bakery	28		Stefana Okrzei	
+node	3187663829	52.2701074	20.9817657	Oskroba				bakery	20		Juliusza Słowackiego	
+node	3215632543	52.2991350	21.0458148	Putka				bakery	6	03-214	Krasnobrodzka	
+node	3218302070	52.1855535	21.0656469	Wino i Oliwa				wine_shop	34		Powsińska	
+node	3219926554	52.2388175	20.9679980	Putka				bakery	14/24		Eustachego Tyszkiewicza	
+node	3270689864	52.2364882	21.0602959	Galeria Wypieków Lubaszka				bakery				
+node	3307931456	52.1790541	21.0040401	Cinema City				cinema	12	02-675	Wołoska	
+node	3323249278	52.2341739	21.0209590	eMka				hotel	3		Mikołaja Kopernika	
+node	3337963253	52.1937060	20.9916499	Po Chleby				bakery	56		Miączyńska	
+node	3347031640	52.2366176	20.9673791	Zagoździński				bakery	15	01-186	Górczewska	
+node	3361544198	52.2179694	20.9089303	Hotel Duka				hotel	55	01-336	Połczyńska	
+node	3364647005	52.2762314	20.9478341	Bielańska Scena Kameralna				theatre	29		Stefana Żeromskiego	
+node	3413599995	52.2434031	20.9499385	Rożek i Coolka				ice_cream				
+node	3416817847	52.2700112	20.9827501	Leszek Wiśniewski				bakery				
+node	3419933778	52.2768239	20.9474199	SPC				bakery				
+node	3426724324	52.2327134	21.0182536	Fantastic Inn				hotel	5/7	00-021	Chmielna	
+node	3433642753	52.2060054	21.0133500	Jednorożec				ice_cream	38		Ludwika Narbutta	
+node	3439674554	52.2147882	21.0422621	Hotel Łazienkowski				hotel				
+node	3443293472	52.2061830	21.0132932	Kubuś Piekarenka				bakery	38		Ludwika Narbutta	
+node	3450629790	52.2537843	21.0003413	Sandomierska Manufaktura Lodów				ice_cream	16		Bonifraterska	
+node	3461444284	52.2256881	21.0136893	QueerMuzeum				museum	83		Marszałkowska	
+node	3473103047	52.2259902	21.0135222	Cukiernia Olsza				bakery	83	00-681	Marszałkowska	
+node	3509226213	52.2082541	21.0128768	Wanda				bakery	33		Rakowiecka	
+node	3529223206	52.2745548	20.9799771	Piekarnia Szwajcarska				bakery				
+node	3540078725	52.2314059	20.9935526	Hipstel				hotel				
+node	3567530858	52.2369930	21.0133254	Tygmont				nightclub	6/8		Mazowiecka	
+node	3572584593	52.2022758	20.9954409	La Vinotheque				wine_shop	3		Jana Karola Chodkiewicza	
+node	3575007766	52.2032292	20.9963285	Darwina.pl				wine_shop	8		Jana Karola Chodkiewicza	
+node	3579976601	52.2269482	21.0833023	Putka				bakery	1a	03-982	Generała Romana Abrahama	
+node	3583117793	52.2691021	20.9852837	Bake&cake				bakery				
+node	3586403690	52.2682985	20.9858697	Galeria Wypieków Lubaszka				bakery	27		Adama Mickiewicza	
+node	3599739471	52.2534733	20.9994963	SPC				bakery				
+node	3602191794	52.2620296	20.9807458	Ulica Baśniowa				ice_cream	41		Aleja Wojska Polskiego	
+node	3636732951	52.2328974	21.0193935	New World Street Hostel				hotel	27	00-029	Nowy Świat	
+node	3654285918	52.2694344	20.9867423	Rzemiosło Pączków i Lodów				bakery	2	01-615	Plac Thomasa Woodrowa Wilsona	
+node	3660444542	52.1384810	21.0478072	Cukiernia Sowa				bakery				
+node	3662131469	52.2305206	21.0160901	Gorąco Polecam				bakery				
+node	3679390743	52.2676872	20.9848431	Smaki warszawy				bakery	52	01-592	Alojzego Felińskiego	
+node	3683404661	52.2339083	21.0792853	Pracownia Pieczywa				bakery				
+node	3685740426	52.2698835	20.9858961	Dobrewina.pl				wine_shop	30		Adama Mickiewicza	
+node	3690557350	52.2602419	20.9770575	Winotopia				wine_shop				
+node	3690576185	52.2595855	20.9751362	Sucre				ice_cream	13	01-793	Ludwika Rydygiera	
+node	3691286453	52.2644816	20.9920701	Winestory				wine_shop	4/6/8		Plac Inwalidów	
+node	3697116540	52.2039669	21.0460143	Mielżyński				wine_shop				
+node	3708475285	52.2332939	20.9813442	Powstanie				hotel	88		Grzybowska	
+node	3741786767	52.2722229	20.9600907	Putka				bakery	24		Gąbińska	
+node	3742631270	52.1421413	21.0561073	Beczka Wina				wine_shop				
+node	3758841970	52.2586818	20.9936378	Galeria Wypieków Lubaszka				bakery				
+node	3758841975	52.2583681	20.9937111	Otrębusy				bakery				
+node	3758841981	52.2591744	20.9934893	Kłos				bakery				
+node	3761906103	52.2258272	21.0151819	Residence 1898				hotel	72	00-545	Marszałkowska	
+node	3764266207	52.2824251	21.0224125	Anton House				hotel				
+node	3765441657	52.2073777	21.0312335	Hera				hotel	26/30	00-594	Belwederska	
+node	3782450459	52.2467458	21.0637394	Grzybki				bakery	304		Grochowska	
+node	3787727750	52.2489559	21.0703029	Putka				bakery	4	03-813	Terespolska	
+node	3810381848	52.1588224	21.0670122	Putka				bakery				
+node	3855570359	52.2027933	20.9487265	Grzybki				bakery	83		Włodarzewska	
+node	3867824844	52.1794039	21.0518423	Piekarnia				bakery				
+node	3878672426	52.2608318	20.9836923	PaniCiacho.pl				bakery	25	01-505	Generała Józefa Zajączka	
+node	3957192739	52.2031127	21.0044292	SPC				bakery	83	02-524	Ludwika Narbutta	
+node	3974323623	52.1656098	21.0699794	Grycan				ice_cream	18		Aleja Rzeczypospolitej	
+node	3980723890	52.2328769	21.0199251	Gorąco Polecam				bakery	24	00-373	Nowy Świat	
+node	3983135964	52.2328975	21.0177798	Queens				nightclub	9	00-021	Chmielna	
+node	3987622366	52.2383966	20.9651300	Grzybki				bakery				
+node	3987622367	52.2368542	20.9648321	Oskroba				bakery	39	01-231	Płocka	
+node	3995859717	52.2859281	20.9580712	Relax				nightclub				
+node	4026381043	52.3153000	21.0599935	Piekarnia Cukiernia Gromulska				bakery	17	03-287	Skarbka z Gór	
+node	4045347792	52.2394145	21.0236185	Aga				hotel	27		Topiel	
+node	4095781395	52.1588655	21.0796373	Cukiernia Cieślikowski				bakery				
+node	4095781408	52.1596578	21.0788314	Piwnica Smaków				wine_shop				
+node	4110437596	52.2059729	21.1686835	Grycan				ice_cream				
+node	4129597786	52.3242234	21.0561377	Putka				bakery	12B	03-287	Leona Berensona	
+node	4141608192	52.2135312	21.0390467	Muzeum Łowiectwa i Jeździectwa				museum				
+node	4151234524	52.1972411	21.0443717	Bobrovia Apartment				hotel	3A/151	00-728	Bobrowiecka	
+node	4151768945	52.1984059	21.0462865	Bobroviecka Apartment				hotel	3/56	00-728	Bobrowiecka	
+node	4161324163	52.2330345	20.9960809	Galeria Wypieków Lubaszka				bakery	2/14	00-850	Prosta	
+node	4162603395	52.2439876	21.0154375	Dom Studenta "Dziekanka"				hotel	56		Krakowskie Przedmieście	
+node	4217111914	52.2002659	21.0095287	Kryś				bakery	71	02-586	Jarosława Dąbrowskiego	
+node	4223958093	52.2751737	20.9615887	Przystanek Piekarnia				bakery	1	01-887	Stefana Żeromskiego	
+node	4227971274	52.2377865	21.0131593	Enklawa				nightclub	12	00-048	Mazowiecka	
+node	4227971275	52.2380964	21.0130693	Bank Club				nightclub	14	00-048	Mazowiecka	
+node	4227971276	52.2376901	21.0131794	Ritual				nightclub	12	00-048	Mazowiecka	
+node	4227971279	52.2377596	21.0127528	Sketch Nite				nightclub	11A	00-052	Mazowiecka	
+node	4228079690	52.2327762	21.0165188	Pan Precel				bakery	16	00-020	Chmielna	
+node	4230807997	52.2487185	21.0139793	Muzeum Archidiecezji Warszawskiej				museum	1	00-279	Dziekania	
+node	4237219916	52.2123362	20.9558008	Grycan				ice_cream				
+node	4238243799	52.2450412	21.0136510	Safestay Warsaw				hotel	55	00-071	Krakowskie Przedmieście	
+node	4238295804	52.1752580	21.0631991	Przystanek Piekarnia				bakery				
+node	4238927737	52.2347752	21.0030062	Centrum				hotel	36A	00-113	Emilii Plater	
+node	4239882215	52.2388268	20.9443436	Grzybki				bakery	97		Górczewska	
+node	4241563789	52.2390255	20.9417052	Galeria Wypieków Lubaszka				bakery	123		Górczewska	
+node	4306152991	52.2471842	21.0498197	Noclegi Stadion				hotel				
+node	4306414261	52.2572285	20.9936666	Galeria Wypieków Lubaszka				bakery	5	00-195	Zygmunta Słomińskiego	
+node	4309941692	52.2243874	20.9592251	VooDoo Club				nightclub				
+node	4312739119	52.2772511	20.9466979	Putka				bakery	1	01-829	Aleja Zjednoczenia	
+node	4314555489	52.1893023	21.0230137	Targ śniadaniowy Mokotów				market			Puławska	
+node	4314559389	52.2642604	20.9936778	Targ Śniadaniowy				market				
+node	4326048307	52.2440649	20.9620786	Grzybki				bakery	16A	01-167	Zawiszy	
+node	4333476934	52.1949837	21.0042408	Oskroba				bakery	71		Antoniego Edwarda Odyńca	
+node	4333533177	52.1948034	21.0022302	Grzybki				bakery				
+node	4352705954	52.2601096	21.0564573	Apartamenty Szmulson				hotel	45A	03-764	Łochowska	
+node	4352705957	52.2603060	21.0565663	Hostel Praga				hotel	7	01-759	Otwocka	
+node	4352828589	52.2473478	20.9880996	Putka				bakery	61		Aleja Jana Pawła II	
+node	4352841736	52.2551909	20.9939102	Gorąco Polecam				bakery				
+node	4369986675	52.2200315	21.0159306	Galeria Wypieków Lubaszka				bakery	26		Ludwika Waryńskiego	
+node	4393393989	52.2400446	20.9697557	Quiet studio				hotel				
+node	4393704603	52.3042653	21.0569823	Cukiernia Sowa				bakery				
+node	4402690699	52.2911472	20.9363424	Galeria Wypieków Lubaszka				bakery	22	01-930	Przy Agorze	
+node	4411762295	52.2649356	20.9930483	Well Art				theatre	28	01-523	Śmiała	
+node	4420690730	52.1431246	21.0359808	Swojskie Wypieki				bakery	4		Alternatywy	
+node	4420702246	52.1426341	21.0360461	Francuskie Wina				wine_shop	3		Alternatywy	
+node	4424146497	52.2247998	20.9288574	Progresja Music Zone				nightclub	22	01-258	Fort Wola	
+node	4424707091	52.2286818	20.9068662	Pokusa				bakery	88A		Człuchowska	
+node	4429678740	52.2742600	20.9374401	Putka				bakery				
+node	4431220691	52.1473176	21.0420516	Lodojadacz				ice_cream				
+node	4431220693	52.1466587	21.0409379	Lodowiec				ice_cream	27	02-776	Indiry Gandhi	
+node	4441692171	52.2214733	20.9743048	Gorąco Polecam				bakery				
+node	4462150290	52.2286779	21.0158467	Amondo				cinema	20	00-515	Żurawia	
+node	4485473692	52.2763859	20.9235525	Piekarnia Oskroba				bakery	20	01-922	Josepha Conrada	
+node	4491360260	52.2113924	21.0210848	Grycan				ice_cream	11		Puławska	
+node	4498112330	52.2011666	20.8915862	American House Hennela				hotel	7	02-495	Tadeusza Hennela	
+node	4504037689	52.2711296	21.1231111	Dom Studencki "BS Kawęczyn"				hotel	7	04-460	Meblowa	
+node	4512027290	52.1396345	21.0546815	Galeria Wypieków Lubaszka				bakery	46		Belgradzka	
+node	4512027291	52.1400407	21.0560810	Grzybki				bakery	46		Belgradzka	
+node	4524668538	52.2249236	20.9799922	Odessa				nightclub	8/10	01-210	Kolejowa	
+node	4542942755	52.3243319	21.0650522	SPC				bakery				
+node	4548107660	52.2387425	20.9452721	SPC				bakery	95		Górczewska	
+node	4548107661	52.2387195	20.9455026	Putka				bakery	95		Górczewska	
+node	4574812271	52.2749639	21.0587454	Putka				bakery				
+node	4582574665	52.2340348	20.9987401	Cukiernia Cieślikowski				bakery	15	00-114	Twarda	
+node	4584290390	52.2353521	21.0017395	Wine Taste				wine_shop	4		Twarda	
+node	4594031837	52.2441069	20.9443686	Putka				bakery				
+node	4597122327	52.2451913	21.0121493	Bellotto				hotel				
+node	4599291189	52.1816585	20.9411038	LOFT Hostel				hotel	28A	02-264	Janiszowska	
+node	4633543781	52.2329077	20.9652987	Putka				bakery	17		Płocka	
+node	4663379543	52.2345046	21.0005506	CodeRED				nightclub				
+node	4674796302	52.1776706	20.9380826	Grzybki				bakery				
+node	4680057193	52.1712290	21.0053646	Alkohole Świata				wine_shop	16		Gotarda	
+node	4691310816	52.2359512	20.9650546	Cukiernia Corrado Bon Bon				bakery				
+node	4716250866	52.2291251	20.9690028	Putka				bakery	24		Marcina Kasprzaka	
+node	4735363621	52.2445737	21.0733734	Piekarnia Tradycyjna				bakery				
+node	4738534677	52.2493724	21.0066057	WCSM Agrykola				hotel	18/20		Długa	
+node	4771125746	52.1832513	21.0150755	Galeria Wypieków				bakery	17/19A		Domaniewska	
+node	4779745152	52.2466744	20.9435741	Słodki Muffin				bakery				
+node	4780982780	52.1621130	21.2152910	Wanda				bakery	1	04-927	Trocinowa	
+node	4781702803	52.2469949	20.9643218	Wineport				wine_shop				
+node	4781937676	52.2370453	21.0030602	La Vinotheque				wine_shop	10		Plac Grzybowski	
+node	4792416580	52.2328297	20.9654833	Fine Wine				wine_shop	17		Płocka	
+node	4795849081	52.2306164	20.9875054	Gorąco Polecam				bakery	51		Prosta	
+node	4796300093	52.1621612	21.2109986	Kinokawiarnia Stacja Falenica				cinema	44B	04-912	Patriotów	
+node	4827915213	52.1871035	21.0428124	Hostel Stegny				hotel	1	02-711	Inspektowa	
+node	4834134112	52.2808856	20.9758433	Lód i Chłód				ice_cream	12	01-684	Klaudyny	
+node	4834627423	52.2496208	20.9901005	Szklana Pogoda				wine_shop				
+node	4869989921	52.2403953	20.9771587	Grzybki				bakery				
+node	4905471736	52.2615665	21.0447821	ArtHotel Stalowa 52				hotel	52	03-429	Stalowa	
+node	4911004220	52.2827117	20.9735481	Putka				bakery	26D	01-684	Klaudyny	
+node	4911015626	52.2363737	21.1124624	Gromulski				bakery	1	04-113	Łukowska	
+node	4927513722	52.2353491	20.9372302	Manufaktura Lodów				ice_cream				
+node	4936071894	52.2338316	21.0189117	Magia d'Italia				ice_cream	35	00-029	Nowy Świat	
+node	4936962362	52.2328809	21.0177061	Nice Cream Factory				ice_cream	9	00-021	Chmielna	
+node	4945406487	52.2365555	21.0467110	Lull Hostel				hotel				
+node	4945656069	52.1950748	20.8740485	Marukyan				bakery				
+node	4947010214	52.1906323	20.8928709	Putka				bakery	1	02-495	Kazimierza Pużaka	
+node	4947177701	52.1933655	20.8924124	SPC				bakery	8	02-495	Bohaterów Warszawy	
+node	4947201224	52.1931744	20.8887238	Alaska				ice_cream				
+node	4956833556	52.1930123	20.9039939	Mixtura Ice & Crepe				ice_cream	27A	02-495	Dzieci Warszawy	
+node	4958227289	52.1900262	20.8887099	Galeria Wypieków Lubaszka				bakery	11		Generała Kazimierza Sosnkowskiego	
+node	4958234609	52.1882343	20.8939198	Beza-krówka lody rzemieślnicze				ice_cream	37	02-495	Tomcia Palucha	
+node	4964975404	52.2428279	21.0096097	Kondrat				wine_shop	3	00-094	Wierzbowa	
+node	4976091721	52.2353226	20.9372471	Putka				bakery				
+node	5026438809	52.2639360	20.9616858	Jan Piekarz				bakery				
+node	5028545194	52.2175702	21.0161610	Gorąco Polecam				bakery	1		Mokotowska	
+node	5036263980	52.1981370	21.0235274	Dolce Lato				ice_cream	1		Ursynowska	
+node	5036888728	52.2506988	21.0339022	Putka				bakery	27		Stefana Okrzei	
+node	5043643976	52.2088647	21.0663361	Putka				bakery	61	00-712	Bluszczańska	
+node	5043643979	52.2091656	21.0645971	Grzybki				bakery				
+node	5056200521	52.1931453	20.8913069	Putka				bakery	11	02-495	Bohaterów Warszawy	
+node	5057125581	52.2472029	20.9625395	Się Upiekło				bakery	9	01-162	Wawrzyszewska	
+node	5058339677	52.2324153	21.0168278	Mamaison Residence Diana				hotel	13A	00-021	Chmielna	
+node	5058363821	52.2326411	21.0165509	Pawłowicz				bakery	13	00-021	Chmielna	
+node	5058469653	52.2309574	21.0132838	Darwina.pl				wine_shop	19	00-026	Widok	
+node	5071765485	52.2632130	20.9787328	SPC				bakery	1	01-786	Księdza Jerzego Popiełuszki	
+node	5075294072	52.2591475	21.0369966	Hydrozagadka				nightclub	22		11 Listopada	
+node	5076681387	52.2142725	21.1475165	Tiflisi				bakery	79		Lucerny	
+node	5080693222	52.1437610	21.0444869	Pieculo				bakery				
+node	5083656848	52.2926510	21.0444975	Marukyan				bakery	37	03-285	Ludwika Kondratowicza	
+node	5084519797	52.2143790	21.1418019	Ciacho Cafe				bakery				
+node	5101207279	52.2693071	20.9531873	Putka				bakery	55	01-716	Władysława Broniewskiego	
+node	5104879059	52.3175445	20.9667342	Cukiernia Sowa				bakery				
+node	5105878337	52.3168478	20.9675030	Grycan				ice_cream				
+node	5106026256	52.3174414	20.9677134	Cinema City				cinema	17	03-144	Światowida	
+node	5106051161	52.3175837	20.9660948	Blikle				bakery				
+node	5129501221	52.2365007	21.0530611	Melody				ice_cream	48		Francuska	
+node	5137194258	52.3304832	20.9455239	Upiekło nam się				bakery	23	03-138	Strumykowa	
+node	5155676817	52.2076644	20.9082320	Cukiernia Italia Trześniewscy				bakery	11A	02-435	Obrońców Pokoju	
+node	5173714058	52.2245873	20.9784057	Pinball Station				museum	8A		Kolejowa	
+node	5189131752	52.2467866	20.9851084	Candy Apartments				hotel	18	01-034	Smocza	
+node	5191416546	52.2644557	20.9303665	Grycan				ice_cream				
+node	5250754692	52.2327185	21.0117601	Palladium				theatre	9	00-019	Złota	
+node	5254662647	52.2389433	20.9643313	Tomaszewscy				bakery				
+node	5263246523	52.2347790	21.0189157	Galeria Wypieków Lubaszka				bakery	48	00-363	Nowy Świat	
+node	5275539434	52.2496936	21.0139633	Teatr Małego Widza				theatre	4		Jezuicka	
+node	5287378566	52.1626438	21.0800106	Sucré Patisserie				bakery				
+node	5304840255	52.2601204	21.1617111	Oskroba				bakery				
+node	5318370222	52.2194452	20.9875010	Oskroba				bakery	62		Filtrowa	
+node	5349897329	52.2436344	21.0066102	Grzybki				bakery	22	00-095	Senatorska	
+node	5352049218	52.2443166	21.0015754	Meryk				bakery				
+node	5378625290	52.2528212	21.2236177	Cukiernia Murawski				bakery	49	05-075	Jana Kilińskiego	
+node	5383519962	52.2506781	21.0084149	Oki Doki				hotel	6	00-238	Długa	
+node	5396974390	52.2583846	21.1597757	Radzikowski				bakery	11A		Aleja Generała Antoniego Chruściela „Montera”	
+node	5401286532	52.1842504	21.1879540	Gelato Mariani				ice_cream				
+node	5401378736	52.1846452	21.1890971	Krzywkowski				bakery				
+node	5430026176	52.1557107	21.0457839	Deserownia				bakery	10a	02-776	Pawła Edmunda Strzeleckiego	
+node	5442951123	52.2592601	20.9741915	Putka				bakery	15	01-793	Ludwika Rydygiera	
+node	5521236636	52.2340783	20.9682943	Rurki z prawdziwą bitą śmietaną				bakery	50A		Wolska	
+node	5540008632	52.1918406	21.0011745	Mira Rent House				hotel	45	02-639	Wołoska	
+node	5544378043	52.2241058	21.0080401	Galeria Wypieków Lubaszka				bakery	12		Emilii Plater	
+node	5571588756	52.2468266	21.0131814	Dom Literatury				hotel	87/89	00-079	Krakowskie Przedmieście	
+node	5574594338	52.2239744	21.0660873	Piwnica Saska Kępa				wine_shop				
+node	5615795931	52.2894571	21.0327687	Kuncer - Lody autorskie				ice_cream	1	03-337	Wyszogrodzka	
+node	5629305898	52.2200259	21.0045371	Gorąco Polecam				bakery	227/233		Aleja Niepodległości	
+node	5639625651	52.2761151	20.9708902	Pepe Hostel				hotel	25		Gdańska	
+node	5641804686	52.2780254	20.9400623	Gromulski				bakery	66/72		Stefana Żeromskiego	
+node	5657076060	52.2108317	20.9709018	Antolak				bakery	13	02-370	Białobrzeska	
+node	5664654897	52.2477588	20.9169116	Putka				bakery				
+node	5665637974	52.2965568	20.9586906	Dobre Miejsce Sp. z o.o.				hotel				
+node	5670154535	52.2278498	21.0058997	Galeria Wypieków Lubaszka				bakery	30	00-698	Emilii Plater	
+node	5687198587	52.2013210	20.9639519	La Vinotheque				wine_shop				
+node	5747598721	52.2411630	21.0162173	Ławeczka Chopina				museum				
+node	5756291809	52.2566627	20.9667743	Putka				bakery	9	01-748	Kaliny Jędrusik	
+node	5777672893	52.2257551	21.0459820	Monta Café				ice_cream				
+node	5784717955	52.1579608	21.0377749	Tłusty Kotek				ice_cream	9		Związku Walki Młodych	
+node	5784783995	52.1585160	21.0382767	Przystanek Piekarnia				bakery				
+node	5791066443	52.2321363	21.0128492	Fantastic Inn				hotel	30		Chmielna	
+node	5828769608	52.2571373	20.9930222	Putka				bakery	5	00-195	Zygmunta Słomińskiego	
+node	5846679640	52.2337776	20.9051896	Schöller				ice_cream				
+node	5849385968	52.2410380	21.0258688	Dal Dalla Gelato				ice_cream	4		Leszczyńska	
+node	5854727983	52.2294041	21.0843179	Grzybki				bakery				
+node	5854728415	52.2238399	21.0925128	Galeria Wypieków Lubaszka				bakery				
+node	5856738394	52.2395384	21.0302444	Sava Boutique Hotel				hotel	43	00-347	Wybrzeże Kościuszkowskie	
+node	5894193146	52.1946480	20.8747236	Lodowiec				ice_cream				
+node	5898717557	52.1406914	21.0597567	Oskroba				bakery				
+node	5898971506	52.1320220	21.0163260	Guest House Villa Arkadia				hotel	12	02-858	Transportowców	
+node	5952314027	52.2411338	21.0030982	Capitol				nightclub	115	00-102	Marszałkowska	
+node	5961333785	52.2361940	21.0146588	Centrum Pieniądza NBP				museum	11/21	00-919	Świętokrzyska	
+node	5965555600	52.3135574	20.9534262	Kino na Bok-u				cinema	1	03-188	Vincenta van Gogha	
+node	6041840143	52.2056363	21.1734331	Putka				bakery				
+node	6047314243	52.2909241	21.0316869	Retro Smaki				ice_cream	45	03-365	Poborzańska	
+node	6050630585	52.2282600	21.1055584	Grzybki				bakery	11		Tadeusza Rechniewskiego	
+node	6067179110	52.2081309	21.0661929	Mokolodo				bakery	9	00-713	Batalionu AK „Bałtyk”	
+node	6123517528	52.2118007	20.9766360	Pączkarnia z Tradycją				bakery	78		Grójecka	
+node	6174432756	52.1951820	20.8624509	Putka				bakery	58C		Warszawska	
+node	6197119085	52.2219861	20.9066809	Hostel				hotel				
+node	6235888917	52.2029819	21.0010068	Klub Mechanik				nightclub	87		Ludwika Narbutta	
+node	6278268383	52.3335248	20.9460559	Putka				bakery				
+node	6284882785	52.2424819	21.0859731	Stara Praga Poludnie				hotel				
+node	6285416597	52.1616172	21.0380786	Oskroba				bakery	24		Wojciecha Bogumiła Jastrzębowskiego	
+node	6310558554	52.2071473	21.0066695	Galeria Wypieków Lubaszka				bakery	41A	02-521	Rakowiecka	
+node	6347738741	52.2826144	20.9726129	Cukiernia				bakery	24D	01-684	Klaudyny	
+node	6355263485	52.1669438	21.0746556	Putka				bakery	4	02-972	Sarmacka	
+node	6364515062	52.1977199	20.9529018	Galeria Wypieków Lubaszka				bakery				
+node	6376489029	52.1892493	21.0135561	Putka				bakery	34A		Jana Pawła Woronicza	
+node	6380852134	52.2244435	21.0980737	Sękacz				bakery	12 paw. 4	03-982	Generała Tadeusza Bora-Komorowskiego	
+node	6391417885	52.2378888	21.0128110	Room 13				nightclub	13	00-052	Mazowiecka	
+node	6398263317	52.1915592	21.1242437	TR Warszawa/ATM Studio				theatre	384	03-994	Wał Miedzeszyński	
+node	6410371717	52.2129512	20.9501941	Multikino				cinema	148	02-326	Aleje Jerozolimskie	
+node	6466435513	52.2263728	21.0417089	Ibis Styles				hotel	1A	00-441	Zagórna	
+node	6495285062	52.2945532	20.9302339	Good Lood				ice_cream	15	01-943	Zgrupowania AK „Kampinos”	
+node	6497283202	52.2945048	20.9300545	Multikino				cinema	15	01-943	Zgrupowania AK „Kampinos”	
+node	6509461238	52.2020309	20.9811091	Cud Lód				ice_cream				
+node	6510586884	52.2352195	20.9404629	Bułka				bakery	52	01-131	Redutowa	
+node	6516251087	52.1673041	21.0748751	Manufaktura lodów naturalnych				ice_cream		02-972		
+node	6527873355	52.2496073	21.0992093	Putka				bakery	48		Boremlowska	
+node	6540257399	52.2327034	21.0942436	Winestory				wine_shop	41	04-125	Generała Augusta Emila Fieldorfa „Nila”	
+node	6550553565	52.2347010	21.0101134	Oskroba				bakery	10		Stanisława Moniuszki	
+node	6556895251	52.2349901	21.1197094	Grycan				ice_cream				
+node	6566539686	52.2548228	21.0447998	Moxy Warsaw Praga				hotel	29		Ząbkowska	
+node	6566541885	52.2553935	21.0459882	Muzeum Polskiej Wódki				museum	1	03-736	Plac Konesera	
+node	6574306242	52.2145826	21.0213153	Tiflisi				bakery	6		Marszałkowska	
+node	6576853822	52.2205754	21.0351185	Szkolne Schronisko Młodzieżowe "Agrykola"				hotel	9		Myśliwiecka	
+node	6605941523	52.2867381	21.0633359	Stacja Lodów Tradycyjnych				ice_cream	36A	03-573	Blokowa	
+node	6627638741	52.2412165	21.0850260	Kotuń				bakery				
+node	6654577032	52.2521588	20.9230703	Putka				bakery				
+node	6715874884	52.1557194	21.0322687	Putka				bakery				
+node	6715934187	52.1562497	21.0329222	Darwina.pl				wine_shop				
+node	6718963409	52.1574686	21.0313626	Antolak				bakery				
+node	6718963417	52.1572502	21.0307096	Czekolodova				ice_cream				
+node	6721093846	52.1565505	21.0329168	Oskroba				bakery				
+node	6721093859	52.1567314	21.0311494	Fit Cake				bakery				
+node	6726576701	52.2226059	21.0170597	Fokies				bakery	6	00-550	Plac Konstytucji	
+node	6727719296	52.1598325	21.0013130	Poczta Polska				hotel				
+node	6732007603	52.1575941	21.0293763	Bialska Manufaktura Lodów				ice_cream	11		Pasaż Ursynowski	
+node	6732007606	52.1575148	21.0292537	Dolce Lato				ice_cream	11		Pasaż Ursynowski	
+node	6738681025	52.2407658	21.0779911	Dario				bakery	75		Międzyborska	
+node	6744649801	52.2075412	21.0088353	Kryś				bakery	39		Rakowiecka	
+node	6752839777	52.2464648	20.9431704	Otwarta				bakery				
+node	6752941422	52.2014377	21.1492135	Oskroba				bakery				
+node	6779016476	52.2211744	20.9835925	ArcyPiekarz				bakery				
+node	6780913197	52.2749847	21.0828982	Gromulska				bakery				
+node	6788486474	52.1614035	21.0266324	Piekarnia Wawerska				bakery				
+node	6792675086	52.2494363	21.0116788	Muzeum Świat Iluzji				museum	21	00-272	Rynek Starego Miasta	
+node	6799573433	52.2930748	21.0264539	Cukiernia u Jabłonowskich				bakery	20B	03-203	Bazyliańska	
+node	6804763563	52.2492380	21.0091261	Przystanek Piekarnia				bakery	1		Jana Kilińskiego	
+node	6816071564	52.2032053	21.0043848	The Wine House				wine_shop	83	02-524	Ludwika Narbutta	
+node	6834289686	52.1856387	20.9894001	Putka				bakery	1		Gandalfa	
+node	6835036510	52.2656798	20.9327521	Cinema City				cinema	126A	01-466	Powstańców Śląskich	
+node	6835979366	52.2055774	21.0109241	Iluzjon				cinema	50A	02-541	Ludwika Narbutta	
+node	6835989340	52.2609868	20.9920787	Kino Elektronik				cinema	7	01-518	Generała Józefa Zajączka	
+node	6841579727	52.2916601	21.0209038	Grzybki				bakery				
+node	6848544957	52.2667837	21.0004585	Muzeum X Pawilonu Cytadeli				museum				
+node	6857804711	52.2650991	20.9285080	Muzeum Polskiego Fiata				museum	127		Powstańców Śląskich	
+node	6861943704	52.1926848	21.0107885	Mokotów				hotel	56	02-622	Antoniego Malczewskiego	
+node	6885113802	52.2420584	20.9072998	Przystanek Piekarnia				bakery				
+node	6913075090	52.2521853	20.9220609	Bajeczne Lody				ice_cream			Podpułkownika Wacława Szadkowskiego	
+node	6913191585	52.2521955	20.9220832	Beza Krówka				ice_cream				
+node	6925594149	52.1791135	21.0281550	Sweet Bakery				bakery	2		Bukowińska	
+node	6959320942	52.2323707	21.0181830	Niebo				nightclub	21C	00-029	Nowy Świat	
+node	6960074626	52.3147312	21.0615119	SPC				bakery				
+node	7003407353	52.1827783	21.0444100	Darwina.pl				wine_shop				
+node	7021616480	52.2216861	20.9351137	Putka				bakery				
+node	7021637092	52.2221372	20.9353606	Bake! Bake!				bakery	60		Jana Kazimierza	
+node	7023555910	52.2257965	20.9429167	City Comfort				hotel				
+node	7024233364	52.2035175	21.1626372	MiniVini Dobre Wino				wine_shop				
+node	7054464297	52.2146601	20.9792173	Oskroba				bakery	66	02-339	Grójecka	
+node	7086604533	52.2254702	20.9898478	Pączkarnia				bakery				
+node	7086604534	52.2254282	20.9897301	Mierzejewski				bakery				
+node	7091877946	52.2421823	21.0728131	Grzybki				bakery	94	04-015	Aleja Jerzego Waszyngtona	
+node	7126157642	52.1772201	21.0434911	Putka				bakery	1		Bergamotki	
+node	7132676685	52.2391442	20.9873888	Galeria Wypieków Lubaszka				bakery	89		Żelazna	
+node	7132939985	52.2345983	21.0041593	Zacne Lody Naturalne				ice_cream				
+node	7132965593	52.2223275	21.0106364	Magia d’Italia				ice_cream	63		Koszykowa	
+node	7132965987	52.2226705	21.0142676	Aromat				bakery	53		Koszykowa	
+node	7133310885	52.2258227	21.0221659	Lukullus				bakery	52A		Mokotowska	
+node	7134161488	52.2226800	21.0121235	Przystanek Piekarnia				bakery	58		Koszykowa	
+node	7134182786	52.2520523	21.0080109	5 Ciastek				bakery	30/32	00-227	Freta	
+node	7134202387	52.2318992	21.0019982	Aromat				bakery	39		Sienna	
+node	7134208285	52.2713725	20.9720805	Slit Korner				bakery				
+node	7134208290	52.2247777	21.0102235	Tłusty Kotek				ice_cream	51		Hoża	
+node	7134282486	52.2042390	21.0350936	Widziały gały co brały				ice_cream	6		Stopowa	
+node	7134282488	52.2930729	20.9407391	Secret Bakery				bakery				
+node	7134288685	52.2269653	21.0111038	Vegestacja				ice_cream	26		Poznańska	
+node	7134299186	52.2613496	21.0434461	Rano Piekarnia Rzemieślnicza				bakery	47	03-425	Stalowa	
+node	7134299187	52.2348141	21.0328411	Powiślańska Spiżarnia				bakery	83		Solec	
+node	7134303585	52.2548582	20.9786924	Muffia				bakery	11	01-066	Burakowska	
+node	7134319385	52.1587694	21.0668709	Moxo Bakery				bakery				
+node	7174817785	52.2380556	21.0178240	Ławeczka Chopina				museum				
+node	7203044187	52.1878109	21.0487619	Galeria Wypieków Lubaszka				bakery	43		Jana III Sobieskiego	
+node	7206192273	52.1909779	21.0176881	Grzybki				bakery	30	02-627	Adama Naruszewicza	
+node	7231266085	52.2265487	20.9662800	Muzeum Gazowni Warszawskiej				museum				
+node	7231292488	52.2407436	21.0205775	Haubica wz. 1910/30 kal. 122 mm				museum				
+node	7231553885	52.1805860	21.0994304	Słodki Drań				bakery				
+node	7231556086	52.1326231	21.0627650	Il Cono				ice_cream				
+node	7231560585	52.1731955	20.9992724	Ciao Gelato				ice_cream	3/U6	02-691	Obrzeżna	
+node	7239067085	52.2234564	21.0164192	Muzeum Życia w PRL				museum	28/34	00-547	Piękna	
+node	7297567054	52.2535344	21.0088320	Cityhostel Dom przy Rynku				hotel				
+node	7488718698	52.2408616	20.9117162	Putka				bakery				
+node	7510417487	52.2544671	20.9180807	Grzybki				bakery		01-493		
+node	7512386885	52.2310207	20.9340236	Soplicowo				bakery				
+node	7517809915	52.2674729	20.9782194	Cała w Mące				bakery				
+node	7526783258	52.2359383	21.1196232	Pawłowicz				bakery				
+node	7528094012	52.1974026	20.9771951	Galeria Wypieków Lubaszka				bakery				
+node	7546089492	52.2557917	20.9200786	Cukiernia Sowa				bakery		01-466		
+node	7555649487	52.2708593	21.0564081	PasteLove				ice_cream	17	03-550	Remiszewska	
+node	7555649488	52.2708126	21.0561309	Grzybki				bakery	17	03-550	Remiszewska	
+node	7589605085	52.2522067	20.9221612	Bajeczne Smaki lody				ice_cream			Generała Bolesława Szareckiego	
+node	7614732787	52.1994206	20.9135523	Oskroba				bakery	4	02-483	Ryżowa	
+node	7623036767	52.3247746	20.9379746	Lody Bosko				ice_cream	4		Odkryta	
+node	7659466733	52.2501534	21.0131367	Muzeum Odbudowy Starówki				museum	11/13		Brzozowa	
+node	7667085192	52.2530416	20.9974809	Roszki				ice_cream	37		Generała Władysława Andersa	
+node	7667091983	52.2531028	21.0409788	Pallone				ice_cream	29/31		Brzeska	
+node	7667151454	52.2196728	21.0190760	Na Końcu Tęczy				ice_cream	15	00-572	Aleja Wyzwolenia	
+node	7667697664	52.2081319	20.9695078	Serwus Syrena				ice_cream	4A		Białobrzeska	
+node	7669757042	52.2203785	21.0184661	Sucré				ice_cream	12		Mokotowska	
+node	7670417569	52.1632361	21.0835419	Ice-Cool				ice_cream	1		Franciszka Klimczaka	
+node	7670660539	52.2035604	20.9607659	Ciastkowo				bakery	17		Usypiskowa	
+node	7670681605	52.2590502	20.9241332	Beza Krówka				ice_cream	5		Oławska	
+node	7678469773	52.1559057	21.0319356	Pyszna Gruzja				bakery				
+node	7678583785	52.2203284	20.9830506	Serwus Syrena				ice_cream				
+node	7707926075	52.2190954	20.9871869	W&S				wine_shop				
+node	7711469096	52.2395815	21.1006539	Gromulski				bakery				
+node	7726516783	52.2154332	20.9799150	Putka				bakery	62a	02-339	Grójecka	
+node	7726516784	52.2153370	20.9798281	Grycan				ice_cream	64	02-339	Grójecka	
+node	7728876063	52.1448968	21.0501590	Limoni				ice_cream	51		Aleja Komisji Edukacji Narodowej	
+node	7728876064	52.2195541	20.9852657	Limoni				ice_cream	70		Filtrowa	
+node	7729441633	52.2331536	21.0182789	Quasą				bakery	6	00-020	Chmielna	
+node	7737901526	52.2117428	20.9757163	Trimar				bakery	4	02-362	Bitwy Warszawskiej 1920 roku	
+node	7737977079	52.2205127	20.9843929	Putka				bakery	32		Grójecka	
+node	7761146418	52.2251312	20.9917050	Grzybki				bakery	121/123		Aleje Jerozolimskie	
+node	7768248839	52.2335638	21.0197280	The Club No 1				nightclub	32		Nowy Świat	
+node	7768255852	52.2336457	21.0200738	Golden Moon				nightclub	18	00-372	Foksal	
+node	7770803560	52.2315448	21.0187908	Jess Inn				hotel	30		Aleje Jerozolimskie	
+node	7771096004	52.1756376	21.0008442	Darwina.pl				wine_shop	7A		Obrzeżna	
+node	7781496676	52.1981478	20.8693649	Putka				bakery				
+node	7782375736	52.2329022	21.0151602	Grzybki				bakery	4	00-031	Szpitalna	
+node	7795538948	52.2424450	21.0183834	Karova				nightclub	31	00-324	Karowa	
+node	7796817829	52.2445647	21.0138158	Bułka & Spółka				ice_cream	43		Krakowskie Przedmieście	
+node	7805053292	52.2139004	20.9795220	Semifreddo				bakery	65A		Grójecka	
+node	7833587392	52.2034417	21.0114370	Grzybki				bakery	57		Antoniego Józefa Madalińskiego	
+node	7833587404	52.2034019	21.0111823	SPC				bakery	57		Antoniego Józefa Madalińskiego	
+node	7833587405	52.1985703	21.0127678	Putka				bakery	92/98		Aleja Niepodległości	
+node	7856231651	52.2100638	20.9696730	Pastel Guest Rooms				hotel				
+node	7868680974	52.2460740	21.0851878	Putka				bakery				
+node	7876347846	52.2330818	21.0670623	SPC				bakery				
+node	7880918572	52.2294295	21.0167786	Grzybki				bakery	41/43		Krucza	
+node	7881550357	52.1884910	20.9922236	Darwina.pl				wine_shop	7	02-673	Racjonalizacji	
+node	7898923717	52.1411536	21.0115308	Muzeum Ośrodka Misyjnego Salezjanów				museum	20	02-830	Korowodu	
+node	7902602599	52.1553064	21.0700464	Platinum Hotel & Residence				hotel				
+node	7904264896	52.2086583	21.0670068	Kromka				bakery	33	00-711	Ananasowa	
+node	7917410446	52.3197385	20.9671287	Putka				bakery	16		Światowida	
+node	7922796485	52.1995743	21.0460899	SPC				bakery				
+node	7924903813	52.2108488	20.9711527	Putka				bakery	13		Białobrzeska	
+node	7924903825	52.2116360	20.9717890	Gladem Cakes				bakery				
+node	7926304488	52.1831060	21.0770978	Apartamenty Sadyba				hotel				
+node	7933554285	52.2470882	21.0907253	Gruzińska piekarnia "Gori"				bakery				
+node	7939881072	52.2045103	21.0226329	Galeria Wypieków Lubaszka				bakery	36	02-512	Puławska	
+node	7943100446	52.2327459	21.0237195	Luzztro				nightclub	6		Aleje Jerozolimskie	
+node	7956040947	52.2259778	20.9888025	Golden Tulip				hotel				
+node	7956040948	52.2258700	20.9888944	Campanile				hotel	2	00-811	Towarowa	
+node	7956040949	52.2262620	20.9891630	Premiere Classe				hotel	2	00-811	Towarowa	
+node	7989537401	52.2261335	21.0212237	WineLovers				wine_shop	8		Wilcza	
+node	7995071060	52.1441956	21.0521890	Sucré				bakery	49		Aleja Komisji Edukacji Narodowej	
+node	7995722305	52.1421892	21.0560554	Gorąco Polecam				bakery				
+node	7995829170	52.2356316	20.9864692	The Wine House				wine_shop	56		Krochmalna	
+node	7995942156	52.2258791	21.0185870	SPC				bakery	17		Krucza	
+node	7995961665	52.2276642	21.0213647	Piekarnia Szwajcarska				bakery	3		Hoża	
+node	8063924325	52.2228039	20.9800081	Gorąco Polecam				bakery				
+node	8065840154	52.2834129	20.9263981	Świeżo				bakery	9	01-909	Sokratesa	
+node	8066555111	52.2617300	21.0299295	Putka				bakery				
+node	8066555112	52.2616759	21.0298134	Trimar				bakery				
+node	8077181127	52.2766422	21.0509764	Grzybki				bakery				
+node	8098596003	52.2381933	21.0319025	Teatr Ateneum - Scena 20				theatre	35		Wybrzeże Kościuszkowskie	
+node	8147559536	52.2297740	20.9979605	Putka				bakery	67		Złota	
+node	8147559539	52.2314765	20.9989052	Piekarnia Kaukaska				bakery	11		Aleja Jana Pawła II	
+node	8202525919	52.2050513	20.9153957	Grzybki				bakery	4A	02-479	Bolesława Chrobrego	
+node	8262680946	52.2088970	21.0437842	Teatr Baza				theatre				
+node	8281560745	52.1684011	21.0760026	Strzałkowski				bakery				
+node	8301250396	52.2368592	21.0059785	Cukiernia Olsza				bakery	45		Zielna	
+node	8305643175	52.2278372	20.8900673	Putka				bakery				
+node	8305643176	52.2280356	20.8901521	Darwina.pl				wine_shop				
+node	8315285330	52.2070567	21.0648923	Piekarnia Gruzińska Ideali				bakery	5	00-713	Batalionu AK „Bałtyk”	
+node	8316107873	52.2292343	20.9845002	Crowne Plaza				hotel	2	00-843	Rondo Ignacego Daszyńskiego	
+node	8344207803	52.2300970	20.9980362	Inwino				wine_shop	64/66		Złota	
+node	8357357610	52.1995778	21.1205011	Soplicowo				bakery				
+node	8379433814	52.2418597	21.0250718	Galeria Wypieków Lubaszka				bakery	54	00-312	Dobra	
+node	8381046833	52.1686453	21.0404970	Family				bakery	3		Fort Służew	
+node	8382115662	52.2590936	20.9638630	SPC				bakery	57	01-755	Zygmunta Krasińskiego	
+node	8385065541	52.2124788	21.0588734	Putka				bakery				
+node	8385143189	52.2574060	21.0342839	Putka				bakery	10		11 Listopada	
+node	8385143194	52.2577668	21.0346975	Oskroba				bakery	12		11 Listopada	
+node	8424764952	52.1321115	21.0623386	Grzybki				bakery				
+node	8429268269	52.2309836	20.9781399	Putka				bakery	28A		Karolkowa	
+node	8429415841	52.2214847	20.9335109	Gromulski				bakery				
+node	8435848282	52.2246244	20.9915253	Niewidzialna Wystawa				museum	123A	02-017	Aleje Jerozolimskie	
+node	8443596983	52.1884264	21.0446178	Warszawska Giełda Narciarska				market				
+node	8450922632	52.2284574	20.9846096	Centrum Wina				wine_shop				
+node	8451221546	52.2504433	20.9978644	Putka				bakery				
+node	8454028839	52.2612501	21.0314378	SPC				bakery				
+node	8464343717	52.1333593	21.0632984	Bread Morning				bakery				
+node	8480942767	52.2528890	20.9878844	Putka				bakery	4		Dzika	
+node	8512124790	52.2403215	21.1569113	Putka				bakery	159	04-549	Korkowa	
+node	8531504096	52.2724077	20.9830567	Piwnica z winami				wine_shop				
+node	8548803493	52.2525356	21.0738387	Putka				bakery	21	03-828	Podskarbińska	
+node	8557936963	52.1629238	20.9925591	Gromulski				bakery	8A		Kłobucka	
+node	8567940458	52.2063548	21.0516003	Grzybki				bakery				
+node	8567940459	52.2069926	21.0514327	Piekarnia Trimar				bakery				
+node	8567999127	52.2326732	21.0217116	Smolna				nightclub	38	00-375	Smolna	
+node	8568016702	52.2851791	20.9387603	Tonis Puri				bakery	53		Wolumen	
+node	8572848509	52.2166260	20.9754071	Muzeum Ikon w Warszawie				museum				
+node	8572888889	52.1447454	21.0283419	Hotel Szkoleniowy Ursynów				hotel	9		Wilhelma Konrada Roentgena	
+node	8578927891	52.2476925	21.0627150	Cukiernia Sweetness				bakery	19	03-805	Kamionkowska	
+node	8588924073	52.2376281	20.9893455	Rożek na Rożku				ice_cream	22		Chłodna	
+node	8608090106	52.2335504	20.9911626	Marukyan				bakery	59		Żelazna	
+node	8614022754	52.1754640	20.9996487	Galeria Wypieków Lubaszka				bakery	2		Cybernetyki	
+node	8630209452	52.2843685	20.9267457	Putka				bakery	1	01-910	Lekka	
+node	8634977586	52.2612367	21.0289955	Teatr XL				theatre	5/10a	03-464	Plac generała Józefa Hallera	
+node	8638396257	52.3286070	20.9494852	Winoteka Książkowa 49				wine_shop	49	03-134	Książkowa	
+node	8648311921	52.2643191	21.1700003	U Małgosi				bakery	102A		Aleja Generała Antoniego Chruściela „Montera”	
+node	8705033937	52.2696788	21.0487564	Putka				bakery	11	03-542	Michała Ossowskiego	
+node	8705033938	52.2697337	21.0485863	Ludziarnia				ice_cream	11	03-542	Michała Ossowskiego	
+node	8705033939	52.2693655	21.0497591	Galeria Wypieków Lubaszka				bakery				
+node	8705080739	52.2700455	21.0488802	SPC				bakery				
+node	8706770633	52.2928321	21.0318013	Słodki Kraj				bakery				
+node	8725679870	52.1973446	20.9549154	Ludziarnia				ice_cream				
+node	8737033679	52.2331834	20.9999771	Gorąco Polecam				bakery	1		Rondo ONZ	
+node	8738958129	52.1914966	20.9868012	Putka				bakery	80		Jana Pawła Woronicza	
+node	8739964091	52.2238764	21.0201122	Gorąco Polecam				bakery	18		Piękna	
+node	8743043603	52.2292332	20.9146806	Putka				bakery	45		Powstańców Śląskich	
+node	8744997674	52.2400608	21.0306338	Pontiseum				museum			Tamka	
+node	8745764725	52.1995049	20.8901913	Grzybki				bakery				
+node	8752948276	52.2443177	21.0918199	13 Win				wine_shop				
+node	8757458174	52.2322431	21.0145027	Luca				bakery	21		Chmielna	
+node	8760772991	52.3246585	20.9771517	Centrum Szkoleniowe Twins				hotel	57		Żywiczna	
+node	8760772993	52.3260830	20.9790118	Twins				hotel	44	03-172	Weteranów	
+node	8761463824	52.3027738	20.9884197	Pod Kasztanami				hotel	4	03-194	Konwaliowa	
+node	8761530988	52.2271751	21.0113426	SCSK Żurawia				hotel	47/49		Żurawia	
+node	8762682430	52.2531157	21.0336169	Aromat				bakery				
+node	8812958912	52.1699806	20.9973127	Przystanek Piekarnia				bakery	1		Obrzeżna	
+node	8825451130	52.1775191	21.0339805	Muzeum Historii Polskiego Ruchu Ludowego				museum	204	02-765	Aleja Wilanowska	
+node	8825757437	52.2358389	21.0043611	Grzybki				bakery	2		Plac Grzybowski	
+node	8827981422	52.1227053	21.0962318	CKiA "Mrówka"				hotel				
+node	8839947745	52.2436320	21.0103460	Opera Narodowa				theatre	1		Plac Teatralny	
+node	8839947746	52.2433555	21.0096841	Teatr Narodowy				theatre	3		Plac Teatralny	
+node	8845721556	52.1867074	20.9557095	Lord				hotel	218	02-219	Aleja Krakowska	
+node	8845894267	52.1905714	20.9819333	Sound Garden Hotel Airport				hotel	18	02-092	Żwirki i Wigury	
+node	8846094764	52.1908447	20.9803730	Novotel Warszawa Airport				hotel	1		1 Sierpnia	
+node	8847563129	52.2788530	21.0692762	Arkadia				hotel	182	03-671	Radzymińska	
+node	8847721850	52.2624521	21.0866543	Green Port				hotel	20A		Matuszewska	
+node	8850264593	52.1320156	21.0702940	Al Passo				ice_cream				
+node	8850453825	52.1817990	20.9489792	Hotel Gordon				hotel	157A		Aleja Krakowska	
+node	8850455591	52.1791195	20.9462655	Witkowski				hotel	131	02-180	Aleja Krakowska	
+node	8853557617	52.2944519	20.9299553	Teatr WAM				theatre	15	01-943	Zgrupowania AK „Kampinos”	
+node	8855068923	52.1942285	20.9277830	Hotel Czerniewski				hotel	119	02-231	Jutrzenki	
+node	8856589404	52.1896402	20.9569092	Golden Tulip Warsaw Airport				hotel	235	02-180	Aleja Krakowska	
+node	8856680872	52.1796056	20.9759606	Hampton by Hilton Warsaw Airport				hotel	39F	02-148	Komitetu Obrony Robotników	
+node	8857117795	52.1783833	20.9825084	Airport Hotel Okęcie				hotel	24	02-148	Komitetu Obrony Robotników	
+node	8865114785	52.2738338	21.0567512	SPC				bakery	33	03-562	Mokra	
+node	8868521609	52.2250357	21.0784197	Dziki park angielski				park				
+node	8869757642	52.2076601	21.0109650	Muzeum Żołnierzy Wyklętych i Więźniów Politycznych PRL				museum	37	02-521	Rakowiecka	
+node	8873260072	52.2241315	21.2453927	Hotel Bella Vista				hotel	99	05-077	Trakt Brzeski	
+node	8873457957	52.2323369	21.2248215	Villa Toscana				hotel	89		1 Praskiego Pułku WP	
+node	8880735717	52.2394961	20.9950843	Sandomierska Manufaktura Lodów				ice_cream	24		Elektoralna	
+node	8890564222	52.1952668	20.9836979	La Vinotheque				wine_shop	4		Białej Floty	
+node	8892955517	52.2275905	20.9911257	SPC				bakery	1B		Miedziana	
+node	8894962017	52.2363306	21.0301181	Olczak i Syn				bakery	50		Solec	
+node	8901347967	52.1825378	20.9779538	Grzybki				bakery				
+node	8901792117	52.2256016	21.0118204	Galeria Wypieków Lubaszka				bakery	41	00-680	Hoża	
+node	8905171574	52.1938661	21.0888571	Hotel Robotniczy				hotel	1D	02-977	Antoniewska	
+node	8907527196	52.1608436	21.1728211	Julianów				hotel	106A	04-987	Wał Miedzeszyński	
+node	8908114265	52.1714628	21.2067260	Hotel Boss				hotel	20	04-849	Żwanowiecka	
+node	8911299819	52.3290167	20.9417092	Wafle Lizać				ice_cream	16	03-134	Książkowa	
+node	8911475032	52.2256093	21.1518990	Arkadia Royal				hotel	10	04-555	Bronisława Czecha	
+node	8913885422	52.1935799	21.1234744	Albert				hotel	394C	03-994	Wał Miedzeszyński	
+node	8915916092	52.1667299	21.0745244	Galeria Wypieków Lubaszka				bakery	4	02-972	Sarmacka	
+node	8917359791	52.2233672	21.0160771	Gorąco Polecam				bakery	28/34		Piękna	
+node	8919647984	52.2245691	21.0936222	SPC				bakery	7L	03-982	Generała Tadeusza Bora-Komorowskiego	
+node	8925793394	52.2264303	21.0840733	SPC				bakery	2C	03-982	Generała Romana Abrahama	
+node	8934061696	52.1993854	21.0246315	Skrawek Nieba				ice_cream				
+node	8939264229	52.2332478	21.0101961	Luca				bakery	116/122		Marszałkowska	
+node	8941226217	52.2232636	20.9412144	Oskroba				bakery		01-248		
+node	8942428105	52.2324457	20.9601236	Grzybki				bakery	82		Wolska	
+node	8945159027	52.1847265	21.0008956	Gorąco Polecam				bakery	9A		Wołoska	
+node	8946398617	52.2509268	21.0390976	Penovani				bakery	41		Targowa	
+node	8946537288	52.2443147	21.0839253	Putka				bakery	146		Aleja Stanów Zjednoczonych	
+node	8946537295	52.2442871	21.0840206	Grzybki				bakery	146		Aleja Jerzego Waszyngtona	
+node	8951859654	52.2329247	21.0124873	Galeria Wypieków Lubaszka				bakery	3		Złota	
+node	8952329575	52.2456734	21.0014230	Państwowe Muzeum Archeologiczne				museum	52		Długa	
+node	8977727441	52.2321407	21.0147913	Apple Inn				hotel				
+node	8980239217	52.2356737	20.9866732	Fit Cake				bakery	56		Krochmalna	
+node	8980292717	52.2347776	20.9869586	Bakery Browary Warszawskie				bakery	56		Grzybowska	
+node	8981030458	52.2351038	20.9876907	Good Lood				ice_cream	58	00-844	Grzybowska	
+node	8987522556	52.2434024	21.0076130	Muzeum Wódki				museum	11	00-094	Wierzbowa	
+node	8987915717	52.2327902	21.0402120	Sen				nightclub	6	00-411	Wioślarska	
+node	8988384717	52.2345041	20.9917997	Frank				wine_shop	43A		Grzybowska	
+node	9004247472	52.2312579	20.8957259	Putka				bakery	73	01-374	Batalionów Chłopskich	
+node	9008016617	52.2421649	21.0267303	Passione				ice_cream	45		Wybrzeże Kościuszkowskie	
+node	9022840215	52.2145203	21.0270852	Ławeczka Chopina				museum				
+node	9023266855	52.1722040	20.9987009	Putka				bakery				
+node	9023266867	52.1718177	20.9984604	Semifreddo				bakery				
+node	9023266870	52.1734254	20.9994216	A.M.				bakery				
+node	9033289873	52.2448285	21.1900300	Putka				bakery				
+node	9045174947	52.2391677	21.0171424	Ławeczka Chopina				museum				
+node	9045185562	52.2412663	21.0156302	Instytut Pileckiego				museum	11	00-068	Krakowskie Przedmieście	
+node	9045325004	52.2305539	20.9529312	Lody Beza Krówka				ice_cream	94		Wolska	
+node	9057255188	52.1325591	21.0724854	Wanda				bakery				
+node	9057255197	52.1324656	21.0712469	Ice Cream Family				ice_cream				
+node	9060724358	52.2115514	20.9762810	Chleb z Kiełbasą				bakery	78		Grójecka	
+node	9067432635	52.2126069	20.9557221	Cukiernia Cieślikowski				bakery				
+node	9067432646	52.2124838	20.9552198	Białe czy Czerwone				wine_shop				
+node	9074612917	52.2292128	20.9842799	Holiday Inn Express Warsaw				hotel	2A	00-843	Rondo Ignacego Daszyńskiego	
+node	9076858995	52.2435140	21.0855900	Grano Puri				bakery				
+node	9079513501	52.2361885	21.0825085	Grzybki				bakery				
+node	9083824617	52.1501730	21.0502516	Grzybki				bakery	19		Cynamonowa	
+node	9083835817	52.1500748	21.0511211	Putka				bakery	19		Cynamonowa	
+node	9083846917	52.1498556	21.0524877	Galeria Wypieków Lubaszka				bakery	1		Stefana Szolc-Rogozińskiego	
+node	9097407453	52.1957504	20.9640316	Grzybki				bakery				
+node	9101542089	52.1535886	21.0406074	Baguette & Co.				bakery				
+node	9101542108	52.1534442	21.0403079	Cukiernia Cieślikowski				bakery				
+node	9112679612	52.2285006	20.9986587	NYX				hotel	71		Chmielna	
+node	9139641536	52.2392982	21.0794357	Trimar				bakery				
+node	9194028503	52.1802033	20.9884622	Gorąco Polecam				bakery	7		Taśmowa	
+node	9198841715	52.2190964	20.9870644	Żywiciel Chleb				bakery	81	02-034	Filtrowa	
+node	9202877633	52.1583524	21.0315613	Cukiernia Sowa				bakery	92		Aleja Komisji Edukacji Narodowej	
+node	9226672629	52.2791867	20.9454036	DEJ				bakery				
+node	9227092017	52.2325433	20.9901344	BioBazar				market				
+node	9227848418	52.2217420	20.9356006	Al Passo				ice_cream	47		Jana Kazimierza	
+node	9241059111	52.2501106	20.8904914	Teatr IMKA				theatre	3	01-473	Antoniego Kocjana	
+node	9246387654	52.2437203	21.0898260	Putka				bakery				
+node	9247135688	52.2320851	20.9803009	SPC				bakery	35		Przyokopowa	
+node	9268706351	52.2482810	21.0450786	Tulip Residences Warsaw Targowa				hotel	5	03-727	Targowa	
+node	9306428268	52.1548877	21.0358796	Putka				bakery				
+node	9309152795	52.1972952	20.9532435	Cafe Rose				bakery				
+node	9310395517	52.2411909	20.9835580	Piekarnia Szwajcarska				bakery				
+node	9311275163	52.2581712	20.9697559	Grzybki				bakery				
+node	9337146152	52.2632357	21.0518156	Chojecki Piekarnia Cukiernia				bakery				
+node	9349772911	52.2367376	21.0183133	Teatro				hotel	66	00-357	Nowy Świat	
+node	9352342760	52.2439794	21.0862360	Grycan				ice_cream				
+node	9352342762	52.2438582	21.0861933	Cukiernia Sowa				bakery				
+node	9360325960	52.2560510	20.9658284	WineLovers				wine_shop				
+node	9363505034	52.2567923	20.9648851	SPC				bakery				
+node	9384330233	52.1283282	21.0679904	Prato				bakery				
+node	9384330249	52.1294754	21.0668763	Rożek na Rożku				ice_cream				
+node	9388959417	52.2304538	20.9558680	Grzybki				bakery				
+node	9402002253	52.2414439	21.1080398	SPC				bakery	92	04-301	Grochowska	
+node	9407148401	52.2352660	21.0813474	Putka				bakery				
+node	9407252129	52.2351778	21.0813523	Darwina.pl				wine_shop				
+node	9408767899	52.2323597	20.9898249	Kinogram				cinema	51/53		Żelazna	
+node	9422636567	52.2313992	20.9976550	Muzeum Getta Warszawskiego (w budowie)				museum				
+node	9429447314	52.2233118	21.1385431	Wanda				bakery				
+node	9467095112	52.2213591	20.9862606	Dekada				nightclub	19/25	02-021	Grójecka	
+node	9469295880	52.2421829	21.0097431	Teatro Cubano				nightclub	6		Aleksandra Fredry	
+node	9490072944	52.2283006	21.0139322	Wesele				nightclub	32/34	00-515	Żurawia	
+node	9509537595	52.2694997	20.9913854	Winnice Mołdawii				wine_shop	63A	01-541	Stefana Czarnieckiego	
+node	9542862117	52.2407677	20.9136729	Grzybki				bakery				
+node	9542875717	52.2422513	20.9131917	Galeria Wypieków Lubaszka				bakery				
+node	9560584771	52.1765250	20.9924209	Putka				bakery	15		Cybernetyki	
+node	9563106233	52.2389909	20.9776586	Putka				bakery				
+node	9568761978	52.2700291	21.0164632	Hotel Sante ****				hotel	55A	03-301	Jagiellońska	
+node	9572458471	52.2246262	20.9539067	Grzybki				bakery				
+node	9581502438	52.2297944	20.9019599	Putka				bakery				
+node	9586087473	52.2420453	20.9948189	Oskroba				bakery				
+node	9605733084	52.2396175	20.9770551	Soplicowo				bakery	32	01-191	Żytnia	
+node	9611054117	52.2439902	20.9476744	Putka				bakery				
+node	9615042525	52.2277263	21.0059728	Gorąco Polecam				bakery	28		Emilii Plater	
+node	9615042526	52.2285862	21.0080787	Foxy				nightclub	53		Aleje Jerozolimskie	
+node	9624371890	52.2333814	21.0474263	Hocki Klocki w Lunaparku				nightclub				
+node	9633402417	52.2535639	21.0499478	Grzybki				bakery				
+node	9649477417	52.2254911	20.9485611	Putka				bakery				
+node	9651930817	52.2235327	20.9894583	AB Hostel				hotel	1		Tarczyńska	
+node	9652738517	52.2467535	21.0636411	Vincent				bakery	304		Grochowska	
+node	9677674155	52.2517598	21.0713182	Prosta - piekarnia rzemieślnicza				bakery	71	03-828	Mińska	
+node	9689784717	52.2280196	20.9521247	Smakulka				ice_cream				
+node	9690468166	52.1315093	21.0564493	Czekolodova				ice_cream				
+node	9690468167	52.1317789	21.0572235	Grzybki				bakery				
+node	9710427836	52.2019817	21.0231048	Putka				bakery	52	02-559	Puławska	
+node	9730475417	52.2271431	20.9919628	Gorąco Polecam				bakery	89		Chmielna	
+node	9733520579	52.2044186	20.8799847	Galeria Wypieków Lubaszka				bakery				
+node	9734485828	52.2461463	20.8985492	Oskroba				bakery	2	01-470	Pułkownika Witolda Łokuciewskiego	
+node	9736010521	52.2272921	20.9525542	Oskroba				bakery	31		Marcina Kasprzaka	
+node	9738036866	52.2372747	20.9717324	Putka				bakery	23		Młynarska	
+node	9744122801	52.2312006	20.9924253	Darwina.pl				wine_shop	73		Pańska	
+node	9773027209	52.2279564	20.9915408	Otrębusy				bakery	66		Twarda	
+node	9775608040	52.2349675	21.0189653	Colette				hotel				
+node	9779803590	52.2224571	20.9386293	Śmietankowe Cafe				ice_cream				
+node	9793167398	52.2358217	21.0180212	Ąę				hotel	53		Nowy Świat	
+node	9793167406	52.2360027	21.0180119	Czacza				bakery	53		Nowy Świat	
+node	9795543178	52.2375889	21.1031229	Grzybki				bakery				
+node	9803341280	52.2630692	20.9713523	Flaminia Gelateria				ice_cream				
+node	9816389683	52.2045618	20.8815592	Putka				bakery				
+node	9817676152	52.2041760	21.0224809	Cynamon				bakery	38		Puławska	
+node	9825143745	52.2046421	21.0116173	Panna				bakery	25	02-539	Kwiatowa	
+node	9829379605	52.2607368	21.0056067	Muzeum Katyńskie				museum				
+node	9836785166	52.1666603	21.0858293	Igga				ice_cream				
+node	9839094000	52.2279318	20.9909534	U Babeczki				bakery				
+node	9839705622	52.2550048	21.0365222	Vincent				bakery	72		Targowa	
+node	9841202801	52.2305448	21.0207896	Mod Donuts				bakery				
+node	9841451210	52.2050188	20.8831301	Galeria Wypieków Lubaszka				bakery				
+node	9859110873	52.2451276	20.9652388	Putka				bakery	20	01-161	Obozowa	
+node	9860947316	52.2329801	21.0478257	Gelato				ice_cream				
+node	9864412335	52.2238185	21.0213851	Gieryszewski				bakery	16		Piękna	
+node	9870764158	52.2288743	20.9985117	DeSabor				wine_shop	106		Chmielna	
+node	9885807213	52.2329319	21.0179475	Sirena				ice_cream	7		Chmielna	
+node	9887363255	52.1334662	21.0631911	Putka				bakery				
+node	9887792979	52.2326666	20.9861864	Darwina.pl				wine_shop	20		Łucka	
+node	9902766611	52.1886403	20.9902630	Włoska Robota				ice_cream	33B	02-640	Jana Pawła Woronicza	
+node	9912815746	52.2095509	21.0203011	Darwina.pl				wine_shop	1/3	02-512	Rakowiecka	
+node	9916939483	52.1419757	21.0627394	Wawerska				bakery	1		Lasek Brzozowy	
+node	9919827119	52.2187572	21.0188796	Vincent				bakery	28		Marszałkowska	
+node	9920707369	52.2449294	21.1122922	5ta Gwiazdka				bakery	40	04-306	Szaserów	
+node	9922891570	52.2254435	20.9519710	Cukiernia Olsza				bakery				
+node	9922892664	52.2258818	20.9568998	Stolica Lodów i Pączków				ice_cream	83A		Aleja Prymasa Tysiąclecia	
+node	9929923612	52.1620765	20.9926527	O matko z córką				bakery	8		Kłobucka	
+node	9929924837	52.1633607	20.9938225	Grzybki				bakery	8B		Kłobucka	
+node	9929924839	52.1632964	20.9935477	Francuskie Wina				wine_shop	8B		Kłobucka	
+node	9937389415	52.2524203	21.0383763	Przystanek Piekarnia				bakery	2		Ząbkowska	
+node	9937398117	52.2532757	21.0407006	Putka				bakery	16		Ząbkowska	
+node	9937507485	52.2554921	21.0443763	Gama Concept				museum	5	03-736	Plac Konesera	
+node	9937507489	52.2549389	21.0449560	Muzeum Sztuki Fantastycznej				museum	31	03-736	Ząbkowska	
+node	9937530280	52.2541281	21.0425724	Muzeum Drukarstwa Warszawskiego				museum	23/25	03-736	Ząbkowska	
+node	9942708500	52.2091647	20.8926234	Ale Chała - Cukiernia & Piekarnia				bakery	2	02-401	Pola Karolińskie	
+node	9945532008	52.2488577	20.9907131	Cała w Mące Cafe				bakery	19		Karmelicka	
+node	9947135392	52.2308152	20.9333528	Stolica Lodów i Pączków				ice_cream	53A		Józefa Sowińskiego	
+node	9949678944	52.2567397	20.9838197	Grycan				ice_cream				
+node	9949713843	52.2574179	20.9835218	Gorąco Polecam				bakery				
+node	9949713846	52.2574991	20.9838394	Vincent				bakery				
+node	9949713849	52.2576079	20.9849180	Cukiernia Sowa				bakery				
+node	9950062288	52.2307760	21.0125778	Gorąco Polecam				bakery	44		Aleje Jerozolimskie	
+node	9952528743	52.2274320	20.9008975	Grzybki				bakery	18	01-310	Rozłogi	
+node	9952825213	52.2056327	20.9172520	Putka				bakery	6		Śląska	
+node	9952896537	52.2031888	20.9264832	Oskroba				bakery	50		Popularna	
+node	9953036928	52.2595303	20.9728005	Galeria Wypieków Lubaszka				bakery				
+node	9953036937	52.2595044	20.9733560	Art Bakery				bakery				
+node	9953036938	52.2594643	20.9732423	Gromulski				bakery				
+node	9958533067	52.2575467	20.9659149	DARWINA				wine_shop				
+node	9959002111	52.2242434	20.9405752	Baker's House				bakery	1	01-248	Goleszowska	
+node	9959903529	52.1736817	21.0205104	Galeria Wypieków Lubaszka				bakery				
+node	9961400182	52.2484779	21.0972847	Grzybki				bakery	21		Wspólna Droga	
+node	9962075206	52.2329325	20.9921531	Gorąco Polecam				bakery	20	00-001	Prosta	
+node	9964421577	52.2198307	21.0133232	Salon Win i Alkoholi				wine_shop	7		Nowowiejska	
+node	9964421578	52.2198338	21.0132461	Galeria Wypieków Lubaszka				bakery	7		Nowowiejska	
+node	9972944148	52.2306089	20.9775024	Gorąco Polecam				bakery	1		Giełdowa	
+node	9977530629	52.1309228	21.0640675	Galeria Wypieków Lubaszka				bakery	19		Wąwozowa	
+node	9980182412	52.2364370	21.0093436	Oliwka				hotel	3		Plac Jana Henryka Dąbrowskiego	
+node	9980221370	52.2382073	21.0130423	Blu Club				nightclub	14		Mazowiecka	
+node	9980221383	52.2372549	21.0132819	La Pose				nightclub	6/8	00-048	Mazowiecka	
+node	9980296872	52.2360088	21.0111558	Chillin				nightclub	18		Świętokrzyska	
+node	9983858830	52.2071916	21.0362273	Putka				bakery	32A		Jurija Gagarina	
+node	9984033034	52.2173044	21.0191695	Przystanek Historia				museum	21/25		Marszałkowska	
+node	9984134345	52.2316938	21.0247708	Muzeum Narodowe w Warszawie				museum				
+node	9984141578	52.2322120	21.0059275	Muzeum Ewolucji				museum	1			Plac Defilad
+node	9986161868	52.2478857	21.0590863	Lody Rzemieślnicze Beza Krówka				ice_cream				
+node	9986161869	52.2479462	21.0590519	Putka				bakery				
+node	9990309817	52.2455675	21.0833544	Galeria Wypieków Lubaszka				bakery	230		Grochowska	
+node	9993295947	52.2170113	21.0043681	Warszawskie Muzeum Komputerów i Gier - Strefa Retro				museum	208A		Aleja Niepodległości	
+node	9996732686	52.2190851	20.9775288	Gorąco Polecam				bakery				
+node	10004695269	52.2484626	20.9235791	Moje Foremki				bakery				
+node	10011990138	52.2400048	21.0163785	Incanto				hotel	7	00-068	Krakowskie Przedmieście	
+node	10012107753	52.2448104	21.0136709	Jess				hotel	47/49/51		Krakowskie Przedmieście	
+node	10021315664	52.2439041	21.0071344	Resort Komedii				theatre	1	00-086	Bielańska	
+node	10024603434	52.2067713	21.0197991	Putka				bakery	8		Sandomierska	
+node	10024718841	52.2096067	21.0208528	Grzybki				bakery	10		Puławska	
+node	10024809531	52.2076718	21.0223814	Sugarfree				bakery	37		Puławska	
+node	10024809551	52.2097001	21.0224662	Będzie Dobrze				bakery	23/25		Puławska	
+node	10024809552	52.2100983	21.0220334	Gorąco Polecam				bakery	17		Puławska	
+node	10024809558	52.2086248	21.0220003	Chleb				bakery	29		Puławska	
+node	10025862354	52.2632267	21.0383886	Putka				bakery	44A	03-436	11 Listopada	
+node	10025862355	52.2632716	21.0384026	Cukiernia u Jabłonowskich				bakery	2	03-439	Bródnowska	
+node	10029689050	52.2422853	21.1015775	Otrębusy				bakery	131		Grochowska	
+node	10029849933	52.2227644	21.0133014	Dom Wina				wine_shop	54		Koszykowa	
+node	10053127382	52.2272748	20.9007697	Stolica Lodów Pączków				ice_cream	18	01-310	Rozłogi	
+node	10053493141	52.2302012	20.8945979	Gorąco Polecam				bakery	71A	01-315	Lazurowa	
+node	10056027456	52.2322641	20.9913299	Good Lood				ice_cream	51/53	00-841	Żelazna	
+node	10059731156	52.2275985	20.9015566	Trześniewski				bakery	35A	01-360	Człuchowska	
+node	10064543881	52.2406488	21.1015320	Słodka chatka				bakery	80		Zamieniecka	
+node	10064543888	52.2404178	21.1020340	Putka				bakery	80		Zamieniecka	
+node	10064543891	52.2404851	21.1020625	Jarzębscy				bakery	80		Zamieniecka	
+node	10064543892	52.2404823	21.1021381	Lubelska				bakery	80		Zamieniecka	
+node	10064543896	52.2410770	21.1019892	Oskroba				bakery	80		Zamieniecka	
+node	10064543915	52.2407163	21.1022661	Schöller				ice_cream	80		Zamieniecka	
+node	10064574729	52.2406437	21.1023715	Błaszczak				bakery	80		Zamieniecka	
+node	10064574731	52.2405921	21.1023473	Grzybki				bakery	80		Zamieniecka	
+node	10075351016	52.2239321	21.0122586	Chill Out				hotel	7		Poznańska	
+node	10075368418	52.2263394	21.0110741	Smaki Warszawy				bakery	23		Poznańska	
+node	10075368435	52.2251196	21.0116012	H15				hotel	15		Poznańska	
+node	10095526271	52.1339961	21.0638763	Nicecream				ice_cream				
+node	10103232200	52.2408781	20.9333075	Il Panificio				bakery				
+node	10108488124	52.2481615	21.0098872	Muzeum Domków Lalek, Gier i Zabawek				museum	15	00-252	Podwale	
+node	10119463546	52.1786070	20.9979128	Gorąco Polecam				bakery	14		Postępu	
+node	10119475832	52.1770362	21.0014158	Gorąco Polecam				bakery	53		Wincentego Rzymowskiego	
+node	10137732808	52.2245959	21.0077575	Natural Rascal				wine_shop	61	00-681	Hoża	
+node	10147488584	52.2397729	21.0297814	Winestory				wine_shop	2A		Elektryczna	
+node	10148367831	52.3091109	20.9765244	Grzybki				bakery				
+node	10159237127	52.2512040	21.0032660	Grzybki				bakery	6		Bonifraterska	
+node	10169726704	52.3222948	20.9457534	Beza-krówka				ice_cream				
+node	10176270798	52.2481565	21.0078815	Teatr Collegium Nobilium				theatre	22		Miodowa	
+node	10178550891	52.2492551	21.0065168	Powstanie Warszawskie - Spragnieni Wolności				museum	22		Długa	
+node	10178824194	52.2467921	21.0113847	Verte				hotel	3/5		Podwale	
+node	10200157276	52.1830406	20.9950736	Gorąco Polecam				bakery	21D		Postępu	
+node	10203758800	52.2318396	20.9877745	Cosmos Muzeum				museum				
+node	10212484897	52.3435876	20.9430967	Putka				bakery				
+node	10214317824	52.1883953	20.9990652	Izba Tradycji Tramwajów Warszawskich				museum	27	02-640	Jana Pawła Woronicza	
+node	10228617517	52.2585557	21.0415678	Putka				bakery				
+node	10261220759	52.2164197	21.0176717	Cukiernica				bakery	22	00-630	Polna	
+node	10275455076	52.1860992	21.0252166	Dar Wina				wine_shop	20		Ikara	
+node	10282669286	52.2302918	20.9802408	Darwina.pl				wine_shop	2		Hrubieszowska	
+node	10282669287	52.2303058	20.9803542	Gorąco Polecam				bakery	2		Hrubieszowska	
+node	10299212746	52.2581148	21.0581841	Cloud Hostel				hotel				
+node	10308891324	52.2239614	20.9440884	Galeria Wypieków Lubaszka				bakery				
+node	10312742363	52.3299231	20.9404353	Gwiazdeczka				bakery				
+node	10544201821	52.2119214	20.9480459	Hampton by Hilton Warsaw Reduta				hotel	5	02-337	Mszczonowska	
+node	10548620805	52.2296350	20.9833094	Gorąco Polecam				bakery	67		Prosta	
+node	10591415446	52.1318666	21.0687426	Gorący Piec				bakery				
+node	10595856108	52.2005931	20.8799614	Pastelle				bakery				
+node	10673757405	52.2277336	20.9835427	Gromulski				bakery	49A		Kolejowa	
+node	10678466156	52.3318550	20.9475051	Piekarnia Cukiernia Grzybki				bakery	16		Hanki Ordonówny	
+node	10702462216	52.2356595	20.9861261	Lalou				wine_shop	56		Krochmalna	
+node	10704874607	52.2230091	21.0074431	Jassmine				nightclub	73		Wilcza	
+node	10704942654	52.2215998	21.0100579	J. Małkowski				bakery	16		Stanisława Noakowskiego	
+node	10721693766	52.2225608	21.0105408	Vininova				wine_shop	63		Koszykowa	
+node	10723328370	52.2258113	20.9569984	Vino & Vino				wine_shop	83A		Aleja Prymasa Tysiąclecia	
+node	10748937699	52.2226904	21.0119679	El Catador				wine_shop	58		Koszykowa	
+node	10748937704	52.2229961	21.0096983	Sen Pszczoły				hotel	66A		Piękna	
+node	10759071943	52.2390996	21.1067800	Putka				bakery				
+node	10761295266	52.1856594	20.9924282	Galeria Wypieków Lubaszka				bakery	1		Racjonalizacji	
+node	10766665704	52.1731084	21.0268646	Dobry Gruzin				bakery				
+node	10775974947	52.2263624	20.9797554	Chlebowy				bakery	43		Kolejowa	
+node	10795547123	52.2480173	21.0502462	WinoHobby				wine_shop	49		Jana Zamoyskiego	
+node	10797043380	52.1558931	20.9975937	Szwajcarska				bakery	33		Poleczki	
+node	10797043389	52.1540422	20.9963585	Trimar				bakery	2		Salsy	
+node	10797105531	52.1501568	21.0057767	Fundacja Leny Grochowskiej				bakery	85B	02-826	Poloneza	
+node	10814210135	52.1852204	20.9957323	Vinis				wine_shop	5B		Konstruktorska	
+node	10822707580	52.2247095	21.0348826	Lukullus				bakery	22/24		Rozbrat	
+node	10822721466	52.2227502	21.0357272	Grzybki				bakery	8		Rozbrat	
+node	10825268478	52.2260317	21.0367223	Galeria Wypieków Lubaszka				bakery	14		Koźmińska	
+node	10827707115	52.2253223	21.0105061	-14				ice_cream	43/49		Hoża	
+node	10827707124	52.2252615	21.0102390	Edere				bakery	43/49		Hoża	
+node	10827749223	52.2238437	21.0081920	Barbastel				wine_shop	8		Emilii Plater	
+node	10830352295	52.2217150	21.0122043	Lwowska 11				hotel	11		Lwowska	
+node	10830454111	52.2189185	21.0149748	Muzeum Marii Dąbrowskiej				museum	1	00-643	Progi	
+node	10846689842	52.2322998	21.0150890	Żywioły				bakery	19		Chmielna	
+node	10853116878	52.2232435	21.0171697	Sen Pszczoły				hotel	21		Piękna	
+node	10853161517	52.2221245	21.0183927	Szwajcarska				bakery	33		Koszykowa	
+node	10857478473	52.2139697	21.1444434	Grzybki				bakery				
+node	10865303307	52.2875390	21.0220719	Putka				bakery	10		Piotra Wysockiego	
+node	10865318342	52.2905276	21.0296316	Putka				bakery				
+node	10865524030	52.2507106	20.9854024	Lód Chłód				ice_cream	67		Aleja Jana Pawła II	
+node	10873287768	52.2280475	21.0122638	Deseo				bakery	89		Marszałkowska	
+node	10877885449	52.2568566	20.9836724	Good Lood				ice_cream	82	00-175	Aleja Jana Pawła II	
+node	10880883229	52.1987921	20.9781642	Putka				bakery	7		Mołdawska	
+node	10884265381	52.2345669	20.9938024	Atco				bakery	39		Grzybowska	
+node	10887397656	52.2545841	20.9840240	Gorąco Polecam				bakery	80		Aleja Jana Pawła II	
+node	10893704453	52.2352583	21.0532342	Pallone				ice_cream	31		Francuska	
+node	10912032155	52.2017298	20.9779300	Trimar				bakery	19/21		Pruszkowska	
+node	10912104601	52.2290438	21.0178075	Baken				bakery	6/12	00-503	Żurawia	
+node	10915681305	52.2337427	21.0120175	Jasna 1				nightclub	1	00-013	Jasna	
+node	10916126205	52.2112262	21.0217088	o!Kruszę				bakery	11		Puławska	
+node	10916271964	52.2262929	21.0237599	Odette				bakery	18		Aleje Ujazdowskie	
+node	10916445967	52.2321924	21.0372076	Soplicowo				bakery	3		Ludna	
+node	10916445980	52.2322662	21.0373234	Grycan				ice_cream	1A		Ludna	
+node	10920264556	52.2375885	21.0272350	Galeria Wypieków Lubaszka				bakery	117		Solec	
+node	10925206752	52.1846599	21.0566527	Lodziarnia Sadyba				ice_cream				
+node	10934081476	52.2387927	21.0029062	Perełka				bakery	4		Graniczna	
+node	10969927490	52.2760837	20.9533623	Gorąco Polecam				bakery	17		Stefana Żeromskiego	
+node	10971606234	52.1309334	21.0580226	Darwina.pl				wine_shop				
+node	10971951387	52.2689939	20.9426830	Oskroba				bakery	39	01-864	Jana Kochanowskiego	
+node	10977280635	52.2354806	20.9821549	Gorąco Polecam				bakery	51		Chłodna	
+node	10997322483	52.1914210	20.8871013	Fresh Gelato Ursus				ice_cream	18	02-495	Michała Drzymały	
+node	10998070001	52.2418835	20.9307106	Marukyan				bakery				
+node	10998103637	52.2416158	20.9327021	A. Blikle				bakery				
+node	10998103646	52.2417932	20.9308353	Cukiernia Sowa				bakery				
+node	10998234418	52.2418039	20.9330830	Grycan				ice_cream				
+node	10998234423	52.2419402	20.9332949	Białe czy Czerwone?				wine_shop				
+node	11014347957	52.2308510	20.9763886	Gromulska				bakery	4E		Giełdowa	
+node	11014391053	52.2292058	20.9688564	Ustronie				bakery	24		Marcina Kasprzaka	
+node	11018601822	52.1892582	21.0163583	Mistrz Piekarz				bakery				
+node	11023143186	52.2685765	20.9512950	ArcyPiekarz				bakery	59A		Władysława Broniewskiego	
+node	11026281419	52.2070933	21.0063468	Na Lody				ice_cream	41B		Rakowiecka	
+node	11028291411	52.2283893	21.0260161	Xoxo				nightclub	6		Marii Konopnickiej	
+node	11032188574	52.1414155	21.0349204	Ciasteczkooo				bakery	44		Filipiny Płaskowickiej	
+node	11033268902	52.2481074	21.0811296	Zakład Piekarniczo-Cukierniczy Dariusz Kopeć				bakery	57/59	04-388	Prochowa	
+node	11039353438	52.1344824	21.0621638	Żywioły				bakery				
+node	11039353448	52.1853698	21.1416250	Zazen				nightclub				
+node	11052560516	52.1710109	20.9246138	WAW Hotel				hotel				
+node	11055281437	52.2263465	21.0151570	Galeria Wypieków Lubaszka				bakery	29/31		Hoża	
+node	11055281441	52.2264353	21.0155907	Wanda				bakery	27		Hoża	
+node	11055300994	52.2248408	21.0160268	Urszi Cakes				bakery	29A		Wilcza	
+node	11061363281	52.1468056	21.0439445	Cukiernia Olsza				bakery				
+node	11061931880	52.2512253	21.0074806	Centrum Design				museum	5/7		Świętojerska	
+node	11064354823	52.2006187	20.8869367	Galeria Wypieków Lubaszka				bakery				
+node	11068725462	52.2591048	21.0365727	Loft 22				hotel	22		11 Listopada	
+node	11075467090	52.1607026	21.0206429	Putka				bakery	4		Wawrzyńca Surowieckiego	
+node	11075467101	52.1615521	21.0206311	Otrębusy				bakery	2		Wawrzyńca Surowieckiego	
+node	11076922912	52.1573101	21.0308039	Dobry Chleb				bakery				
+node	11076989018	52.2515499	21.0356593	Mazowiecki Teatr Muzyczny im. Jana Kiepury				theatre	26		Jagiellońska	
+node	11077234548	52.1611808	21.0289154	Putka				bakery	98		Aleja Komisji Edukacji Narodowej	
+node	11077234551	52.1611887	21.0291789	SPC				bakery	98		Aleja Komisji Edukacji Narodowej	
+node	11084316967	52.2425346	20.8993965	Putka				bakery				
+node	11084377097	52.3192215	20.9984760	Putka				bakery	62		Marywilska	
+node	11084409792	52.2587116	21.1613164	LodoStacja				ice_cream				
+node	11084409802	52.2596099	21.1616862	Galeria Wypieków Lubaszka				bakery	31		Aleja Generała Antoniego Chruściela „Montera”	
+node	11084411405	52.2597964	21.1618419	Gromulski				bakery	3		Ignacego Paderewskiego	
+node	11084411406	52.1901955	20.9004046	Otrębusy				bakery				
+node	11093500725	52.1969236	21.0237604	Jan Piekarz				bakery	90A		Puławska	
+node	11093622743	52.2024244	21.0230299	Bezownia				bakery	50		Puławska	
+node	11123518515	52.2049938	21.0232675	Pallone Uzdrowisko				ice_cream	51		Puławska	
+node	11135921930	52.1751226	20.9951087	Minus 14				ice_cream	10		Postępu	
+node	11151044652	52.1773367	20.9929303	Gromulski				bakery	2		Wynalazek	
+node	11153158290	52.1616436	20.9925890	Putka				bakery	6D		Kłobucka	
+node	11153462807	52.1633395	20.9937318	Stolica Lodów i Pączków				ice_cream	8B		Kłobucka	
+node	11160609105	52.2364718	20.9122904	KarmeLove				ice_cream				
+node	11164600583	52.2035609	20.9267144	Kolor Cafe				ice_cream	51		Popularna	
+node	11164939633	52.1951801	20.8862906	Grzybki				bakery	41		Bohaterów Warszawy	
+node	11164939660	52.1949456	20.8878428	Wojcieszkiewicz				bakery	24		Bohaterów Warszawy	
+node	11164939662	52.1952708	20.8861373	Piekarnia Gruzińska				bakery	41		Bohaterów Warszawy	
+node	11167460059	52.2419385	20.9198994	Gaya				bakery	160		Górczewska	
+node	11177211784	52.2301961	21.0181487	No.4 Residence				hotel	4		Nowogrodzka	
+node	11177211789	52.2294052	21.0178110	Bardzo Bardzo				nightclub	11		Nowogrodzka	
+node	11181372621	52.1478752	21.0918822	Vininova				wine_shop	221		Przyczółkowa	
+node	11182646441	52.2501143	21.0300165	Granfesta				wine_shop	11		Księdza Ignacego Kłopotowskiego	
+node	11196230956	52.2333984	21.0368378	Muzeum Azji i Pacyfiku				museum	24		Solec	
+node	11202213523	52.2065238	21.0001167	Piekarnia Szwajcarska				bakery	34		Giordana Bruna	
+node	11207971810	52.2272177	20.9564893	ArcyPiekarz				bakery	29		Marcina Kasprzaka	
+node	11210511479	52.2353813	20.9900670	Darwina.pl				wine_shop	67		Żelazna	
+node	11215354428	52.2138699	20.9748383	Gorąco Polecam				bakery	3		Rokosowska	
+node	11222927114	52.1993130	20.8880717	Torty Prawdziwe				bakery				
+node	11222957296	52.1993174	20.8909705	Putka				bakery				
+node	11224901650	52.2273584	20.9074433	Cukiernia rurki z bitą śmietaną				bakery				
+node	11238520815	52.2216246	20.9345557	Oda - Piekarnia Gruzińska				bakery				
+node	11251966490	52.2939873	21.0362944	Fit Cake				bakery				
+node	11257108813	52.3196718	20.9426351	Cukiernia Gieryszewski				bakery	135A	03-128	Świderska	
+node	11272587391	52.2295673	21.0140069	Princesa				nightclub	22		Nowogrodzka	
+node	11275743446	52.2087414	21.0173035	Dziki Chleb				bakery	10/12	02-516	Starościńska	
+node	11290620106	52.2486476	21.0673306	Sport Hostel				hotel	12	03-826	Chodakowska	
+node	11304495702	52.2525005	21.0734744	Bosko				ice_cream	21	03-829	Podskarbińska	
+node	11313952922	52.2511966	21.0385526	SPC				bakery	45		Targowa	
+node	11313967149	52.2531353	21.0359099	Bizon Manhattan				bakery	63		Targowa	
+node	11313967156	52.2538329	21.0351429	Oskroba				bakery	71		Targowa	
+node	11314002042	52.2508389	21.0392575	Pozorek				bakery	41		Targowa	
+node	11314140643	52.2493905	21.0421525	Gorąco Polecam				bakery	21		Targowa	
+node	11314439643	52.2376081	21.0508922	Gorąco Polecam				bakery	49		Francuska	
+node	11314936974	52.2306544	21.0562223	Grzybki				bakery	1		Plac Przymierza	
+node	11332412325	52.2239297	20.8966066	Putka				bakery				
+node	11343327670	52.1508913	21.0184924	Arche Hotel Puławska Residence				hotel	361		Puławska	
+node	11343366799	52.1451282	21.0185467	Patra				hotel	411		Puławska	
+node	11343469960	52.1416594	21.0169279	Centrum Wina				wine_shop	336		Puławska	
+node	11348537216	52.2756406	21.0551117	Galeria Wypieków Lubaszka				bakery				
+node	11379209669	52.1999487	21.0464693	Inter Europol				bakery				
+node	11389671113	52.3189507	20.9590276	Putka				bakery	98A	03-185	Myśliborska	
+node	11417321288	52.2467778	21.1883553	Cukiernia Ambrozja				bakery	22B	05-075	Wspólna	
+node	11419801202	52.1736326	21.0492402	Darwina.pl				wine_shop				
+node	11446276911	52.1501180	21.0318024	Pieczywko & Warzywko				bakery				
+node	11446366372	52.1464086	21.0437680	Putka				bakery				
+node	11452109418	52.1452213	21.0171298	Cieślikowski				bakery	314		Puławska	
+node	11473156573	52.2326975	21.0554085	Cała w Mące				bakery	10A		Francuska	
+node	11473860864	52.2307971	21.1397258	Natura Tour				hotel				
+node	11483343150	52.2485621	20.9231790	Przystanek Łakocie				bakery	1A		Rosy Bailly	
+node	11495728254	52.1883495	20.8981985	Putka				bakery	5C	02-495	Skoroszewska	
+node	11508683041	52.2486143	21.0610709	iWino				wine_shop	24		Mińska	
+node	11584211442	52.1738228	21.0205642	Dąbkowscy				bakery				
+node	11584211446	52.1739748	21.0206164	Tiflisi				bakery				
+node	11584398947	52.1819357	21.0215679	Gorąco Polecam				bakery	182		Puławska	
+node	11607894688	52.1215706	21.0149941	American House				hotel	3		Baletowa	
+node	11634245899	52.2362854	21.0125510	Gorąco Polecam				bakery	16		Świętokrzyska	
+node	11634494865	52.2424830	21.0177346	Deja Vu				hotel	31		Karowa	
+node	11634656759	52.2494444	21.0132019	Muzeum Zimnej Wojny				museum				
+node	11637251158	52.1904774	20.9070681	ORSO Rooms & Apartments Loft Affair Collection				hotel	41	02-495	Ryżowa	
+node	11652171963	52.2499675	21.0704591	Olsza				bakery				
+node	11663110830	52.2551726	21.0410122	6 Cities Rooms				hotel	24		Białostocka	
+node	11663496969	52.2552581	21.0411332	6 Cities Rooms				hotel				
+node	11687868121	52.2553395	20.9198697	Galeria Wypieków Lubaszka				bakery	106D		Powstańców Śląskich	
+node	11687868125	52.2551367	20.9196312	Oskroba				bakery	106D		Powstańców Śląskich	
+node	11687868127	52.2547651	20.9191766	Przystanek Piekarnia				bakery	106D		Powstańców Śląskich	
+node	11687992355	52.2284570	20.9148163	Czacza				bakery				
+node	11698515847	52.3028988	20.9291785	Ludziarnia - Lody Ludzie Naturalnie				ice_cream	23/U1	01-991	Heroldów	
+node	11710786003	52.1617359	21.2149007	Woch				bakery				
+node	11711922389	52.1987781	20.9498306	Hotel Pracowniczy Metro				hotel	23	02-237	Instalatorów	
+node	11754182266	52.2339578	21.0115121	Metropolis				nightclub	7	00-013	Henryka Sienkiewicza	
+node	11755967710	52.2285697	21.0155021	Glam				nightclub	22	00-515	Żurawia	
+node	11758612065	52.1991377	21.0215396	Bazar Olkuska				market	12		Olkuska	
+node	11787401409	52.2352747	20.9944798	Galeria Wypieków Lubaszka				bakery	37		Grzybowska	
+node	11795629612	52.1658123	21.1107713	Putka				bakery				
+node	11795663723	52.1667197	21.1086772	Moja Piekarnia				bakery	98		Zaściankowa	
+node	11800106574	52.1737069	21.0316321	Ludziarnia				ice_cream	2		Wróbla	
+node	11801608682	52.2396261	20.9015475	Putka				bakery				
+node	11836762569	52.2139514	20.9742655	Putka				bakery	28		Białobrzeska	
+node	11841971769	52.2529289	21.0829327	Putka				bakery				
+node	11850799247	52.2473803	20.9980691	Potem o Tem				theatre	2A		Nowolipki	
+node	11860345372	52.2318359	21.1054103	Lodolandia				ice_cream				
+node	11862255374	52.2228126	21.0365878	R. Górnicki				bakery	31/33		Przemysłowa	
+node	11862284156	52.2262652	21.0342943	El Catador				wine_shop	34/36		Rozbrat	
+node	11862286663	52.2275966	21.0347708	Szara 10				wine_shop	10		Szara	
+node	11862417537	52.2343385	21.0318934	Warsaw Free Spirits				wine_shop	14		Aleja 3 Maja	
+node	11862725014	52.2385986	21.0281784	Domo Bake				bakery	26		Dobra	
+node	11862750915	52.2403370	21.0290643	Gatsby Warsaw				nightclub	43B		Wybrzeże Kościuszkowskie	
+node	11862750918	52.2396339	21.0285146	Bakery				bakery	4		Zajęcza	
+node	11862770270	52.2551351	21.0813645	Duża Beczka Smaku				wine_shop				
+node	11868149514	52.1927531	20.8923823	Oskroba				bakery				
+node	11871639589	52.2098758	20.9894314	Sakura Park				park				
+node	11876962698	52.1433761	21.0446650	Miś Polarny				ice_cream	2A		Dereniowa	
+node	11877074736	52.1431943	21.0501701	Oskroba				bakery	20		Braci Wagów	
+node	11877074738	52.1434710	21.0501078	Maj Cake				bakery	20		Braci Wagów	
+node	11881558454	52.2334801	21.0204579	Chaton				nightclub	19	00-372	Foksal	
+node	11901099992	52.2131833	21.2573084	Gracja				hotel				
+node	11906598917	52.2704585	21.0574819	Putka				bakery				
+node	11907418519	52.2115570	21.0468457	Wanda				bakery	139		Czerniakowska	
+node	11907418520	52.2120666	21.0477457	Lubaszka				bakery				
+node	11915997459	52.2284423	21.0263559	Garnizon Sztuki				theatre	6		Marii Konopnickiej	
+node	11916441621	52.3365940	20.9493116	Ziarno&Ciasto				bakery	7C	03-142	Dionizosa	
+node	11933414796	52.2368926	21.0656431	Sucré				ice_cream				
+node	11935311242	52.1533437	21.0238297	Bezowy Zakątek				bakery	28		Henryka Arctowskiego	
+node	11950359469	52.3611670	21.0393970	Putka				bakery		03-289		
+node	11962717170	52.1857755	20.9600757	Luxhostel24				hotel				
+node	11977962540	52.2008145	20.8943113	SiGelato				ice_cream				
+node	11978257617	52.2363794	21.0299610	Zbożna				bakery	50		Solec	
+node	11981452784	52.2401280	21.0231600	Sirena Gelato				ice_cream	12		Leszczyńska	
+node	11983531453	52.2379122	20.9616046	Oslo				ice_cream	24		Górczewska	
+node	11983587410	52.2388710	20.9573523	Varsavia Hostel				hotel	30		Górczewska	
+node	12002345701	52.1828187	20.8696540	Putka				bakery	110	02-495	Stanisława Bodycha	
+node	12003355210	52.2507013	21.0408893	Putka				bakery	40		Targowa	
+node	12061072243	52.2793174	21.0501127	Putka				bakery	2		Rembrandta	
+node	12064735018	52.2805392	20.9425288	Promenada Słońca				bakery	89		Efraima Schroegera	
+node	12066951348	52.2024687	20.9536919	Ma Ciastko				bakery				
+node	12066964878	52.2017897	20.9572786	Summer's				ice_cream				
+node	12093868713	52.2061292	20.8787805	SweetSway				bakery				
+node	12093886700	52.2030884	20.8842328	Salut				ice_cream				
+node	12105939746	52.2209171	21.0946105	Grzybki				bakery	15/U8	03-984	Jugosłowiańska	
+node	12105994165	52.2316563	21.0885463	Cudolód				ice_cream	8A	04-041	Międzyborska	
+node	12106376488	52.2301797	20.9016007	Grzybki				bakery				
+node	12107973996	52.2230672	21.0920465	Kaukaz				bakery	10/304	03-984	Generała Augusta Emila Fieldorfa „Nila”	
+node	12107975005	52.2242784	21.0936905	Gromulski				bakery	21/303	03-982	Generała Tadeusza Bora-Komorowskiego	
+node	12108859148	52.2049692	21.1691906	Grzybki				bakery				
+node	12110254918	52.2256952	21.0834299	Grzybki				bakery	37	03-982	Generała Tadeusza Bora-Komorowskiego	
+node	12110833240	52.2368073	20.9126181	Putka				bakery	1F		Generała Waleriana Czumy	
+node	12118240124	52.2709154	20.9794761	Tadam				ice_cream				
+node	12139394144	52.2850869	20.9392404	Dojutrek				bakery				
+node	12140467300	52.2369858	20.9891017	Grzybki				bakery	75A		Żelazna	
+node	12140567496	52.2388608	20.9876195	Pączkarnia z Tradycją				bakery	87		Żelazna	
+node	12148101034	52.2276896	21.0048094	Presidential				hotel				
+node	12149643402	52.2793822	21.0500696	Retro Smaki				ice_cream	2		Rembrandta	
+node	12153334870	52.2573511	20.9643294	Kremowa				ice_cream				
+node	12160709662	52.1318901	21.0571021	Bachus				wine_shop				
+node	12163454535	52.2487426	21.0416040	Jednorożec				ice_cream				
+node	12178230011	52.2094091	20.9490780	ROD Fort Szczęśliwice				park	B/N	02-352	Śmigłowca	
+node	12182287080	52.2609952	21.0392895	Izba Pamięci				museum	8	03-433	Strzelecka	
+node	12197625183	52.1918786	20.9334748	SPC				bakery	103	02-255	Krakowiaków	
+node	12202400238	52.1756498	20.9963490	Gorąco Polecam				bakery	9		Cybernetyki	
+node	12213360356	52.2363909	20.8987470	Putka				bakery				
+node	12241625186	52.2386731	20.9053372	SPC				bakery				
+node	12246278635	52.2062614	20.9957856	Wine Corner				wine_shop	5		Biały Kamień	
+node	12246293134	52.2046221	20.9965445	Gorąco Polecam				bakery	2B		Stanisława Żaryna	
+node	12266016406	52.2067626	21.0337294	Beza Krówka				ice_cream	31		Jurija Gagarina	
+node	12282557619	52.1840488	21.1905704	Słodkości z Radości				bakery	3	04-838	Izbicka	
+node	12288175175	52.2933000	21.0361495	Galeria Wypieków Lubaszka				bakery				
+node	12302147218	52.1583135	21.0754730	Otrębusy				bakery	6		Aleja Rzeczypospolitej	
+node	12302150165	52.1600929	21.0730188	Tenuta				wine_shop	17		Franciszka Klimczaka	
+node	12302198757	52.1576633	21.0762694	Gorąco Polecam				bakery				
+node	12302198760	52.1574793	21.0765449	Mamma Mia				ice_cream	4		Aleja Rzeczypospolitej	
+node	12305157345	52.2058464	21.1684506	Gorąco Polecam				bakery				
+node	12309263288	52.2612551	21.1639251	Korzeniewscy				bakery	1		Bombardierów	
+node	12309293679	52.2600122	21.1622547	Putka				bakery	37/39		Aleja Generała Antoniego Chruściela „Montera”	
+node	12324613201	52.2257724	20.9427527	Wolska Residence				hotel	165		Wolska	
+node	12334152533	52.3121646	21.0655090	Putka				bakery				
+node	12344093176	52.3040217	21.0575762	Centrum Wina				wine_shop				
+node	12344093182	52.3035305	21.0575278	Piekarnia Vincent				bakery				
+node	12344093191	52.3029637	21.0567863	Gorąco Polecam				bakery				
+node	12367973976	52.3038056	21.0580829	Magia d’Italia				ice_cream				
+node	12367982644	52.3036754	21.0577251	FruitiSimo				bakery				
+node	12367988057	52.3037493	21.0580382	Miód Malina				bakery				
+node	12368735148	52.1792853	21.0135759	Sirena Gelato				ice_cream				
+node	12384759683	52.2359844	21.0056569	Otrębusy				bakery	2		Bagno	
+node	12387885169	52.2002658	21.0096372	Kryś				ice_cream	71		Jarosława Dąbrowskiego	
+node	12388033994	52.2035087	20.9964299	Grzybki				bakery	8		Jana Karola Chodkiewicza	
+node	12388033997	52.2034553	20.9970740	Chlebowcy				bakery	8		Jana Karola Chodkiewicza	
+node	12422353953	52.1553721	21.0350071	Winestory				wine_shop				
+node	12425547068	52.2353751	21.0076505	Centralny Przystanek Historia				museum	107	00-110	Marszałkowska	
+node	12443522558	52.1991785	20.8809040	Putka				bakery				
+node	12444714250	52.3215073	20.9556038	Sweet Home				bakery				
+node	12458896651	52.1714559	21.0271159	Oskroba				bakery	5		Sonaty	
+node	12468960385	52.2605718	21.0265840	Centrum Sztuki Włączającej / Teatr 21				theatre	10/12	03-465	Władysława Skoczylasa	
+node	12509996455	52.2329590	21.0182709	Chmielna 5				hotel	5		Chmielna	
+node	12512331918	52.2097287	21.0635488	Blended & Co				bakery				
+node	12514152043	52.3147820	21.0223691	Galeria Wypieków Lubaszka				bakery	47		Szlachecka	
+node	12514856362	52.3197893	20.9672624	Galeria Wypieków Lubaszka				bakery	16		Światowida	
+node	12536720200	52.1838118	21.0144571	Putka				bakery	24		Domaniewska	
+node	12551080342	52.1699804	21.0134687	Gorąco Polecam				bakery	2		Szturmowa	
+node	12591351811	52.2248124	20.9913111	Level 27				nightclub	123A		Aleje Jerozolimskie	
+node	12593930026	52.2927218	20.9985128	Campanile Warszawa Północ				hotel				
+node	12600561332	52.2663176	21.0312521	SPC				bakery				
+node	12609326201	52.2816011	20.9515976	Blacha pracownia wypieków				bakery		01-871		
+node	12609597902	52.2341184	20.9151838	Piekarnia Jak w niebie				bakery		01-373		
+node	12612733626	52.1320447	21.0703942	Darwina.pl				wine_shop				
+node	12618861401	52.2304410	20.9986569	Mi Polin Mezuzah Center				museum	62		Złota	
+node	12638408328	52.2395939	21.1203250	Grzybki				bakery				
+node	12653961262	52.3026744	20.9915604	Gorąco Polecam				bakery				
+node	12691027245	52.2550050	21.0327175	Muzeum Warszawskiej Metropolii Prawosławnej				museum	4	03-403	Świętych Cyryla i Metodego	
+node	12713030173	52.1403943	21.0610889	Putka				bakery	15		Henryka Raabego	
+node	12714538623	52.1380714	21.0648578	Bosko				ice_cream				
+node	12739554704	52.2282557	20.9987995	Gorąco Polecam				bakery				
+node	12740853819	52.2273003	20.8958614	Putka				bakery				
+node	12742088489	52.1442166	21.0556492	Pracownia Wypieków Migdałowa				bakery				
+node	12747304745	52.2752403	21.0835352	Putka				bakery				
+node	12747333197	52.1603268	21.0730011	Putka				bakery				
+node	12747349650	52.1944235	20.8691492	Putka				bakery				
+node	12747351618	52.2455039	20.9804860	Putka				bakery				
+node	12747368815	52.1680839	21.0681545	Putka				bakery	31		Aleja Rzeczypospolitej	
+node	12747380696	52.2401802	20.9804616	Putka				bakery				
+node	12753956995	52.2783867	21.0111618	Putka				bakery				
+node	12753989395	52.1934595	20.9391570	Putka				bakery				
+node	12753990133	52.1753861	21.0137168	Putka				bakery				
+node	12754054118	52.1515422	21.0049634	Putka				bakery				
+node	12754064108	52.2858097	21.0320736	Putka				bakery				
+node	12754111809	52.2852666	20.9394111	Putka				bakery				
+node	12761933342	52.3194371	20.9518533	Putka				bakery				
+node	12761936899	52.3416578	21.0549609	Putka				bakery				
+node	12761948173	52.2750943	20.9228290	Putka				bakery				
+node	12761965457	52.2421383	20.9093307	Putka				bakery				
+node	12761969941	52.2010694	21.0321652	Putka				bakery	7		Dolna	
+node	12761979999	52.3048713	20.9933519	Putka				bakery				
+node	12766177236	52.3307558	20.9405139	Putka				bakery				
+node	12766181600	52.2179995	21.0187071	Putka				bakery				
+node	12766204957	52.2911198	20.9361798	Putka				bakery				
+node	12776366547	52.3171788	21.0593664	Putka				bakery				
+node	12776393109	52.3192555	21.0665721	Putka				bakery				
+node	12776427673	52.2228197	21.0919318	Putka				bakery				
+node	12776443264	52.2284015	21.0638904	Putka				bakery				
+node	12776453659	52.2290785	21.1058272	Putka				bakery				
+node	12776478981	52.2531214	21.2242405	Putka				bakery				
+node	12784084427	52.2504729	20.9795861	Mąka				bakery				
+node	12787733192	52.2715366	20.9710246	Putka				bakery				
+node	12787759103	52.2285764	20.9120312	Putka				bakery				
+node	12788125423	52.2458634	21.0709393	Pastelle				bakery				
+node	12800764377	52.2086948	20.9759817	Żywiciel				bakery	97		Grójecka	
+node	12800805049	52.2073995	20.9761651	Targowisko Zastępcze				market	5		Walentego Skorochód-Majewskiego	
+node	12800805803	52.2088282	20.9755864	Grzybki				bakery	97		Grójecka	
+node	12800805805	52.2087444	20.9758304	Pychotka				bakery	97		Grójecka	
+node	12800837799	52.2058709	20.9734679	Lód Chłód				ice_cream	18		Walentego Skorochód-Majewskiego	
+node	12803837331	52.1885130	20.9920307	La Bagieta				bakery	7		Racjonalizacji	
+node	12803934199	52.1932285	21.0086800	Lodowe Szaleństwo				ice_cream				
+node	12803976100	52.1945317	21.0024424	Wawerska				bakery				
+node	12803989608	52.1943294	21.0025691	Spiżarnia				bakery				
+node	12862698273	52.2206202	21.0239587	Cele Bezpieki				museum	11	00-567	Aleje Ujazdowskie	
+node	12865451563	52.1174388	21.1071261	Quattro P				wine_shop	11A	02-971	Waflowa	
+node	12866679724	52.2416301	21.0220012	Piekarnia Aromat				bakery				
+node	12869312950	52.2132749	20.9521801	Be Happy Museum				museum				
+node	12876991789	52.2014695	20.8830060	Galeria Wypieków Lubaszka				bakery				
+node	12880918911	52.2985710	21.0248344	Lodolandia				ice_cream				
+node	12880999739	52.2960819	21.0375836	A&A				bakery	12A		Łojewska	
+node	12881030982	52.2926767	21.0442068	Gorąco Polecam				bakery	37		Ludwika Kondratowicza	
+node	12881080801	52.2924599	21.0476854	ArcyPiekarz				bakery	1		Ludwika Kondratowicza	
+node	12930318854	52.2677221	20.9481535	Putka				bakery				
+node	12930727520	52.2426047	20.9182239	Putka				bakery				
+node	12968428103	52.2463835	21.0182658	Mariensztat 8 Apartments				hotel	8	00-302	Mariensztat	
+node	12971355401	52.2925881	21.0809613	Bracia Kowalscy				bakery				
+node	12992624691	52.2744597	20.9636294	Pop Art Apartments				hotel	1	01-887	Stefana Żeromskiego	
+node	12999604985	52.2014969	20.8856713	Chlebotwórcy				bakery				
+node	13014203761	52.2275870	21.0124753	Level rooms				hotel	87	00-683	Marszałkowska	
+node	13015722527	52.1620467	21.0250566	Mniami				ice_cream				
+node	13015816776	52.2258737	20.9950595	Coco				hotel	107		Aleje Jerozolimskie	
+node	13043098814	52.2318779	21.0061135	Muzeum Neonów				museum				
+node	13069663001	52.2283266	21.0137991	Bello ApartHostel				hotel	32/34	00-950	Żurawia	
+node	13071621687	52.1874901	20.8997807	Gorąco Polecam				bakery				
+node	13071637733	52.1879825	20.8999351	Simit House				bakery				
+node	13071637759	52.1882481	20.9011694	Cukiernia Cieślikowski				bakery				
+node	13071637868	52.1879484	20.9008284	Piekarnia Gruzińska				bakery				
+node	13071637869	52.1880039	20.9007630	Lodolandia				ice_cream				
+node	13078343881	52.2351576	20.9980789	Gorąco Polecam				bakery	22		Aleja Jana Pawła II	
+node	13082152034	52.1824556	21.0194599	mokolodo				ice_cream				
+node	13084696954	52.1947885	20.8745827	Słodki Miś				bakery				
+node	13089509890	52.2328674	20.9687434	Darwina.pl				wine_shop	34		Skierniewicka	
+node	13096195029	52.2162772	21.0178753	Na Polnej				bakery	18/20		Polna	
+node	13110388968	52.2057565	21.0050466	Kubuś Piekarenka				bakery	40	02-530	Kielecka	
+node	13124881059	52.1990378	21.0226745	Winkolekcja				wine_shop				
+node	13137161153	52.2166563	21.0304167	Teatr Stanisławowski (Królewski)				theatre				
+node	13140935236	52.1180800	21.0924522	Słodka Budka Powsin				ice_cream				
+node	13141192260	52.1567926	21.0457598	Putka				bakery				
+node	13142368838	52.1810826	21.0255787	Gorąco Polecam				bakery	17		Bukowińska	
+node	13150147837	52.2043164	20.9699175	Patisserie K				bakery	128C		Grójecka	
+node	13150147845	52.2042584	20.9699192	Ziarna Życia				bakery	128C		Grójecka	
+node	13162475355	52.2128813	21.0214938	Grzybki				bakery	1A		Puławska	
+node	13165595886	52.2061243	20.9716492	SPC				bakery	14		Karola Dickensa	
+node	13167521276	52.3047793	21.0578247	Otrębusy				bakery				
+node	13167538948	52.3046804	21.0581161	Schöller				ice_cream				
+node	13186414854	52.2300984	21.0117414	Galeria Wypieków Lubaszka				bakery				
+node	13186414869	52.2301707	21.0120104	Éclair				bakery				
+node	13188933970	52.3027773	20.9293946	Putka				bakery	23/U2	01-991	Heroldów	
+node	13204709675	52.2870229	21.0747973	Mistrz Piekarz				bakery				
+node	13205469685	52.2773451	21.0858730	Pastelove				ice_cream				
+node	13208240123	52.1913897	20.8771389	Pirs				hotel				
+node	13231566099	52.3000350	21.0264977	Grycan				ice_cream				
+node	13236632353	52.2936487	21.0297468	Trimar				bakery		03-242	Ludwika Kondratowicza	
+node	13239277623	52.1408804	21.0256484	Grzybki				bakery	427		Puławska	
+node	13239447350	52.2895413	21.0311405	Cukiernia Sowa				bakery	20	03-352	Rembielińska	
+node	13254343373	52.2805822	20.9371486	Putka				bakery				
+node	13254400078	52.2600140	20.9220646	Putka				bakery				
+node	13273734151	52.2453976	20.9665649	Cała w Mące				bakery	21		Jana Ostroroga	
+node	13280472182	52.2154307	21.0297284	Teatr Malabar Hotel				theatre				
+node	13287702985	52.2276165	20.9858381	Gorąco Polecam				bakery	7		Towarowa	
+node	13293462008	52.2363430	21.0232557	Ławeczka Chopina				museum				
+node	13293477296	52.2437008	21.0141452	Ławeczka Chopina				museum				
+node	13293479732	52.2460847	21.0123797	Ławeczka Chopina				museum				
+node	13293529091	52.2464577	21.0134135	Ławeczka Chopina				museum				
+node	13293551984	52.2489706	21.0313622	Loddy na Krowiej				ice_cream	8		Stefana Okrzei	
+node	13293555479	52.2490081	21.0060406	Ławeczka Chopina				museum				
+node	13293564985	52.2464523	21.0113356	Ławeczka Chopina				museum				
+node	13293564990	52.2428461	21.0147506	Ławeczka Chopina				museum				
+node	13293571074	52.2395285	21.0169230	Ławeczka Chopina				museum				
+node	13293579130	52.2404644	21.0201676	Ławeczka Chopina				museum				
+node	13293614210	52.2408382	21.0095543	Ławeczka Chopina				museum				
+node	13293614220	52.2407821	21.0111210	Ławeczka Chopina				museum				
+node	13308219275	52.1667417	21.0686554	Grzybki				bakery	29		Aleja Rzeczypospolitej	
+node	13308242022	52.2129542	20.9511547	Cukiernia Sowa				bakery				
+node	13308242023	52.2128079	20.9512030	Grycan				ice_cream				
+node	13308401749	52.1604722	21.0733995	Galeria Wypieków Lubaszka				bakery	17		Franciszka Klimczaka	
+node	13315808461	52.2449257	21.1129305	Mistrz Piekarz				bakery				
+node	13327116288	52.2167520	21.0267994	Sala wystawowa				museum				
+node	13333653457	52.1838335	21.0052534	Scena 07				theatre				
+node	13338520991	52.2237938	21.1023679	Lubaszka				bakery				
+node	13342673094	52.1394321	21.0572586	Przystanek Piekarnia				bakery	16A		Jana Żabińskiego	
+node	13357155176	52.1541347	21.0411491	Saqartvelo				bakery				
+node	13357702035	52.2409711	21.1102418	Lion-Gri Europe				wine_shop	78		Grochowska	
+node	13359444702	52.2317527	21.0018922	Kolejkowo				museum	39		Sienna	
+node	13363704546	52.2005602	20.9402341	Delicakes				bakery				
+node	13372256102	52.3610184	21.0451398	Grzybki				bakery	41		Kobiałka	
+node	13395235370	52.2313978	21.1062042	Miód Malina				bakery				
+node	13423839755	52.1397687	21.0526785	Widziały gały co brały				ice_cream				
+node	13423977790	52.1396088	21.0545944	Putka				bakery	46		Belgradzka	
+node	13438325919	52.1943944	20.8693658	Oskroba				bakery				
+node	13438336197	52.1944098	20.8695053	SPC				bakery				
+node	13509308138	52.1963732	20.8764245	Willa Bajland				hotel				
+node	13521988323	52.1622730	21.2158974	Namelaka - Pracownia Smaku				bakery	8	04-921	Walcownicza	
+node	13555998784	52.2207116	20.9647327	Gorąco Polecam				bakery				
+node	13564974084	52.3042723	21.0795003	Cukrem i solą				bakery				
+node	13564998401	52.3040059	21.0795263	Kołacz na okrągło				bakery				
+node	13570712992	52.2012836	20.9639625	Ziarna				bakery	11		Harfowa	
+node	13583857734	52.2792913	20.9712046	Muzeum Liczników				museum	18	01-689	Rudzka	
+node	13627111325	52.1927604	21.0592143	Ćwiek				bakery				
+node	13630137209	52.2890234	21.0319794	Sweet Heaven				bakery	1	03-337	Wyszogrodzka	
+node	13637990787	52.2273702	20.8845399	Grzybki				bakery				
+node	13651625852	52.1813451	21.0063059	Gorąco Polecam				bakery	8		Rodziny Hiszpańskich	
+node	13658384227	52.1973653	20.8935633	Cukiernia Biscotti				bakery	19	02-495	Zielonogórska	
+node	13662390081	52.1866912	21.0631835	Galeria Wypieków Lubaszka				bakery				
+node	13671211140	52.2055434	21.0633968	Putka				bakery				
+node	13676621020	52.2790968	21.0147386	Polonez				hotel				
+node	13676621037	52.2859695	21.0101416	Wystawa w Fabryce				museum				
+node	13686822632	52.2492494	21.0038515	Pałac Rzeczypospolitej				museum				
+node	13691748861	52.2318265	20.9909255	The Bakery				bakery				
+node	13699047426	52.1853177	20.9946138	Tandyr House				bakery	5C		Konstruktorska	
+node	13719324892	52.2750593	20.9228286	Oskroba				bakery				
+node	13725791418	52.2500023	20.9981598	Namo				bakery	21		Generała Władysława Andersa	
+node	13727326110	52.1939133	20.9365374	Mistrz Piekarz				bakery				
+node	13730848701	52.2575664	20.9853755	Cukiernia Olsza				bakery	82		Aleja Jana Pawła II	
+node	13732158191	52.2940464	21.0280272	SPC				bakery	11	03-242	Ludwika Kondratowicza	
+node	13753646485	52.2616111	21.0575468	Manufaktura Wypieków Pozorek				bakery				
+node	13753646486	52.2617842	21.0573519	Warszawskie Muzeum Chleba				museum				
+node	13784605219	52.2554103	20.9790098	Gorąco Polecam				bakery	14		Burakowska	
+node	13785028638	52.2378822	20.9649984	Trimar				bakery				
+node	13786430402	52.3246394	21.0549631	Putka				bakery	12		Leona Berensona	
+node	13799250000	52.2249436	21.0895988	Lód Chłód				ice_cream				
+node	13817959620	52.2511491	21.0075130	Muzeum Grawitacji				museum				
+node	13831560371	52.2281684	21.0781748	Chlebolubni				bakery				
+node	13887944105	52.2453516	20.9937868	Bone Appetit				bakery				
+node	13888891615	52.2284062	20.9978106	Vino & Vino				wine_shop				
+node	13895694689	52.2522624	21.0312434	Lecę w Kulki				ice_cream	12		Floriańska	
+node	13917182545	52.2342356	21.0537871	O matko z córką				bakery				
+node	13946976598	52.1636509	21.0820310	Bakery Wilanów				bakery				
+node	13950476984	52.2338351	20.9897019	Royal Tulip Warsaw Centre				hotel				
+node	13955755882	52.2304064	20.9310699	Mistrz Piekarz				bakery				
+node	13957999216	52.1993401	20.9079547	Putka				bakery				
+node	13968868586	52.2289111	21.0135234	Scity				nightclub				
+node	13983622910	52.2402441	21.0830480	Mistrz Piekarz				bakery				
+node	13986622859	52.1829953	21.0090143	C&G Apartments				hotel				
+node	13989914660	52.2450835	21.0170120	Luciano				ice_cream				
+node	13997794485	52.2468699	21.0131256	PolkLore & History				theatre	87/89	00-079	Krakowskie Przedmieście	
+node	14004572102	52.2826140	20.9254108	odlodove				ice_cream	5	01-909	Sokratesa	
+node	14006382401	52.2879329	20.9417933	Gromulska Piekarnia & Cukiernia				bakery	2		Wrzeciono	
+node	14048830278	52.2604641	21.0413326	Warszawski Dom Piernika				bakery				
+node	14056022795	52.2167599	20.9888750	Skwer im. ks. Jana Salamuchy				park			Wawelska	
+node	14056734196	52.2861046	21.0318876	Galeria Wypieków Lubaszka				bakery				
+node	14079003758	52.2418101	20.9945098	Aleja „Solidarności”				hotel				
+node	14084150318	52.2691494	20.9786154	Teatr Komedia				theatre				
+node	14091284201	52.2425063	20.8997839	Grzybki				bakery	32A		Generała Tadeusza Pełczyńskiego	
+node	14094966006	52.2369795	20.9106045	Lody Kraftowe Pan Cytrynka				ice_cream	3D		Generała Waleriana Czumy	
+node	14096321486	52.2417557	20.9092192	Chlebotwórcy				bakery	3/U1	01-471	Generała Tadeusza Pełczyńskiego	
+node	14120376360	52.1663632	21.0862381	Słodki Kiosk				ice_cream				
+node	14132889640	52.1952133	20.9620259	Putka				bakery				
+node	14160418532	52.2455598	20.9860971	Szymon Sapieha				ice_cream				
+node	14174882445	52.1933528	21.0589533	Melody				ice_cream				
+node	14174936140	52.2535890	20.9930791	Fine Wine				wine_shop				
+node	14174991021	52.2363696	20.8991120	Grzybki				bakery				
+node	14174991022	52.2363502	20.8993383	Lody Bajeczne				ice_cream				
+node	14174991023	52.2361151	20.8993145	Borzęcin Duży				bakery				
+node	14175827301	52.1736563	20.9258837	Strzałkowski				bakery				
+node	14196572940	52.2331228	21.1075005	Mono				bakery				
+node	14201283956	52.2297019	20.8965500	Beza Krówka				ice_cream	69	01-314	Lazurowa	
+node	14204346647	52.2851048	20.9100134	Grzybki				bakery				
+node	14210370652	52.3066140	20.9932540	Lodziarnia Lodówka				ice_cream	3	03-193	Krzyżówki	
+node	14235899201	52.2182883	21.0191695	Klara Buns Club				bakery	28	00-576	Marszałkowska	
+node	14242839238	52.1830857	20.9984192	Galeria Wypieków Lubaszka				bakery				
+node	14248728286	52.1681915	20.9361087	Air Hotel				hotel				
+node	14249670673	52.2475663	21.0141584	Zamek Królewski w Warszawie				museum				
+node	14265216059	52.2757375	21.0834723	Chlebolubni				bakery				
+node	14265216066	52.2753762	21.0834371	ArcyPiekarz				bakery				
+node	14265724364	52.2747869	21.0829779	Stolica Lodów				ice_cream				
+node	14281623401	52.3192830	20.9520212	Samo Dobro Piekarnia Rzemieślnicza				bakery	47	03-144	Ćmielowska	
+node	14296809166	52.2878607	20.9418507	Ludziarnia				ice_cream				
+node	14297046910	52.2742437	20.9377489	Lód Chłód				ice_cream				
+node	14306671725	52.1728791	21.0209645	Galeria Wypieków Lubaszka				bakery				
+node	14313221401	52.2041175	21.0152968	Cukiernia Kostki				bakery	35		Antoniego Józefa Madalińskiego	
+node	14318256182	52.1855960	21.0784412	Terrior				wine_shop				
+node	14318435441	52.1928624	21.0582537	Chleb Dobry				bakery				
+node	14357085769	52.2654181	21.0008664	Audytorium				music_venue				
+node	14359204666	52.1459051	21.0567327	Putka				bakery				
+node	14359860553	52.1687057	21.1162005	Mistrz Piekarz				bakery				
+node	14365307401	52.2306162	21.0989557	Putka				bakery	17/U5	03-982	Jana Nowaka-Jeziorańskiego	
+node	14377462919	52.2426832	21.0752768	Żona Krawca				bakery				
+way	4943389	52.2406996	21.0083569	Ogród Saski				park				
+way	4999161	52.2055201	21.0116042	Skwer Antoniego Słonimskiego				park				
+way	5000672	52.2053059	20.9593822	Park Szczęśliwicki				park				
+way	5003248	52.2031267	21.0224313	Skwer Stanisława Broniewskiego "Orszy"				park				
+way	5032842	52.1974842	21.0214111	Park Dreszera				park				
+way	5037029	52.2041399	21.0259339	Park Szustrów				park				
+way	5037775	52.2117408	21.0232635	Skwer Tarasa Szewczenki				park				
+way	5067568	52.1890454	21.0231456	Skwer Grupy AK "Granat"				park				
+way	5081164	52.2220383	21.0257253	Park Ujazdowski				park			Aleje Ujazdowskie	
+way	5088307	52.2410050	20.9529729	Park Moczydło				park				
+way	5173797	52.2430456	21.0646288	Kamionkowskie Błonia Elekcyjne				park				
+way	5837655	52.2223467	21.0222751	Dolina Szwajcarska				park				
+way	5837657	52.2231397	21.0204927	Skwer Batalionu AK "Ruczaj"				park				
+way	5839423	52.2190172	21.0269379	Skwer Stefana Kisielewskiego "Kisiela"				park				
+way	7306721	52.2338253	21.0055627	Park Świętokrzyski				park				
+way	8106730	52.1661363	21.0894957	Park Wilanowski				park				
+way	8106732	52.1651018	21.0900113	Pałac w Wilanowie				museum	10/16	02-958	Stanisława Kostki Potockiego	
+way	8584742	52.2429054	21.0272642	Skwer Kapitana Stanisława Skibniewskiego "Cubryny"				park				
+way	8584743	52.2385473	21.0329498	Skwer Tadeusza Kahla				park				
+way	10504959	52.2454911	20.9880194	Skwer gen. Jana Jura-Gorzechowskiego				park				
+way	10701217	52.2489445	20.9417949	Park im. Księcia Janusza				park				
+way	16539902	52.2176821	20.9919267	Skwer Sue Ryder				park				
+way	18467869	52.2481572	21.0021560	Ogród Krasińskich				park				
+way	18968289	52.2707426	20.9872226	Skwer Kompanii AK "Żniwiarz"				park				
+way	20136487	52.2251514	20.9683507	Skwer Alojzego Pawełka				park				
+way	20933417	52.2414076	21.0207235	Park Kazimierzowski				park				
+way	20933545	52.2430803	21.0218292	Skwer Stanisława Jankowskiego „Agatona”				park				
+way	20933645	52.2436830	21.0239210	Ogród BUW (Dolny)				park				
+way	22719550	52.2339439	20.9517617	Park im. Edwarda Szymańskiego				park				
+way	22920998	52.2178751	20.9945543	Park Wielkopolski				park				
+way	22965086	52.2419302	21.1117752	Park Pułkownika Jana Szypowskiego "Leśnika"				park				
+way	22987815	52.1370584	21.0656565	Park przy Bażantarni				park				
+way	23030513	52.2488837	21.0902466	Park Józefa Polińskiego				park				
+way	23041563	52.2317443	21.0270765	Park na Książęcem				park				
+way	23361580	52.1377386	21.0561476	Sadek Natoliński				park				
+way	23361657	52.1417012	21.0580923	Lasek Brzozowy				park				
+way	23470728	52.2113153	21.0084812	Skwer Wasyla Stusa				park				
+way	23472149	52.2129166	21.0114569	Stadion Syrenki				stadium				
+way	23489979	52.1891423	21.0271478	Park Rzeźby w Królikarni				park				
+way	23498750	52.1888196	21.0390733	Fort Piłsudskiego				museum				
+way	23498828	52.1868833	21.0434507	Tor Stegny				stadium	1	02-711	Inspektowa	
+way	23498836	52.1890251	21.0283703	Pałac Królikarnia				museum	113A	02-707	Puławska	
+way	23501397	52.2814087	20.9855414	Kępa Potocka				park				
+way	23518638	52.1692397	21.0294199	Dolinka Służewska				park				
+way	23696231	52.2145457	20.9848112	Park Marii Skłodowskiej-Curie				park				
+way	23762295	52.1990347	21.0406796	Park Sielecki				park				
+way	23771865	52.2072385	20.9127172	Park Kombatantów				park				
+way	23772307	52.2064452	20.9035144	Klub Sportowy "Przyszłość Włochy"				stadium	25	02-405	Rybnicka	
+way	24017959	52.1562642	21.0286530	Park Jana Pawła II				park				
+way	24049035	52.2418030	21.0167657	Skwer Księdza Jana Twardowskiego				park				
+way	24082553	52.2868243	20.9589542	Stadion lekkoatletyczny im. Zygmunta Szelesta				stadium				
+way	24279875	52.2409214	21.1021792	Targowisko na Szembeka				market				
+way	24543655	52.2204601	21.0407619	Stadion Miejski Legii Warszawa				stadium	3	00-449	Łazienkowska	
+way	24635936	52.1724693	21.0185524	Bazar Lotników				market				
+way	24635940	52.1738889	21.0207113	Bazar Wałbrzyska				market				
+way	24881924	52.2394056	21.0150450	Pałac Czapskich				museum	5		Krakowskie Przedmieście	
+way	24881927	52.2406645	21.0203000	Pałac Kazimierzowski				museum	26/28	00-325	Krakowskie Przedmieście	
+way	24881939	52.2405529	21.0167578	Pałac Tyszkiewiczów-Potockich				museum	32	00-325	Krakowskie Przedmieście	
+way	24924843	52.2906101	21.0368489	Park Bródnowski				park				
+way	24925213	52.2469818	21.0730768	Park Obwodu Praga AK				park				
+way	25129004	52.2041307	21.0257953	Pałac Szustra				museum	2	02-511	Morskie Oko	
+way	25706832	52.1601443	21.0327505	Plac Wielkiej Przygody				park				
+way	25706839	52.1640928	21.0227965	Park Romana Kozłowskiego				park				
+way	25720306	52.2514284	21.0764004	Stadion "Podskarbińska"				stadium				
+way	25748430	52.2137138	21.0291004	Świątynia Sybilli				museum				
+way	25748432	52.2131330	21.0274159	Belweder				museum	56	00-594	Belwederska	
+way	25748436	52.2155130	21.0382728	Pałac Myślewicki				museum				
+way	25865137	52.2483675	21.0162062	Ogrody Zamkowe				park				
+way	25897472	52.2357562	21.0235919	Skwer Bohdana Wodiczko				park				
+way	25911058	52.2293624	21.0130963	Novotel Warszawa Centrum				hotel	94/98	00-510	Marszałkowska	
+way	26020087	52.2923022	20.9706071	Park przy Lesie Bielańskim				park				
+way	26020105	52.2540823	21.0112629	Skwer 1 Dywizji Pancernej WP				park				
+way	26174616	52.2575468	21.0597155	Skwer Michała i Marii Radziwiłłów				park				
+way	26260939	52.2445286	20.9850766	Skwer Racheli Auerbach				park				
+way	27568856	52.2325223	21.0180232	Chmielna				hotel	7/9	00-021	Chmielna	
+way	28067204	52.2237432	20.9887182	Radisson Blu Sobieski				hotel	1	02-025	Plac Artura Zawiszy	
+way	28092636	52.2379150	21.0170069	Autonomia				park				
+way	28126423	52.2327250	21.0212498	Indigo				hotel	40	00-375	Smolna	
+way	28252464	52.2290862	21.0104059	Hotel Polonia Palace				hotel	45	00-692	Aleje Jerozolimskie	
+way	28333199	52.1931830	20.8920880	Plac Tysiąclecia				park				
+way	28333200	52.1921040	20.8848959	Park Czechowicki				park				
+way	28363553	52.2195123	21.0307356	Zamek Ujazdowski				museum	2	00-467	Jazdów	
+way	28383589	52.2006107	20.9752978	Fort Rakowiec				park				
+way	28407885	52.2171639	20.9889945	Teatr Ochoty				theatre				
+relation	13057766	52.2276853	21.0334475	Park im. Marszałka Edwarda Rydza-Śmigłego				park				
+relation	28124	52.2682657	20.9894451	Park Żeromskiego				park				
+way	28513084	52.2325041	21.0207762	Pałac Branickich				museum	18/20	00-373	Nowy Świat	
+way	28759008	52.2312202	21.0150922	Puro Warszawa Centrum				hotel	9	00-023	Widok	
+way	28759009	52.2290136	21.0109941	Hotel Metropol				hotel	99A	00-693	Marszałkowska	
+way	28841785	52.2331978	21.0241239	Chopin				hotel	14	00-375	Smolna	
+way	28894942	52.2397632	21.0134207	Sofitel Victoria				hotel	11	00-065	Królewska	
+way	28906706	52.2425480	21.0141736	Pałac Potockich				museum	15	00-071	Krakowskie Przedmieście	
+way	29024770	52.1735879	21.0194989	Kryś				bakery	242	02-670	Puławska	
+way	29090530	52.2344104	21.0112542	Filharmonia Narodowa				music_venue	5	00-007	Jasna	
+way	29092781	52.2242490	21.0246693	Pałacyk Rembielińskiego				museum	6A	00-461	Aleje Ujazdowskie	
+way	29220230	52.2719022	21.0511116	Park Stefana Wiecheckiego „Wiecha”				park				
+way	29328693	52.1892107	21.0688967	Skwer "Starszych Panów"				park				
+way	29328740	52.1835167	21.0684985	Park Czesława Szczubełka				park				
+way	29388095	52.2450760	20.9998705	Skwer Batalionu Harcerskiego AK "Wigry"				park				
+way	29388100	52.2440014	20.9973942	Warszawska Opera Kameralna				theatre	76B	00-145	Aleja „Solidarności”	
+way	29388104	52.2437197	21.0037223	Pałac Mniszchów				museum	34	00-095	Senatorska	
+way	29734240	52.2726629	21.0495039	Teatr Rampa				theatre	20	03-536	Kołowa	
+way	29735394	52.2453910	21.0042633	Muzeum Niepodległości				museum	62	00-240	Aleja „Solidarności”	
+way	30060794	52.2142140	20.9802028	Och-Teatr				theatre	65	02-094	Grójecka	
+way	30060803	52.2422841	21.0047402	Pałac Błękitny				museum	37	00-099	Senatorska	
+way	30108431	52.2131792	21.0218197	Muzeum Sue Ryder				museum	2	00-588	Plac Unii Lubelskiej	
+way	30269879	52.1708647	21.0159938	Sokrates				hotel	9	02-678	Smyczkowa	
+way	30338254	52.2591632	21.0352787	Skwer pułkownika Antoniego Władysława Żurowskiego				park				
+way	30338260	52.2445550	21.0144998	Skwer Herberta Clarka Hoovera				park				
+way	30611691	52.2323492	21.0024710	InterContinental				hotel	49	00-125	Emilii Plater	
+way	30621662	52.2309312	21.0011982	Mercure Warszawa Centrum				hotel	48/54	00-120	Złota	
+way	30666659	52.1695744	21.0253163	Grzybki				bakery	1B	02-743	Batuty	
+way	30666690	52.1774159	21.0119799	Centrum Ojców Barnabitów				hotel	1	02-679	Mariana Smoluchowskiego	
+way	30669763	52.2126016	20.9871961	Proxima				nightclub	99A	02-089	Żwirki i Wigury	
+way	30774923	52.2410211	21.0818924	Skwer 1 Dywizji Grenadierów Francja 1940 Roku				park				
+relation	64436	52.2478942	21.0147916	Zamek Królewski				museum	4	00-277	Plac Zamkowy	
+way	30859479	52.2225325	21.0318057	Park Tadeusza Mazowieckiego				park				
+way	30861525	52.2217570	21.0237243	Pałacyk Wielopolskich				museum	1	00-556	Aleja Róż	
+way	30861526	52.2213577	21.0239708	Pałac Sobańskich				museum	13	00-567	Aleje Ujazdowskie	
+way	30876212	52.2135507	21.0189392	Skwer Mieczysława Fogga				park				
+way	30876236	52.2159754	21.0189132	Skwer Oleandrów				park				
+way	30987570	52.1832750	21.0652939	Skwer Ormiański				park				
+way	30994155	52.2276973	21.0943356	Grzybki				bakery	30A	03-984	Władysława Umińskiego	
+way	31102940	52.2639235	20.9996183	Muzeum Wojska Polskiego				museum	4	01-538	Gwardii	
+way	31102954	52.2649692	21.0010028	Muzeum Historii Polski				museum	1	01-538	Gwardii	
+way	31873355	52.1707145	20.9744184	Courtyard Warsaw Airport				hotel	1J	02-143	Żwirki i Wigury	
+way	31879432	52.1864937	21.0484028	Hotel Aramis				hotel	3B	02-758	Mangalia	
+way	31879433	52.1867952	21.0491570	Best Western Hotel Portos				hotel	3A	02-758	Mangalia	
+way	31879434	52.1872994	21.0492082	o3Hotel				hotel	1	02-758	Mangalia	
+way	32791080	52.2473828	21.0081207	Pałac Arcybiskupi				museum	17/19	00-246	Miodowa	
+way	32792753	52.2360578	21.0010751	Synagoga Nożyków				museum	6	00-950	Twarda	
+way	32820932	52.2454718	21.0120649	Pałac Prymasowski				museum	13/15	00-075	Senatorska	
+way	33689388	52.2278641	20.9482740	Skwer pułkownika Zdzisława Kuźmirskiego-Pacaka				park				
+way	34425417	52.1959171	20.9676399	Park im. Marka Kotańskiego				park				
+way	34572156	52.2506384	21.0923988	Hotel Pracowniczy nr 2				hotel				
+way	34627264	52.2382628	20.9998817	Park Mirowski				park			Aleja Piotra Drzewieckiego	
+way	34627272	52.2366128	20.9986044	Radisson Collection Hotel				hotel	24	00-132	Grzybowska	
+way	34627281	52.2394315	21.0013636	Pałac Lubomirskich				museum	10	00-136	Plac Żelaznej Bramy	
+way	34966187	52.2308350	20.9479549	Park Józefa Sowińskiego				park				
+way	34988640	52.2256955	20.9212279	Polanka				park				
+way	35003244	52.2100292	20.9225462	Ogrody Kosmosu				park				
+way	35008146	52.2470548	21.0042263	Pałac Teppera-Dückerta				museum	38/40	00-238	Długa	
+way	35008153	52.2482952	21.0049626	Pałac Marii z Lubomirskich Radziwiłłowej				museum	26	00-238	Długa	
+way	35009317	52.2455562	21.0211825	Skwer Radiowej Rodziny Matysiaków				park				
+way	35009444	52.2456969	21.0084367	Skwer Adolfa Marii Bocheńskiego				park				
+way	35023413	52.1929258	20.9578222	Targowisko "Bakalarska"				market	11		Bakalarska	
+way	35023480	52.1891196	20.9670859	RKS Okęcie				stadium				
+way	35071381	52.2352724	20.9678471	Skwer Wandy Lurie				park				
+way	35071406	52.2364513	20.9740522	Skwer Gwary Warszawskiej				park				
+way	35074358	52.2293459	20.9732682	A&O Hostel Warszawa Wola				hotel	18/20	01-211	Marcina Kasprzaka	
+way	36312280	52.2560071	21.0504345	Bazar Szmulki				market		03-752	Radzymińska	
+way	38657941	52.1957619	20.8953761	Park Achera				park				
+way	38790605	52.2572746	20.9989944	Szkolny Park Sportowy imienia Janusza Kusocińskiego				park				
+way	39498915	52.2534847	21.0274091	Park Praski				park				
+way	43280800	52.2523055	21.0402452	Bazar Różyckiego				market				
+way	43536092	52.2855857	20.9384213	Targowisko Wolumen				market	109	01-949	Jana Kasprowicza	
+way	48165027	52.2711658	20.9800311	Skwer Igora Newerlego				park				
+way	48166418	52.2720569	20.9807184	Plac Joachima Lelewela				park				
+way	48166420	52.2675580	20.9724716	Park Sady Żoliborskie				park				
+way	48166426	52.2687437	20.9774498	Park Żołnierzy "Żywiciela"				park				
+way	50228686	52.2374524	21.0134219	Hotel Mazowiecki				hotel	10	00-048	Mazowiecka	
+way	53759636	52.1944294	21.0132162	Fantastic Mokotow				hotel	3	02-645	Mahatmy Gandhiego	
+way	57902490	52.3121627	20.9525730	Park Picassa				park				
+way	57903080	52.3137123	20.9576282	Ryneczek Poraje				market				
+way	57984444	52.3195315	20.9517503	Bazarek Ćmielowska				market				
+way	59003577	52.2556108	20.9184408	Targowisko Tarbem				market				
+way	61052514	52.2385693	21.0200656	Teatr Polski				theatre	2	00-327	Kazimierza Karasia	
+way	61234250	52.2376347	21.0959609	Park Znicza				park				
+way	66266362	52.1980736	20.9772844	Bazar przy Racławickiej				market				
+way	70979714	52.2742473	20.9510280	Skwer Jerzego Jarnuszkiewicza				park				
+way	71882860	52.2733578	20.9554251	Park Zbigniewa Herberta				park				
+way	72490185	52.2565386	20.9383641	Fort P Twierdzy Warszawa "Bema"				museum				
+way	72833763	52.2409522	21.0113016	Grób Nieznanego Żołnierza				museum				
+way	80851133	52.2733230	20.9281068	Park Chomicza				park				
+way	83823124	52.2267011	20.9379536	Park Powstańców Warszawy				park				
+way	83936339	52.2317126	20.9477803	Amfiteatr				theatre	17	01-128	Elekcyjna	
+way	84866914	52.2449419	21.0102414	Pałac Blanka				museum	14	00-082	Senatorska	
+way	85686019	52.2552100	21.0047518	Pałac Sierakowskiego				museum	3/5	00-217	Konwiktorska	
+way	89173218	52.2300705	21.0340188	Skwer Jerzego Janickiego				park				
+way	89173277	52.2322566	21.0333083	Park Janiny Porazińskiej				park				
+way	96463165	52.1371010	21.0433107	Park im. Cichociemnych Spadochroniarzy AK				park				
+way	96507715	52.2373173	21.0254649	Hostel Tatamka				hotel	30	00-355	Tamka	
+way	96580361	52.1421219	21.0781087	Park Natoliński				park				
+way	97599796	52.2694324	20.9595045	Park Olszyna				nature_reserve				
+relation	1319250	52.2317679	21.0061791	Pałac Kultury i Nauki				museum	1	00-110	Plac Defilad	
+way	101253078	52.1555990	21.0236776	Grzybki				bakery	15A	02-784	Eugeniusza Romera	
+way	101363127	52.1601364	21.0239047	Park Olkówek				park				
+way	101848049	52.2412383	21.0301135	Park Odkrywców				park				
+way	102351514	52.2045160	21.0384954	Skwer Chorwacki				park				
+way	102357568	52.2492489	21.0805207	Skwer Seniora				park				
+way	104016293	52.2985352	20.9431292	Cmentarz Żołnierzy Włoskich				museum				
+way	106646320	52.2243761	20.9965370	Skwer Alfonsa Grotowskiego				park			Plac Sokratesa Starynkiewicza	
+way	109988296	52.3312375	20.9677879	Park Henrykowski				park				
+way	112237137	52.2075459	21.0292349	Regent Warsaw				hotel	23	00-761	Belwederska	
+way	112804702	52.2205675	21.0342605	Agrykola				stadium				
+way	113752667	52.1562336	21.0033813	Hotel Poleczki				hotel	7		Galopu	
+way	113858166	52.1906876	21.0286367	Arkadia				park				
+way	114324510	52.1973754	20.8580715	Zieleniec Zaczarowanej Dorożki				park				
+way	115810009	52.2405023	20.9323953	Park Ulricha				park				
+way	115819133	52.1991682	20.8607892	Zieleniec przy ul. Koronacyjnej				park				
+way	116603582	52.2608802	20.9648643	Skwer Aleksandry Piłsudskiej				park				
+way	116698622	52.2464615	20.9907961	Muzeum Więzienia Pawiak				museum				
+way	117936487	52.1979863	21.0138613	Bazarek Racławicka				market				
+way	118252397	52.2268808	21.0052388	Komuna Warszawa				theatre	31	00-688	Emilii Plater	
+way	118254296	52.2253187	21.0042900	Hampton by Hilton Warsaw City Centre				hotel	72	00-687	Wspólna	
+way	118254320	52.2266823	21.0101880	Skwer Batalionu AK "Zaremba-Piorun"				park				
+way	118255654	52.2230558	21.0077123	Nobu Hotel Warsaw				hotel	73	00-670	Wilcza	
+way	121679364	52.3001024	21.0406225	Bazar				market				
+way	124431766	52.2447346	21.0062534	Reduta Bank Polski				museum	10	00-085	Bielańska	
+way	125826754	52.1742384	21.0462686	Muzeum Kowalstwa				museum	84	02-749	Przy Grobli	
+way	126234965	52.2555420	21.0449589	Koneser				museum				
+way	128988589	52.2009775	20.9232616	Park ze Stawami Cietrzewia				park				
+way	129493399	52.2102716	20.9732982	Skwer Dobrego Maharadży				park				
+way	131478889	52.2544598	21.0254508	Amfiteatr w Parku Praskim				theatre	4A	03-461	Ratuszowa	
+relation	13057838	52.2101916	20.9678209	Skwer Dobrego Maharadży				park				
+way	133607755	52.2696076	20.9518380	Bazarek na Broniewskiego				market				
+way	133637274	52.2478718	21.0138713	Plac Zamkowy				museum				
+way	133669475	52.2435418	21.0573304	Amfiteatr				theatre				
+way	133896958	52.2445272	21.0495286	Hotel Dedek Park				hotel	6/8	03-727	Aleja Zieleniecka	
+way	135779066	52.2469385	21.0115722	Pałac Branickich				museum				
+way	135779067	52.2474330	21.0107697	Pałac Młodziejowskiego				museum				
+way	135779068	52.2469940	21.0108892	Pałac Szaniawskich				museum	8	00-251	Miodowa	
+way	135977483	52.2508270	21.0143347	Skwer Karoliny Lanckorońskiej				park				
+way	136286646	52.2460537	20.9410815	Bazar na Kole				market		01-433	Obozowa	
+way	136787889	52.1871861	21.0559753	Park Stanisława Dygata				park				
+way	139378330	52.2449812	21.0131564	Muzeum Karykatury				museum	11	00-070	Kozia	
+way	140011303	52.2009434	21.0137686	Muzeum Władysława Broniewskiego				museum	51	02-561	Jarosława Dąbrowskiego	
+way	142194730	52.2265862	21.0419335	Ibis Budget Warszawa Centrum				hotel	1	00-441	Zagórna	
+relation	1831089	52.2424041	21.0161146	Hotel Bristol				hotel	42/44	00-325	Krakowskie Przedmieście	
+way	145002334	52.2274889	21.0268503	Skwer Batalionu AK „Miłosz”				park				
+way	150926527	52.1319870	21.0543704	Park Moczydełko				park				
+way	153579518	52.2353304	20.9965383	The Westin Warsaw				hotel	21	00-854	Aleja Jana Pawła II	
+way	156168616	52.2033275	20.9277839	Roko				hotel	2	02-455	Mikołajska	
+way	158703007	52.2576734	21.2174947	Rezerwat Bagno Jacka				nature_reserve				
+way	158703123	52.1933705	21.0702865	Rezerwat Jeziorko Czerniakowskie				nature_reserve				
+way	158703131	52.2510545	21.1461227	Rezerwat Kawęczyn				nature_reserve				
+way	158703153	52.2923702	20.9623055	Rezerwat Las Bielański				nature_reserve				
+way	158703157	52.1421219	21.0781087	Rezerwat Las Natoliński				nature_reserve				
+way	158703175	52.1737395	21.0976701	Rezerwat Morysin				nature_reserve				
+way	158703423	52.1649239	21.0524392	Rezerwat Skarpa Ursynowska				nature_reserve				
+way	161716377	52.1691527	21.0140422	Park nad Stawem Służewieckim				park				
+way	165443312	52.2714653	20.9669860	Bazarek				market				
+way	165518895	52.2472569	21.0446312	Pozostałość Jarmarku Europa				market				
+way	166962551	52.2886165	21.0409661	Lodziarnia Ulubiona				ice_cream	6A	03-332	Chodecka	
+way	167109428	52.2322063	20.9814870	Muzeum Powstania Warszawskiego				museum	79	00-844	Grzybowska	
+way	167162680	52.2145946	20.9677648	Ibis Budget Warszawa West Station				hotel	16A	02-366	Bitwy Warszawskiej 1920 roku	
+way	167162681	52.2144963	20.9683536	Ibis Warszawa West Station				hotel	16	02-366	Bitwy Warszawskiej 1920 roku	
+way	167531633	52.2322941	21.0612559	Putka				bakery	38	03-938	Zwycięzców	
+way	171709739	52.1882975	21.0721830	Plaża Jeziorko Czerniakowskie				beach			Jeziorna	
+way	172582537	52.1946088	20.8855574	Skwer Księdza Kazimierza Szklarczyka				park				
+way	173211407	52.2294595	21.0877856	Park Nad Balatonem				park				
+way	175197020	52.2254066	21.0703607	Bazarek Egipska				market				
+way	176560052	52.3491816	21.0537819	Plac Bociani Zakątek				park				
+way	178769610	52.1946222	21.0024032	Pasaż Handlowy Wołoska				market				
+way	182574395	52.2335999	20.9056864	Amfiteatr Bemowo				theatre		01-320	Kapitana Władysława Raginisa	
+way	186141946	52.2493632	20.9931255	Muzeum Historii Żydów Polskich Polin				museum	6	00-157	Mordechaja Anielewicza	
+way	186788694	52.2808167	20.9785799	Park Harcerskiej Poczty Polowej Powstania Warszawskiego				park				
+way	188250947	52.2364801	21.0229697	Zamek Ostrogskich				museum	1	00-368	Okólnik	
+way	192612172	52.1854495	21.0706308	Plac Aleksandra Rembowskiego				park				
+way	192988435	52.2687318	20.9806926	Kino Tęcza				cinema	6	01-586	Pawła Suzina	
+way	194634218	52.1812415	20.9483786	Subaru Motel				hotel	151	02-180	Aleja Krakowska	
+way	200032029	52.2450572	21.0032728	Skwer Robinsonów Warszawskich				park				
+way	200352827	52.1949998	20.9964321	Fort M Twierdzy Warszawa "Mokotów"				museum				
+way	200948252	52.2100185	21.0242686	Hotel Karat				hotel	37	00-789	Słoneczna	
+way	201844305	52.1237619	21.1023382	Kościół św. Elżbiety w Powsinie				museum				
+way	217940835	52.2229209	20.9944025	Muzeum Wodociągów i Kanalizacji				museum				
+way	218722779	52.2364496	20.9398215	Galeria Wypieków Lubaszka				bakery				
+way	220349213	52.2377771	20.9691723	Plac Opolski				park				
+way	220536876	52.1934233	21.0093592	Bazar				market				
+way	221947049	52.2258121	21.0241368	Pałac Pod Karczochem				museum	14	00-478	Aleje Ujazdowskie	
+way	222074923	52.2748194	21.0207298	Hostel Pracowniczy za FSO				hotel	33	03-302	Golędzinowska	
+way	224618567	52.2347246	21.0231070	Pałac Przezdzieckich				museum	6	00-366	Foksal	
+way	224738403	52.1892854	21.0149433	Beza Krówka				ice_cream	30		Jana Pawła Woronicza	
+way	231737244	52.1299595	21.0631849	Skwerek Złotówki				park				
+way	231919035	52.2497446	20.9942223	Pomnik Bohaterów Getta				museum				
+way	233806658	52.2854220	20.9513727	Jordanek				park				
+way	237004942	52.1845442	20.9464159	Fort VI Twierdzy Warszawa "Okęcie"				museum				
+way	237005375	52.1708232	20.9841715	Fort VII Twierdzy Warszawa "Zbarż"				museum				
+way	237594029	52.1630876	20.9636231	Lotnisko Chopina				airport		00-001	Żwirki i Wigury	
+way	237706009	52.2586135	21.0630176	Park Michałowski				park				
+way	238133396	52.2333360	20.9863078	Hilton Warsaw City				hotel	63	00-844	Grzybowska	
+way	238615551	52.2472528	21.0133781	Kolumna Zygmunta				museum				
+way	238616649	52.2098217	21.0126739	Muzeum Geologiczne				museum	4		Rakowiecka	
+way	240384741	52.3042351	20.9342454	Holiday Park				hotel	1B	01-991	Heroldów	
+way	240819068	52.1646633	21.0504288	Rektorat, Kanclerz				museum				
+way	241541047	52.2962276	21.0523305	Skwer rekreacyjno-wypoczynkowy "KOTWICA"				park				
+way	243923693	52.2697352	20.9868383	Kino Wisła				cinema	2	01-615	Plac Thomasa Woodrowa Wilsona	
+way	244832050	52.2537538	20.9988180	Poległym i Pomordowanym na Wschodzie				museum				
+way	245529310	52.1623903	21.0318251	Skwer Muzyki Węgierskiej				park				
+way	249395313	52.2505875	21.0101836	Barbakan				museum		00-271	Nowomiejska	
+way	249694549	52.2918050	21.0531222	Skwer Grzegorza Ciechowskiego				park				
+way	257662086	52.1977888	20.8651657	Zieleniec przy ul. Królów Polskich				park				
+way	259566124	52.1476409	21.0415952	Grzybki				bakery				
+way	260051636	52.2776751	20.9641026	Dolinka Marymoncka				park				
+way	260698759	52.2737921	20.9605598	Wł. Gieryszewski				bakery	7A	01-891	Leopolda Staffa	
+way	266931489	52.2368202	20.9176744	Sieńko				bakery				
+way	271646258	52.2368795	21.0226656	Motel One Warsaw-Chopin				hotel	38	00-355	Tamka	
+way	271755784	52.1200052	21.1028712	Skwer Franciszka Pieniaka				park				
+way	276717337	52.2384645	21.0247677	Skwer Tadeusza, Marii, Barbary, Włodzimierza Fijewskich				park				
+way	280235097	52.2334433	20.9041758	Park Górczewska				park				
+way	280325832	52.2929221	21.0489483	Gromulska				bakery	2A	03-286	Malborska	
+way	288231778	52.2664271	20.9848185	Skwer Barbary i Stanisława Brukalskich				park				
+way	289091521	52.2284168	21.0032923	Cheesecake Corner				bakery				
+way	292461867	52.1779808	21.1475807	Wok				hotel		04-867		
+way	293775061	52.1794100	21.1484810	Centrum Szkoleniowo-Konferencyjne				hotel	22	04-867	Odrębna	
+way	294791396	52.1883811	20.9575848	Smart2Stay Magnolia				hotel	236A	02-219	Aleja Krakowska	
+way	294840348	52.2255565	21.0545991	Wisełka				hotel	391	03-975	Wał Miedzeszyński	
+way	294957215	52.2631829	21.0203432	Grzybki				bakery				
+way	297008918	52.3095179	20.9510122	Plaża Miejska przy Moście Północnym				beach				
+way	298558761	52.2782040	20.9187845	Eco Skwerek				park				
+way	298748480	52.2376723	20.9873745	Skwer Psa Fafika				park				
+way	299482068	52.2775886	20.9677382	Stawy Kellera				park				
+way	299630261	52.2575160	20.9949089	Skwer Batalionu AK "Czata 49"				park				
+way	300979384	52.2938050	21.0329253	Galeria Wypieków Lubaszka				bakery				
+way	302464967	52.1775360	21.1571630	Klub Sosnowy - Businessman Institute				hotel	40A	04-870	Trakt Lubelski	
+way	307269328	52.2375682	21.0139160	Kapsuła Hostel				hotel	4	00-051	Dowcip	
+way	313536242	52.2268742	21.1054634	Park/Ogród przy Kościele				park	14	03-984	Tadeusza Rechniewskiego	
+way	315542132	52.3003437	21.0457168	Putka				bakery	15A	03-214	Krasnobrodzka	
+way	317214700	52.2443059	21.0952462	Putka				bakery	1A	04-353	Wspólna Droga	
+way	317366049	52.2429524	21.0860198	Bazarek				market				
+way	317373621	52.2366950	21.0885725	SPC				bakery				
+relation	18064598	52.2439228	21.0877797	Bazarek				market				
+way	320220423	52.2528954	21.0082098	Rynek Nowego Miasta				museum				
+way	320509076	52.2804275	20.9281569	Bajka				bakery				
+way	320864172	52.2840307	20.9099578	Arcus Premium Hostel				hotel	12	01-934	Arkuszowa	
+way	326214244	52.2290430	21.1261667	Zakole Wawerskie				nature_reserve				
+way	326736657	52.2647298	20.9988776	Park Fosa				park				
+way	327412616	52.2855222	20.9718750	Beza krówka. Lody rzemieślnicze				ice_cream	7A	01-673	Podleśna	
+way	330496954	52.2429942	20.9996801	Skwer Duśki Trafankowskiej				park				
+way	331457893	52.1979781	21.0263817	Skwer Małkowskich				park				
+way	334121287	52.2324046	21.0219765	Skwer Stanisława Wisłockiego				park				
+way	336139019	52.2474807	20.9538972	Piekarnia Goszczyński				bakery	60		Obozowa	
+way	337200513	52.2054243	21.0192054	Nowy Teatr				theatre	10/16		Antoniego Józefa Madalińskiego	
+relation	8353307	52.2121395	21.0018767	Pole Mokotowskie				park				
+way	346115377	52.2367278	21.0420150	Poniatówka				beach				
+way	348393662	52.1620597	21.0810939	Plac Miejski				park				
+way	351907315	52.2767963	20.9310027	Putka				bakery	62	01-904	Aspekt	
+way	363811271	52.2670289	20.9835987	Amicus				hotel				
+way	365226814	52.2687032	20.9684550	Odlodove				ice_cream	20	01-773	Poli Gojawiczyńskiej	
+way	369123179	52.2349871	21.0168773	Skwer Straży Obywatelskiej 1939 r.				park				
+way	369628571	52.1950001	20.8707458	Galeria Wypieków Lubaszka				bakery	52	02-495	Stanisława Wojciechowskiego	
+way	369781007	52.2377465	20.9891558	Dom Kereta				museum				
+way	374167283	52.2544853	21.0065250	Pałac Sapiehów				museum	6	00-225	Zakroczymska	
+way	378254513	52.2369039	21.1034768	Cukiernia Nicola				bakery	17D	04-133	Łukowska	
+relation	5635188	52.1576372	21.0017300	Warsaw Plaza Hotel				hotel	5	02-820	Łączyny	
+way	378948608	52.2421102	20.9208242	Galeria Wypieków Lubaszka				bakery	154A	01-460	Górczewska	
+way	380602827	52.2541759	20.9986909	Ibis Warszawa Stare Miasto				hotel	2	00-209	Muranowska	
+way	390489496	52.2192646	21.0293754	Park Jazdów				park				
+way	390489497	52.2194814	21.0317387	Park Agrykola				park				
+way	392082936	52.3344562	20.9472350	Park Ireny Jarockiej				park				
+way	397701767	52.2032778	21.0197938	Guliwer				theatre	16	02-548	Różana	
+way	397730199	52.2344453	21.0240399	Pałac Zamoyskich				museum	2	00-366	Foksal	
+way	404150162	52.2497879	21.0121740	Syrenka Warszawska				museum			Rynek Starego Miasta	
+relation	2124815	52.2464421	21.1240242	Rezerwat Olszynka Grochowska				nature_reserve				
+way	409103677	52.1618465	21.2155218	Targowisko w Falenicy				market				
+way	414724230	52.2674284	20.9961228	Skwer Andrzeja Woyciechowskiego				park				
+way	415320685	52.2318353	21.1658277	Rezerwat im. Króla Jana Sobieskiego				nature_reserve				
+way	416596448	52.2459104	21.0537644	Ogrody Polsko-Niemieckie				park				
+way	419522014	52.2438042	20.9679192	Electio Viritim				museum				
+way	419649457	52.1997231	20.8758243	Bazarek Ursus				market	20	02-495	Kazimierza Gierdziejewskiego	
+way	423206947	52.2281227	21.0496624	Plaża Saska				beach				
+way	423721892	52.1942034	21.0286535	Fragment Skarpy Warszawskiej im. Czesława Łaszka				nature_reserve				
+way	423722075	52.1972691	21.0286109	Fragment Skarpy Warszawskiej im. Janusza Kusocińskiego				nature_reserve				
+way	423722093	52.1472581	21.0252592	Jeziorko Imielińskie				nature_reserve				
+way	423722568	52.1272115	21.1083092	Powsin				nature_reserve				
+way	423722571	52.1525186	21.1036207	Powsinek				nature_reserve				
+way	423722612	52.3117967	20.9305024	Przy Lesie Młocińskim				nature_reserve				
+relation	6204299	52.2470061	21.0483109	Teatr Powszechny				theatre	20	03-801	Jana Zamoyskiego	
+way	424804134	52.3123060	21.0585866	Park Magiczna				park				
+way	430999148	52.2592258	21.1626874	Skwer Tadeusza Janczara				park				
+way	432213931	52.2467132	20.9623881	SPC				bakery	24	01-161	Obozowa	
+way	432808623	52.2402594	21.0320787	Syrena				museum				
+way	432928239	52.1950454	21.0029341	Galeria Wypieków Lubaszka				bakery	73/22	02-644	Antoniego Edwarda Odyńca	
+way	433205430	52.2286649	21.0412161	Chwała Saperom				museum				
+way	435894154	52.2398186	21.0457684	ORLEN Narodowy				stadium				
+way	435910025	52.2497932	21.0121874	Rynek Starego Miasta				museum				
+way	436153704	52.2079472	21.0489889	Otrębusy				bakery	46A	00-717	Czerniakowska	
+way	436157617	52.2145915	21.0552196	Centrum Budownictwa i Wyposażenia Wnętrz				market				
+way	437093497	52.1702454	21.0306708	Górki Służewskie				park				
+way	437095696	52.1904098	21.0286367	Zespół przyrodniczo-krajobrazowy Arkadia				nature_reserve				
+way	437212060	52.2292456	20.9352196	Skwer Teodora Klincewicza				park				
+way	438015500	52.2343263	21.0277225	Park Karola Beyera				park				
+way	438218419	52.2006875	21.0411871	Folwark Sielce				park				
+way	441248059	52.2217984	21.2230656	Putka				bakery				
+way	449271424	52.2345564	20.9922746	Ibis Styles Warszawa City				hotel	43	00-855	Grzybowska	
+way	456256372	52.2802603	21.0516174	Skwer Bolesława Dubickiego				park				
+way	456256574	52.2056116	21.0414980	Skwer Jolanty Brzeskiej				park				
+way	458160872	52.2387957	20.9417264	Ryneczek Osiedlowy				market				
+way	461021493	52.2387240	20.9985402	Pasaż handlowy "Hale Mirowskie"				market				
+way	461021496	52.2383471	20.9965837	Corso Kwiatowe				market				
+way	461553638	52.2367330	20.9675315	Różany Skwer Pysznych Pączków				park				
+way	462061068	52.2750712	21.0582827	Bazarek Trocka				market	6	03-563	Trocka	
+way	462254182	52.2280773	21.0248085	Sheraton Grand Warsaw				hotel	2	00-493	Bolesława Prusa	
+way	462904511	52.2200622	21.0256338	Schöller				ice_cream	7	00-584	Plac Na Rozdrożu	
+way	463022488	52.2331320	21.0110250	Scena Relax				theatre	8	00-019	Złota	
+way	466177987	52.2555059	20.9689559	Skwer Kaliny				park				
+way	466372238	52.1688403	21.1958899	Polanka				park				
+way	469372094	52.1442120	21.0658451	Dżungla				park				
+way	476766786	52.2342879	20.9649811	Skwer „Sierpnia 1944”				park				
+way	488933525	52.2471030	21.2240961	Punkt Zagospodarowania Turystycznego				park				
+way	493884615	52.2376918	20.9934836	Skwer Sybiraków				park				
+way	499734012	52.2205150	21.0279429	Skwer płk. dr. Leona Strehla				park				
+way	499918146	52.2825609	20.9732027	Galeria Wypieków Lubaszka				bakery	26	01-684	Klaudyny	
+way	504034835	52.2418508	21.0286418	Centrum Nauki Kopernik				museum	20	00-390	Wybrzeże Kościuszkowskie	
+way	519586588	52.2167940	20.9661768	Park Pięciu Sióstr				park				
+way	521785974	52.1802484	21.0369358	Park Enklawa				park				
+way	521791584	52.1773244	21.0403194	Park Green Mokotów				park				
+way	524003875	52.3341286	20.9446441	Skwer Teherański				park				
+way	541522148	52.2295790	20.9944167	Holiday Inn Warszawa City Centre				hotel	52	00-831	Twarda	
+way	551653064	52.2341763	21.0796634	Grzybki				bakery				
+way	552161297	52.1759541	20.9944765	Hampton by Hilton Warsaw Mokotow				hotel	7	02-676	Postępu	
+way	562455252	52.2961504	21.0285122	VIII Ogród Jordanowski				park	13	03-252	Suwalska	
+way	563863000	52.2286689	21.0034952	Dobre Precle				bakery	54		Aleje Jerozolimskie	
+way	563916182	52.2278924	21.0013830	Gorąco Polecam				bakery				
+way	573926151	52.1724032	20.9738175	Renaissance Warsaw Airport Hotel				hotel	1H	02-143	Żwirki i Wigury	
+way	591916856	52.1899485	20.9569662	Arche Hotel Krakowska				hotel	237	02-180	Aleja Krakowska	
+way	592852095	52.1942303	20.9603179	Targowisko kwiatowe Bakalarska				market	2	02-484	Bakalarska	
+way	593645227	52.2688259	21.0029195	Plaża Żoliborska				beach				
+way	594024426	52.1733844	20.9941679	Hotel Vienna House by Wyndham Mokotow Warsaw				hotel	4		Postępu	
+way	617152332	52.2226959	21.0900783	Ogród na Meissnera				park				
+way	623291153	52.1823476	21.0663367	Muzeum Polskiej Techniki Wojskowej				museum				
+way	624255849	52.1144094	21.0913562	Amfiteatr				theatre				
+way	626379102	52.1753278	21.0980495	Pałacyk w Morysinie				museum				
+way	633985900	52.2255992	20.9847837	Stacja Muzeum				museum				
+way	644349215	52.1936415	20.8653391	Zieleniec przy Zagłoby				park				
+way	656626613	52.1856375	21.1412237	DoubleTree by Hilton Hotel & Conference Centre Warsaw				hotel	21	04-797	Skalnicowa	
+way	668615565	52.2833769	21.0581242	Skwer Ekologiczny				park				
+way	686782767	52.1849001	20.9876477	Four Points by Sheraton				hotel	7B		Suwak	
+relation	9465346	52.2422580	21.0551023	Park Skaryszewski				park				
+way	689767023	52.1516157	21.0331853	Słoneczny Jar				park				
+way	692286279	52.2084098	21.0532784	Bazarek "Pod Kopcem"				market	1	00-712	Wojskowej Służby Kobiet	
+way	692396248	52.2027185	20.9549742	Rynek Włodarzy				market		02-384	Włodarzewska	
+way	694314971	52.2346190	21.0242966	Skwer Anki Kowalskiej				park				
+way	697649358	52.2356428	21.0123205	Hotel Warszawa				hotel	9	00-039	Plac Powstańców Warszawy	
+way	700054745	52.2263200	21.0416720	Ibis Styles				hotel	1A	00-441	Zagórna	
+way	711853135	52.1531507	21.0309109	Wawerska				bakery	8B		Edwarda Dembowskiego	
+way	719489379	52.2369866	20.9951597	Skwer Isaaca Bashevisa Singera				park				
+way	719497592	52.2429652	20.9871038	Skwer Józefa Rotblata				park				
+way	737711389	52.1888660	20.9875909	Focus Hotel Premium Warszawa				hotel	15	02-676	Suwak	
+way	753517714	52.1757678	20.9441724	Putka				bakery				
+relation	10372437	52.2051848	21.1897682	Patron				hotel	20	04-730	Aleja Dzieci Polskich	
+way	758727499	52.2425820	21.0094930	Teatr Narodowy				theatre	3	00-094	Wierzbowa	
+way	759551380	52.2932006	20.9280609	Skwer 30. Pułku Strzelców Kaniowskich				park				
+way	762512702	52.1665256	21.0406506	Fort VIII Twierdzy Warszawa "Służew"				museum				
+way	765097359	52.2060445	20.8908743	Mercure Warszawa Ursus Station				hotel	2	02-401	Cykady	
+way	772761904	52.2957761	21.0427481	Pastelove				ice_cream			Chodecka	
+relation	5659047	52.2470632	21.0087845	Pałac Paca				museum	15	00-246	Miodowa	
+way	799383004	52.3256766	20.9476946	Park Ogrody Mehoffera				park				
+way	801639018	52.1724660	21.0156280	Fort VIIA Twierdzy Warszawa "Służewiec"				museum				
+way	801639019	52.2573226	20.9989445	Fort Traugutta				museum				
+way	801639022	52.2067346	20.9496431	Fort Szczęśliwice				museum				
+way	801639024	52.2774490	20.9074407	Fort II Twierdzy Warszawa "Wawrzyszew"				museum				
+way	801639026	52.2203317	20.8918413	Fort IV Twierdzy Warszawa "Chrzanów"				museum				
+way	801639027	52.2076378	21.0870216	Fort X Twierdzy Warszawa "Augustówka"				museum				
+way	801639028	52.1825941	21.0661045	Fort IX Twierdzy Warszawa "Czerniaków"				museum				
+way	805877204	52.1204065	20.9992740	Park nad Jeziorem Zgorzała				park				
+way	810487677	52.2009147	20.8737725	Eko Park Ursus				park				
+way	810487678	52.1993382	20.8763236	Eko Park Ursus				park				
+way	813730725	52.1898300	20.9563207	Arche Hotel Geologiczna				hotel	4	02-246	Geologiczna	
+way	817599234	52.1463892	21.0529739	Bazarek "Na Dołku"				market				
+way	827729404	52.1530569	21.0518864	Park Polskich Wynalazców				park				
+way	834004194	52.1692084	21.0054005	Park Bartłomieja				park				
+way	835884972	52.1766482	21.1068914	Skwer nad Stawem Zawadowskim				park				
+relation	11008493	52.1182956	21.0584467	Las Kabacki				nature_reserve				
+way	839973360	52.2032954	21.0185893	Ogród Różana				park				
+way	852529762	52.2178373	21.1000737	V Hotel Warsaw				hotel	8	03-982	Kosmatki	
+way	855256739	52.2430193	21.0159583	Pałac Prezydencki				museum	46/48	00-325	Krakowskie Przedmieście	
+way	857195968	52.2357892	20.9632370	Qubus				hotel				
+relation	11759263	52.2419019	21.0146199	Hotel Europejski				hotel	13	00-071	Krakowskie Przedmieście	
+way	867479813	52.1912765	20.8859008	Amfiteatr				theatre				
+way	872004952	52.1576131	21.0601182	Wege Park				park				
+way	883956400	52.2018643	20.9887827	Cmentarz Mauzoleum Żołnierzy Radzieckich				park				
+way	887085514	52.2290264	21.0277166	Muzeum Ziemi PAN				museum				
+way	887085515	52.2290234	21.0286368	Muzeum Ziemi PAN				museum				
+way	888018549	52.1808493	20.9939823	Holiday Inn Express				hotel	15F	02-676	Postępu	
+way	888450346	52.1649884	21.0513421	Ogród Tarasowy				park				
+way	888450364	52.1641976	21.0489478	Park Rozkosz				park				
+relation	8256918	52.2540932	21.0193064	Plaża Rusałka				beach				
+way	893938067	52.2052751	20.8958165	Plac Wolności				park				
+way	901396104	52.1892211	20.9622641	Stay inn				hotel	28	02-170	Słowicza	
+way	905939486	52.2342395	21.0149022	Hotel Gromada Warszawa Centrum				hotel	2A	00-030	Plac Powstańców Warszawy	
+way	907152787	52.2119395	21.1597366	Chlebolubni				bakery				
+way	917606673	52.2278074	21.0017837	Nuba				bakery				
+way	917606701	52.2274371	21.0019933	Blikle				bakery				
+way	917606718	52.2280079	21.0022876	Blikle				bakery				
+way	917606733	52.2274339	21.0014828	Bolani House				bakery				
+way	920927913	52.2643903	21.0333719	Bazar Namysłowska				market				
+way	920927914	52.2656671	21.0338152	Giełda Namysłowska				market				
+way	935152666	52.2011679	21.1555726	OK Noclegi				hotel	92D	04-761	Zwoleńska	
+way	935351382	52.1859914	20.9876188	Park linearny "Suwak"				park				
+way	935615199	52.1698538	21.0231958	Amfiteatr Służew				theatre				
+way	938812267	52.3307944	21.0349053	Złote Dęby				hotel	5	03-256	Brzeziny	
+way	939341221	52.2972149	21.0160405	Hotel Partner				hotel	16	03-228	Marywilska	
+way	939803012	52.3504171	21.0240316	Villa Szamocin				hotel				
+way	940008461	52.3385398	20.9939637	Słodkie nastroje				bakery	51A	03-020	Majorki	
+way	940092933	52.3238548	21.0030382	Rysiny				bakery				
+way	942369353	52.1945011	21.1573041	Dworek w Zieleni				hotel	4	04-781	Kartonowa	
+way	946124862	52.3443703	20.9611181	Pod Lasem				hotel	38A/B	03-159	Czeremchowa	
+way	947207779	52.2376632	20.9826982	Ibis Warszawa Centrum				hotel	165	00-877	Aleja „Solidarności”	
+way	947279511	52.1758511	21.0092245	Pokoje Gościnne IFPAN-u				hotel	32/46		Aleja Lotników	
+way	951499984	52.1458372	21.0356714	Nasz Bazarek				market				
+way	953864529	52.2588455	20.8985506	Pan Mniam				ice_cream				
+way	955309751	52.1500902	21.0490054	Skwer Sportów Miejskich				park				
+way	955765132	52.1860764	20.9550453	Oaza				nightclub	212	02-219	Aleja Krakowska	
+way	955776113	52.1926823	20.9614892	Mercure Warszawa Airport				hotel	266	02-210	Aleja Krakowska	
+way	955889118	52.2884155	21.0602310	Hostel Mleczna				hotel	3	03-667	Mleczna	
+way	956238220	52.1956345	20.9150965	Fort V Twierdzy Warszawa "Włochy"				museum				
+way	956705162	52.1790008	20.9187729	Karter				hotel	17B	02-230	Jutrzenki	
+way	956962039	52.1862938	20.9537154	B&B Hotel Warszawa-Okęcie				hotel	193	02-180	Aleja Krakowska	
+way	959539475	52.2475613	21.0529341	SPC				bakery	12/14		Lubelska	
+way	961265536	52.2380756	21.1474690	Grycan				ice_cream	92	04-519	Korkowa	
+way	962362797	52.1682187	21.1077194	W Kropki Bordo				bakery				
+way	962898882	52.1554142	21.0004933	Ibis Styles Warsaw Airport				hotel	31	02-822	Poleczki	
+way	964863252	52.2261688	21.0970451	Putka				bakery				
+way	970621543	52.2098230	20.9111605	Park ze Stawem Koziorożca				park				
+way	972583670	52.2204237	21.0060400	Muzeum Politechniki Warszawskiej				museum	24	00-665	Nowowiejska	
+relation	3201433	52.2115708	21.0102281	Stodoła				nightclub	10	02-591	Stefana Batorego	
+way	987028825	52.1295368	21.0186330	Pod Lasem				bakery	501		Puławska	
+way	988742918	52.2118021	20.9787041	Skwer Rodziny Wolskich				park				
+way	993221408	52.2406659	21.0278912	Na Końcu Tęczy				ice_cream				
+way	993383268	52.2125608	20.9565020	Nie Jestem Z Cukru				bakery				
+way	993383270	52.2127798	20.9556013	Helios				cinema	179	02-222	Aleje Jerozolimskie	
+way	995494586	52.2076718	20.9061824	Skwer 16 Września 1944 r.				park				
+way	1009945894	52.2616666	21.0459327	Bazar Szwedzka				market				
+way	1013204484	52.1989019	20.8894360	Park Planeta Ursus				park				
+way	1013492918	52.1494435	21.0610601	Skwer Kapitana Zygmunta Pawlaczyka				park				
+way	1015683299	52.2516914	21.0394357	Muzeum Warszawskiej Pragi				museum				
+way	1015693809	52.2546380	21.0424267	CPN				museum				
+relation	1736842	52.2524389	21.0359106	Hit				hotel	33	03-720	Księdza Ignacego Kłopotowskiego	
+way	1029028330	52.2439545	21.0140900	Kołacze				bakery				
+way	1031367952	52.2321887	20.9816802	Replika samochodu pancernego "Kubuś"				museum				
+way	1036801090	52.2068169	21.0142216	Skwer Słoweński				park				
+way	1056767973	52.2029055	21.0229303	Limoni				ice_cream				
+relation	14182199	52.1683837	21.1343452	Plaża naturystów - górna plaża				beach				
+relation	14182200	52.1676110	21.1372858	Plaża naturystów - dolna plaża				beach				
+relation	14430691	52.2733793	20.9710968	Park Kaskada				park				
+way	1088016219	52.2443057	20.9906256	Grzybki				bakery	45A		Aleja Jana Pawła II	
+way	1088016224	52.2442605	20.9908083	Wypieki Gruzińskie				bakery	45A		Aleja Jana Pawła II	
+way	1092375396	52.2482593	20.9980692	Skwer Więźniów Politycznych Stalinizmu				park				
+way	1092680273	52.2474184	21.0589445	Centrum Lokalne Kamionek				park	328	03-838	Grochowska	
+way	1099436567	52.2317581	20.9815316	Park Wolności				park				
+way	1099444936	52.2262160	20.9524634	Skwer Generała Marka Bezruczki				park				
+way	1101790654	52.2264395	20.9362652	Izba Pamięci przy Cmentarzu Powstańców Warszawy				museum	168	01-258	Wolska	
+way	1111168097	52.2010100	20.8941674	Gorąco Polecam				bakery				
+relation	14892510	52.1969347	20.8738974	Park Hassów				park				
+way	1116648151	52.1796314	21.0046786	Good Lood				ice_cream	12	02-675	Wołoska	
+way	1116648159	52.1798671	21.0046732	Grycan				ice_cream				
+way	1126110631	52.2399894	20.9550638	Bazar Olimpia				market				
+way	1128286559	52.2400338	21.0291658	Barceló				hotel	43A	00-347	Wybrzeże Kościuszkowskie	
+way	1134318653	52.2307677	20.9298889	Skwer Wiesława Michnikowskiego				park				
+way	1136176426	52.2377246	20.9796067	Skwer Hanki Bielickiej				park				
+way	1140264421	52.2254585	21.0922239	Park kieszonkowy				park				
+way	1145636279	52.2422095	21.0058207	Ogród Zamoyskich				park				
+way	1147327447	52.2454855	21.0005439	Skwer Sportów Miejskich				park				
+way	1147358492	52.2235314	20.9270031	Baker's House				bakery				
+way	1147358503	52.2242825	20.9265833	Otrębusy				bakery				
+way	1147358504	52.2242818	20.9266899	Centrum Wina				wine_shop				
+way	1147358533	52.2241566	20.9270960	Gorąco Polecam				bakery				
+way	1159019079	52.2320536	21.1061238	Vincent				bakery				
+way	1159019100	52.2321195	21.1063993	karmello				bakery				
+way	1159031645	52.2312851	21.1053586	Centrum wina				wine_shop				
+way	1159031655	52.2316490	21.1054507	Skalski				bakery				
+way	1159031675	52.2316651	21.1050789	Centrum wina				wine_shop				
+way	1159031682	52.2314026	21.1052066	A.Blikle				bakery				
+way	1159157754	52.2316208	21.1053579	Cinema City				cinema				
+way	1159184444	52.2324214	21.1062546	teatr niewielki				theatre				
+way	1160885113	52.1507664	21.0061025	Arche Hotel Poloneza				hotel	87	02-826	Poloneza	
+way	1169720935	52.2284862	20.9137480	Targowisko Hala Wola				market				
+way	1177313534	52.1759014	20.9442686	101 Dróżdżówek				bakery				
+way	1183338595	52.1872499	21.0721413	PavLove				ice_cream				
+way	1186504684	52.2335274	21.0084057	KINOMUZEUM				cinema	103	00-110	Marszałkowska	
+relation	15992521	52.2578120	21.0054727	Park Traugutta				park				
+way	1191610065	52.2765694	20.9612074	Serek Bielański				park				
+relation	14720647	52.2426798	21.0250427	Ogród BUW (Górny)				park				
+way	1206364622	52.2276780	21.0188156	Mercure Warszawa Grand				hotel	28	00-522	Krucza	
+way	1231555694	52.2112840	21.0551515	Park Akcji „Burza”				park		00-716	Bartycka	
+way	1233035157	52.3053381	20.9946921	Park Żerański				park				
+way	1238926594	52.2227658	20.9360865	Skwer Zielone Odolany				park				
+way	1240800769	52.1150748	21.0931791	Domki wypoczynkowe				hotel	1	02-973	Maślaków	
+way	1248295177	52.2466699	21.0259608	Kładka Magdaleny Abakanowicz				museum				
+way	1248315272	52.3333145	20.9360018	Rodzinna cukiernia Beza				bakery	41	03-140	Odkryta	
+way	1249535158	52.3223002	20.9475489	Białołęcki Ośrodek Sportu				stadium				
+way	1271951549	52.2486065	21.0370327	Skwer Kępna-Jagiellońska				park				
+way	1287493952	52.2135093	21.0009300	Krajobrazy biocenotyczne				park				
+relation	17574795	52.2472820	21.0923807	Hotel Pracowniczy nr 1				hotel	8/10	04-348	Garwolińska	
+way	1292930033	52.2573016	21.0066623	Forteca Kręgliccy				market				
+way	1296670508	52.1158322	21.0892991	Mały amfiteatr				theatre	1	02-973	Maślaków	
+way	1298222018	52.2546842	21.0433031	Skwer Markowska				park				
+way	1309087743	52.2190550	20.9665085	Gorąco Polecam				bakery	142A		Aleje Jerozolimskie	
+way	1312753929	52.2343806	20.9821630	Moxy Warsaw City				hotel	36	00-839	Towarowa	
+way	1315082052	52.1928104	20.9518296	Carte D'or Cafe				ice_cream				
+way	1315082109	52.1923610	20.9521404	Otrębusy				bakery				
+way	1315082117	52.1919847	20.9519382	Dom Wina				wine_shop				
+way	1325609735	52.2150583	21.0358062	Pałac na Wyspie				museum	1	00-460	Agrykola	
+relation	18245533	52.2035641	20.9790568	Park Zasława Malickiego				park				
+way	1342070297	52.2431824	21.0079522	PURO Warszawa Stare Miasto				hotel	4	00-099	Canaletta	
+way	1342366626	52.2315453	20.8965132	FitCake				bakery	77	01-314	Lazurowa	
+way	1352390869	52.2235707	20.9287525	Lodolandia				ice_cream				
+way	1353510720	52.2236827	20.9276575	Lavva				ice_cream				
+way	1358117983	52.1634568	21.0237827	Plaża Kopa Cwila				beach				
+way	1358700405	52.2938392	20.9291991	Lodomania				ice_cream				
+way	1358700425	52.2954076	20.9313199	Blikle				bakery				
+way	1376320926	52.2938114	21.0284270	Scena Metro				theatre				
+way	1382640613	52.2088004	20.9757512	Zieleniak				market	97		Grójecka	
+way	1390620461	52.1798802	20.9791469	Campanile Prime - Warsaw Airport				hotel				
+way	1408535097	52.2102627	21.1394407	Park Aktywności Rodzinnej				park				
+way	1408535102	52.2102684	21.1386075	Wanda				bakery	41A	04-689	Węglarska	
+way	1410594765	52.2791118	21.0499892	Plac Tulipanów				park				
+way	1421303112	52.2288531	20.9931356	Skwer Wróbelka Elemelka				park				
+way	1424673987	52.2548161	20.9820673	Maszt Wolności				museum				
+way	1426697668	52.2070753	21.0261664	Park Morskie Oko				park				
+way	1426697669	52.2038732	21.0302384	Park Promenada				park				
+relation	1736885	52.2137527	21.0364252	Teatr na Wyspie				theatre				
+way	1441845479	52.2144782	21.0587260	Centrum Wyposażenia Wnętrz DOM				market				
+way	1442444542	52.2925599	21.0733977	Park linearny nad Kanałem Zaciszańskim				park				
+relation	17833421	52.1444336	21.0495805	Park linearny nad POW				park				
+way	1452367433	52.2121441	21.0276075	Park Belwederski				park				
+way	1453743966	52.2193310	21.0306890	U–jazdowski				cinema	2	00-467	Jazdów	
+way	1454276293	52.2630750	20.9753985	Skwer Lane'a Kirklanda				park				
+way	1454276523	52.2627444	20.9937648	Skwer Krzysztofa Dunin-Wąsowicza				park				
+relation	19860651	52.2132138	21.0336209	Łazienki Królewskie				park				
+way	1460167081	52.2915598	21.0265850	Park Linearny				park				
+way	1460836393	52.2386897	20.9835159	Pomnik Ofiar Rzezi Woli				museum				
+way	1462441571	52.2520490	21.0404250	Nowy Bazar Różyckiego				market				
+way	1467998623	52.2410407	21.1232484	Zielona Oaza przy Cukrowniczej				park				
+way	1474005018	52.2462874	21.0513256	Muzeum Fabryka Czekolady Wedla				museum				
+way	1493463965	52.1663590	21.0406506	Ósmy Park				park				
+way	1502206481	52.2245966	21.0247106	Skwer Ronalda Reagana				park				
+relation	20575933	52.2614354	21.0578298	Skwer Mariana Pozorka				park				
+way	1518083478	52.2526447	21.0292839	Bosko				ice_cream				
+way	1529194063	52.2905436	21.0195967	Park kieszonkowy Wysockiego 20				park				
+way	1529421398	52.2198367	21.0460836	Park przy Porcie Czerniakowskim - Zakątek Nurogęsi				park				
+way	1530640182	52.3115483	21.0132733	Park kieszonkowy				park				
+way	1530914212	52.1588312	20.9996830	Park Wyczółki				park				
+way	1534689595	52.1918701	21.0665611	Mistrz Piekarz				bakery	161	02-909	Świętego Bonifacego	
+way	1545620676	52.2929034	21.0322931	Wawerska				bakery				
+way	1567703393	52.2472327	21.0158784	Pałac Pod Blachą				museum	2	00-277	Plac Zamkowy	
+way	1584401620	52.1980222	20.8813568	Skwer Kultury				park				
+relation	44			Wołomin	8		PL					
+node	8204666284	52.3446503	21.2385958	Karmelek				bakery	1	05-200	Ignacego Prądzyńskiego	
+node	9066784944	52.3474292	21.2343482	Piekarnia "Gromulska"				bakery	14	05-200	Józefa Piłsudskiego	
+node	9901508460	52.3480492	21.2344668	Ulubiona				ice_cream				
+node	10680916614	52.3466875	21.2547928	Grzybki				bakery				
+node	10910994387	52.3391964	21.2343437	Putka				bakery				
+node	10911015285	52.3391813	21.2340139	Torino				ice_cream				
+node	12164963894	52.3459288	21.2406386	Trimar				bakery				
+node	12772133778	52.3455745	21.2419603	Putka				bakery				
+node	12772183373	52.3487154	21.2585735	Putka				bakery				
+node	14214103285	52.3364181	21.2427321	Kacper				bakery				
+node	14340453255	52.3451837	21.2419565	Gromulska				bakery				
+way	158703080	52.3258651	21.2324350	Rezerwat Grabicz				nature_reserve				
+way	221566934	52.3443997	21.2432997	Park im. Bohdana Wodiczki				park				
+way	221571225	52.3394942	21.2462203	Targowisko miejskie				market				
+way	221572767	52.3417736	21.2298915	Huragan Wołomin				stadium				
+way	221584010	52.3484450	21.2489116	Livia				hotel	9a	05-200	Mariańska	
+way	221586532	52.3367360	21.2230702	Muzeum Zofii i Wacława Nałkowskich				museum				
+way	221602354	52.3463045	21.2410220	Park Wiktoryn				park				
+way	221737685	52.3458920	21.2570253	Skwer ks. Prałata płk. Jana Sikory				park				
+way	221764963	52.3460651	21.2455492	Kino "Kultura"				cinema				
+way	363606329	52.3407670	21.2419722	Piekarnia Pawełek				bakery	66	05-200	Legionów	
+way	397642075	52.3395340	21.2474151	Targowisko miejskie				market				
+way	1015817908	52.3459414	21.2502268	Skwer Pawła Seweryna Rozbickiego				park				
+way	1080233459	52.3486707	21.2346253	Kupieckie Centrum Handlowe				market				
+way	1313220717	52.3454328	21.2405928	Park Kieszonkowy				park				
+way	1370947936	52.3564971	21.2586638	Grzybki				bakery				
+way	1370947975	52.3568214	21.2577421	Cukiernia Sowa				bakery				
+way	1370948008	52.3560341	21.2569696	Helios				cinema				
+relation	45			Wypędy	8		PL					
+way	1368679443	52.1353238	20.8899534	Cukiernia Sowa				bakery				
+way	1368679448	52.1352043	20.8897526	Magia d’italia Gelati Caffe				ice_cream				
+way	1368679463	52.1348303	20.8891597	Centrum Wina				wine_shop				
+way	1368679528	52.1358302	20.8921037	Grycan				ice_cream				
+way	1371364185	52.1358339	20.8910625	Cukiernia Olsza				bakery				
+relation	46			Zamienie	8		PL					
+node	13157722119	52.1084330	20.9673715	Putka				bakery				
+relation	47			Zielonka	8		PL					
+node	6915072428	52.3036274	21.1607264	Putka				bakery				
+node	7493939883	52.3087377	21.1548535	Piekarnia "Gromulska"				bakery	11	05-220	Kolejowa	
+node	8937700343	52.3107423	21.1533736	SPC				bakery	5B	05-220	Kolejowa	
+node	9072891196	52.3110071	21.1526704	Grzybki				bakery	3	05-220	Kolejowa	
+node	9702611101	52.3017128	21.1572057	Grzybki				bakery				
+node	11847245989	52.3147955	21.1812841	Lala Ciacho				bakery				
+node	12484142266	52.3014779	21.1577308	Marchewkowa Cukiernia				bakery				
+node	12599661524	52.3094512	21.1540057	Kalinka				bakery				
+node	13603634313	52.3169330	21.1641766	Grzybki				bakery				
+node	13731624828	52.3113895	21.1717223	Evotel				hotel				
+way	135902633	52.3122661	21.1563722	Park Dębinki				park				
+way	135902636	52.3118912	21.1522966	U Pietrzaków				hotel	20	05-220	Lipowa	
+way	330292165	52.3185847	21.1708667	Kąpielisko Glinianki				beach				
+way	618783318	52.3067746	21.1575315	Skwer Matki Teresy z Kalkuty				park				
+way	636101814	52.3081624	21.1559063	Skwer im. Armii Krajowej				park				
+way	825935838	52.3152762	21.1589013	Gromulska				bakery				
+way	1039345421	52.2966121	21.1548377	Skwer Lotników Brygady Pościgowej				park				
+relation	14674728	52.3339636	21.1467149	Rezerwat Horowe Bagno				nature_reserve				
+way	1169653266	52.3153867	21.1591497	Ulubiona				ice_cream				
+way	1339808923	52.3072954	21.2260549	Muzeum Bitwy Warszawskiej 1920 roku				museum	188	05-220	Stanisława Matarewicza	
+relation	48			Ząbki	8		PL					
+node	3136904862	52.2921423	21.1113114	Dolce vita				ice_cream				
+node	3925583685	52.2896964	21.1200159	Usługi Hotelarskie Jan				hotel				
+node	4237662913	52.2804050	21.1352404	Putka				bakery	33	05-091	Powstańców	
+node	4237998809	52.2793135	21.1271827	Putka				bakery				
+node	4349534960	52.2910735	21.1120410	Oskroba				bakery				
+node	4349703973	52.2909211	21.1135481	SPC				bakery	6	05-091	Targowa	
+node	4349703978	52.2910007	21.1135978	Pracownia Cukiernicza				bakery	6	05-091	Targowa	
+node	4449411087	52.2882752	21.1188271	Fotex - Usługi Noclegowe				hotel				
+node	4827571724	52.2803132	21.1341466	Grzybki				bakery	33	05-091	Powstańców	
+node	5277792137	52.2788859	21.1241526	Conieco - nie tylko pierogi				bakery				
+node	5734134926	52.2788880	21.1241932	Galeria Wypieków Lubaszka				bakery				
+node	5796579687	52.2882981	21.1210199	Torcikowo				bakery				
+node	6417825685	52.2924211	21.1112725	W Rożku - Lody Rzemieślnicze				ice_cream				
+node	8152126799	52.2803012	21.1337505	Lubaszka				bakery				
+node	9438126628	52.2796012	21.1300289	Sweet Dreams				bakery				
+node	9689727236	52.2803480	21.1345645	Dobre bardzo				bakery	33	05-091	Powstańców	
+node	9775946354	52.2799911	21.1305721	Oskroba				bakery				
+node	10043030359	52.3056770	21.0864793	Piekarnia Gruzińska				bakery				
+node	11449591703	52.2939567	21.1103818	Putka				bakery				
+node	12023036478	52.2938609	21.1143069	Dario				bakery				
+node	12039785304	52.2951189	21.1181148	Dario				bakery				
+node	12772216479	52.2912552	21.1142490	Putka				bakery				
+node	14111753402	52.2904328	21.1225228	KarmeLove				ice_cream	23A		Juliusza Słowackiego	
+way	28302156	52.2932136	21.1126115	Park imienia Michała Szuberta				park				
+way	256336226	52.2908463	21.1137912	Bazar Miejski				market	6	05-091	Targowa	
+way	256477802	52.2926625	21.1220343	Ząbki Dozbud Arena				stadium	21	05-091	Juliusza Słowackiego	
+way	1332081030	52.3055863	21.0867130	Cukiernia Sowa				bakery				
+way	1558936232	52.2959061	21.1392722	Obszar Natura 2000 Strzebla Błotna w Zielonce				nature_reserve				
+relation	49			Łomianki	8		PL					
+node	6743933937	52.3141037	20.8813259	Grzybki				bakery				
+node	9726510117	52.3307355	20.9036672	Piekarnia Piwoński				bakery		05-092		
+node	11402907785	52.3346175	20.8999086	Gorąco Polecam				bakery				
+node	11913283299	52.3399828	20.8930575	Putka				bakery				
+node	11913316316	52.3399330	20.8935553	Galeria Wypieków Lubaszka				bakery				
+node	12108604856	52.3234548	20.9013445	winestory				wine_shop				
+node	12111457819	52.3238990	20.9024399	Grycan				ice_cream				
+node	12121977558	52.3238839	20.9012076	Cukiernia Sowa				bakery				
+node	12136560078	52.3369298	20.8967886	Beza Krówka				ice_cream				
+node	12165866277	52.3395842	20.8904768	Piwoński sklep firmowy				bakery				
+node	12382717339	52.3403982	20.8939108	Grzybki				bakery				
+node	12747992377	52.3395539	20.8918669	Sweet Home				bakery				
+node	13148372338	52.3397243	20.8913224	Alpejska				ice_cream				
+node	13148372340	52.3402988	20.8882936	Szwajcarska				bakery				
+way	150391004	52.3401783	20.8900357	Tiramisu				bakery	174	05-092	Warszawska	
+way	150622329	52.3395347	20.8722079	Villa Bella Casa				hotel	144	05-092	Kolejowa	
+way	418121342	52.3399715	20.8944764	Bazar Lomianki				market				
+way	493436060	52.3398222	20.8898523	Grzybki				bakery				
+relation	50			Łomianki Dolne	8		PL					
+way	711116839	52.3462974	20.9029813	Park Miejski				park				

@@ -1,0 +1,434 @@
+@type	@id	@lat	@lon	name	admin_level	postal_code	ref:INSEE	amenity	addr:housenumber	addr:postcode	addr:street	addr:place
+relation	1			Bern	8		CH					
+node	908771467	46.4878744	7.3233156	Berghotel Hornberg				restaurant				
+node	1094749801	46.4876665	7.3230611	Hotel Hornfluh				restaurant				
+node	1094749821	46.4940502	7.3134469	Berghaus Horneggli				restaurant				
+node	3020509689	46.4874628	7.2594784	FC Sarina				cafe				
+node	4665551032	46.4996412	7.3210833	Bergrestaurant Lochstafel				restaurant				
+node	4668227358	46.4931054	7.2493318	Restaurant Sonnenhof				restaurant				
+node	5562844197	46.4680261	7.2831574	Arc-en-Ciel				restaurant				
+node	6316631454	46.4658791	7.2863804	Alphorn				restaurant	51	3780	Gsteigstrasse	
+node	7783302385	46.4897436	7.2640967	Délice - Café & Chocolatier				cafe				
+node	8856473381	46.4755196	7.2855910	Mango				restaurant				
+node	8951175019	46.4898017	7.2604739	Grosses Landhaus				restaurant				
+node	8951199317	46.4754545	7.2850287	Pizerria Victoria				restaurant				
+node	9927447035	46.4884019	7.2697713	Blue Wave				restaurant	29b	3792	Gstaadstrasse	
+node	12613317573	46.4762371	7.2886395	MEGU				restaurant	23	3780	Alpinastrasse	
+node	12613351605	46.4762698	7.2884595	Sommet by Martin Göschel				restaurant	23	3780	Alpinastrasse	
+node	12613422203	46.4763625	7.2837169	The Mansard Restaurant				restaurant	26	3780	Untergstaadstrasse	
+node	12613458352	46.4733440	7.2898417	Gildo's Ristorante				restaurant	28	3780	Palacestrasse	
+node	12613458353	46.4732033	7.2900388	Le Grill				restaurant	28	3780	Palacestrasse	
+node	12613458354	46.4730619	7.2896418	Le Grand Restaurant et La Grande Terrasse				restaurant	28	3780	Palacestrasse	
+node	12613600101	46.4784168	7.2903013	La Bagatelle				restaurant	43	3780	Neueretstrasse	
+node	12882220056	46.4755807	7.2885721	Juice Bar				bar				
+node	12991936401	46.4895325	7.2617977	Cherry's				restaurant	53		Dorfstrasse	
+way	243501227	46.4822716	7.2657401	North Pole Food & Bar				restaurant	90	3792	Rübeldorfstrasse	
+way	246138342	46.4758381	7.2848509	Charly's				cafe	76	3780	Promenade	
+way	253165499	46.4726832	7.2872328	Restaurant Chesery				restaurant	6	3780	Alte Lauenenstrasse	
+way	253165500	46.4727993	7.2871150	Chesery				bar	6a	3780	Alte Lauenenstrasse	
+way	284501245	46.4632764	7.2652797	Snoasis				restaurant	6	3780	Tschaanereweg	
+way	284519599	46.4565130	7.3235746	Eagle Ski Club				restaurant	18	3780	Bissedürriweg	
+way	298309583	46.4546629	7.2408824	Chalberhöni				restaurant	88a	3792	Chalberhönistrasse	
+way	326344964	46.4895925	7.2592678	16 ART-BAR-RESTAURANT				restaurant	16	3792	Mittelgässli	
+way	326345013	46.4667701	7.2867203	Michels Stallbeizli				restaurant	41	3780	Gsteigstrasse	
+way	392454553	46.4711734	7.2647385	Mojo Snow Lounge				bar				
+way	493981216	46.4932058	7.2671288	Huus Gstaad				restaurant	74	3792	Schönriedstrasse	
+way	757873906	46.4664190	7.2864944	South Pole				cafe	45	3780	Gsteigstrasse	
+relation	2			Celerina	8		CH					
+node	665976508	46.5130091	9.8606335	Incontra				bar				
+node	7156339718	46.5122366	9.8591902	Bo's Co				restaurant	80	7505	Via Maistra	
+node	10082596658	46.5128042	9.8606940	Arturo				restaurant				
+node	10736946968	46.5140478	9.8631882	Uondas				restaurant				
+way	208919813	46.5162612	9.8624012	Hotel Saluver				restaurant	128	7505	Via Maistra	
+way	209016971	46.5119002	9.8584717	la Piruetta				restaurant	76	7505	Via Maistra	
+relation	3			Champfèr	8		CH					
+node	286545139	46.4761971	9.8234883	Peppinos				restaurant				
+node	7238500729	46.4850806	9.8116972	Restaurant Stüvetta				restaurant				
+node	9897577048	46.4756857	9.8229198	Woods				restaurant				
+node	12612417834	46.4776304	9.8109835	Ecco St. Moritz				restaurant				
+node	12613460367	46.4776157	9.8112581	Hide & Seek				restaurant				
+node	14264775119	46.4784592	9.8117848	Restaurant Talvo by Dalsass				restaurant				
+way	210104082	46.4787463	9.8118425	Primula				restaurant	24a	7512	Via Gunels	
+relation	4			Chermignon-d'en-Bas	8		CH					
+node	11238819785	46.2814291	7.4838112	Relais Fleuri				restaurant	6		Route cantonale	
+relation	5			Chermignon-d'en-Haut	8		CH					
+node	4391489630	46.2885005	7.4740208	Café Cher-Mignon				cafe				
+node	4391489633	46.2878001	7.4748282	Café				cafe				
+relation	6			Corin-de-la-Crête	8		CH					
+way	325802941	46.2869087	7.5081546	Restaurant Le Rocher				restaurant	2	3960	Rou du Rocher	
+relation	7			Cotterg	8		CH					
+node	1137945402	46.0849942	7.2102545	Magnin				cafe	50	1934	Route de Verbier	
+relation	8			Crans	8		CH					
+node	2089208148	46.3073538	7.4684029	Le 1900				bar				
+node	2089208173	46.3085578	7.4700637	Viva Voce				restaurant	10	3963	Route du Rawyl	
+node	2089208189	46.3075575	7.4671115	La Désalpe				restaurant				
+node	4304260390	46.3074965	7.4687706	La Piccolina				restaurant		3963		
+node	5147674879	46.3037485	7.4691434	Momiji				restaurant				
+node	5147674880	46.3036740	7.4678662	Sporting				restaurant				
+node	5149146604	46.3042587	7.4694695	Burger Lounge				restaurant				
+node	5149146609	46.3058309	7.4678681	Le Pacha				nightclub				
+node	5149146610	46.3041955	7.4694918	La Rôtisserie				restaurant				
+node	5149146612	46.3062496	7.4682289	Monk'is Bar				bar				
+node	5149146619	46.3080221	7.4692257	Le 66				bar				
+node	5149146620	46.3086773	7.4669133	Zerodix				bar				
+node	5149152521	46.3087692	7.4705581	Le Thai				restaurant				
+node	5149612990	46.3075944	7.4672865	Molino				restaurant				
+node	5151161020	46.3067641	7.4687727	Caviar House				bar				
+node	5151161721	46.3047667	7.4679278	Le Memphis				bar				
+node	5151161722	46.3052392	7.4677454	Wood				bar				
+node	5151369026	46.3024960	7.4691502	Summer Beach Club				bar				
+node	5151369046	46.3074791	7.4603528	Bistrot des Ours				restaurant				
+node	5151401054	46.3070854	7.4667481	Le Continental				restaurant				
+node	5151401057	46.3064638	7.4687523	Le Plaza				restaurant				
+node	5151401058	46.3066136	7.4684910	Le Postillon				bar				
+node	5151401061	46.3065853	7.4684688	Léo's Bar				nightclub				
+node	5392891621	46.3052068	7.4676733	Il était une fois...				cafe				
+node	9342794177	46.3086287	7.4703084	Alaïa Lodge Bar & Restaurant				restaurant	10	3963	Route du Rawyl	
+node	9362492945	46.3086412	7.4701737	Alaïa Lodge				restaurant	10	3963	Route du Rawyl	
+node	12613502183	46.3066265	7.4709486	FIVE				restaurant	14	3963	Route des Zirès	
+node	13068078501	46.3072192	7.4668441	BeeO				restaurant	5	3963	Rue du Pas de l'Ours	
+node	13753003601	46.3090065	7.4719692	Crans-Cafe - Restaurant - Pizzeria				restaurant	26	3963	Route du Rawyl	
+way	587982837	46.3035653	7.4797543	La Plage				restaurant				
+relation	9			Glarey	8		CH					
+node	250138220	46.0992285	7.2682173	L'Olympique				restaurant				
+relation	10			Icogne	8		CH					
+node	291544585	46.2909547	7.4381430	Café d'Icogne				restaurant	1	1977	Route de la Bourgeoisie	
+relation	11			Le Châble	8		CH					
+node	360653920	46.0802157	7.2111294	Café de La Place				restaurant		1934		
+node	1014498846	46.0811291	7.2146048	L'Escale				restaurant	22	1934	Route de Verbier	
+node	1470874600	46.0805515	7.2125770	La Brasserie				pub				
+node	1486928464	46.0803510	7.2124593	Café de la Poste				cafe	6	1934	Route de Mauvoisin	
+node	1649192238	46.0810601	7.2138829	L'Alternatif				bar	13	1934	Route de Verbier	
+node	4062349305	46.0800832	7.2115799	La Baraque				bar	1	1934	La Vieille Rue	
+relation	12			Lens	8		CH					
+node	12512046476	46.2823794	7.4478546	Restaurant L’Opale				restaurant		1978	Route de Crans	
+way	258778048	46.2807029	7.4478555	Le Vieux Chalet				restaurant				
+relation	13			Mollens	8		CH					
+way	258907061	46.3139619	7.5199548	La mi-côte				restaurant				
+relation	14			Montagnier	8		CH					
+node	838253864	46.0763154	7.2222350	Le Probé				restaurant	53	1934	Route de Montagnier	
+node	2098426058	46.0739942	7.2232268	Café du Village				cafe				
+relation	15			Montana	8		CH					
+node	963956577	46.3206064	7.4927161	la bergerie				restaurant				
+node	2089208166	46.3127523	7.4848330	Michelangelo				restaurant				
+node	2523265127	46.3104288	7.4775092	La Broche des Ours				restaurant	5	3963	Route des Sommets de Crans	
+node	2524004622	46.3108769	7.4765690	Le Bowling				bar				
+node	4448409924	46.3117605	7.4815716	Oliveto				restaurant				
+node	4448413446	46.3115686	7.4824899	Parilla Argentina				restaurant				
+node	4709416283	46.3124130	7.4800548	Mosaïc				restaurant				
+node	5147736222	46.3108644	7.4762786	Montana Dinner				restaurant				
+node	5147815630	46.3116992	7.4813684	CaSy				restaurant				
+node	5147815631	46.3115515	7.4809215	Le Farinet				restaurant				
+node	5147815632	46.3125427	7.4811963	du Centre				restaurant				
+node	5149146597	46.3091712	7.4769366	Brasserie la Marmotte				bar				
+node	5149433045	46.3119688	7.4786902	Chez Gerber				restaurant				
+node	5149433046	46.3123088	7.4797269	Oli's Break				restaurant				
+node	5149433047	46.3123048	7.4809941	Chez Fernando				restaurant				
+node	5149433048	46.3119533	7.4806628	Au Saxo				bar	3	3963	Rue Louis-Antille	
+node	5149433050	46.3119171	7.4826956	Senso Alto				bar				
+node	5149445688	46.3129884	7.4898275	Bellavista				restaurant				
+node	5149445689	46.3138906	7.4916031	Beau-Soleil				restaurant				
+node	5151576288	46.3124063	7.4834982	Taillens				cafe	8	3960	Avenue de la Gare	
+node	5616423794	46.3041482	7.4806131	La Buvette				restaurant				
+node	6666112796	46.3119821	7.4826699	La Petite Maison				bar				
+node	9362492944	46.3234640	7.4821123	Cabane de Mattia				restaurant	34	3963	Chemin de l'Arnouvaz	
+node	10138065718	46.3125967	7.4836658	Le Tirbouchon				bar	15	3963	Avenue de la gare	
+node	11062933906	46.3116183	7.4812063	Le Mayen				restaurant				
+node	11062944106	46.3118001	7.4807295	Cris Tea s				bar				
+node	12613620848	46.3087636	7.4768861	Le Partage				restaurant	1	3963	Chemin du Béthania	
+node	13037613738	46.3122938	7.4827717	Altario				restaurant				
+way	254011046	46.3178657	7.4771532	L'Arnouva				restaurant				
+relation	16			Noës	8		CH					
+node	6479338746	46.2825775	7.5112050	Manora				restaurant				
+node	6555840285	46.2807521	7.5053097	Café des voyageurs				restaurant	2	3976	Rue du Plantassage	
+node	6559456887	46.2808995	7.5056509	Le Postillon				restaurant			Rue du Plantassage	
+node	11749821170	46.2823738	7.5112035	Sushi Zen				restaurant				
+node	13236474801	46.2814976	7.5132481	Wok royal				restaurant				
+relation	17			Plans-Mayens	8		CH					
+node	2080870922	46.3153001	7.4627908	Le Mont-Blanc				restaurant				
+node	5147815623	46.3063055	7.4572395	Le Christina				restaurant				
+node	5151369047	46.3074454	7.4599870	Restaurant gastronomique l'Ours				restaurant				
+node	5151576295	46.3265033	7.4667852	Chetzeron				restaurant				
+node	6328854522	46.3240975	7.4728140	Restaurant de Merbé				restaurant				
+way	259075343	46.3122643	7.4593206	La Dent Blanche				restaurant	37	3963	Route de Plans-Mayens	
+way	462192716	46.3173631	7.4656725	Chez Erwin				restaurant				
+relation	18			Randogne	8		CH					
+node	2189989175	46.3106677	7.4983675	Edo Restaurant Japonais				restaurant				
+node	5612210496	46.3156256	7.4994856	La Diligence				restaurant	56	3963	Route de la Combaz	
+node	9362492943	46.3096577	7.5088953	Restaurant du Rawyl				restaurant	3	3975	route de Montana	
+way	1565599593	46.3087525	7.4973892	Restaurant Substance				restaurant				
+relation	19			Samedan	8		CH					
+node	344522046	46.5299658	9.8785776	Kerosin-Stübli				cafe				
+relation	20			Sarreyer	8		CH					
+node	1544434061	46.0804293	7.2683383	Le Dahu				restaurant				
+relation	21			Sierre	8		CH					
+node	1110317276	46.2915826	7.5281413	Le National				restaurant	1	3960	Route de Sion	
+node	1111527529	46.2911553	7.5258958	La Taverne Sierroise				restaurant		3960	Route de Sion	
+node	1122053057	46.2914846	7.5274138	Capri				restaurant	5	3960	Route de Sion	
+node	1122053066	46.2912589	7.5260837	Chez Tim				restaurant				
+node	1128451886	46.2915703	7.5279583	Nation's Wine Bar				bar				
+node	2426801335	46.2847130	7.5280549	Five Roses				nightclub	6	3960	Route de Ancien Sierre	
+node	5516030607	46.2976026	7.5291522	Café du 1er Août				cafe	23	3960	Rue de Mura	
+node	5516038672	46.2970909	7.5277748	La Contrée				cafe	1	3960	Rue de la Vanire	
+node	5525645923	46.2895537	7.5241516	Restaurant des Liddes				restaurant	24	3960	Route de Sion	
+node	5525653226	46.2890448	7.5226325	Le Pigalle				restaurant	35	3960	Ave. De France	
+node	5525664018	46.2902178	7.5253358	Le Domino				bar	29	3960	Route de Sion	
+node	5525685867	46.2917533	7.5275230	Le RDV Bar Lounge				bar	1	3960	Avenue du Marché	
+node	5525685870	46.2919118	7.5292431	La Villa				restaurant	27	3960	Avenue Général-Guisan	
+node	6451210299	46.2873080	7.5252864	Le Sporting				restaurant				
+node	6451210300	46.2856977	7.5267125	Toto				restaurant				
+node	6451210301	46.2913283	7.5230644	Café des Noyers				cafe				
+node	9267750695	46.2877311	7.5208975	A Table				restaurant				
+node	9504239589	46.2855164	7.5216341	Centro Espanol				restaurant	14	3960	Chemin de Chantegrive	
+node	9551448207	46.2922558	7.5260709	Le Madrigal				cafe	7		Avenue du Marché	
+node	10683792931	46.2921772	7.5282052	Sicile Food				restaurant				
+relation	22			St. Moritz	8		CH					
+node	288002829	46.5182381	9.8112281	Glüna				restaurant				
+node	503501191	46.4973645	9.8375382	Hotel Steffanie				restaurant				
+node	1541326753	46.4896485	9.8079835	El Paradiso				restaurant				
+node	1543088893	46.4976592	9.8391366	Hanselmann				cafe				
+node	1543088944	46.4972149	9.8383027	Café Spettacolo				cafe				
+node	1543098008	46.4982520	9.8395725	Hatecke				cafe				
+node	1543103592	46.4911037	9.8351631	Mo’untfire Steakhouse				restaurant				
+node	1543108037	46.4969696	9.8382569	Piano Bar Schweizerhof				bar				
+node	1651566159	46.4969467	9.8377606	Acla				restaurant				
+node	1651587667	46.4998533	9.8419013	Pizzeria Diamond				restaurant				
+node	1651590526	46.5004363	9.8445876	Chesa Al Parc				restaurant				
+node	1652089219	46.4888705	9.8355449	Riccardo's				restaurant				
+node	1652101901	46.4888793	9.8351632	Banfi's Bar				restaurant				
+node	1653314487	46.4980178	9.8402535	Chesa Veglia				restaurant				
+node	1674790211	46.5024975	9.8018508	Chamanna				restaurant				
+node	1706052245	46.4930263	9.8117917	Trutz				restaurant				
+node	1996882066	46.4979174	9.8491985	Engiadina				restaurant				
+node	2068523395	46.4904172	9.8217150	Clavadatsch Hütte				restaurant				
+node	2082396918	46.5075314	9.8499559	Cresta Run				restaurant				
+node	2604214895	46.4893105	9.8347994	Hotel Restaurant Veltlinerkeller				restaurant				
+node	5302091972	46.4863138	9.8367128	Roberto				restaurant				
+node	5304448292	46.4869601	9.8363260	Corvatsch				restaurant				
+node	5533001280	46.5013803	9.8454251	Olympia Restaurant St. Moritz				restaurant				
+node	5533002345	46.5002529	9.8435271	Eispavillon Kulm				restaurant				
+node	5533075193	46.4990254	9.8414856	The K Restaurant				restaurant				
+node	5533075194	46.4986445	9.8411889	Music Lounge				bar				
+node	5533201666	46.4973491	9.8401671	Kings Club				bar				
+node	5533502005	46.4959177	9.8370681	Bobby's Pub				restaurant				
+node	5539820132	46.4966533	9.8365280	Geronimi				restaurant				
+node	5539950233	46.4977012	9.8380837	Glattfelder				cafe				
+node	5540593742	46.4988877	9.8401828	PizzaWay				restaurant				
+node	5540593743	46.4989115	9.8399932	La Stalla				restaurant		7500		
+node	5540593744	46.4990057	9.8397813	Secondo				restaurant				
+node	5540593757	46.4984523	9.8394028	Mono				restaurant				
+node	5542474330	46.4981283	9.8380648	La Gondla				bar				
+node	5542504224	46.4902762	9.8350973	Bellevue Bistro				cafe				
+node	6266140230	46.5013827	9.8473468	Gunther Sachs Lodge				restaurant				
+node	7160214002	46.4840980	9.8361879	Ovaverva				restaurant				
+node	7869392085	46.4903593	9.8369368	La Gondola				bar				
+node	7921936939	46.4946066	9.8399089	Segelhaus				restaurant				
+node	8151447917	46.4988819	9.8400042	Chamanna Bar				bar				
+node	8151450617	46.4989764	9.8398093	Dal Mulin				restaurant				
+node	9259381767	46.5075649	9.8189255	White Marmot Restaurant & Bar				restaurant				
+node	9897577408	46.4872780	9.8402818	Sonne				restaurant				
+node	9935735580	46.4991025	9.8414792	Sunny Bar				bar				
+node	10197695821	46.4996173	9.8282348	Che Cha				restaurant				
+node	10559445662	46.5004976	9.8444767	Restaurant al Parc				restaurant				
+node	12228288102	46.5086145	9.8829152	La Terra 27				restaurant				
+node	12612365883	46.4998452	9.8468721	Da Vittorio St. Moritz				restaurant				
+node	12613066078	46.4992521	9.8398552	Krone				restaurant				
+node	12613290447	46.4826299	9.8337173	Cà d'Oro				restaurant				
+node	12613416686	46.4972893	9.8400324	La Coupole-Matsuhisa				restaurant				
+node	12613416687	46.4975506	9.8412354	Le Grand Hall				restaurant				
+node	12613459203	46.4972061	9.8398672	Le Restaurant / Le Relais				restaurant				
+node	12613475833	46.4826027	9.8336681	Da Adriano				restaurant				
+node	12613480752	46.5002984	9.8436284	KCC by Mauro Colagreco				restaurant				
+node	12613498537	46.4969261	9.8411172	La Diala				restaurant				
+node	12613604591	46.4995824	9.8283411	Langosteria				restaurant				
+node	14257058666	46.4873671	9.8172221	Chasellas-Suvretta				restaurant				
+node	14283454601	46.4846104	9.8347305	Viva				restaurant	23	7500	Via San Gian	
+way	26167510	46.4972294	9.8712885	Hotel Restorant Lej da Staz				restaurant	40	7500	Vietta da Staz	
+way	209032857	46.5165472	9.8242079	Chadafö Marguns				restaurant	54	7505	Via Marguns	
+way	362395388	46.5085153	9.8142437	Alpina Hütte				restaurant				
+way	723114601	46.4971853	9.8448281	Caffè Spettacolo				cafe				
+way	1003392155	46.5082695	9.8192634	Quattro Bar				bar				
+relation	23			Venthône	8		CH					
+node	13233412386	46.3067498	7.5279298	Tandem Cafe				cafe				
+relation	24			Verbier	8		CH					
+node	250155167	46.0906906	7.2531649	Le Mouton Noir				restaurant				
+node	300320379	46.1047182	7.2341611	La Table Verbier				restaurant	5	1936	Chemin des Esserts	
+node	302917523	46.0910823	7.2666558	L'Inkontro				restaurant				
+node	304058577	46.1149113	7.2324065	Namasté				restaurant				
+node	304058580	46.1147219	7.2305714	La Marmotte				restaurant				
+node	307703109	46.0867389	7.2363721	Chez Dany				restaurant	10	1936	Hameau de Clambin	
+node	310532694	46.0974827	7.2194935	Montpelier				restaurant				
+node	310532735	46.0987976	7.2250832	Scalco				restaurant	5	1936	Chemin des Moulins	
+node	310532758	46.1005484	7.2303270	Le Rouge				restaurant				
+node	310592420	46.1084386	7.2079126	La Marlenaz				restaurant	150	1936	Route de la Marlène	
+node	310592457	46.1085473	7.2234526	Sonalon				restaurant				
+node	310816160	46.1019575	7.2419850	Le Carrefour				restaurant				
+node	312323116	46.0964881	7.2463916	Mayentset				restaurant				
+node	312353270	46.0959812	7.2280773	L'Ecurie				restaurant				
+node	312356945	46.0962443	7.2294213	No 8 Bar				cafe				
+node	316121880	46.0967506	7.2290997	Borsalino				restaurant	3	1936	Route des Creux	
+node	317472729	46.0948609	7.2309073	Fer à Cheval				restaurant		1934		
+node	317472730	46.0932436	7.2334098	Vieux Verbier				restaurant				
+node	317472731	46.0939194	7.2328073	Offshore				restaurant				
+node	317472732	46.0941037	7.2324012	Big Ben				pub				
+node	318462215	46.1020554	7.2279766	Al Capone				restaurant				
+node	331943288	46.1182667	7.2246196	La Chotte des Grands Plans				biergarten				
+node	366665065	46.0953160	7.2280863	Le Chaplon				restaurant				
+node	370438743	46.0908913	7.2523934	IceCube				cafe				
+node	386885217	46.0963675	7.2278982	The Loft				bar				
+node	386899172	46.0968026	7.2224084	Catogne				restaurant				
+node	403188545	46.0945205	7.2333506	Pub Mont Fort				pub				
+node	823094780	46.0959674	7.2293968	Le Farinet				pub				
+node	823094868	46.0958695	7.2290512	Le Caveau				restaurant				
+node	831148017	46.0961726	7.2270513	Le Boca				restaurant				
+node	859253316	46.0936542	7.2328132	Lumi				restaurant				
+node	1126573275	46.0956068	7.2297273	Milk Bar				cafe				
+node	1628235262	46.0936649	7.2334047	Médran Café				cafe				
+node	1650211313	46.0972914	7.2298324	Crock noname				bar				
+node	1650211318	46.0967421	7.2293674	La Channe				restaurant				
+node	1650211319	46.0963967	7.2246101	La Grange				restaurant				
+node	1650211321	46.0962700	7.2289008	Vinabagnes				cafe				
+node	1650211326	46.0962216	7.2260222	Nomad				restaurant				
+node	1650227334	46.0966806	7.2278465	Cosy bar				bar				
+node	1651613494	46.0961342	7.2280770	Galerie du chocolat				cafe			Route de Verbier Station	
+node	1699495145	46.0962250	7.2259557	Farm club				nightclub				
+node	1700022537	46.0958890	7.2294519	Casbah				nightclub				
+node	1700022579	46.0943110	7.2187082	Les Touristes				restaurant				
+node	1713220747	46.0954256	7.2285362	Brasserie Le V				restaurant				
+node	1723020472	46.0958587	7.2268166	Stein Bar				bar				
+node	2189024291	46.0976381	7.2434395	1936				restaurant				
+node	2564936913	46.0922617	7.2336345	Le Bec				restaurant				
+node	2564936920	46.0930742	7.2330340	Arctic juice & cafe				cafe	70	1936	Rue de Medran	
+node	5006014322	46.0967998	7.2264063	O'Bar				bar				
+node	8270256707	46.0959342	7.2285586	Intenso				restaurant				
+node	8572784517	46.0968532	7.2265103	Silk Asia Food				restaurant				
+node	10560068316	46.1034894	7.2241337	La Table d'Adrien				restaurant				
+node	10560068317	46.1035411	7.2244334	Le Grenier				restaurant	91	1936	Route des Creux	
+node	12089286544	46.0951593	7.2309331	Shed. Burgers				restaurant				
+node	12613593600	46.0973738	7.2298676	Le Vingt Deux - Table d'hôtes				restaurant	22	1936	Route des Creux	
+relation	25			Villette	8		CH					
+node	317468948	46.0813540	7.2132700	Le KOTI				restaurant	11		Route de Verbier	
+node	1137955240	46.0813137	7.2130502	Le Giétroz				restaurant	9	1934	Route de Verbier	
+node	2192915206	46.0814845	7.2125812	La Ruinette				restaurant				
+relation	26			Zermatt	8		CH					
+node	241069443	46.0297498	7.7740121	Tufternhütte				restaurant				
+node	241069444	46.0210060	7.7977756	Rothorn				restaurant				
+node	241069447	46.0171001	7.7699860	Sunnegga				restaurant				
+node	247123040	45.9996978	7.7470847	Chämi-Hitta				restaurant				
+node	247123044	46.0086688	7.7374568	Hennu Stall				bar				
+node	294171060	46.0300393	7.7210708	Berggasthaus Trift				restaurant				
+node	313749334	46.0186817	7.7487244	Papperla Pub				pub	36	3920	Steinmattstrasse	
+node	482458955	46.0304981	7.7652519	Othmar’s Skihütte				restaurant				
+node	486133021	46.0117580	7.7675093	Chez Vrony				restaurant				
+node	662339938	46.0019532	7.7506319	Al Bosco				restaurant				
+node	663710183	46.0214880	7.7486590	Pizzeria Le Vieux Valais				restaurant				
+node	679216679	46.0018828	7.7310588	Restaurant Farmerhaus				restaurant				
+node	708810400	46.0084545	7.7433566	Moos				restaurant				
+node	708810406	46.0014704	7.7307221	Restaurant Furi				restaurant				
+node	708810409	46.0007533	7.7325492	Restaurant Sami				restaurant				
+node	708813434	46.0069789	7.7357678	Blatten				restaurant				
+node	708817151	46.0159283	7.7433736	la Taverne				restaurant	97	3920	Schluhmattstrasse	
+node	732156823	46.0020867	7.7290541	Aroleid				restaurant				
+node	846567863	46.0222665	7.7380779	Edelweiss Zermatt				restaurant				
+node	1436569532	46.0205663	7.7464218	Hexen Bar				pub	43	3920	Bahnhofstrasse	
+node	1458720976	46.0012884	7.7246274	Hermetji				restaurant				
+node	1658851260	46.0241315	7.7482058	Bahnhofbuffet				restaurant				
+node	1658851263	46.0191122	7.7457416	Café du Pont				cafe				
+node	1658851304	46.0218201	7.7480744	Hotel Café				cafe				
+node	1658851307	46.0222482	7.7471129	Fuchs				cafe	28		Bahnhofstrasse	
+node	1658851322	46.0216328	7.7484697	Le Petit Servin				restaurant				
+node	1658851325	46.0189097	7.7476583	Chez Max Julen				restaurant				
+node	1658851395	46.0236393	7.7537332	Walliser Stube				restaurant				
+node	2272594617	46.0164866	7.7434548	Alpenrose				restaurant				
+node	2432262821	46.0188951	7.7483426	Old Zermatt				restaurant	17	3920	Kirchstrasse	
+node	2475512915	46.0186447	7.7489303	Avena				restaurant				
+node	2475512917	46.0175564	7.7483374	North Wall Bar				bar	71		Steinmattstrasse	
+node	2561988900	46.0130724	7.7722275	Paradies				restaurant				
+node	2562031843	46.0190494	7.7458212	Weisshorn				restaurant				
+node	2562063996	46.0214919	7.7508282	Snowboat - Zermatt Yacht Club				bar				
+node	3096513307	46.0064989	7.7171631	Restaurant Z'Mutt				restaurant				
+node	3726423627	46.0205277	7.7465514	Stadel				restaurant	45	3920	Bahnhofstrasse	
+node	3726453925	46.0206963	7.7464913	Pöstli Stübli				restaurant	41	3920	Bahnhofstrasse	
+node	4058043493	46.0065643	7.7319100	Zum See				restaurant				
+node	4058068493	46.0181831	7.7495323	Stockhorn by the rex				restaurant	11	3920	Riedstrasse	
+node	4058068494	46.0203302	7.7462344	Whymper-Stube				restaurant	80	3920	Bahnhofstrasse	
+node	4240601494	46.0206506	7.7464728	Brown Cow Pub				bar	41	3920	Bahnhofstrasse	
+node	4240612189	46.0184175	7.7487077	Schäferstube				restaurant				
+node	4240659390	46.0208994	7.7490081	La Ferme				restaurant	38	3920	Hofmattstrasse	
+node	4240677889	46.0191507	7.7474960	Brasserie Uno				restaurant	38	3920	Kirchstrasse	
+node	4240677989	46.0206378	7.7463170	Grampi's				restaurant				
+node	4240683889	46.0209307	7.7464702	Le Gitan				restaurant	64	3920	Bahnhofstrasse	
+node	4317363989	46.0216269	7.7468005	Walliserkame Steakhouse				restaurant	18		Bahnhofstrasse	
+node	4660593290	46.0152426	7.7422902	Schmugglerhöhle				bar	58	3920	Schluhmattstrasse	
+node	5462525110	46.0232408	7.7526785	Christiania Restaurant				restaurant				
+node	5462560825	46.0181112	7.7493395	Roma				restaurant	20	3920	Riedstrasse	
+node	5462578419	46.0190128	7.7477193	Cups				cafe	44	3920	Kirchstrasse	
+node	5464205556	46.0243533	7.7541079	Chez Heini				restaurant				
+node	5464344884	46.0218124	7.7543037	Ferdinand				restaurant	156	3920	Riedweg	
+node	5466573160	46.0181254	7.7475615	Fuji				restaurant	19	3920	Schluhmattstrasse	
+node	5466573161	46.0180852	7.7476350	Rua Thai				restaurant	19	3920	Schluhmattstrasse	
+node	5466925751	46.0171324	7.7456590	Bar 55				pub	55	3920	Schluhmattstrasse	
+node	5466925790	46.0170654	7.7452995	Sparky's				restaurant				
+node	5467038597	46.0130672	7.7449541	Sonnmatten				restaurant	96	3920	Winkelmattenweg	
+node	5467273032	46.0124935	7.7452689	Waldhaus				restaurant	128	3920	Staldenstrasse	
+node	5467397754	46.0130360	7.7422196	Bergstube				restaurant	165	3920	Schluhmattstrasse	
+node	5473339531	46.0288587	7.7536590	Biner				cafe				
+node	5473392671	46.0263408	7.7514531	The Dude				bar	58	3920	Spissstrasse	
+node	5475204071	46.0251573	7.7500782	Josef's Wine Bar				bar				
+node	5475447410	46.0249036	7.7495316	Chi-Ba-Bou & Co.				restaurant				
+node	5475447440	46.0243090	7.7490340	Rosstall				restaurant	50	3920	Bahnhofplatz	
+node	5475447441	46.0242771	7.7487941	CasaMia				restaurant	36	3920	Bahnhofplatz	
+node	5475488783	46.0235493	7.7488842	Potters Bar				bar				
+node	5475488799	46.0237615	7.7485327	Golden India Zermatt				restaurant	2	3920	Bahnhofplatz	
+node	5475657250	46.0227902	7.7499897	Pavillon				restaurant	25	3920	Obere Mattenstrasse	
+node	5475657277	46.0233028	7.7479503	Bistro Bar				bar	1	3920	Bahnhofstrasse	
+node	5475862538	46.0218719	7.7484127	Café Sérac				cafe				
+node	5475862551	46.0208132	7.7491379	Le Mazot				restaurant	23	3920	Hofmattstrasse	
+node	5475862552	46.0226391	7.7475015	Petit Royal				cafe				
+node	5475862564	46.0212632	7.7471239	Le Cervin Grill				restaurant				
+node	5475862587	46.0211333	7.7470582	Mont Cervin Palace				cafe				
+node	5475862601	46.0219299	7.7478649	Backstage After 7				restaurant				
+node	5475875359	46.0207162	7.7489114	Harry's Ski Bar				bar	53	3920	Hinterdorfstrasse	
+node	5475977276	46.0207738	7.7475966	Bar-Restaurant-Pub z`alt Hischi				pub	44	3920	Hinterdorfstrasse	
+node	5477520042	46.0200113	7.7466591	Lusi Brasserie				restaurant				
+node	5477520049	46.0207664	7.7465117	Vivanda				restaurant	41	3920	Bahnhofstrasse	
+node	5477520082	46.0199454	7.7466405	Prato Borni				restaurant	55	3920	Bahnhofstrasse	
+node	5477626374	46.0191378	7.7470083	Chez Gaby				restaurant	12	3920	Kirchstrasse	
+node	5478095812	46.0240358	7.7480705	Ristorante Pizzeria				restaurant				
+node	5478095921	46.0236502	7.7469914	Alex Grill				restaurant	12	3920	Bodmenstrasse	
+node	5478095967	46.0226486	7.7469555	China Garden				restaurant	18	3920	Bahnhofstrasse	
+node	5478204696	46.0218436	7.7470263	Walliserkanne				restaurant	32	3920	Bahnhofstrasse	
+node	5478204699	46.0214884	7.7466481	Molino Pizzeria Ristorante				restaurant	52	3920	Bahnhofstrasse	
+node	5478386793	46.0214758	7.7461786	Myoko				restaurant				
+node	5478386798	46.0210203	7.7465833	Little Bar				bar	60	3920	Bahnhofstrasse	
+node	5480234265	46.0201744	7.7458373	1818				restaurant	84	3920	Bahnhofstrasse	
+node	5480234271	46.0197032	7.7460267	Elsie's Bar				pub				
+node	6402924827	46.0225586	7.7472866	Derby				restaurant				
+node	6657291928	46.0183809	7.7488137	Julen				restaurant				
+node	7090736526	46.0018242	7.7281386	Marmo				restaurant				
+node	7845177724	46.0151792	7.7424430	Klein Matterhorn				restaurant				
+node	9169949859	46.0015775	7.7395471	Ritti				restaurant				
+node	9845802144	46.0134151	7.7453983	Winkel Kunterbunt				cafe	102	3920	Staldenstrasse	
+node	9887891169	46.0184136	7.7495783	Backzeit by the rex				restaurant				
+node	10269194096	46.0225317	7.7507742	L'Atelier Grandsire				restaurant	20	3920	Getwingstrasse	
+node	11064752225	46.0206892	7.7463636	Street Side				restaurant				
+node	11076535105	46.0221885	7.7469936	Vegistube				restaurant	28	3920	Bahnhofstrasse	
+node	11084058926	46.0205204	7.7494099	Zermatt Kitchen				restaurant	1	3920	Uferweg	
+node	12022774299	46.0223595	7.7469328	Shogun Sushi Restaurant				restaurant	3	3920	Brantschenhaus	
+node	12249164699	46.0218570	7.7542631	Bazaar				restaurant				
+node	12612431625	46.0217349	7.7481953	Capri				restaurant	12	3920	Hofmattstrasse	
+node	12613463956	46.0231010	7.7475497	Potato				restaurant	10	3920	Bahnhofstrasse	
+node	12613561762	46.0218095	7.7542434	Madre Nostra				restaurant		3920	Riedweg	
+node	12613579243	46.0230112	7.7478693	La Muña				restaurant	5	3920	Bahnhofstrasse	
+node	12767944904	46.0195323	7.7457264	Snack House				cafe				
+node	13416207503	46.0203505	7.7472158	Golden Lok				restaurant	3	3920	Englischer Viertel	
+way	217957575	46.0167758	7.7869085	Blue Lounge				restaurant				
+way	228748928	46.0012005	7.7368113	alm				restaurant				
+way	229155259	46.0014789	7.7498790	Alphitta				restaurant				
+way	239782737	46.0103455	7.7445754	Matthiol				restaurant				
+way	239782740	46.0033413	7.7282883	Silvana Mountain Hotel				restaurant	265	3920	Furi	
+way	295867183	46.0109386	7.7643517	Findlerhof				restaurant				
+way	295867194	46.0128031	7.7629941	Adler Hitta				restaurant	1	3920	Wildi	
+way	295867236	46.0112656	7.7652146	Enzian				restaurant				
+way	295875974	45.9926530	7.7543087	Buffet & Bar Riffelberg				restaurant				
+way	296185307	45.9910619	7.7102815	Schwarzsee paradise				restaurant				

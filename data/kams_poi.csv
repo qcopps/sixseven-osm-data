@@ -1,0 +1,1547 @@
+@type	@id	@lat	@lon	name	admin_level	postal_code	ref:INSEE	amenity	addr:housenumber	addr:postcode	addr:street	addr:place
+relation	1			Aalsmeer	8		NL					
+node	1168080425	52.3092516	4.7649676	Yotel Schiphol				hotel	118	1118AS	Vertrekpassage	
+node	2273233098	52.3046090	4.8094975	Renaissance Amsterdam Schiphol Airport Hotel				hotel	35	1432CB	Mr. Jac. Takkade	
+node	2777030867	52.2801518	4.7855055	Hotel Chariot				hotel	243	1432AT	Oosteinderweg	
+node	7500604006	52.2918859	4.7907522	The Shack				nightclub	253B	1438AC	Schipholdijk	
+relation	2			Amstelveen	8		NL					
+node	34050752	52.3023149	4.8467004	Museum Jan				museum				
+node	295935309	52.3026524	4.8590117	Cinema Amstelveen				cinema	100	1181ZM	Stadsplein	
+node	295935888	52.3024087	4.8587909	Schouwburg Amstelveen				theatre	100	1181ZM	Stadsplein	
+node	299811069	52.3004967	4.8523724	De Veenen				hotel	19		Ouderkerkerlaan	
+node	415375015	52.3026981	4.8587559	P60				theatre	100-a	1181ZM	Stadsplein	
+node	1322648241	52.2960128	4.8627638	Patagonias				ice_cream	12	1185BL	Johannes Calvijnlaan	
+node	1987252757	52.3167649	4.8719974	Ibis budget Amsterdam City South				hotel	1	1183AT	Prof. J.H. Bavincklaan	
+node	1987252770	52.3170404	4.8719658	Cityden Zuidas				hotel	3	1183AT	Prof. J.H. Bavincklaan	
+node	2019510735	52.3148002	4.8628399	Urban Bakers				bakery	657	1181GV	Rembrandtweg	
+node	2133653973	52.2811323	4.8517957	Vooges				bakery	64	1188ND	Brink	
+node	2745225287	52.3057780	4.8064137	ibis Styles Amsterdam Airport				hotel	3	1117EE	Piet Guilonardweg	
+node	2781452458	52.3174838	4.8567963	Amsterdam Forest Hotel				hotel	465A	1181BR	Amsterdamseweg	
+node	2783621994	52.3184579	4.8708654	Aparthotel Adagio Amsterdam City South				hotel	5	1183AT	Prof. J.H. Bavincklaan	
+node	2783660708	52.3102694	4.8470551	Elzo Prenger				bakery	148	1182HJ	Amsterdamseweg	
+node	2783660970	52.3106983	4.8470610	Henri Bloem				wine_shop	160	1182HK	Amsterdamseweg	
+node	2783661252	52.3110896	4.8465973	Le Fournil de Sébastien				bakery	189	1182GV	Amsterdamseweg	
+node	2783661293	52.3115704	4.8466475	De Zeeuw				bakery	199	1182GW	Amsterdamseweg	
+node	2792340876	52.3109154	4.8516958	Amstelveens Poppentheater				theatre	85A	1181PH	Wolfert van Borsselenweg	
+node	2806918472	52.3020126	4.8464696	Gia Gelato				ice_cream	68	1182JG	Dorpsstraat	
+node	2807233535	52.3124835	4.8754389	Françoise				wine_shop	10	1183HE	Kostverlorenhof	
+node	2807393195	52.3033915	4.8617576	IJscuypje				ice_cream	5	1181ZK	Nieuw Loopveld	
+node	2807399646	52.3020412	4.8624713	Patagonias				ice_cream	77B	1181ZJ	Binnenhof	
+node	2807399649	52.3021124	4.8625062	Yogen Früz				ice_cream	77D	1181ZJ	Binnenhof	
+node	2808314366	52.2930581	4.8534916	Da Vinci				ice_cream	145	1185LG	Lindenlaan	
+node	2808318993	52.2924505	4.8550380	Bakkerij Renzema				bakery	170	1185GK	Van der Hooplaan	
+node	2808319135	52.2926937	4.8542876	Arnold Cornelis Banketbakker				bakery	151A	1185GB	Van der Hooplaan	
+node	2809144031	52.2893043	4.8694426	Prenger				bakery	132	1186EX	Groenhof	
+node	2809144216	52.2889629	4.8698081	't Groentje				bakery	138	1186EX	Groenhof	
+node	2809164682	52.2933487	4.8701829	Htel				hotel	421	1186AL	Laan van de Helende Meesters	
+node	2809474907	52.2820063	4.8266971	Hulleman				bakery	68	1187LV	Westwijkplein	
+node	2992303280	52.3059611	4.8621178	J. Koolhaas				bakery	85-86	1181TR	Mr. G. Groen van Prinstererlaan	
+node	4212367382	52.3129694	4.8757832	Vink				bakery	68	1183HG	Kostverlorenhof	
+node	4564369617	52.3081878	4.8105964	Steigenberger Airport Hotel				hotel	951	1117CE	Stationsplein-ZW	
+node	4701359809	52.3016943	4.8478427	Station Amstelveen B&B				hotel	28-30	1182JN	Stationsstraat	
+node	12081426302	52.3190671	4.8797645	Diamond Capsule Hotel				hotel				
+node	12546599864	52.3019569	4.8688752	Cityden Stadshart				hotel	1	1181VX	Stroombaan	
+way	24296555	52.2953166	4.8216064	EuroParcs Het Amsterdamse Bos				hotel				
+way	26517033	52.3117427	4.8332950	Amsterdamse Bos				park				
+way	26629320	52.3066958	4.8485658	Broersepark				park				
+way	26793752	52.2926367	4.8606499	Augustinuspark				park				
+way	26804013	52.3135398	4.8510418	Braakpark				park				
+way	26992325	52.3021201	4.8670208	Stadstuinen				park				
+way	26992766	52.3004638	4.8640089	Meanderpark				park				
+way	27031217	52.2989654	4.8469010	Handwegbos				park				
+way	27031354	52.2879000	4.8709213	Park Groenelaan				park				
+way	27063889	52.3195164	4.8542036	Wagener stadion				stadium				
+way	27401612	52.2944440	4.8510692	Lindepark				park				
+way	35797347	52.3217055	4.8250474	Bostheater				theatre	7	1182DC	De Duizendmeterweg	
+way	55155725	52.3040024	4.8578395	Cobra Museum				museum				
+way	75637105	52.3147764	4.8193044	Vogeleiland				nature_reserve				
+way	91079000	52.3001050	4.8082829	Schinkelbos				park				
+way	98133437	52.3143225	4.8438574	Dr. Jac. P. Thijssepark				park				
+way	312463766	52.3143118	4.8511206	De Braak				park				
+way	482740374	52.3076384	4.8758083	Bankras Kostverlorenheuvel				park				
+way	485022427	52.3039428	4.8354785	Kersenbloesempark				park				
+way	526759282	52.2928287	4.8326699	St. Urbanuspark				park				
+way	547992690	52.3213968	4.8815280	Radisson Amsterdam South				hotel				
+way	583651535	52.3077165	4.8808346	Park De Groene Schakel				park				
+way	594576176	52.3112258	4.8596105	Park De Ruijschlaan				park				
+way	594578401	52.3184062	4.8753379	Park Kronenburg				park				
+way	594603887	52.2959419	4.8577330	Wilhelminaparkje				park				
+way	673001168	52.2947693	4.8750817	Park Langerhuize				park				
+way	812982274	52.3217971	4.8741664	Voormalig Arboretum VU				park				
+way	812982276	52.3216169	4.8652184	Park Bos en Vaartlaan				park				
+way	963493131	52.3112130	4.8601932	Openluchttheater Elsrijk				theatre	20		De Ruwiellaan	
+way	1188575738	52.3160100	4.8488263	Dr. Koos Landwehrpark				park				
+relation	3			Amsterdam	8		NL					
+node	26611707	52.3626880	4.9224397	Wereldmuseum Amsterdam				museum	2	1092CK	Linnaeusstraat	
+node	28836479	52.3542481	4.8663024	Vondel Park Plaza				hotel	3	1075AA	Koningslaan	
+node	30170536	52.3749358	4.9304264	Panama				nightclub	4	1019BM	Oostelijke Handelskade	
+node	34050744	52.3656031	4.8990152	Willet-Holthuysen				museum	605	1017CE	Herengracht	
+node	34050747	52.2939911	4.9600178	Museum Vrolik				museum				
+node	34050759	52.3634640	4.8933781	Museum Van Loon				museum	672	1017ET	Keizersgracht	
+node	34050776	52.3661534	4.9279690	Museum Suriname				museum	19-21	1093SK	Zeeburgerdijk	
+node	34050787	52.3755212	4.8826878	Theo Thijssen Museum				museum	16	1015TA	Eerste Leliedwarsstraat	
+node	34050790	52.3704312	4.8904288	Amsterdam Museum				museum	92	1012PH	Kalverstraat	
+node	34050791	52.3688053	4.8930549	Allard Pierson Museum				museum	127	1012GC	Oude Turfmarkt	
+node	154798750	52.3637964	4.8811700	Clayton Hotel Amsterdam American				hotel	97	1017PN	Leidsekade	
+node	178902471	52.3664519	4.8934706	Pathé de Munt				cinema	15	1017HD	Vijzelstraat	
+node	178910348	52.3623349	4.9039264	Koninklijk Theater Carré				theatre			Amstel	
+node	237892288	52.3774839	4.8951863	Sint Nicolaas				hotel				
+node	237898651	52.3765293	4.8935818	WestCord City Center				hotel				
+node	237904886	52.3757913	4.8925292	Xplore Hostel Amsterdam				hotel	92	1012SG	Nieuwezijds Voorburgwal	
+node	237904890	52.3756802	4.8923093	The Highlander				hotel	100	1012SG	Nieuwezijds Voorburgwal	
+node	237904893	52.3755058	4.8929255	INK Hotel Amsterdam				hotel	67	1012RE	Nieuwezijds Voorburgwal	
+node	237912528	52.3772801	4.8976771	Park Plaza Victoria Hotel				hotel	1-5	1012LG	Damrak	
+node	237912534	52.3771508	4.8954929	Kimpton De Witt Hotel				hotel	5	1012RC	Nieuwezijds Voorburgwal	
+node	237912539	52.3766377	4.8946387	Avenue Hotel				hotel	33	1012RD	Nieuwezijds Voorburgwal	
+node	249327290	52.3529953	4.8939431	Rialto				cinema	338	1072GN	Ceintuurbaan	
+node	249443115	52.3458894	4.9056489	Bartels				bakery	61	1079GW	Rijnstraat	
+node	249443117	52.3450671	4.9054191	Bertram Brood				bakery				
+node	249628970	52.3536317	4.8976537	De Pijp Boutique Hotel				hotel	106	1073EC	Sarphatipark	
+node	249628975	52.3526250	4.8910245	Ron Verboom				bakery	278-H	1072GJ	Ceintuurbaan	
+node	250624672	52.3639884	4.8932631	foam				museum	609	1017DS	Keizersgracht	
+node	250624673	52.3693692	4.9012497	Rembrandthuis				museum	4	1011NK	Jodenbreestraat	
+node	251127911	52.3764319	4.9003632	NH Collection Amsterdam Barbizon Palace				hotel	59-72	1012AD	Prins Hendrikkade	
+node	251147170	52.3765815	4.8972749	Venustempel Sexmuseum				museum	18	1012LH	Damrak	
+node	251147173	52.3760831	4.8965471	De Oranje Tulp				hotel	32	1012LK	Damrak	
+node	251147174	52.3760003	4.8964629	Van Gelder				hotel	34	1012LK	Damrak	
+node	251147177	52.3758136	4.8961439	Hotel Continental				hotel	40	1012LK	Damrak	
+node	251147179	52.3754934	4.8957562	Hotel Manofa				hotel	47-48	1012LL	Damrak	
+node	251149361	52.3737184	4.8935428	De Roode Leeuw				hotel	93-94	1012LP	Damrak	
+node	251149366	52.3735795	4.8933229	Swissôtel				hotel	96	1012LP	Damrak	
+node	251150450	52.3727291	4.8943846	Anantara Grand Hotel Krasnapolsky				hotel	9	1012JS	Dam	
+node	251150453	52.3739930	4.8963885	St. Christopher's at The Winston				hotel	129	1012JA	Warmoesstraat	
+node	251168504	52.3718562	4.8990709	IJssalon Tofani				ice_cream	16	1012CT	Kloveniersburgwal	
+node	251187546	52.3726139	4.8978578	Casa Rosso				nightclub				
+node	251187547	52.3725261	4.8982082	Torenzicht				hotel	93	1012DD	Oudezijds Achterburgwal	
+node	251528269	52.3664188	4.8963193	Escape				nightclub	11	1017CT	Rembrandtplein	
+node	251528271	52.3678828	4.8926389	Hotel des Arts				hotel	156	1012LE	Rokin	
+node	251528284	52.3656834	4.8967092	NH Schiller				hotel	26	1017CV	Rembrandtplein	
+node	251528285	52.3707199	4.8923394	Cordial				hotel				
+node	251528289	52.3706637	4.8931309	Hotel Rokin				hotel	73	1012KL	Rokin	
+node	251528292	52.3701984	4.8921680	The Amsterdam Dungeon				museum	78	1012KW	Rokin	
+node	251528295	52.3657224	4.8974282	City Hotel				hotel	2	1017VN	Utrechtsestraat	
+node	251528296	52.3659543	4.8954921	Atlanta				hotel	8-10		Rembrandtplein	
+node	251528300	52.3692848	4.8917604	Hotel Pagi				hotel	104	1012KZ	Rokin	
+node	251530295	52.3664488	4.8970384	NH Caransa				hotel	19	1017CT	Rembrandtplein	
+node	251823632	52.3676444	4.8944657	Hotel de l'Europe				hotel	2-14	1012CP	Nieuwe Doelenstraat	
+node	253130481	52.3624930	4.9106652	Kriterion				cinema	170	1018WE	Roetersstraat	
+node	280067059	52.3448864	4.8561555	Olympiahuis				museum	2	1076CM	Stadionplein	
+node	297604281	52.3638807	4.9262926	De Commelin Bakkerij				bakery				
+node	300422907	52.3122606	4.9442166	AFAS Live				music_venue	590	1101DS	Johan Cruijff Boulevard	
+node	318453539	52.3711233	4.8954212	The Grand				hotel	197	1012EX	Oudezijds Voorburgwal	
+node	331630133	52.3728089	4.8834291	Pulitzer				hotel	323	1016GZ	Prinsengracht	
+node	331837646	52.3742473	4.9347806	LLoyd Hotel				hotel	34	1019BN	Oostelijke Handelskade	
+node	332147066	52.3415865	4.8878649	RAI Theater				theatre				
+node	332598833	52.3524527	4.8914420	Kwekkeboom				bakery	119	1072LG	Ferdinand Bolstraat	
+node	351405294	52.3575519	4.8437328	Bastion Hotel Amsterdam Zuidwest				hotel	60	1058GC	Hendrikje Stoffelsstraat	
+node	358187953	52.3558504	4.8860287	Avani Museum Quarter				hotel	50	1071XL	Hobbemakade	
+node	416030643	52.3658502	4.9129040	Lancaster Hotel Amsterdam				hotel	48	1018DH	Plantage Middenlaan	
+node	416031707	52.3626403	4.9037722	The Bridge Hotel				hotel				
+node	416568030	52.3682050	4.8957416	Tivoli Doelen Amsterdam				hotel	24	1012CP	Nieuwe Doelenstraat	
+node	418586210	52.3624578	4.8801835	Marriott Hotel				hotel	12	1054ES	Stadhouderskade	
+node	430123000	52.3534673	4.8720837	Alfred				hotel	58-60	1071JL	Cornelis Schuytstraat	
+node	431335034	52.3612334	4.9162951	Hotel Arena				hotel	55	1092AA	's-Gravesandestraat	
+node	432506872	52.3664021	4.9112827	Hotel Park Plantage				hotel	26	1018DE	Plantage Middenlaan	
+node	432506873	52.3664388	4.9111540	Hollandsche Schouwburg				museum	24	1018DE	Plantage Middenlaan	
+node	437330097	52.3644194	4.8806878	DeLaMar				theatre	402	1017PL	Marnixstraat	
+node	440088177	52.3698407	4.8886879	NH City Centre Amsterdam				hotel				
+node	440419242	52.3678083	4.9127280	Verzetsmuseum				museum	61		Plantage Kerklaan	
+node	440676397	52.3399400	4.8751570	Qbic WTC Amsterdam				hotel	1	1077XT	Mathijs Vermeulenpad	
+node	441241372	52.3690294	4.8973183	Stayokay Amsterdam Stadsdoelen				hotel	97	1011KB	Kloveniersburgwal	
+node	441327444	52.3904885	4.8737264	Museum Het Schip				museum	45	1013WG	Oostzaanstraat	
+node	441674929	52.3703348	4.9075666	Ibis				hotel	68	1011LZ	Valkenburgerstraat	
+node	441682026	52.3613750	4.9007902	Hotel de Munck				hotel	1-3	1017WL	Achtergracht	
+node	441754254	52.3645431	4.9035195	Hermitage Hotel				hotel	16	1018DR	Nieuwe Keizersgracht	
+node	441909910	52.3589917	4.8938280	Kap				hotel				
+node	441909914	52.3586963	4.8941504	Asterisk				hotel				
+node	447358585	52.3618970	4.9104623	Hotel Allure				hotel	117	1018GB	Sarphatistraat	
+node	460478684	52.3488901	4.9086498	Hotel Flipper				hotel	5	1078VA	Borssenburgstraat	
+node	469318264	52.3607582	4.8695022	Maison Elle				hotel	6	1054GZ	Anna van den Vondelstraat	
+node	483553137	52.3459871	4.8646684	Gusto Wines				wine_shop	147	1076NM	Stadionweg	
+node	489447049	52.3674313	4.9012206	Opera & Ballet				theatre	22	1011PG	Waterlooplein	
+node	496436641	52.3689809	4.8986256	Rembrandtplein Hotel				hotel	27	1011HR	Groenburgwal	
+node	497165605	52.3497300	4.8912188	Savoy Hotel				hotel	194	1072LW	Ferdinand Bolstraat	
+node	497165620	52.3558266	4.8887601	Wijnhandel van Krimpen				wine_shop	67-H	1072BM	Frans Halsstraat	
+node	497169602	52.3612808	4.8840411	Leonardo Boutique Museumhotel				hotel	2	1071BX	Pieter Cornelisz. Hooftstraat	
+node	497169605	52.3610130	4.8829935	Hotel Cornelisz				hotel				
+node	497169608	52.3611781	4.8767889	Hotel Siperman				hotel				
+node	497169609	52.3612215	4.8770042	Hotel Parkzicht				hotel				
+node	497170750	52.3618801	4.8754343	Hotel Satori Amsterdam, Tapestry Collection by Hilton				hotel	74-78	1054GN	Vondelstraat	
+node	497170755	52.3625432	4.8756788	Huygens Place				hotel	103-107	1054BV	Eerste Constantijn Huygensstraat	
+node	497170757	52.3630002	4.8754645	Princess Hostel				hotel	80-I	1054HL	Overtoom	
+node	497173404	52.3591216	4.8797991	Hotel Fita				hotel				
+node	497179288	52.3597441	4.8807295	Hotel Jan Luyken Amsterdam				hotel	58	1071CS	Jan Luijkenstraat	
+node	497191092	52.3601160	4.8778434	Sonder Park House				hotel				
+node	497191094	52.3602503	4.8783589	The Flying Pig Hotel Uptown				hotel	46	1071AJ	Vossiusstraat	
+node	497191097	52.3611406	4.8816047	Hotel Wijnnobel				hotel				
+node	497193361	52.3622763	4.8769547	Hotel Alexander				hotel				
+node	497193362	52.3624027	4.8774215	Hotel Prinsen				hotel				
+node	497193363	52.3626067	4.8780813	Catalonia Vondel Amsterdam				hotel	26	1054GD	Vondelstraat	
+node	497193364	52.3620608	4.8783271	Leonardo Hotel				hotel	23	1054ET	Tesselschadestraat	
+node	508412459	52.3589481	4.8073957	Meervaart Theater				theatre	300	1068LE	Meer en Vaart	
+node	559471074	52.3863104	4.8736349	Ketelhuis				cinema	4	1014DB	Pazzanistraat	
+node	561326515	52.3773568	4.8941422	Bitterzoet				nightclub	2	1012TS	Spuistraat	
+node	561326544	52.3775827	4.8947085	Renaissance Amsterdam Hotel				hotel	17	1012SN	Hekelveld	
+node	568803131	52.3558663	4.8930524	IJscuypje				ice_cream	27	1073AC	Eerste Van der Helststraat	
+node	576280426	52.3739684	4.8963635	Winston				nightclub	129	1012JA	Warmoesstraat	
+node	585121381	52.3651443	4.9359029	Studio/K				cinema	62	1094CC	Timorplein	
+node	591775784	52.3468630	4.9023966	Hotel Victorie				hotel				
+node	591783665	52.3352478	4.9135808	Mercure Amsterdam City				hotel	10	1096CJ	Joan Muyskenweg	
+node	594942226	52.3698630	4.8506183	IJscuypje				ice_cream	102	1057KG	Mercatorplein	
+node	603155584	52.3548857	4.8262514	Patisserie Hendrikse				bakery				
+node	603367748	52.3718100	4.8873904	The Hoxton				hotel	255	1016BJ	Herengracht	
+node	614686062	52.3722257	4.8939788	Rho Hotel				hotel				
+node	619136792	52.3419896	4.8745106	Thomastheater				theatre	36	1077WX	Prinses Irenestraat	
+node	673546620	52.3759487	4.8989099	Old Quarter				hotel	22	1012JD	Warmoesstraat	
+node	684259210	52.3763146	4.8995782	Old Nickel				hotel	11	1012AG	Nieuwebrugsteeg	
+node	717738460	52.3129926	4.9477483	Hampton by Hilton Amsterdam / Arena Boulevard				hotel	1	1102BR	Hoekenrode	
+node	746910415	52.3456537	4.8117537	Hulleman				bakery	103	1066SB	Hageland	
+node	768575165	52.3512121	4.8565173	IJscuypje				ice_cream	218	1075XT	Amstelveenseweg	
+node	803513066	52.3840904	4.8839824	Roode Bioscoop				theatre	7	1013HP	Haarlemmerplein	
+node	806609234	52.4006121	4.8968568	ITW				theatre				
+node	835847688	52.3720830	4.8948195	Hotel Damsquare				hotel	22	1012JM	Damstraat	
+node	855243398	52.3653660	4.9023874	Amsterdam Museum				museum	51	1018EJ	Amstel	
+node	863195540	52.3615125	4.8832127	Park Centraal				hotel	25	1071ZD	Stadhouderskade	
+node	903606229	52.3548988	4.8835001	Hotel Washington				hotel	10	1071RS	Frans van Mierisstraat	
+node	904975045	52.4162842	4.8997765	Arrantea Guest House B&B				hotel				
+node	918524711	52.3640966	4.8804351	Bellevue				theatre	90	1017PN	Leidsekade	
+node	920527911	52.3839811	4.8754351	Bakkerij Westerpark				bakery	34	1051BC	Van Limburg Stirumstraat	
+node	927214963	52.3531959	4.8811483	The Muse Hotel Amsterdam				hotel	14	1071WR	Bronckhorststraat	
+node	936580930	52.3819740	4.8703107	Filmhuis Cavia				cinema	52-I	1051HH	Van Hallstraat	
+node	936594821	52.3650011	4.8816806	Cinecenter				cinema				
+node	957126234	52.3994089	4.8948433	Faralda NDSM Crane Hotel Amsterdam				hotel	78		NDSM-plein	
+node	965276888	52.3654520	4.8961320	Heeren van Aemstel				nightclub				
+node	977338029	52.3627648	4.8745728	Hotel ABBA				hotel	118-120	1054HM	Overtoom	
+node	1026622943	52.3543380	4.8553367	OCCII				theatre	134	1075XL	Amstelveenseweg	
+node	1037421836	52.3373806	4.8171746	Mercure Hotel				hotel	20	1066BW	Oude Haagseweg	
+node	1083682481	52.3701707	4.8966042	Radisson BLU Hotel				hotel	17	1012CK	Rusland	
+node	1125558293	52.3799161	4.8272776	Cinema De Vlugt				cinema	125	1063BJ	Burgemeester De Vlugtlaan	
+node	1135509041	52.3672872	4.8906653	Torture Museum				museum	449	1012WP	Singel	
+node	1210293286	52.3568106	4.9110834	Hartog's Volkoren				bakery	77	1091GK	Wibautstraat	
+node	1222424035	52.3841998	4.8846193	Bakkerij Mediterrane				bakery	184-H	1013JK	Haarlemmerdijk	
+node	1223236815	52.3800639	4.8924231	Bake my Day				bakery	71	1013EL	Haarlemmerstraat	
+node	1237228907	52.3676412	4.8848369	Huis Marseille				museum	401	1016EK	Keizersgracht	
+node	1246097778	52.3688307	4.8882199	Lanskroon				bakery	385	1012WL	Singel	
+node	1250800970	52.3679198	4.8963321	Hotel Nes				hotel	137	1011KE	Kloveniersburgwal	
+node	1260973403	52.3522425	5.0074462	IJscuypje				ice_cream	43	1087HP	Pampuslaan	
+node	1260980694	52.3514203	5.0067415	Lia Brood- en Banketbakkerij				bakery	20	1087LA	Pampuslaan	
+node	1282013210	52.3889880	4.8386300	De Broodzaak				bakery				
+node	1292872769	52.3583545	4.8987860	Notting Hill				hotel	26	1017ZP	Westeinde	
+node	1293163366	52.3774872	4.8911258	Multatuli Museum				museum	20	1015AR	Korsjespoortsteeg	
+node	1293223805	52.3702214	4.8995216	Zuiderkerkstoren				museum				
+node	1297124289	52.3649670	4.8805861	Weber Studios				hotel	397-H	1017PJ	Marnixstraat	
+node	1297232278	52.3633802	4.8838439	Pathé City				cinema	15-19	1017RP	Kleine-Gartmanplantsoen	
+node	1298779782	52.3555887	4.9275862	Toetje				ice_cream				
+node	1299850584	52.3627156	4.8829059	Max Euwe Centrum				museum				
+node	1309535974	52.3792941	4.8458988	XO Hotels Blue Tower				hotel				
+node	1310554556	52.3577489	4.9003910	Ibis Styles Amsterdam Amstel				hotel	12A	1074BG	Hemonylaan	
+node	1310554572	52.3605955	4.8917515	Euphemia Budget Hotel				hotel	1	1017TD	Fokke Simonszstraat	
+node	1310554573	52.3603577	4.8829853	Hotel Museumzicht				hotel	22	1071CN	Jan Luijkenstraat	
+node	1310554586	52.3588982	4.8961010	Hotel Nicolaas Witsen				hotel	4	1017ZH	Nicolaas Witsenstraat	
+node	1310911697	52.3646231	4.8797047	Kooyk Hotel				hotel	82-H	1017PM	Leidsekade	
+node	1310911699	52.3642734	4.8798849	Quentin Hotel				hotel	89	1017PN	Leidsekade	
+node	1310911706	52.3654264	4.8931950	Hotel Banks Mansion				hotel	519-525	1017BV	Herengracht	
+node	1310911723	52.3668596	4.8986143	Eden Hotel Amsterdam				hotel	144	1017AE	Amstel	
+node	1310911724	52.3641021	4.8985067	Hotel Armada				hotel	713-715	1017DX	Keizersgracht	
+node	1310911745	52.3669696	4.8969299	Hotel Amstelzicht				hotel	104	1017AD	Amstel	
+node	1310974734	52.3677956	4.8964684	Amsterdam House Hotel				hotel	4	1011KM	's-Gravelandse Veer	
+node	1310974788	52.3660798	4.8819638	International Budget Hostel				hotel	76	1016CR	Leidsegracht	
+node	1310974825	52.3717617	4.8969590	Hash Marihuana & Hemp Museum				museum	148	1012DV	Oudezijds Achterburgwal	
+node	1335963238	52.3591345	4.9263176	The Manor Amsterdam				hotel	89	1093EK	Linnaeusstraat	
+node	1339080772	52.3633548	4.8884773	Fior di Gelato				ice_cream	56	1018LP	Nieuwe Spiegelstraat	
+node	1342449715	52.3654973	4.8802527	Backstage Hotel				hotel	114	1016CT	Leidsegracht	
+node	1348470819	52.3723947	4.8863398	Hotel IX				hotel	8	1016CB	Hartenstraat	
+node	1348523661	52.3722570	4.8856604	Madame Croissant				bakery	29		Hartenstraat	
+node	1348523695	52.3722413	4.8852934	Pina Apartments				hotel	233		Keizersgracht	
+node	1350845699	52.3756280	4.8984412	Hotel CC				hotel	42	1012JE	Warmoesstraat	
+node	1351488785	52.3716349	4.9387139	Biologische woensdagmarkt				market				
+node	1363942792	52.3569612	4.8775005	XO Hotel Inner				hotel	1	1071LA	Wanningstraat	
+node	1402730617	52.3159535	4.9562801	Markt Anton de Komplein				market				
+node	1444572934	52.3642036	4.8844570	El Punto Latino				nightclub	35	1017NG	Lange Leidsedwarsstraat	
+node	1453925355	52.3785627	4.8457849	Bos en Lommerplein markt				market	23b	1055JE	Leeuwendalersweg	
+node	1461617773	52.3599121	4.8682736	Orgelpark				theatre	26	1054JK	Gerard Brandtstraat	
+node	1477529661	52.3631669	4.8844934	Suprise Bar				nightclub	41-43	1017RG	Leidsekruisstraat	
+node	1486109758	52.3647616	4.8832164	Brasil Music Bar				nightclub	70	1017NM	Lange Leidsedwarsstraat	
+node	1486109780	52.3638245	4.8852223	Orfeo Hostel				hotel				
+node	1490565052	52.3565470	4.8782511	Annemarie				hotel	14	1071LJ	Jan Willem Brouwersstraat	
+node	1503603116	52.3648395	4.8798638	Boutique Hotel View				hotel	77	1017PM	Leidsekade	
+node	1503919213	52.3725531	4.9000895	Nieuwmarkt				market				
+node	1524769037	52.3632009	4.9126780	CREA				theatre				
+node	1578697239	52.3555898	4.9278211	Grapedistrict				wine_shop	106-H	1092CR	Linnaeusstraat	
+node	1590646925	52.3793932	4.8805089	Linden				hotel	251	1015KH	Lindengracht	
+node	1591108293	52.3728080	4.8790090	Boom Chicago				theatre	117	1016LV	Rozengracht	
+node	1598225523	52.3693004	4.8790616	Vlaamsch Broodhuys				bakery	122 (bg)	1016VB	Elandsgracht	
+node	1611202846	52.3686220	4.9011934	Waterloopleinmarkt				market				
+node	1623897542	52.3663530	4.8977883	Cooldown Cafe Rembrandtplein				nightclub	45	1017CT	Rembrandtplein	
+node	1623897546	52.3657076	4.8952569	Jantjes Verjaardag				nightclub	108-114	1017BN	Rembrandtplein	
+node	1653019439	52.3586283	4.8012686	MultiVlaai				bakery	56	1068GC	Tussen Meer	
+node	1712603343	52.3513722	4.8506034	Damman				bakery	8	1058PD	Hoofddorpplein	
+node	1714609972	52.3744566	4.9039129	Amrath Hotel				hotel	108-114	1011AK	Prins Hendrikkade	
+node	1720382249	52.3608689	4.8768358	Vondelbunker				theatre	8		Vondelpark	
+node	1727571380	52.3701526	4.8826020	Houseboat Museum				museum	296K	1016HW	Prinsengracht	
+node	1741487897	52.3735134	4.8992952	Hotel Royal Taste				hotel	47	1012DB	Oudezijds Achterburgwal	
+node	1759917596	52.3677493	4.8721301	De Trut				nightclub	165 E	1057KP	Bilderdijkstraat	
+node	1760114383	52.3652055	4.8856002	Club Church				nightclub	52	1017GM	Kerkstraat	
+node	1811018171	52.3638818	4.8741521	Vlaamsch Broodhuis				bakery	64	1054BR	Eerste Constantijn Huygensstraat	
+node	1814364767	52.3920158	4.7692066	Banpaal				museum				
+node	1865902235	52.3881556	4.8376202	Holiday Inn Express - Amsterdam Sloterdijk				hotel	3	1043EH	Zaventemweg	
+node	1883145123	52.3710783	4.9290538	David's Boat				hotel				
+node	1886938081	52.3743295	4.8924485	Dam Square Inn				hotel	12-16	1012NM	Gravenstraat	
+node	1907009709	52.3811203	4.8209969	XO Hotels Infinity				hotel	133	1063JN	Slotermeerlaan	
+node	1907019944	52.3744950	4.8911049	Hotel Mevlana				hotel	160	1012SJ	Nieuwezijds Voorburgwal	
+node	1927271962	52.3266363	4.8801348	NH Amsterdam Zuid				hotel				
+node	1930565917	52.3076795	5.0414877	Ons Backhuys				bakery				
+node	1935816836	52.3718683	4.8970226	B&B 1680				hotel	144	1012DV	Oudezijds Achterburgwal	
+node	1979146301	52.3591778	4.8060841	Van Toor				bakery	734	1068TC	Osdorpplein	
+node	1979146310	52.3500060	4.7879378	Van Toor				bakery	784	1060TZ	Pieter Calandlaan	
+node	1982750021	52.3786190	4.8836352	Pianola Museum				museum	106	1015MN	Westerstraat	
+node	1984268556	52.3662969	4.8984498	Eden Hotel Amsterdam				hotel	17	1017DA	Amstelstraat	
+node	1987306378	52.3318960	4.8741222	The Art of Wines				wine_shop	665-A1	1082LG	Arent Janszoon Ernststraat	
+node	1991425920	52.3618259	4.7972855	Roetman				bakery	128	1068MK	Osdorper Ban	
+node	2036058829	52.3260224	4.8670936	Holiday Inn Express Amsterdam South				hotel				
+node	2069650165	52.3795439	4.8709575	Croissanterie Balans				bakery				
+node	2079965410	52.3861480	4.8735482	De Krakeling				theatre	15	1014DB	Pazzanistraat	
+node	2084642639	52.3565589	4.9277335	Amigo Hotel				hotel				
+node	2105412192	52.3624656	4.7948054	New West Inn				hotel	5		Reimerswaalstraat	
+node	2105412198	52.3613932	4.7951140	Activiteitencentrum De Hood				theatre				
+node	2138577002	52.3639176	4.8839489	Amsterdam Hostel Leidseplein				hotel				
+node	2138577019	52.3647963	4.8823749	Jimmy Woo				nightclub	18	1017RC	Korte Leidsedwarsstraat	
+node	2138577034	52.3648003	4.8838115	La Crêperie				bakery				
+node	2153025124	52.3664381	4.8929260	NH Collection Amsterdam Flower Market				hotel	4	1017HK	Vijzelstraat	
+node	2161457972	52.3740616	4.8906010	Die Port van Cleve				hotel	176	1012SJ	Nieuwezijds Voorburgwal	
+node	2248198111	52.3639019	4.8839406	Club Candela				nightclub	85-87		Korte Leidsedwarsstraat	
+node	2261724827	52.3754277	4.8889488	The Times				hotel	135-137	1015BG	Herengracht	
+node	2274361370	52.3247700	4.8679443	Hulleman				bakery	178L	1081AC	Buitenveldertselaan	
+node	2285609625	52.3656290	4.8963052	Prime				nightclub	22-H	1017CV	Rembrandtplein	
+node	2291985786	52.3671947	4.8927025	Het Muizenhuis				museum	8	1012WR	Muntplein	
+node	2345412099	52.3583722	4.8754191	Parkview Hotel				hotel	8	1071ER	Korte van Eeghenstraat	
+node	2348124345	52.3638857	4.9370445	Divan Patisserie				bakery	121-H	1094HD	Javastraat	
+node	2348168277	52.3638692	4.9347064	IJs van Oost				ice_cream	79		Javastraat	
+node	2348208251	52.3637389	4.9327326	Kardaş				bakery	29	1094GZ	Javastraat	
+node	2363285250	52.3559515	4.9186966	Ekmek Teknesi				bakery	28	1091KE	Beukenweg	
+node	2364927902	52.3629385	4.9270585	OlafBrood				bakery				
+node	2366101480	52.3572162	4.9135997	Al Yassamin				bakery				
+node	2366113359	52.3568732	4.9133930	Deguelle patisserie				bakery				
+node	2366138093	52.3572089	4.9146826	Bkry				bakery				
+node	2410006769	52.3677676	4.8976078	Amstel Canal Guest House				hotel	2		Staalkade	
+node	2411445768	52.3529835	4.9321819	IJscuypje				ice_cream	79	1098AE	Middenweg	
+node	2411543476	52.3628575	4.8764725	Hotel Espresso City Centre				hotel				
+node	2414322869	52.3649700	4.8734508	Hotel Mosaic				hotel	10G	1054BR	Eerste Constantijn Huygensstraat	
+node	2415141771	52.3656442	4.8852135	Golden Bear				hotel	37	1017GB	Kerkstraat	
+node	2418915252	52.3706647	4.8885927	Hoksbergen				hotel	301	1012WH	Singel	
+node	2423888956	52.3639766	4.8741572	Grapedistrict				wine_shop	62	1054BR	Eerste Constantijn Huygensstraat	
+node	2439059375	52.3776412	4.8971654	art'otel				hotel	33	1012TM	Prins Hendrikkade	
+node	2440119832	52.3690026	4.8822280	Amsterdam Wiechmann Hotel				hotel	328-332	1016HX	Prinsengracht	
+node	2506017793	52.3578047	4.8906761	Miuz				ice_cream	4-H	1072LJ	Ferdinand Bolstraat	
+node	2506035853	52.3549484	4.8908425	Simon Meijssen				bakery	78-H	1072CX	Albert Cuypstraat	
+node	2506086263	52.3548445	4.8890361	Bakken met Passie				bakery	53-H	1072CM	Albert Cuypstraat	
+node	2506563644	52.3498616	4.8990404	Museum De Dageraad				museum	128	1073KG	Burgemeester Tellegenstraat	
+node	2506655306	52.3544815	4.8873975	Sir Albert				hotel	2	1072CT	Albert Cuypstraat	
+node	2508022487	52.3541228	4.8904267	Kara Firin				bakery	104-H	1072LN	Ferdinand Bolstraat	
+node	2508437608	52.3569777	4.8889380	Craft Wine				wine_shop	35-H	1072BK	Frans Halsstraat	
+node	2509637632	52.3527763	4.8836858	The College Hotel				hotel	1	1071VE	Roelof Hartstraat	
+node	2579101433	52.3609314	4.9330696	Damla				bakery				
+node	2600978268	52.3697304	4.8351996	Club Puck				nightclub				
+node	2600983439	52.3681503	4.8442021	Leonardo Hotel Amsterdam Rembrandtpark				hotel	410	1057PH	Staalmeesterslaan	
+node	2609170508	52.3945280	4.9153862	Isken				bakery	76		Latherusstraat	
+node	2631625098	52.3756175	4.8807964	Electric Ladyland				museum	5	1015TB	Tweede Leliedwarsstraat	
+node	2662199462	52.3516276	4.9034988	Roti corner				bakery	179	1074AM	Van Woustraat	
+node	2699719970	52.3902742	4.8870701	Het Veem Theater				theatre	410	1013CR	Van Diemenstraat	
+node	2720969322	52.3763849	4.8842327	Amsterdam Cheese Museum				museum	112	1015EA	Prinsengracht	
+node	2720969403	52.3763169	4.8841751	Amsterdam Tulip Museum				museum	116	1015EA	Prinsengracht	
+node	2720970713	52.3745405	4.8827480	Banh Mi Deli				bakery	172-H	1016HA	Prinsengracht	
+node	2721294364	52.3832426	4.8860174	meili				bakery	113	1013KD	Haarlemmerdijk	
+node	2721294421	52.3819924	4.8893466	Bed & Breakfast of Art				hotel	12	1013GS	Korte Prinsengracht	
+node	2721294501	52.3834684	4.8855846	Sham Delights				bakery	127	1013KE	Haarlemmerdijk	
+node	2721294776	52.3837912	4.8853559	Kuwadro				hotel	154-1	1013JJ	Haarlemmerdijk	
+node	2721294926	52.3840090	4.8846118	The Movies				cinema	161	1013KH	Haarlemmerdijk	
+node	2721354834	52.3791276	4.8898928	Sebastian's				hotel	15	1015CC	Keizersgracht	
+node	2721355260	52.3758754	4.8859642	The Toren				hotel	164	1015CZ	Keizersgracht	
+node	2721355412	52.3751614	4.8871471	´t Hotel				hotel	18	1015DE	Leliegracht	
+node	2721357962	52.3772804	4.8887680	Le Bordel				bakery	24A	1015CB	Herenstraat	
+node	2721472464	52.3746991	4.8883271	Lourens				bakery	15	1016BD	Oude Leliestraat	
+node	2721472939	52.3738713	4.8882041	Ver. Maatschappij Discordia				theatre	5-H	1016AL	Driekoningenstraat	
+node	2721519344	52.3788883	4.8955488	Multatuli				hotel	12	1012TL	Prins Hendrikkade	
+node	2721519917	52.3750993	4.8916121	Hotel Utopia				hotel	132	1012SH	Nieuwezijds Voorburgwal	
+node	2721520536	52.3787759	4.8957705	Hotel Plant				hotel	15	1012TL	Prins Hendrikkade	
+node	2721520567	52.3786032	4.8951437	Groenendael				hotel	15-1	1012LZ	Nieuwendijk	
+node	2721521232	52.3777255	4.8933311	Singel Hotel				hotel	17	1012VC	Singel	
+node	2721521294	52.3780036	4.8962352	Season Star				hotel	18A	1012TR	Martelaarsgracht	
+node	2721521597	52.3784122	4.8951287	Le Salon				cinema	22-H	1012ML	Nieuwendijk	
+node	2721521912	52.3781809	4.8956458	Gebroeders Niemeijer				bakery	35	1012MA	Nieuwendijk	
+node	2721522157	52.3761988	4.8922460	Budget Hotel Tourist Inn				hotel	52	1012TV	Spuistraat	
+node	2721522215	52.3782455	4.8938827	Hotel Canalview				hotel	5	1012VC	Singel	
+node	2721522581	52.3772584	4.8939442	Aivengo Youth Hostel				hotel	6-H	1012TS	Spuistraat	
+node	2721522583	52.3760090	4.8920719	L'Amour				bakery	60	1012TW	Spuistraat	
+node	2721522835	52.3765029	4.8919782	Hotel Tourist INN				hotel	69	1012VE	Singel	
+node	2721522896	52.3755406	4.8918570	Tatli				bakery	71-H	1012ST	Spuistraat	
+node	2721523192	52.3762678	4.8917251	Hotel The Craftsmen				hotel	83	1012VE	Singel	
+node	2721575235	52.3807848	4.8907114	Vlaamsch Broodhuis				bakery	108	1013EW	Haarlemmerstraat	
+node	2721575424	52.3808652	4.8905930	Grapedistrict				wine_shop	112	1013EW	Haarlemmerstraat	
+node	2721578490	52.3793870	4.8940743	Jongejans				bakery	4-H	1013ER	Haarlemmerstraat	
+node	2721580821	52.3793416	4.8938260	Chabrol Wines				wine_shop	7-H	1013EH	Haarlemmerstraat	
+node	2721581317	52.3804329	4.8916076	Petit Gateau				bakery	80-H	1013EV	Haarlemmerstraat	
+node	2721722611	52.3738946	4.8910651	Melly's Stroopwafels				bakery	141	1012RJ	Nieuwezijds Voorburgwal	
+node	2721722669	52.3748947	4.8942724	Banketbakkerij Van der Linde				bakery	183	1012MG	Nieuwendijk	
+node	2721722772	52.3736563	4.8925680	Simit Sarayi				bakery	224	1012MX	Nieuwendijk	
+node	2721723184	52.3749543	4.8951611	Drake's Cruising				nightclub	61-H	1012LM	Damrak	
+node	2721723210	52.3747535	4.8948907	Body Worlds				museum	66	1012LM	Damrak	
+node	2721723305	52.3741482	4.8941338	De Waal				bakery	84	1012LN	Damrak	
+node	2721771397	52.3777380	4.8962220	Hotel Jimmy				hotel	15	1012TN	Martelaarsgracht	
+node	2721772661	52.3757291	4.8960841	Delta Hotel				hotel	42	1012LK	Damrak	
+node	2721825111	52.3704017	4.8823985	IJscuypje				ice_cream	292-H	1016HJ	Prinsengracht	
+node	2721825704	52.3702711	4.8821848	SUE Bites Bar				bakery	4-H	1016TV	Elandsgracht	
+node	2721942970	52.3699902	4.8842540	Felix Meritis				museum	324	1016EZ	Keizersgracht	
+node	2721943212	52.3733852	4.8861710	Sharm Hotel				hotel	33-2	1016DC	Raadhuisstraat	
+node	2721944405	52.3734073	4.8860925	Hotel de Westertoren				hotel	35-2	1016DC	Raadhuisstraat	
+node	2722024200	52.3679082	4.8828827	Andaz Amsterdam Prinsengracht, by Hyatt				hotel	587	1016HT	Prinsengracht	
+node	2722026669	52.3609793	4.9139965	Plein Theater				theatre	39	1091DB	Sajetplein	
+node	2722146978	52.3657648	4.8797651	Krisotel Amsterdam				hotel	372	1016XX	Marnixstraat	
+node	2722191691	52.3714144	4.8873362	Hotel Hegra				hotel	269	1016BJ	Herengracht	
+node	2722192144	52.3693735	4.8871830	Ambassade Hotel				hotel	341	1016AZ	Herengracht	
+node	2722208772	52.3720757	4.8892294	Soho House				hotel	210	1012VT	Spuistraat	
+node	2722209019	52.3712696	4.8891227	Van Ness Cupcake				bakery	232-H	1012VV	Spuistraat	
+node	2722210727	52.3701984	4.8888617	Hans Egstorf				bakery	274-H	1012VX	Spuistraat	
+node	2722210891	52.3711377	4.8900858	Theater De Richel				theatre	282-H	1012RT	Nieuwezijds Voorburgwal	
+node	2722211473	52.3701923	4.8895378	The Amsterdam Toy Museum				museum	310	1012RV	Nieuwezijds Voorburgwal	
+node	2722212490	52.3701526	4.8886425	Traiterie Chef				bakery	5	1012VZ	Raamsteeg	
+node	2724000377	52.3722607	4.8926699	The Bakery Shop				bakery	10-H	1012KR	Rokin	
+node	2724000727	52.3691145	4.8897114	Houten Huis				museum	34	1012WV	Begijnhof	
+node	2724000872	52.3712474	4.8925215	Bakery Cafe				bakery	42	1012KT	Rokin	
+node	2724038547	52.3686564	4.8919190	La Panetteria				bakery	118	1012LB	Rokin	
+node	2724038652	52.3683033	4.8913063	Outmayer				bakery	174	1012XG	Kalverstraat	
+node	2724038690	52.3678530	4.8910911	IJscuypje				ice_cream	18	1012XR	Heiligeweg	
+node	2724038772	52.3673918	4.8932253	Ovenza Boulangerie				bakery	2	1012WR	Muntplein	
+node	2724038773	52.3678259	4.8910473	Belicio Cheats				bakery	20-H	1012XR	Heiligeweg	
+node	2724102309	52.3684642	4.8932426	UvA Bijzondere Collecties				museum	129	1012GC	Oude Turfmarkt	
+node	2724102775	52.3678759	4.8944091	Hotel Résidence Le Coin				hotel	5	1012CP	Nieuwe Doelenstraat	
+node	2724220287	52.3692630	4.8929841	De Laatste Kruimel				bakery	4	1012GB	Langebrugsteeg	
+node	2724220323	52.3703422	4.8936502	Frascati				theatre	63	1012KD	Nes	
+node	2724220398	52.3698630	4.8934424	Frascati 4 / Het Verbond				theatre	71	1012KD	Nes	
+node	2724220407	52.3695703	4.8933771	Tobacco Theater				theatre	75	1012KD	Nes	
+node	2724249411	52.3719789	4.8933650	Van Stapele Koekmakerij				bakery	17	1012KK	Rokin	
+node	2724249675	52.3721642	4.8946845	Rene's Croissants				bakery	20	1012JM	Damstraat	
+node	2724249689	52.3724741	4.8935798	Ripley's Believe It or Not				museum	21	1012JS	Dam	
+node	2724250256	52.3709358	4.8936353	Hotel V Nesplein				hotel	49	1012KD	Nes	
+node	2724283845	52.3725485	4.8941810	Happiness				ice_cream	13	1012JS	Dam	
+node	2724283886	52.3753759	4.8974776	Croissanterie				bakery	14	1012JP	Oudebrugsteeg	
+node	2724284462	52.3748540	4.8967664	Hotel Ben				hotel	21	1012JT	Beursstraat	
+node	2724284533	52.3748239	4.8966962	Travel Hotel Amsterdam				hotel	23	1012JV	Beursstraat	
+node	2724284613	52.3720865	4.8954490	Dolce & Gelato				ice_cream	25	1012JL	Damstraat	
+node	2724284858	52.3723970	4.8944764	Hotel Doria				hotel	3	1012JL	Damstraat	
+node	2724284986	52.3729667	4.8961117	Astaro Theatro				theatre	37	1012HG	Sint Jansstraat	
+node	2724285537	52.3751227	4.8972216	Frisco Inn				hotel	5	1012JT	Beursstraat	
+node	2724286051	52.3750955	4.8971632	Hotel Ben				hotel	7	1012JT	Beursstraat	
+node	2724286136	52.3747061	4.8973768	The White Tulip Hostel				hotel	87	1012HZ	Warmoesstraat	
+node	2724317452	52.3761006	4.8991220	This ho(s)tel				hotel	14	1012JD	Warmoesstraat	
+node	2724317786	52.3765199	4.8996162	Prins Hendrik				hotel	52-58	1012AC	Prins Hendrikkade	
+node	2724317821	52.3760843	4.8993991	De Mallemoolen				hotel	7	1012HT	Warmoesstraat	
+node	2724334218	52.3759568	4.9011775	France Hotel				hotel	11	1012AL	Oudezijds Kolk	
+node	2724366944	52.3748641	4.8998972	Hotel The Crown				hotel	21	1012EH	Oudezijds Voorburgwal	
+node	2724369053	52.3723165	4.8974888	Heart of Amsterdam				hotel	120	1012DT	Oudezijds Achterburgwal	
+node	2724369153	52.3721119	4.8972549	Hemp Gallery				museum	130	1012DT	Oudezijds Achterburgwal	
+node	2724369653	52.3717238	4.8964665	Ice Bakery				ice_cream	3	1012ED	Oude Doelenstraat	
+node	2724826947	52.3713612	4.8986986	Cheesecake Project				bakery	36HS	1012CW	Kloveniersburgwal	
+node	2724827051	52.3714112	4.8973360	Dolce & Gelato Bio				ice_cream	5	1012CD	Oude Hoogstraat	
+node	2725663142	52.3747006	4.9006886	BBrood				bakery	66-H	1012BA	Zeedijk	
+node	2725663184	52.3743260	4.9001821	Moulin Rouge				nightclub	7	1012DA	Oudezijds Achterburgwal	
+node	2725793544	52.3742188	4.9047356	Fine Seasons				hotel	120	1011AM	Prins Hendrikkade	
+node	2725793739	52.3738797	4.9053414	City Hotel Amsterdam				hotel	130	1011AP	Prins Hendrikkade	
+node	2725793817	52.3734961	4.9060357	The Hendrick's				hotel	139	1011AS	Prins Hendrikkade	
+node	2725793915	52.3732730	4.9064346	Hotel Library				hotel	144	1011AT	Prins Hendrikkade	
+node	2725797636	52.3738894	4.9019085	De Wijnerij				wine_shop	8-H	1011CK	Binnen Bantammerstraat	
+node	2725878853	52.3661082	4.8994501	Air				nightclub	24	1017DA	Amstelstraat	
+node	2725878867	52.3665062	4.8947073	Pathé				cinema	26	1017CN	Reguliersbreestraat	
+node	2725879307	52.3657859	4.8932578	The Albus				hotel	49	1017HE	Vijzelstraat	
+node	2725879490	52.3650494	4.8955270	The Veteran				hotel	561	1017BW	Herengracht	
+node	2725879572	52.3669037	4.8960251	De Kleine Komedie				theatre	56-58	1017AC	Amstel	
+node	2725914107	52.3675917	4.8887741	Waterfront Hotel				hotel	458	1017AW	Singel	
+node	2725914110	52.3674843	4.8888928	Agora Hotel				hotel	462	1017AW	Singel	
+node	2725914421	52.3656060	4.8915478	Kattenkabinet				museum	497		Herengracht	
+node	2729938059	52.3664982	4.8873769	C'est Magnifique				bakery	18	1017PA	Leidsestraat	
+node	2729940121	52.3652633	4.8858112	Acostar Hotel				hotel	49	1017GB	Kerkstraat	
+node	2729942013	52.3666433	4.8876836	Dutch Bakery				bakery	6	1017PA	Leidsestraat	
+node	2730033082	52.3646301	4.8834485	Simit Sarayi				bakery	100	1017PG	Leidsestraat	
+node	2730033193	52.3646119	4.8833900	Firma Stroop Stroopwafels				bakery	102	1017PG	Leidsestraat	
+node	2730033614	52.3652028	4.8807405	Amsterdam Inn				hotel	111	1017ND	Leidsegracht	
+node	2730034375	52.3636675	4.8853534	Hostel Centre				hotel	13	1017RE	Leidsekruisstraat	
+node	2730036689	52.3648843	4.8802704	Weber Hotel				hotel	386	1017PL	Marnixstraat	
+node	2730036868	52.3645482	4.8811004	La Bohème				hotel	415	1017PK	Marnixstraat	
+node	2730036987	52.3654297	4.8833807	Rosewood Amsterdam				hotel	436	1017KE	Prinsengracht	
+node	2730037011	52.3650010	4.8840169	Dikker & Thijs Fenice Hotel				hotel	444	1017KE	Prinsengracht	
+node	2730038243	52.3615586	4.8860966	The Fritz Hotel				hotel	67	1017RX	Weteringschans	
+node	2730038753	52.3649572	4.8800680	Hotel Titus				hotel	74	1017PM	Leidsekade	
+node	2734880081	52.4100555	4.7612564	Al Hoceima Bakkerij				bakery	4	1047BC	Koffieweg	
+node	2736378567	52.3634065	4.8938128	Museum of Illusions				museum	676	1017ET	Keizersgracht	
+node	2736379701	52.3633436	4.8923523	Wake 'n Bake				bakery	93-H	1017HH	Vijzelstraat	
+node	2737805178	52.3650527	4.9006803	Collectie Six				museum	218	1017AJ	Amstel	
+node	2737805771	52.3638299	4.8962158	Seven Bridges				hotel	31	1017LK	Reguliersgracht	
+node	2737806361	52.3645305	4.8981316	Güney's Delights				wine_shop	37-H	1017VH	Utrechtsestraat	
+node	2737806751	52.3630125	4.8989549	Van Bakel & Cavé				wine_shop	383B	1017HX	Kerkstraat	
+node	2737808117	52.3644987	4.8961624	Hotel de la Poste				hotel	5	1017LJ	Reguliersgracht	
+node	2737808379	52.3647238	4.8969202	Waldorf Astoria Amsterdam				hotel	548	1017CG	Herengracht	
+node	2737808863	52.3635878	4.8985088	Bakkerij Verhagen				bakery	61	1017VJ	Utrechtsestraat	
+node	2737853835	52.3622484	4.8984649	ITC Hotel				hotel	1051	1017JE	Prinsengracht	
+node	2737864449	52.3619557	4.8994663	Hotel Prinsenhof				hotel	810-H	1017JL	Prinsengracht	
+node	2737864549	52.3620383	4.8999206	The Canalview Retreat				hotel	824-3	1017JM	Prinsengracht	
+node	2737865120	52.3624465	4.8987250	de Gouden ton				wine_shop	94-H	1017VS	Utrechtsestraat	
+node	2737945794	52.3591844	4.8979939	Hotel V Frederiksplein				hotel	136	1017XV	Weteringschans	
+node	2737946900	52.3592418	4.9016835	PH Hotel Oosteinde				hotel	15	1017WT	Oosteinde	
+node	2737948680	52.3587503	4.8986466	Clink				hotel	18	1017ZP	Westeinde	
+node	2737949021	52.3596226	4.8929000	MyEscape.Club				theatre	187A-H	1017XE	Weteringschans	
+node	2737952872	52.3594698	4.8959558	Canal Hotel				hotel	253	1017XJ	Weteringschans	
+node	2737963616	52.3606099	4.8913880	Pinuku				bakery	47-O	1017HP	Vijzelgracht	
+node	2738006435	52.3873970	4.8356378	Mercure Hotel Amsterdam Sloterdijk Station				hotel	1	1043BP	Naritaweg	
+node	2738010027	52.3903578	4.8322542	De Sloot				theatre	6-10	1043AH	Rhôneweg	
+node	2738010035	52.3868954	4.8395129	Hotel2Stay				hotel	2	1043EC	Tempelhofstraat	
+node	2738399177	52.3956283	4.8753783	The Other Side				nightclub	10	1013BC	Rigakade	
+node	2738399729	52.3966283	4.8755183	Toekomstmuziek				nightclub	29	1013AM	Danzigerbocht	
+node	2738400313	52.3948420	4.8661967	Het Licht lighting and camera equipment rental				cinema	4K	1013BG	Nieuwe Hemweg	
+node	2741065140	52.3697241	4.9067374	Ecomama				hotel	124	1011NA	Valkenburgerstraat	
+node	2741065328	52.3703410	4.9083779	Holiday Inn Express				hotel	14	1011LZ	Valkenburgerstraat	
+node	2741067299	52.3690753	4.9019283	Sugar Rush				ice_cream	50	1011NM	Jodenbreestraat	
+node	2741083161	52.3738532	4.9121113	NEMO Science Museum				museum	2	1011VX	Oosterdok	
+node	2741083668	52.3715088	4.9124742	Arcam				museum	600	1011VX	Prins Hendrikkade	
+node	2742806792	52.3646165	4.9039004	Hotel Adolesce				hotel	26	1018DS	Nieuwe Keizersgracht	
+node	2742811299	52.3656522	4.9022137	H'ART Museum				museum	51	1018EJ	Amstel	
+node	2742812455	52.3639124	4.9031156	Skinny Bridge				hotel	73-H	1018EK	Amstel	
+node	2742864514	52.3652605	4.9119978	Hotel Barbacan				hotel	89	1018TN	Plantage Muidergracht	
+node	2742883502	52.3670897	4.9103766	The Elephant Hostel				hotel	17	1018DA	Plantage Middenlaan	
+node	2742884279	52.3668719	4.9110104	Nationaal Holocaustmuseum				museum	27	1018DB	Plantage Middenlaan	
+node	2742884750	52.3667232	4.9114242	Quentin Zoo Hotel				hotel	33	1018DB	Plantage Middenlaan	
+node	2742884798	52.3668426	4.9119362	IJscuypje				ice_cream	35-H	1018CV	Plantage Kerklaan	
+node	2742886280	52.3667588	4.9091187	Hotel Hortus				hotel	8	1018SR	Plantage Parklaan	
+node	2742996045	52.3661497	4.9131288	Groote Museum				museum	41A	1018DC	Plantage Middenlaan	
+node	2743197717	52.3701460	4.9292868	Sprezzatura				wine_shop	91	1018PD	Czaar Peterstraat	
+node	2743546984	52.3701447	4.9121612	De Bakker van Oost				bakery	6	1018AB	Kadijksplein	
+node	2744201183	52.3795085	4.8971731	ibis Amsterdam Centre				hotel	49	1012AB	Stationsplein	
+node	2745440143	52.3844164	4.8948797	Comedy Café				theatre	89	1013MM	IJdok	
+node	2745485742	52.3842727	4.8887335	Salon De IJzerstaven				theatre	10	1013LE	Bickersgracht	
+node	2754629497	52.3568180	4.9287396	De Bakkerszonen				bakery	48		Land van Cocagneplein	
+node	2788282388	52.3908091	4.8766285	Polanentheater				theatre	174	1013WC	Polanenstraat	
+node	2788448908	52.3858309	4.8746448	De Bakkerswinkel				bakery	1	1014DA	Polonceau-kade	
+node	2788449110	52.3860704	4.8740538	Radio Radio				nightclub	3	1014DB	Pazzanistraat	
+node	2793323057	52.3802962	4.8205734	Şerifoğlu				bakery	115	1063JN	Slotermeerlaan	
+node	2793323781	52.3806264	4.8201358	Şerifoğlu Afhaalwinkel				bakery	15	1063NZ	Bernard Loderstraat	
+node	2793388999	52.3784810	4.7954894	B&B Amsterdam De Springer				hotel	14	1067LH	Jan Springerhof	
+node	2793729761	52.3786188	4.8206519	XO Hotels Blue Square				hotel	80	1064HD	Slotermeerlaan	
+node	2793838056	52.3720548	4.8363406	The Social Hub				hotel	4	1061AG	Van de Sande Bakhuijzenstraat	
+node	2795366032	52.3565601	4.8276419	Anfa				bakery	191	1065JA	Johan Huizingalaan	
+node	2795372161	52.3569478	4.8402664	King's Court				hotel	4	1062EB	Delflandlaan	
+node	2797096632	52.3583922	4.8020397	Boulangerie Marrakech				bakery	57	1068EZ	Tussen Meer	
+node	2797335853	52.3572245	4.7960582	Metalsa				bakery	211	1069DN	Tussen Meer	
+node	2797338841	52.3565247	4.7927059	Hoeve				bakery	333	1069DR	Tussen Meer	
+node	2808307677	52.3412140	4.7936153	IJshoeve Sloten				ice_cream	1335	1066CM	Sloterweg	
+node	2808307704	52.3417808	4.8250255	Hotel Artemis Amsterdam				hotel	2	1066EP	John M. Keynesplein	
+node	2808354065	52.3494786	4.8278193	IJskoud de Beste				ice_cream	627	1066VC	Johan Huizingalaan	
+node	2808939168	52.3819502	4.8697469	Kempenaerstudio				theatre	11B	1051CJ	De Kempenaerstraat	
+node	2808995919	52.3821712	4.8785639	Westerpark Home				hotel	1B-1	1052BJ	Tweede Nassaustraat	
+node	2808999569	52.3837020	4.8709232	Clifford Studio				theatre	38	1051GV	Cliffordstraat	
+node	2809007327	52.3830875	4.8763937	Louf Westerpark				bakery	96-H	1051AK	De Wittenkade	
+node	2809209029	52.3673923	4.8717919	Brioche				bakery	164-H	1053LC	Bilderdijkstraat	
+node	2809222376	52.3681255	4.8748780	The Genius Worstenbrood				bakery	30-1	1053DV	Kinkerstraat	
+node	2809223508	52.3713333	4.8714645	IJscuypje				ice_cream	30-H	1052NE	De Clercqstraat	
+node	2809423773	52.3616968	4.8784757	Owl Hotel				hotel	1	1054EV	Roemer Visscherstraat	
+node	2809426091	52.3649204	4.8777780	Hotel Jupiter				hotel	14	1054CJ	Tweede Helmersstraat	
+node	2809439889	52.3642062	4.8783553	Leonardo Hotel Amsterdam				hotel	387	1054AE	Nassaukade	
+node	2809440843	52.3650660	4.8781874	Hotel d'Amsterdam				hotel	4	1054CH	Tweede Helmersstraat	
+node	2809443951	52.3611389	4.8780228	Stayokay Amsterdam Vondelpark				hotel	5	1054GA	Zandpad	
+node	2809444844	52.3673838	4.8730470	Mano Bakery				bakery	51-H	1053DE	Kinkerstraat	
+node	2809448155	52.3630852	4.8794581	Hotel NH Amsterdam Leidseplein				hotel	7	1054ES	Stadhouderskade	
+node	2809522183	52.3817896	4.8793346	Sweets Hotel Kattenslootbrug				hotel	50	1052CN	Nassaukade	
+node	2809667105	52.3741461	4.8744200	Salvo Italian Bakehouse				bakery	9-H	1052LA	Tweede Hugo de Grootstraat	
+node	2809771472	52.3658137	4.8673991	MultiVlaai				bakery	173A	1053DP	Kinkerstraat	
+node	2809961090	52.3636724	4.8672486	LAB111				cinema	111	1054PD	Arie Biemondstraat	
+node	2809964354	52.3649396	4.8733328	Amadi Park Hotel				hotel	26G	1054BR	Eerste Constantijn Huygensstraat	
+node	2809966844	52.3636907	4.8704445	Amsterdams Theaterhuis				theatre	54	1054SP	Marius van Bouwdijk Bastiaansestraat	
+node	2810048130	52.3616199	4.8589219	B&B Canaliscious				hotel	287-3	1054ZV	Jacob van Lennepkade	
+node	2810049244	52.3600780	4.8638139	Under the Grapevine				wine_shop	424	1054JT	Overtoom	
+node	2810111108	52.3622258	4.8740066	Miuz Gelato Artigianale				ice_cream	117	1054HE	Overtoom	
+node	2810154193	52.3590502	4.8610662	Suite Vondelpark				hotel	421	1054JR	Overtoom	
+node	2812163447	52.3748916	4.8621853	Plooij Brood en Banket				bakery	71	1056BJ	Jan van Galenstraat	
+node	2812759265	52.3767840	4.9376626	Bakkerswinkel Neeltje				bakery	2	1019LL	KNSM-laan	
+node	2814031336	52.3692817	4.8517971	Bakkerij Dekker				bakery	2	1057CB	Mercatorplein	
+node	2814036873	52.3689319	4.8519341	Chocolate Heaven				bakery	298-H	1057DK	Hoofdweg	
+node	2814045568	52.3695227	4.8544092	Ulmus bakkerij				bakery	7	1057CD	Cabralstraat	
+node	2814127464	52.3711602	4.8579274	Grapedistrict				wine_shop	21-H	1057BL	Jan Evertsenstraat	
+node	2814558923	52.3576556	4.8507190	Belfort				hotel	53	1058GN	Surinameplein	
+node	2814628440	52.3524929	4.8558600	Grapedistrict				wine_shop	182	1075XR	Amstelveenseweg	
+node	2814628809	52.3542912	4.8540330	Teatro Munganga				theatre	27-1	1075VP	Schinkelhavenstraat	
+node	2814629528	52.3507109	4.8533275	Mensink				bakery	55	1075SE	Zeilstraat	
+node	2816113506	52.3534283	4.8560666	Linnick				bakery	75-H	1075VV	Amstelveenseweg	
+node	2816113584	52.3538869	4.8575260	Hotel Central Park				hotel	9	1075BT	Waldeck Pyrmontlaan	
+node	2816177735	52.3530641	4.8631042	Bâtard				wine_shop	143-H	1075CM	Koninginneweg	
+node	2816241086	52.3532386	4.8638801	Simon Meijssen				bakery	135-3	1075CL	Koninginneweg	
+node	2816243148	52.3537315	4.8655914	Apple Inn				hotel	93	1075CJ	Koninginneweg	
+node	2816316894	52.3562619	4.8707435	de Gouden ton				wine_shop	158-H	1071HS	Willemsparkweg	
+node	2816318158	52.3554548	4.8691381	The Neighbour's Magnolia				hotel	205	1071HB	Willemsparkweg	
+node	2816334295	52.3779694	4.9128862	Bimhuis				theatre	3	1019BR	Piet Heinkade	
+node	2816336877	52.3741073	4.9380862	Grapedistrict				wine_shop	1286	1019CZ	Veemkade	
+node	2816344537	52.3760018	4.9275854	Mezrab				theatre	576	1019BL	Veemkade	
+node	2816348371	52.3776269	4.9163299	IJ-toren				museum	55	1019GM	Piet Heinkade	
+node	2816348372	52.3782711	4.9131079	Muziekgebouw				theatre	1	1019BR	Piet Heinkade	
+node	2816348373	52.3779207	4.9140352	Mövenpick Hotel				hotel	11	1019BR	Piet Heinkade	
+node	2816381798	52.3578199	4.8777899	Pasteuning				wine_shop	11-1	1071GN	Willemsparkweg	
+node	2816383268	52.3592071	4.8763609	City Garden				hotel	162	1071CH	Pieter Cornelisz. Hooftstraat	
+node	2816384342	52.3558162	4.8777723	De Bedstee				hotel	25	1071LH	Jan Willem Brouwersstraat	
+node	2816384677	52.3558449	4.8757350	Omega Hotel				hotel	33	1071KG	Jacob Obrechtstraat	
+node	2816385852	52.3567767	4.8775926	Hotel Verdi				hotel	9	1071LA	Wanningstraat	
+node	2816414702	52.3591278	4.8801418	Hotel Van Gogh				hotel	5	1071CW	Van de Veldestraat	
+node	2816414760	52.3603102	4.8813227	AmsterHome				hotel	63-2	1071BN	Pieter Cornelisz. Hooftstraat	
+node	2816415426	52.3611878	4.8816366	Hotel Vossius Vondelpark				hotel	8	1071AB	Vossiusstraat	
+node	2816504554	52.3587165	4.8819619	Moco Museum				museum	20	1071DE	Honthorststraat	
+node	2816519654	52.3558766	4.8814635	Museum Square View B&B				hotel	12-2	1071EA	Gabriël Metsustraat	
+node	2816542919	52.3521524	4.8849258	Sabor de Maria				bakery	60	1071VL	Roelof Hartstraat	
+node	2816826732	52.3514296	4.8720120	Hilton Amsterdam				hotel	138	1077BG	Apollolaan	
+node	2816828447	52.3514371	4.8730153	Toomler				theatre	2	1077BL	Breitnerstraat	
+node	2816833875	52.3481185	4.8768109	Van Vessem				bakery	64-H	1077JL	Beethovenstraat	
+node	2816834707	52.3511798	4.8740022	Bilderberg Garden Hotel				hotel	7	1077BJ	Dijsselhofplantsoen	
+node	2816879900	52.3493539	4.8778401	BBrood!				bakery	17-H	1077HL	Beethovenstraat	
+node	2816880586	52.3491285	4.8776657	B.J. de Logie				wine_shop	27	1077HM	Beethovenstraat	
+node	2816930731	52.3462820	4.8679244	Le Fournil de Sébastien				bakery	119	1077CW	Olympiaplein	
+node	2816952747	52.3460777	4.8664298	Grapedistrict				wine_shop	162	1076AM	Olympiaplein	
+node	2816952922	52.3454180	4.8631799	Latortadicamilla - Pastry & Coffee				bakery	2-H	1076LJ	Amazonenstraat	
+node	2817453369	52.3556420	4.8889371	Layers Bakery & Deli				bakery	32	1072CH	Saenredamstraat	
+node	2817455097	52.3563253	4.8897961	The Fabulous Suite				hotel	57-1	1072XB	Daniël Stalpertstraat	
+node	2817455205	52.3563343	4.8897960	The Superstay Boutique guestroom				hotel	57-3	1072XB	Daniël Stalpertstraat	
+node	2817455279	52.3551639	4.8872845	Rembrand & Vermeer				hotel	6-3	1072VP	Gerard Doustraat	
+node	2817455678	52.3581317	4.8897611	Aston City Hotel				hotel	68	1072AD	Stadhouderskade	
+node	2817456038	52.3579643	4.8905557	Blossoms City Hotel				hotel	76	1072AE	Stadhouderskade	
+node	2817508090	52.3561421	4.8934810	Craft Coffee & Pastry				bakery	103A	1073VS	Gerard Doustraat	
+node	2817511708	52.3560778	4.8940200	B&B Felix				hotel	146	1073VX	Gerard Doustraat	
+node	2817515136	52.3562678	4.8924491	Wijnhandel Boelen				wine_shop	48	1072NV	Eerste Van der Helststraat	
+node	2817515795	52.3578404	4.8917840	Heineken Experience				museum	78	1072AE	Stadhouderskade	
+node	2817535715	52.3557685	4.9006920	Grapedistrict				wine_shop	59-63	1074AC	Van Woustraat	
+node	2817535974	52.3579594	4.9021726	MAX Hotel				hotel	7	1074BK	Hemonystraat	
+node	2817556653	52.3563210	4.8973610	Waldo				bakery	14	1073CM	Eerste Sweelinckstraat	
+node	2817557910	52.3560446	4.8961646	Rise Bakery				bakery	208-H	1073BM	Albert Cuypstraat	
+node	2817558644	52.3568986	4.8991887	The Market Retreat				hotel	276-2	1073BR	Albert Cuypstraat	
+node	2817558988	52.3562236	4.8999349	Mr. Nata				bakery	48A	1073LM	Van Woustraat	
+node	2817558996	52.3551543	4.8934352	BBrood				bakery	49-H	1073AD	Eerste Van der Helststraat	
+node	2817559452	52.3552555	4.9006913	Vlaamsch Broodhuys				bakery	78A	1073LP	Van Woustraat	
+node	2817613121	52.3547431	4.8905626	Tiramizoetje				bakery	65-H	1072LC	Ferdinand Bolstraat	
+node	2817613855	52.3546770	4.8933928	Casa Infante				ice_cream	78-H	1072NZ	Eerste Van der Helststraat	
+node	2817630058	52.3517740	4.8912093	Britton's				bakery	168-H	1072LT	Ferdinand Bolstraat	
+node	2817630271	52.3512633	4.8912246	Anook Bakehouse				bakery	182-H	1072LV	Ferdinand Bolstraat	
+node	2817630451	52.3521728	4.8877293	Vice Versa				theatre	206-H	1072GC	Ceintuurbaan	
+node	2817708893	52.3525126	4.8936257	Bicycle Hotel				hotel	123	1072SV	Van Ostadestraat	
+node	2817709969	52.3526288	4.8946890	Massimo Gelato				ice_cream	147-H	1072SW	Van Ostadestraat	
+node	2817713283	52.3528964	4.8931108	Bakkerij Mater				bakery	320-H	1072GM	Ceintuurbaan	
+node	2817713466	52.3486193	4.8931991	Hotel Okura Amsterdam				hotel	333	1072LH	Ferdinand Bolstraat	
+node	2817716426	52.3516464	4.8944872	Iambe				bakery	6-H	1072PH	Van der Helstplein	
+node	2817717137	52.3522950	4.8918077	easyHotel				hotel	97	1072ST	Van Ostadestraat	
+node	2817777061	52.3516544	4.8951468	Drankerij				wine_shop	13-H	1073AR	Van der Helstplein	
+node	2817882103	52.3513383	4.9030763	Bettina Bakt				bakery	188A	1073LZ	Van Woustraat	
+node	2817926743	52.3457415	4.8906778	Venetië IJs				ice_cream	68	1078GM	Scheldestraat	
+node	2818005945	52.3433728	4.8959578	De wijnimport van Arrebol				wine_shop	134	1078HP	Maasstraat	
+node	2818009898	52.3421122	4.8932424	Scandinavian Embassy				bakery	87	1078GZ	Europaplein	
+node	2818010330	52.3444423	4.8951507	Bakkerij van Vessem				bakery	90	1078HM	Maasstraat	
+node	2818108619	52.3465006	4.9049102	Yoyo's Ice Corner				ice_cream	90-H	1078PS	Vrijheidslaan	
+node	2818339689	52.3424628	4.9063721	Remko's brood & taartjes				bakery	176	1079HS	Rijnstraat	
+node	2818340233	52.3423193	4.9064323	IJspret				ice_cream	184	1079HS	Rijnstraat	
+node	2818607017	52.3351550	4.8885288	Holiday Inn				hotel	2	1083HJ	De Boelelaan	
+node	2818621069	52.3337092	4.8886519	Novotel				hotel	10	1083AD	Europaboulevard	
+node	2818784950	52.3257846	4.8749851	Broodhuys				bakery	171	1082ED	Kastelenstraat	
+node	2818828508	52.3310433	4.8788515	Jongejans				bakery	178	1082DC	Van Leijenberghlaan	
+node	2818829656	52.3309154	4.8788870	MultiVlaai				bakery	212	1082DC	Van Leijenberghlaan	
+node	2818885771	52.3358672	4.8745900	Crowne Plaza Amsterdam-South				hotel	101	1082MT	George Gershwinlaan	
+node	2818966808	52.3314626	4.8682737	Peruvian Sweetness				bakery	30	1081AA	Buitenveldertselaan	
+node	2822575476	52.3662535	4.8597935	Hotel Not Hotel				hotel	34	1057KH	Piri Reisplein	
+node	2825255502	52.3594622	4.9127109	Badhuistheater				theatre	28	1091AT	Boerhaaveplein	
+node	2825263165	52.3545185	4.9130107	The Social Hub				hotel	129	1091GL	Wibautstraat	
+node	2826144988	52.3619240	4.9228240	Hotel V				hotel	2C	1092CK	Linnaeusstraat	
+node	2826197065	52.3500021	4.9185533	Hotel Casa Amsterdam				hotel	4	1097BC	Eerste Ringdijkstraat	
+node	2826837496	52.3625290	4.9259376	Gunay Lunchroom				bakery	127	1093GB	Eerste Van Swindenstraat	
+node	2826852254	52.3632214	4.9292821	Bureau Wijn Oost				wine_shop	469	1093GB	Eerste Van Swindenstraat	
+node	2827516555	52.3638979	4.9374812	IJscuypje				ice_cream	131-H	1094HE	Javastraat	
+node	2827521116	52.3653615	4.9355026	Stayokay Amsterdam Oost				hotel	21	1094CC	Timorplein	
+node	2827527361	52.3635158	4.9331798	Rozana3				bakery	36-H	1094HJ	Javastraat	
+node	2827528318	52.3626536	4.9334439	Marijke's guestroom				hotel	37-H	1094KB	Eerste Atjehstraat	
+node	2827533950	52.3634514	4.9354047	Bakkers van Oost				bakery	42	1094NE	Sumatrastraat	
+node	2827539581	52.3635869	4.9341406	Tugra Baklava				bakery	60-H	1094HK	Javastraat	
+node	2827632034	52.3576387	4.9303338	Q-factory hotel				hotel	1	1093NE	Atlantisplein	
+node	2827640554	52.3584672	4.9266459	Baking Lab				bakery	99-H	1093EL	Linnaeusstraat	
+node	2829429499	52.3544708	4.9315787	Pieksman wijnen				wine_shop	19	1098BV	Hogeweg	
+node	2830230537	52.3479487	4.9393048	Club LV				nightclub	144	1097BV	Middenweg	
+node	2833777347	52.3748977	4.8968197	XO Hotels City Centre				hotel	11-19	1012JT	Beursstraat	
+node	2839353188	52.3405924	4.9436754	De Lekkernij				bakery	157	1097VK	Brinkstraat	
+node	2839358054	52.3460841	4.9383072	Tot Zover				museum	124	1097GA	Kruislaan	
+node	2842363742	52.3546929	5.0060376	SWEETS				hotel	1051	1087HM	Bert Haanstrakade	
+node	2842389219	52.3593241	4.9886858	Amadi Panorama Hotel				hotel	539	1087BE	IJburglaan	
+node	2842392093	52.3585326	4.9902763	Bakker Jongejans				bakery	653	1087BS	IJburglaan	
+node	2842396436	52.3557577	4.9973540	Marbless Inn				hotel	849	1087GZ	Maria Austriastraat	
+node	2842798318	52.3560894	4.9916703	M&M Bed&Bubbles				hotel	25	1087CD	Zwanebloemlaan	
+node	2842799455	52.3548607	4.9924446	Urban Oasis				hotel	75	1087ER	Mattenbiesstraat	
+node	2842843081	52.3610913	4.9755155	Vrijburcht				theatre	143	1086XZ	Jan Olphert Vaillantlaan	
+node	2846669881	52.4173411	4.8930228	De Lekkere Dingen Bakker				bakery	39	1035EH	Molenwijk	
+node	2846850141	52.4129289	4.8904283	Bakkerij Isken				bakery	1	1033EJ	Zonneplein	
+node	2846865389	52.4146225	4.8841295	De Lekkere Dingen Bakker				bakery	6	1033AZ	Mercuriusplein	
+node	2847159974	52.3911937	4.9040367	Nxt Museum				museum	22	1031HP	Asterweg	
+node	2847182273	52.3922149	4.9109738	NH Amsterdam Noord				hotel	21	1031XP	Distelkade	
+node	2847286477	52.4082182	4.9160985	De Lekkere Dingen Bakker				bakery	293	1034CR	Bezaanjachtplein	
+node	2847346645	52.3975425	4.9229063	Klavergeluk				hotel	218	1025WD	Buiksloterdijk	
+node	2847773714	52.4110498	4.9226031	Stichting Theaterstraat				theatre	9	1034PX	Parlevinker	
+node	2848272744	52.3925866	4.9549173	De Lekkere Dingen Bakker				bakery	266	1024NB	Waterlandplein	
+node	2848300886	52.3979130	4.9373895	Kwekkeboom				bakery	152	1025EZ	Buikslotermeerplein	
+node	2848305285	52.3978555	4.9413312	MultiVlaai				bakery	531	1025XH	Buikslotermeerplein	
+node	2848407329	52.3906767	4.9442058	Oh là là, Charlotte!				bakery	26	1023BD	Purmerplein	
+node	2848471263	52.3908918	4.9252532	Sjoerd van Willes				bakery	4-H	1025LN	Nieuwendammerdijk	
+node	2848472228	52.3908919	4.9252530	Sjoerd van Willes & Zonen				bakery	4-1	1025LN	Nieuwendammerdijk	
+node	2848620129	52.3905469	4.9243082	IJssalon IJskoud de Beste				ice_cream	331-H	1022AL	Meeuwenlaan	
+node	2848657844	52.3861828	4.9185158	Bakkerij Aysen				bakery	35	1021CN	Ganzenweg	
+node	2848701657	52.3842302	4.9134102	Hotel Isis				hotel	17	1021GS	Spreeuwenpark	
+node	2848703884	52.3832782	4.9134938	Bakkerij Noord				bakery	39-H	1021HS	Meeuwenlaan	
+node	2848744222	52.3823943	4.9197302	Likeminds				theatre	203	1021KP	Gedempt Hamerkanaal	
+node	2848801798	52.3881877	4.9260059	Museum Amsterdam Noord				museum	28A	1022AD	Zamenhofstraat	
+node	2848931406	52.3774609	4.9886307	De Durgerdam Boutique Hotel				hotel	73	1026CB	Durgerdammerdijk	
+node	2848957700	52.3935767	4.9943182	Hotel-Cafe de Zwaan				hotel	70	1028BR	Dorpsweg Ransdorp	
+node	2849029537	52.3961491	4.9958693	In 't Hooi				hotel	11	1028BH	Bloemendalergouw	
+node	2849029547	52.3963947	4.9962126	SKAAP				hotel	13	1028BH	Bloemendalergouw	
+node	2849033030	52.3952674	4.9923666	Gypsy Waggon				hotel	51	1028AX	Nieuwe Gouw	
+node	2860038572	52.3147082	5.0291724	Hogewey Theater				theatre				
+node	2860106152	52.3040513	5.0497252	De Vriendschap				museum	11a	1381GR	Utrechtseweg	
+node	2860109364	52.3060058	5.0413463	Banketbakkerij J.J. Wesselman				bakery	23	1381BX	Breedstraat	
+node	2860109374	52.3088568	5.0398172	City of Wesopa				theatre	23	1382AG	Herengracht	
+node	2860110211	52.3073329	5.0400126	Wijnhandel Petit Clos				wine_shop	28	1381CC	Nieuwstad	
+node	2860111090	52.3088566	5.0383752	Hart van Weesp				hotel	35	1382AH	Herengracht	
+node	2860111285	52.3071532	5.0431853	Weesper Automaten Kabinet				museum	37	1381XA	Middenstraat	
+node	2860111571	52.3067989	5.0428530	Museum Weesp				museum	41	1381BB	Nieuwstraat	
+node	2860111578	52.3082455	5.0409832	Nelis' IJssalon				ice_cream	41	1381AZ	Slijkstraat	
+node	2860112534	52.3082570	5.0407750	Bakkerij Abbekerk				bakery	45	1381AZ	Slijkstraat	
+node	2860113741	52.3064676	5.0413832	Bakkerij Cor Mühl				bakery	64	1381CD	Nieuwstad	
+node	2862442980	52.3000735	4.9638747	De Lekkere Dingen Bakker				bakery	8	1106LN	Holendrechtplein	
+node	2862569235	52.3158723	4.9774797	De Lekkere Dingen Bakker				bakery	1253	1104SE	Karspeldreef	
+node	2862571795	52.3215356	4.9769913	Bijlmermuseum				museum	38	1103GH	Grubbehoeve	
+node	2862656078	52.2924413	4.9444485	Fletcher Hotel				hotel	50	1105AT	Schepenbergweg	
+node	2862834837	52.3152687	4.9536397	Hostelle				hotel	395	1102DK	Bijlmerplein	
+node	2862837964	52.3151176	4.9547368	De Lekkere Dingen Bakker				bakery				
+node	2862916256	52.3131781	4.9448760	easyHotel Amsterdam Arena Boulevard				hotel	129	1101DM	Johan Cruijff Boulevard	
+node	2862917382	52.3069983	4.9483441	Club Jack				nightclub	20	1101CD	Hogehilweg	
+node	2862920734	52.3123633	4.9457053	Pathé Arena				cinema	600	1101DS	Johan Cruijff Boulevard	
+node	2862920743	52.3122434	4.9473049	De Broodzaak				bakery	612	1101DS	Johan Cruijff Boulevard	
+node	2862920761	52.3094823	4.9419947	Holiday Inn Express Amsterdam Arena Towers				hotel	66	1101BE	Hoogoorddreef	
+node	2895258483	52.3675424	4.8683391	Hotel De Hallen				hotel	47	1053AT	Bellamyplein	
+node	2917254743	52.3549625	4.9219343	Cave de l'Est				wine_shop				
+node	2946565282	52.3751963	4.9002365	Hotel The Globe				hotel		1012EH	Oudezijds Voorburgwal	
+node	2946586825	52.3636183	4.8881693	Hans Brinker				hotel	138	1017GR	Kerkstraat	
+node	2992748633	52.3784464	4.8963954	A-Train Hotel				hotel	23		Prins Hendrikkade	
+node	3008634445	52.3310551	4.8521378	Zuiver Hotel & Wellness				hotel	8	1081KH	Koenenkade	
+node	3050596750	52.3669284	4.8899331	The Bakery Company				bakery	488	1017AW	Singel	
+node	3083675088	52.3537421	4.8813928	Simon Meijssen				bakery				
+node	3112527570	52.3631979	4.8897058	De Toverknol				theatre	174		Kerkstraat	
+node	3156533148	52.3823908	4.9201231	Dansmakers				theatre				
+node	3157298094	52.3773406	4.9320970	Einde van de Wereld				theatre				
+node	3181722602	52.3613870	4.8643725	Annette's Bed & Breakfast				hotel	76-H	1054VE	Brederodestraat	
+node	3246685942	52.3758740	4.8926698	Moussaïque				bakery	88	1012SE	Nieuwezijds Voorburgwal	
+node	3303780672	52.3771846	4.8965294	Sweet Bakery				ice_cream				
+node	3306167416	52.3737964	4.9387238	IJscuypje				ice_cream				
+node	3363208775	52.3801989	4.8932881	B&B Barangay				hotel	15	1013GG	Droogbak	
+node	3373237626	52.3642580	4.8993530	Deutsche Seemannsheim Amsterdam Guesthouse Keizersgracht				hotel	733	1017DZ	Keizersgracht	
+node	3404634796	52.3590276	4.9027352	Hotel Iris				hotel	17	1017WV	Sarphatikade	
+node	3414542008	52.3620918	4.8945086	Prinsengracht Hotel				hotel	1015	1017KN	Prinsengracht	
+node	3458361045	52.3766822	4.8963458	The Flying Pig Downtown				hotel	100	1012MR	Nieuwendijk	
+node	3458361051	52.3750882	4.8946088	Amorino				ice_cream				
+node	3518116394	52.3906788	4.8374505	Meininger Hotel Amsterdam City West				hotel	1-67	1043DR	Orlyplein	
+node	3523348480	52.3527190	4.8617802	Hotel Wilhelmina				hotel	169	1075CN	Koninginneweg	
+node	3635106190	52.4000583	4.8885168	Stoom				hotel	6	1033RE	NDSM-pier	
+node	3660746348	52.3579615	4.9007196	Ibis Styles Amsterdam City				hotel	135	1074AZ	Stadhouderskade	
+node	3674473264	52.3780697	4.8965820	Ibis Styles - Amsterdam Central Station				hotel	10	1012TP	Martelaarsgracht	
+node	3685683067	52.3630251	4.8858418	Apartment Vermeer				hotel				
+node	3686282980	52.3097830	4.9464337	Courtyard Amsterdam Arena Atlas				hotel	1	1101BA	Hoogoorddreef	
+node	3694922528	52.3706116	4.8885734	Estheréa				hotel	303	1012WJ	Singel	
+node	3725631110	52.3512350	4.8411625	XO Hotel Couture				hotel	15		Delflandlaan	
+node	3769314876	52.3712304	4.8977104	Walenpoortje				museum				
+node	3801797662	52.3557711	4.9257470	MAS Atelier				bakery	33		Pretoriusstraat	
+node	3833995606	52.3761695	4.8945140	Inntel Hotels Amsterdam Centre				hotel	19	1012PV	Nieuwezijds Kolk	
+node	3855419857	52.3538866	4.8818760	Arnold Cornelis				bakery	93		Van Baerlestraat	
+node	3913074547	52.3597777	4.8912409	Simon Meijssen				bakery	5	1017HT	Nieuwe Vijzelstraat	
+node	3913078948	52.3616566	4.8918041	Patisserie Holtkamp				bakery	15	1017HM	Vijzelgracht	
+node	3913078949	52.3612322	4.8916459	Harts Wijnhandel				wine_shop	27	1017HN	Vijzelgracht	
+node	3915276957	52.3600940	4.8820860	Max Brown Hotel Museum Square				hotel	49-46		Jan Luijkenstraat	
+node	3942354213	52.3456292	4.8255446	Radion				nightclub	1	1066EA	Louwesweg	
+node	3974788765	52.3846706	4.8643022	Banksy museum				museum	8	1051DD	Van Slingelandtplein	
+node	4051951351	52.3577632	4.8738348	Hotel Atlas Vondelpark				hotel	64	1071GK	Van Eeghenstraat	
+node	4150447290	52.3595541	4.8809802	Aalders				hotel	13		Jan Luijkenstraat	
+node	4153674789	52.3841845	4.9036707	ClinkNoord				hotel	3	1031KV	Badhuiskade	
+node	4212536379	52.3769100	4.8976527	Hotel Neutraal				hotel				
+node	4212657878	52.3741929	4.8941969	Délifrance				bakery				
+node	4244295087	52.3712913	4.9346923	Hampton by Hilton				hotel	188-196	1019AZ	Panamalaan	
+node	4249154720	52.3907384	4.9143948	De Bakkerszonen				bakery	113	1031AD	Mosveld	
+node	4266073401	52.3647600	4.8843948	De Uitkijk				cinema	452	1017KE	Prinsengracht	
+node	4267840559	52.3761182	4.8994627	Hotel De Koopermoolen				hotel	5-9	1012HT	Warmoesstraat	
+node	4267886742	52.3753045	4.8981906	Greenhouse Effect Hotel				hotel	55	1012HW	Warmoesstraat	
+node	4267980009	52.3749249	4.8976286	Hostel Easy-Stay				hotel	75	1012HX	Warmoesstraat	
+node	4294260140	52.3752120	4.8615994	Selma's				bakery				
+node	4314797192	52.3578319	4.8565589	Conscious Hotel Vondelpark				hotel				
+node	4356201546	52.3788703	4.8921727	Max Brown Hotel				hotel	13-19		Herengracht	
+node	4360169257	52.3692824	4.8951018	Gasthuispoort				museum				
+node	4362812617	52.3611910	4.8721123	Levend Paardenmuseum				museum	140	1054GT	Vondelstraat	
+node	4383681597	52.3668906	4.9126888	Micropia				museum	38-40	1018CZ	Plantage Kerklaan	
+node	4396181738	52.3747107	4.8733407	Warme bakker Westerbos				bakery	4-H	1052KW	Hugo de Grootplein	
+node	4399403590	52.3725490	4.8962283	The Bulldog				hotel	220	1012GJ	Oudezijds Voorburgwal	
+node	4412151625	52.3740880	4.8965775	Durty Nellys Inn				hotel	115-117	1012JA	Warmoesstraat	
+node	4417831145	52.3953285	4.8773846	Studio H67				theatre	67-E-1	1013BD	Haparandaweg	
+node	4431014716	52.3836598	4.9024844	Shelter				nightclub	3	1031KS	Overhoeksplein	
+node	4431014725	52.3837412	4.9021368	SiR ADAM				hotel	7	1031KS	Overhoeksplein	
+node	4434680911	52.3834129	4.9289320	FC Hyena				cinema	24	1021KB	Aambeeldstraat	
+node	4449763691	52.3474388	4.8811604	Xaviera's Happy House				hotel	17	1077RV	Stadionweg	
+node	4453950322	52.3726762	4.8893099	W				hotel				
+node	4453950324	52.3727483	4.8898462	W Amsterdam				hotel	175	1012VN	Spuistraat	
+node	4454080672	52.3743858	4.8900649	Hans Egsdorf				bakery	124	1012VB	Spuistraat	
+node	4457150327	52.3655242	4.9088495	Luther Museum Amsterdam				museum	570	1018VG	Nieuwe Keizersgracht	
+node	4457838804	52.3346074	4.8636531	VU Griffioen				theatre	1111	1081HV	De Boelelaan	
+node	4459777199	52.3668213	4.8685964	Filmhallen				cinema	12	1053RT	Hannie Dankbaarpassage	
+node	4486127164	52.3611396	4.8935740	Citadines Canal Amsterdam				hotel	46	1017TV	Noorderstraat	
+node	4489495361	52.3763525	4.9020334	Voyagers				hotel	2	1012BH	Geldersekade	
+node	4493496259	52.3761472	4.8999848	Sint Olofskapel				museum				
+node	4494581366	52.3759303	4.9017413	Mauro Mansion				hotel	16	1012BH	Geldersekade	
+node	4500739326	52.3662281	4.8913090	Club NYX				nightclub	42	1017BM	Reguliersdwarsstraat	
+node	4515458402	52.3864470	4.9091118	Sweet Dreamz				hotel	2	1031GG	Meidoornweg	
+node	4518913689	52.3707139	4.8788140	De Toneelmakerij				theatre	99C	1016RJ	Lauriergracht	
+node	4548194081	52.3692835	4.8840074	The Dylan				hotel	384	1016GB	Keizersgracht	
+node	4562247261	52.3693921	4.8946812	Huis aan 3 grachten				museum				
+node	4563246656	52.3399222	4.8928792	The Upside Down social media museum				museum	5	1079PC	Europaboulevard	
+node	4563246672	52.3386013	4.8928920	Motel One				hotel	23	1079PC	Europaboulevard	
+node	4589491556	52.3787574	4.8920560	Herengracht 21				hotel	21		Herengracht	
+node	4594648817	52.3745071	4.9376457	Odessa				nightclub	259	1019CZ	Veemkade	
+node	4596103961	52.3317604	4.8775348	Element Amsterdam				hotel	577	1082LD	Arent Janszoon Ernststraat	
+node	4609693622	52.3322420	4.8912935	Amstelpark				park			Europaboulevard	
+node	4617940749	52.3752244	4.9486665	B&B de Dageraad				hotel				
+node	4623664043	52.3488716	4.8851436	Apollo Hotel Amsterdam				hotel	2	1077BA	Apollolaan	
+node	4623898321	52.3941460	4.9229781	de Tanker				theatre	15	1022BN	Nieuwe Leeuwarderweg	
+node	4638898363	52.4134517	4.8913316	Zonnehuis				theatre	30	1033EK	Zonneplein	
+node	4639822553	52.3847489	4.8681920	Windketel				hotel				
+node	4656657679	52.4013386	4.8746651	Residence Inn by Marriott Amsterdam Houthavens				hotel	177	1013AP	Danzigerkade	
+node	4656657682	52.4013587	4.8749976	Moxy Amsterdam Houthavens				hotel	175	1013AP	Danzigerkade	
+node	4672250949	52.3739231	4.8916924	Nieuwe Kerk				museum	12	1012NP	Dam	
+node	4686769543	52.4018227	4.9163471	Buiksloterkerk				theatre				
+node	4712834212	52.3627475	4.8641644	BBrood!				bakery	115	1054MD	Jan Pieter Heijestraat	
+node	4714925402	52.3442691	4.8572075	Vlaamsch Broodhuys				bakery				
+node	4715157543	52.3739131	4.8992098	Erotisch Museum				museum	54	1012DP	Oudezijds Achterburgwal	
+node	4716327833	52.3830202	4.8780599	Zaal 100				theatre	100	1052BA	De Wittenstraat	
+node	4732814818	52.3597616	4.8625595	Chabrol				wine_shop	444-446	1054JW	Overtoom	
+node	4734528821	52.3709981	4.8980255	Oost-Indisch Huis				museum				
+node	4771444718	52.3854514	4.8334586	Amsterdam Teleport Hotel				hotel	3-5	1043CE	Heathrowstraat	
+node	4785073307	52.3771503	4.8914370	The Blue Sheep B&B				hotel	3	1015AP	Korsjespoortsteeg	
+node	4811918135	52.3435288	4.8574267	Twenty Eight				hotel	260	1076CK	Stadionplein	
+node	4831331895	52.3842002	4.9023290	This is Holland				museum	51	1031KS	Overhoeksplein	
+node	4851205229	52.3747507	4.8801095	Mr Jordaan				hotel	102		Bloemgracht	
+node	4866454999	52.3739617	4.8959920	Amsterdam Exchange Experience				museum	5	1012JW	Beursplein	
+node	4866612480	52.3751178	4.8984157	Dolce & Gelato				ice_cream				
+node	4866685841	52.3749805	4.8992709	Hotel Vijaya				hotel				
+node	4866733949	52.3736461	4.8989754	Red Light Secrets				museum	60	1012DP	Oudezijds Achterburgwal	
+node	4897994926	52.3482037	4.8773852	Hampshire Hotel Beethoven				hotel	43	1077HN	Beethovenstraat	
+node	4907393344	52.3622664	4.8640962	Hotel Heye 130				hotel	130		Jan Pieter Heijestraat	
+node	4909411075	52.3678921	4.8862198	Grachtenhuis				museum	386	1016CJ	Herengracht	
+node	4909653524	52.3648164	4.8570411	Bakker Dekker				bakery				
+node	4911092859	52.3331949	4.9148668	Van der Valk Hotel Amsterdam-Amstel				hotel	20	1096CJ	Joan Muyskenweg	
+node	4916742472	52.3723651	4.8908946	Dam				bakery	157		Nieuwezijds Voorburgwal	
+node	4952719221	52.3691751	4.8923071	Ruiterstandbeeld van Koningin Wilhelmina				museum				
+node	4973311058	52.3448289	4.8425825	Sissi's Amsterdam				nightclub	3	1059CM	Anthony Fokkerweg	
+node	5002723025	52.3717476	4.8887935	Home - Mansard				hotel				
+node	5004648016	52.3464087	5.0071805	Waterfront Studio				hotel	159	1087MR	Nico Jessekade	
+node	5040911439	52.3800375	4.8834586	Lindenmarkt				market				
+node	5057656611	52.3762564	4.8443896	Cityden BoLo District				hotel	45A	1055AA	Bos en Lommerplantsoen	
+node	5057714881	52.3867142	4.9087881	Dolzon				bakery	15A	1031GZ	Van der Pekplein	
+node	5057714919	52.3866617	4.9088457	Pont Neuf Ice Cream				ice_cream	1B	1031GE	Meidoornweg	
+node	5057715550	52.3932240	4.8855144	Hotel Pontsteiger				hotel	343	1014ZP	Pontsteiger	
+node	5174271222	52.3527303	4.8559304	Vlaamsch Broodhuys				bakery	176-178	1075XB	Amstelveenseweg	
+node	5199660748	52.3632554	4.8883856	Stefs				bakery				
+node	5226374621	52.3402701	4.8727355	Simon Meijssen				bakery				
+node	5312471741	52.3698323	4.9070255	Motel One				hotel	90	1011LZ	Valkenburgerstraat	
+node	5312471833	52.3699235	4.9072718	Monet Garden Hotel				hotel	76	1011LZ	Valkenburgerstraat	
+node	5396153123	52.3788425	4.8865337	Bunbun				bakery				
+node	5455086431	52.4101104	4.9637384	Bed and Breakfast Biest - Stro				hotel	10A	1027AE	't Nopeind	
+node	5489557668	52.3572021	4.9176087	De Bakkerszonen				bakery				
+node	5494117152	52.3624454	4.8989351	Patisserie Kuyt				bakery	109-111	1017VL	Utrechtsestraat	
+node	5531926330	52.3731722	4.8997906	TheMonkApartHotel.com				hotel				
+node	5531990535	52.3711825	4.8982279	Bake my Day				bakery				
+node	5532005407	52.3724104	4.8988677	Grey Tree Bakery				bakery				
+node	5532013907	52.3724148	4.8981336	Theater 97				nightclub				
+node	5533671923	52.3561202	4.7864221	Bakkerij Oz Pinar				bakery	34	1069EW	Dijkgraafplein	
+node	5563094882	52.3785165	4.8840784	Lapjesmarkt				market				
+node	5563094883	52.3802820	4.8851175	Lindenmarkt				market				
+node	5567846282	52.3730127	4.8262451	Van Eesteren Museum				museum	31	1064GV	Noordzijde	
+node	5659414215	52.3587221	4.8827416	Museum Market				market				
+node	5660403824	52.3669700	4.8897695	Henri's Little Cheese Museum				museum	484	1017AW	Singel	
+node	5718524965	52.3496373	4.9385993	Amsterdam Baking Company				bakery				
+node	5721905425	52.3794798	4.9225957	Hotel Jakarta				hotel	766	1019SH	Javakade	
+node	5728572588	52.3458407	4.9194231	Meininger Hotel Amsterdam Amstel				hotel	6	1097DN	Julianaplein	
+node	5752245264	52.3773674	4.8971783	Park Plaza Victoria Amsterdam				hotel				
+node	5752436078	52.3721089	4.8909384	ClubNL				nightclub				
+node	5752454220	52.3680803	4.8902472	tuftuf				nightclub	11	1012XM	Handboogstraat	
+node	5756367437	52.3557302	4.8943613	Albert Cuypmarkt				market				
+node	5757078529	52.3800596	4.8925051	Bake my Day				bakery				
+node	5761681652	52.3736304	4.8857380	Hotel Galerij				hotel	43		Raadhuisstraat	
+node	5771329668	52.3734671	4.8859942	La Belle Vue				hotel	37	1016DC	Raadhuisstraat	
+node	5771329669	52.3737314	4.8855471	Nadia Hotel				hotel	51	1016DD	Raadhuisstraat	
+node	5775230823	52.3437687	4.8574588	DaVinci				ice_cream	251	1076CK	Stadionplein	
+node	5797929326	52.3583003	4.8035193	Bakkerij Nieuw West				bakery	505	1068TA	Osdorpplein	
+node	5804924772	52.3809382	4.8545772	Yildiz Bakkerij				bakery				
+node	5821325970	52.3847689	4.8513757	IL Gusto				ice_cream				
+node	5823830891	52.3515371	4.9127017	Marci Panis				theatre	54	1091TK	Marcusstraat	
+node	5830461375	52.3805724	4.8539127	Frank & Lydia's IJssalon				ice_cream				
+node	5838826754	52.3783716	4.8495398	Boulangerie Nador				bakery				
+node	5838826755	52.3781897	4.8486427	Banketbakker Rijkhoff				bakery				
+node	5838826756	52.3792754	4.8529448	Broodbakkerij van der Heijden				bakery				
+node	5841457421	52.3787668	4.8515044	Halil patisserie				bakery				
+node	5842297731	52.3782089	4.8487268	BBrood!				bakery				
+node	5864122689	52.3792139	4.8339761	Bereket Bakkerij				bakery	33	1063BG	Burgemeester De Vlugtlaan	
+node	5875264089	52.3798462	4.8227947	Bakkerij Arena				bakery				
+node	5879448773	52.3799075	4.8221407	Afrah Fes				bakery				
+node	5891849386	52.3855398	4.9256868	Garage Noord				nightclub				
+node	5914497014	52.3814768	4.8228112	Bakkerij Kara Firin				bakery				
+node	5919058303	52.3803178	4.8328640	Bakkerij Mtalsa				bakery				
+node	5922532238	52.3790129	4.8385358	New Kit				hotel				
+node	5923548625	52.3783012	4.8451341	Bakkerij Bos en Lommerplein				bakery				
+node	5932209306	52.3622644	4.7998802	Bakkerij Kara Firin				bakery		1068MJ	Osdorper Ban	
+node	5932215816	52.3791328	4.8035598	Bakkerij Kara Firin				bakery				
+node	5932225665	52.3608588	4.9402957	Reyhan Baklava & Schepijs				bakery				
+node	5935139876	52.3570879	4.7954077	Şerifoğlu Osdorp				bakery				
+node	5960977862	52.3494444	4.8480002	Flores & Puck				hotel	51		Rietwijkerstraat	
+node	5965568155	52.3902023	4.8424076	Park Inn				hotel	59	1043DE	La Guardiaweg	
+node	5968581986	52.3623035	4.8976764	Plantenmarkt				market				
+node	5997667963	52.3071592	5.0420233	Weekmarkt				market				
+node	6013584970	52.3728294	4.8776981	BBrood!				bakery	180-182	1016NK	Rozengracht	
+node	6013584971	52.3905017	4.8783067	BBrood				bakery	113	1013TD	Spaarndammerstraat	
+node	6016177310	52.3549239	4.9952329	De Bakkersfiets				bakery	842	1087GE	IJburglaan	
+node	6016177311	52.3499396	4.9390584	BBrood!				bakery	35	1098RA	Christiaan Huygensplein	
+node	6016418904	52.3155499	4.9835785	B&B Modern Times				hotel	76	1104HW	Klaroenstraat	
+node	6208482909	52.3698193	4.9030343	Splendor				theatre				
+node	6331495577	52.3691778	4.9461404	the niu fender				hotel	61	1019AT	Cruquiusweg	
+node	6363752217	52.3554378	4.7722187	Hotel Fogo				hotel	10	1060LJ	Fogostraat	
+node	6376305720	52.3336801	4.9218805	Postillion				hotel	9	1096BK	Paul van Vlissingenstraat	
+node	6410862085	52.3765083	4.8946805	CityCenter Bed and Breakfast				hotel	21	1012NC	Sint Jacobsstraat	
+node	6423638503	52.3668811	4.8940202	Dolce & Gelato				ice_cream				
+node	6459498166	52.3043567	4.9509604	Hotel Levell				hotel	353	1101CP	Hullenbergweg	
+node	6488693364	52.3733486	4.8862551	La Belle Vue				hotel				
+node	6488693367	52.3735240	4.8859157	Hotel Clemens				hotel	39	1016DC	Raadhuisstraat	
+node	6557446871	52.3713859	4.8946432	Torpedo Theater				theatre	33	1012HM	Sint Pieterspoortsteeg	
+node	6611447963	52.3572455	4.8553798	Conscious Hotel The Tire Station				hotel				
+node	6736380694	52.4019385	4.8908491	IJscuypje				ice_cream	12	1033PG	NDSM-kade	
+node	6736380751	52.4007194	4.8936546	DoubleTree by Hilton				hotel	28	1033WB	NDSM-plein	
+node	6736380831	52.4016126	4.8923295	BBrood!				bakery	192	1033RD	ms. van Riemsdijkweg	
+node	6741685223	52.4019462	4.8938542	STRAAT				museum	1	1033WC	NDSM-plein	
+node	6778872458	52.3544797	5.0052360	Four Elements				hotel	1074	1087HJ	Bert Haanstrakade	
+node	6795982582	52.3804998	4.8546216	Bureau Wijn				wine_shop				
+node	6796010524	52.3827475	4.8577833	G Experience Hotel				hotel				
+node	6803053598	52.3944939	4.8820018	BOAT&CO				hotel	500	1014ZG	Revaleiland	
+node	6815949185	52.3639410	4.9067653	Zoku				hotel	105	1018VN	Weesperstraat	
+node	6832146213	52.3447426	4.8957674	Patisserie Tout				bakery				
+node	6842002785	52.4012778	4.8965946	IJ-Hallen				market	1	1033WC	NDSM-plein	
+node	6933045932	52.3767716	4.9221539	Pakhuis de Zwijger				theatre				
+node	7016610745	52.4008640	4.9344210	Pathé Amsterdam Noord				cinema	2003	1025XL	Buikslotermeerplein	
+node	7046749388	52.3611372	4.8648348	Levain et le vin				bakery	168	1054ML	Jan Pieter Heijestraat	
+node	7097359732	52.3874798	4.8343025	Amsterdam ID Aparthotel				hotel				
+node	7107910246	52.3917341	4.9024392	YOTEL Amsterdam				hotel	33	1031HM	Asterweg	
+node	7126277608	52.3384883	4.8909570	nhow Amsterdam RAI hotel				hotel	2b	1078RV	Europaboulevard	
+node	7316511261	52.3705173	4.8963120	Spinhuispoort				museum	1	1012CJ	Spinhuissteeg	
+node	7323492532	52.3740338	4.9683304	Von Dice				hotel	4	1095MC	Roepie Kruizestraat	
+node	7325939498	52.3734433	4.9023770	Amsterdams Marionetten Theater				theatre	8	1011CM	Nieuwe Jonkerstraat	
+node	7415876377	52.3845406	4.8618217	WesterVilla				hotel	369	1051LH	Haarlemmerweg	
+node	7487206400	52.3695841	4.8800704	Melrose				hotel	92	1016TZ	Elandsgracht	
+node	7667608763	52.3880656	4.9142881	BUNK Hotel Amsterdam				hotel	2	1031BV	Hagedoornplein	
+node	7800877214	52.3763420	4.8874494	Embassy of the Free Mind				museum	123	1015CJ	Keizersgracht	
+node	7824913273	52.3630367	4.8923879	Vlaamsch Broodhuis				bakery				
+node	7824913275	52.3544419	4.9297834	Vlaamsch Broodhuis				bakery	43	1098AC	Middenweg	
+node	7947381418	52.3966070	4.8781990	Za				nightclub				
+node	7947853321	52.3624381	4.8007751	Bakkerij Giel Imming				bakery	50	1068MJ	Osdorper Ban	
+node	8214806000	52.3367238	4.8879352	Van der Valk Hotel Amsterdam Zuidas				hotel	200	1083HM	Tommaso Albinonistraat	
+node	8294600848	52.3734088	4.9283810	Inntel Hotels Amsterdam Landmark				hotel	600	1018LG	VOC-kade	
+node	8323014104	52.3661715	4.9112673	The Bee Hostel				hotel	19	1018SZ	Plantage Kerklaan	
+node	8335928712	52.3641246	4.8853385	Pijpenkabinet				museum	488	1017KH	Prinsengracht	
+node	8337433272	52.3910401	4.9053309	Poldertheater				theatre	20K-4	1031HN	Asterweg	
+node	8338713828	52.3533479	4.9063152	CC Amstel				theatre	1	1074JN	Cullinanplein	
+node	8373466071	52.3712392	4.8900868	Nova Hotel				hotel	276	1012RS	Nieuwezijds Voorburgwal	
+node	8373552166	52.3837415	4.9054126	Stichting Urwald				theatre	1	1031CL	Tolhuisweg	
+node	8373636815	52.3803375	4.8842998	Saint-Jean				bakery	158-H	1015KK	Lindengracht	
+node	8374928990	52.3553532	4.9023407	Hotel Atlantis				hotel	215;217	1074CV;1074	Ceintuurbaan	
+node	8375670689	52.3741073	4.9049267	Mansion				hotel	123	1011AM	Prins Hendrikkade	
+node	8376964860	52.3787509	4.9005726	IJscuypje				ice_cream	35C	1012AB	Stationsplein	
+node	8478042875	52.3516643	5.0121074	LevelUp Amsterdam				hotel	327	1087VA	Muiderlaan	
+node	8528228747	52.3413347	4.8531032	Olympic Hotel				hotel	12	1076CV	IJsbaanpad	
+node	8724679403	52.3663724	4.8671057	Dunya Firini				bakery	1	1053CL	Hasebroekstraat	
+node	8727834770	52.3676036	4.8665772	Ad Straathof Marktbakkerij				bakery	21	1053BW	Ten Katestraat	
+node	8736208913	52.3680843	4.8665062	Massimo Gelato				ice_cream	13-15	1053SJ	Jan Hanzenstraat	
+node	8783691500	52.3841773	4.9195750	Holiday Inn Express				hotel	1	1021JR	Motorkade	
+node	8873520662	52.3807336	4.8839387	Bbrood				bakery	14-16	1015JZ	Tweede Goudsbloemdwarsstraat	
+node	8880291535	52.3817496	4.7788908	The Unbound				hotel	40	1067HR	Tom Schreursweg	
+node	8986404394	52.3712279	4.8605752	Bakkerij Nazar				bakery	69-H		Admiraal De Ruijterweg	
+node	8988114096	52.3070997	4.9554493	Tropical Bakeries				bakery				
+node	9011560440	52.3373610	4.8682193	Premier Suites Plus				hotel	376	1081LC	Parnassusweg	
+node	9035880847	52.3561826	4.9008429	Het Kabinet				hotel	48-H	1074CP	Tweede Jan Steenstraat	
+node	9039013486	52.3530594	4.8942822	Wijnbar Paulus				wine_shop	348-H	1072GP	Ceintuurbaan	
+node	9039051293	52.3763000	4.8714731	Louf de Molen				bakery	74	1052VK	Gillis van Ledenberchstraat	
+node	9039056397	52.3685064	4.8861373	Art Zoo Museum				museum	368	1016CH	Herengracht	
+node	9039126487	52.3899596	4.9385813	Beeldenbos Noord				park				
+node	9039148431	52.3700271	4.8615876	Chassé Hotel				hotel	64	1057JJ	Chasséstraat	
+node	9039179995	52.3617781	4.9117209	Hyatt Regency Amsterdam				hotel	61	1018HJ	Spinozastraat	
+node	9041202333	52.3867529	4.8752625	Conscious Hotel Westerpark				hotel	10	1014BE	Haarlemmerweg	
+node	9124097817	52.3765667	4.8821056	le petit Deli				bakery	16		Tweede Egelantiersdwarsstraat	
+node	9142450774	52.3324548	4.9179522	Leonardo Royal Hotel Amsterdam				hotel	24	1096BK	Paul van Vlissingenstraat	
+node	9142767672	52.3887340	4.8414595	Train Lodge Hostel				hotel	121	1043DZ	Changiweg	
+node	9152708677	52.3576517	4.8446075	Fashion Hotel				hotel	1	1058GC	Hendrikje Stoffelsstraat	
+node	9192930119	52.3667913	4.8991411	Eden Residences				hotel				
+node	9208574921	52.3670106	4.8681331	Petit Gateau				bakery				
+node	9271847554	52.3660776	4.8995135	Our House				museum	26	1017DA	Amstelstraat	
+node	9423581853	52.3710879	4.8575037	Fort Negen				bakery				
+node	9654282553	52.3672377	4.8670782	CityHub Amsterdam				hotel	3	1053BE	Bellamystraat	
+node	9802409017	52.3564541	4.8752810	Sander Hotel				hotel	69	1071ZG	Van Breestraat	
+node	9816716629	52.3804568	4.8915358	Hotel My Home				hotel				
+node	9825881369	52.3645844	4.8954874	Mokumsuites				hotel	532		Herengracht	
+node	9895805918	52.3809581	4.8904327	The Bank Hotel				hotel	120	1013EX	Haarlemmerstraat	
+node	9932286782	52.3672221	4.8928014	Firma Stroop				bakery	236	1012XJ	Kalverstraat	
+node	9932428764	52.3927214	4.8993286	Cabins Hotel				hotel	54	1031HX	Grasweg	
+node	10033384817	52.3568276	4.9370464	mas				bakery	101	1098HC	Newtonstraat	
+node	10162428242	52.3635041	4.8982818	Neleman				wine_shop	50		Utrechtsestraat	
+node	10300727014	52.3662959	4.9000721	La Panetteria				bakery	200	1017AH	Amstel	
+node	10584554305	52.3453217	4.9255033	Hotel V Fizeaustraat				hotel	2	1097SC	Fizeaustraat	
+node	10599223205	52.3754759	4.9015342	MAI Amsterdam				hotel	30		Geldersekade	
+node	10673614602	52.3492959	4.8771541	Et Claire				bakery	38-H	1077JJ	Beethovenstraat	
+node	10775744037	52.3593101	4.8042337	Citiez Hotel Amsterdam				hotel	372A	1068EV	Osdorpplein	
+node	10779638863	52.3347864	4.8636823	Rialto VU				cinema	1111	1081HV	De Boelelaan	
+node	10784802085	52.3650638	4.8962363	Hotel Frank				hotel	563	1017CD	Herengracht	
+node	10788195817	52.3398555	4.8709750	INNSiDE by Meliá				hotel	40	1077CZ	Eduard van Beinumstraat	
+node	10792604475	52.3718172	4.9311579	Stadsbakkerij As				bakery	471	1018NE	Conradstraat	
+node	10804444162	52.3669225	4.8961443	Oscar Hotel				hotel	60	1017AC	Amstel	
+node	10807989711	52.3621736	4.9197018	Pillows Hotel				hotel	61	1092AD	Mauritskade	
+node	10820223017	52.3616377	4.8996414	Dwars				hotel	79	1017WD	Utrechtsedwarsstraat	
+node	10866005301	52.3775259	4.8817064	Monte Pelmo Cons. IJS fabriek				ice_cream				
+node	10866005302	52.3775625	4.8816827	Benelux Wine Co				wine_shop				
+node	10882732498	52.3786328	4.8456738	Ekmekci				bakery	164	1055EK	Bos en Lommerplein	
+node	10884102737	52.3638432	4.8837791	Club Up				nightclub	26	1017RC	Korte Leidsedwarsstraat	
+node	10895972005	52.3317347	4.8759413	Massimo Gelato				ice_cream	9A	1082KT	Willem van Weldammelaan	
+node	10937849384	52.3664514	4.8976284	John Doe				nightclub	31	1017CT	Rembrandtplein	
+node	10965034480	52.3593384	4.8940290	Sphinx Hotel				hotel	82	1017XR	Weteringschans	
+node	10983168927	52.3647878	4.8853244	Hotel 717				hotel	717	1017JW	Prinsengracht	
+node	10983173339	52.3703187	4.9031302	Luxury Suites Amsterdam				hotel	75	1011KW	Oudeschans	
+node	10983185489	52.3724980	4.8932903	Hotel Twenty Seven				hotel	27	1012JS	Dam	
+node	11025463149	52.3733422	4.8864790	Di-Ann City Centre Hotel				hotel	27	1016DC	Raadhuisstraat	
+node	11025513467	52.3533634	4.9071810	Pestana Amsterdam Riverside				hotel	67	1074HZ	Amsteldijk	
+node	11028136509	52.3674163	4.8857886	Hotel The Noblemen				hotel	14	1016CK	Leidsegracht	
+node	11030057036	52.3619978	4.8996572	Townhouse Hotel				hotel	816	1017JL	Prinsengracht	
+node	11030071602	52.3610179	4.9063758	CitizenM Amstel Amsterdam				hotel	47	1018EW	Sarphatistraat	
+node	11030089063	52.3589532	4.8979330	Golden Mansion Apartments				hotel	21-23	1017ZL	Huidekoperstraat	
+node	11030852107	52.3609941	4.8950015	Commune Suites				hotel	74	1017TW	Noorderstraat	
+node	11039647229	52.3141678	4.9523050	Open Space Contemporary Museum				museum	110-111	1102DB	Bijlmerplein	
+node	11074750743	52.3382544	4.9209760	Ruby Emma Hotel & Bar				hotel	4	1096GG	Amstelvlietstraat	
+node	11076415775	52.3629412	4.8853520	Uptown Amsterdam				hotel				
+node	11086833078	52.3600514	4.9052186	Amstel Hotel				hotel	1	1018GX	Prof. Tulpplein	
+node	11092323205	52.3923948	4.9540742	De IJspraktijk				ice_cream				
+node	11115143373	52.3543890	4.9209204	Massimo Gelato Oost				ice_cream	89-H	1092GD	Pretoriusstraat	
+node	11124438153	52.3136856	4.9522807	Bijlmerbios film(t)huis				cinema	8888	1102MG	Bijlmerplein	
+node	11134110752	52.3635093	4.8862940	Hotel Mozart				hotel	518	1017KJ	Prinsengracht	
+node	11134228141	52.3730505	4.8382183	IJscuypje				ice_cream	418A	1061AZ	Jan van Galenstraat	
+node	11144492652	52.3867058	4.9057650	bob wijn				wine_shop				
+node	11160756921	52.3632169	4.8363319	Vayan Bakkery				bakery				
+node	11164799505	52.3579754	4.9906186	IJskoh				ice_cream	721A	1087BS	IJburglaan	
+node	11185144775	52.3624141	4.8835477	Rembrandts Amsterdam Experience				museum				
+node	11203006593	52.3733459	4.8403867	DeLaMar (West)				theatre	4	1061MA	Laan van Spartaan	
+node	11226628116	52.3784554	4.8828143	Cru				wine_shop				
+node	11226730226	52.3797315	4.8845512	Les petits canelés				bakery				
+node	11226759664	52.3797279	4.8823744	Au Paradis				wine_shop				
+node	11265457151	52.3865440	4.9139029	Sweets Hotel				hotel				
+node	11266358920	52.3472328	4.8949452	Grammes				bakery				
+node	11285952687	52.3764283	4.8842729	L'Artisan d'Amsterdam				bakery				
+node	11290783120	52.3828410	4.8852121	Troppo Giovane				wine_shop	22	1013HL	Binnen Dommersstraat	
+node	11302317254	52.3688397	4.9485095	Millie Vanillie				bakery				
+node	11367990069	52.3727679	4.8788419	Chin Chin Club				nightclub	133	1016LV	Rozengracht	
+node	11381167111	52.3681574	4.8718139	Petit Celler				wine_shop				
+node	11406348972	52.3412237	4.7920059	The Mallard				hotel				
+node	11411936971	52.3671993	4.8724689	Mensink				bakery				
+node	11415060817	52.3834967	4.8855474	Design & Wijn				wine_shop	129	1013KE	Haarlemmerdijk	
+node	11415096945	52.3825535	4.8872343	Bbrood				bakery				
+node	11416877932	52.3838482	4.8852658	Zoet & Hartig				bakery	162-WK	1013JK	Haarlemmerdijk	
+node	11449965100	52.3367599	4.9263950	Hotel Jansen				hotel	10	1096DC	Bijdorpplantsoen	
+node	11494243269	52.4025133	4.9310373	Tribe Amsterdam City				hotel	9	1022LB	Termini	
+node	11603081496	52.3372503	4.9253277	Levenslang				music_venue	48	1096AN	H.J.E. Wenckebachweg	
+node	11649238129	52.3755725	4.9007878	Mascini				theatre	24	1012AZ	Zeedijk	
+node	11650022887	52.3444551	4.8903493	Pisa IJs				ice_cream	22	1078GR	Scheldeplein	
+node	11684974711	52.3959920	4.9289060	Bastion Hotel Amsterdam Noord				hotel	28	1025KN	Rode Kruisstraat	
+node	11747910235	52.3762875	4.8863183	Canal House				hotel				
+node	11747981968	52.3778362	4.8871170	De laatste kruimel				bakery				
+node	11811574970	52.3422165	4.8929894	Vermaz				wine_shop	79A	1078GX	Europaplein	
+node	11873973786	52.3828435	4.8867081	Lof				wine_shop				
+node	11873985015	52.3823716	4.8874609	Calisto				hotel				
+node	11896698137	52.3652852	4.8755210	Sotto Zero				ice_cream	49		Bosboom Toussaintstraat	
+node	11934927541	52.3517444	4.9244951	Chassé Hotel Residency				hotel			James Wattstraat	
+node	11964914826	52.3725869	4.8925927	Madame Tussauds Amsterdam				museum	20	1012NP	Dam	
+node	11989702360	52.3690763	4.8795201	Waldo				bakery				
+node	11989725040	52.3687753	4.8786449	Vindict wine				wine_shop				
+node	11989749656	52.3697114	4.8804797	Arnold Cornelis				bakery				
+node	12006389484	52.3645948	4.8613487	Arte Vanilla				ice_cream				
+node	12012299556	52.3823010	4.8880912	Schröder				hotel				
+node	12020149411	52.3527447	4.8920798	Shakespeare - The Milkshake Bar				ice_cream	296-H		Ceintuurbaan	
+node	12033372091	52.3788135	4.8732830	Angolo Vinoso				wine_shop				
+node	12041973560	52.3438544	4.8955228	For Your Taste Only				wine_shop	118		Maasstraat	
+node	12081392358	52.3742254	4.9004973	Nishi Japanese Mini Mall				market				
+node	12097962050	52.3833541	4.9036483	Parallel				nightclub	5C	1031CC	Buiksloterweg	
+node	12116523902	52.3864051	4.8723885	IJscuypje				ice_cream	7	1014DC	Gosschalklaan	
+node	12117290897	52.3771461	4.8891474	Weijnschenk				wine_shop				
+node	12138036125	52.3702156	4.8706739	Bilderdijk Wijnhuys				wine_shop				
+node	12149719728	52.3727158	4.8773730	Bakkerij Wolf				bakery	200		Rozengracht	
+node	12181704717	52.3763320	4.8863726	The Toren dependance				hotel				
+node	12208666602	52.3949179	4.9108776	Poppies				hotel	18		Papaverweg	
+node	12208844602	52.3774971	4.8815763	Glitch				bakery	22D	1015	Tweede Anjeliersdwarsstraat	
+node	12224158969	52.3635749	4.8744421	Rose & Vanilla				bakery	74	1054BS	Eerste Constantijn Huygensstraat	
+node	12231627175	52.3557676	4.9054665	Sweets Hotel Nieuwe Amstelbrug				hotel				
+node	12240858443	52.3183442	5.0443098	Bakker van Maanen				bakery	6	1384MB	Gouwplein	
+node	12287511348	52.3143268	4.9538835	The Black Archives				museum	140	1112DB	Bijlmerplein	
+node	12405498813	52.3527169	4.8563184	Klopper and Stolk				bakery	95	1075VX	Amstelveenseweg	
+node	12437675085	52.3864670	4.9233652	i hotel				hotel	120		Meeuwenlaan	
+node	12481608140	52.4024547	4.9312419	Mercure Amsterdam North Station				hotel	11	1022LB	Termini	
+node	12530023218	52.3321045	4.9120099	Go Fresh Bakery				bakery	10	1096CK	Nieuwe Utrechtseweg	
+node	12563913610	52.3751482	4.9136695	Kometen Brood Loket				bakery				
+node	12579594500	52.3536830	4.9119461	Doka				nightclub	150	1091GR	Wibautstraat	
+node	12625966217	52.3047566	4.9476524	OZO Hotels Arena Amsterdam				hotel	2	1101CJ	Karspeldreef	
+node	12642880866	52.3403083	4.8929073	The All Out				nightclub	1B	1079PC	Europaboulevard	
+node	12662916563	52.3843350	4.9008120	Eye Filmmuseum				museum	1	1031KT	IJpromenade	
+node	12669950252	52.3898741	4.8311236	Rhonepark				park				
+node	12674455798	52.3421188	4.8458652	Hotel Jansen				hotel	19	1059CD	Valschermkade	
+node	12674631146	52.3052314	4.9502689	Joy Hotel				hotel	385	1101CS	Hullenbergweg	
+node	12685171027	52.3638431	4.9339178	Afaker				bakery	59		Javastraat	
+node	12699450225	52.3636135	4.9318038	Majesteit Taart				bakery				
+node	12729272954	52.3562292	4.9142005	Poppentheater Koos Kneus				theatre				
+node	12744686133	52.3651446	4.9263164	L'Abeille				bakery				
+node	12749943677	52.3405129	4.9437851	Van Moss				bakery				
+node	12750160636	52.3549181	4.9284135	Bob W.				hotel				
+node	12798410876	52.3376428	4.8662536	The Pulse				cinema	4	1081LH	Hildegard von Bingenstraat	
+node	12836730848	52.3592415	4.9000551	De Nieuwe Schatkamer				museum	61	1017XL	Frederiksplein	
+node	12837827701	52.3751725	4.8993657	Ons' Lieve Heer op Solder				museum	38	1012GD	Oudezijds Voorburgwal	
+node	12855425778	52.3713835	4.9312407	Cacaomuseum				museum	175	1018PK	Czaar Peterstraat	
+node	12861265488	52.3777214	4.8008389	Bon Appétit				bakery				
+node	12875395601	52.3669737	4.8941277	Dolce & Gelato				ice_cream				
+node	12875636050	52.3677788	4.8917963	Van Holland Stroopwafels				bakery				
+node	12881410688	52.3977011	4.8764905	Vue				cinema	34	1013BB	Koivistokade	
+node	12924232180	52.3714095	4.8717865	IJscuypje				ice_cream				
+node	12925778841	52.3587822	4.9241870	World Explorers				hotel				
+node	12951803297	52.3748748	4.8913682	Hotel Tamara				hotel	144	1012SJ	Nieuwezijds Voorburgwal	
+node	12952173606	52.3897333	4.8495549	Black Cat Theater				theatre				
+node	12966972861	52.3668767	4.8951533	The Bird Hotel				hotel				
+node	13057635554	52.3537347	4.9131998	Parool Theater				theatre	131D	1091GL	Wibautstraat	
+node	13063434312	52.3539734	4.9017253	Bakery Van Wou				bakery				
+node	13069449339	52.3541879	4.8674572	Vondelpark Suite				hotel	53B	1075CH	Koninginneweg	
+node	13069482403	52.3544883	4.8704943	Valerius Apartments				hotel	55-H	1071MD	Valeriusstraat	
+node	13078340001	52.3718042	4.8792010	Cheesecake Project				bakery	160HS	1016PR	Laurierstraat	
+node	13082713627	52.3606182	4.8964510	The Black Beauty				hotel	103	1017LP	Reguliersgracht	
+node	13082718768	52.3612590	4.8941975	Blueprint B&B				hotel	65	1017TS	Noorderstraat	
+node	13093173801	52.3593204	4.9138162	Taigu				bakery	36		Andreas Bonnstraat	
+node	13110299459	52.3911262	4.8309665	Club RAUM				nightclub	3	1043AC	Humberweg	
+node	13120774501	52.3571381	4.8985658	Louf				bakery	4	1073VR	Nicolaas Berchemstraat	
+node	13195227353	52.3915229	4.9349399	B&B De Gekroonde Zwaan				hotel				
+node	13243317065	52.3755802	4.8996054	Het Majoor Bosshardthuis				museum	19	1012GP	Oudezijds Armsteeg	
+node	13243317076	52.3760218	4.8992753	Luxer				hotel	11	1012HT	Warmoesstraat	
+node	13248743431	52.3537525	4.9117913	Volkshotel				hotel	150	1091GR	Wibautstraat	
+node	13265105649	52.3143543	4.9387232	Jaz in the City				hotel	90	1101AX	De passage	
+node	13265105658	52.3137527	4.9377090	Ziggo Dome				music_venue	3	1101CE	Holterbergweg	
+node	13319225420	52.3517056	4.8577391	Wijnhuis.Amsterdam				wine_shop	255-H		Koninginneweg	
+node	13325981011	52.3517056	4.8577391	Wijnhuis.Amsterdam				wine_shop	255-H		Koninginneweg	
+node	13384452471	52.3517056	4.8577391	Wijnhuis.Amsterdam				wine_shop	255-H		Koninginneweg	
+node	13386409897	52.3792864	4.9229306	Westers				bakery				
+node	13399596457	52.3814680	4.9059933	Het Mandelahuisje				hotel	27	1021HG	Sixhavenweg	
+node	13399623499	52.3894391	4.9390747	De Cornelia				hotel	14	1022AB	Nieuwendammerkade	
+node	13399629404	52.3888899	4.9026409	T kan Verkeren				hotel	8A	1031HW	Grasweg	
+node	13406510847	52.3419129	4.8759584	citizenM Amsterdam South				hotel	30	1077 WX	Prinses Irenestraat	
+node	13485082539	52.3838507	4.9129194	Beyhan				bakery	5	1021GS	Spreeuwenpark	
+node	13624896907	52.3725319	4.8484898	Bakkerij Basak				bakery	293-HS		Jan van Galenstraat	
+node	13634369158	52.3625589	4.9112537	De Roeter				bakery				
+node	13634429827	52.3666997	4.9117772	Hotel Plantage				hotel				
+node	13673735401	52.3629485	4.9272584	Ome Tom's Poffertjes				bakery				
+node	13788973601	52.4013514	4.9338423	KiMu				museum	487	1025XM	Termini	
+node	13874687468	52.3590426	4.8812819	House of Bols				museum	14	1071CZ	Paulus Potterstraat	
+node	13935722801	52.3807720	4.8904067	Bini Bakery				bakery	111	1013EM	Haarlemmerstraat	
+node	14020119701	52.3856000	4.8345882	Urban Lodge Hotel				hotel	14	1043	Arlandaweg	
+node	14020161727	52.3861311	4.8731555	Museum Amsterdam in motion				museum				
+node	14049043892	52.3463388	4.8682925	Bakkerij Renzema				bakery				
+node	14056796601	52.3615061	4.8770693	Quentin Museum Square Hotel				hotel	30		Roemer Visscherstraat	
+node	14063270939	52.3633788	4.9322394	Mpies				bakery	12-H		Javastraat	
+node	14080630640	52.3633666	4.8780970	Hotel Van De Vijsel				hotel	13	1054HA	Overtoom	
+node	14108449042	52.3535874	4.9238528	Flor de Simpang-club				museum				
+node	14137993402	52.3482516	4.8609323	Massimo Gelato				ice_cream	10	1076TE	Marathonweg	
+node	14141112205	52.3689763	4.8906048	Rituals Café				ice_cream				
+node	14197587401	52.3714750	4.8703893	Louf - Oud West				bakery	38	1053LA	Bilderdijkstraat	
+node	14215319327	52.3651921	4.8732492	Grand Hotel Downtown				hotel	10A	1054BR	Eerste Constantijn Huygensstraat	
+node	14248352401	52.3699800	4.8802799	Chenin Chenin				wine_shop				
+node	14274301203	52.3860045	4.8913576	Amsterdam Bed and Boat				hotel	61	1013AZ	Westerdok	
+node	14309762408	52.3864346	4.8351579	De mooiste markt				bakery				
+node	14314898901	52.3500623	4.8325577	Du Paris				bakery	7	1066 AZ	Ottho Heldringstraat	
+node	14345680618	52.3721512	4.9692021	Rialto Silo				cinema	102	1095MD	Faas Wilkesstraat	
+node	14352502794	52.3387230	4.8705697	Bakker Bart				bakery	1F	1082ML	Benjamin Brittenstraat	
+node	14357498054	52.3705713	4.8644114	Banker's gebakkraam				bakery				
+node	14357498055	52.3845832	4.8842210	Oliebollen Harlemmerplein				bakery				
+node	14375091525	52.3756307	4.8984699	Hotel CC				hotel				
+node	14403931126	52.3581968	4.8010606	Macarons & Ice Cream				bakery	75A	1068EZ	Tussen Meer	
+way	4366722	52.3602243	4.9204218	Oosterpark				park				
+way	4376560	52.3678650	4.9086539	Wertheimpark				park				
+way	4754220	52.3450524	4.8657088	Van Tuyll van Serooskerkenplein				park				
+way	4842723	52.3530219	4.8515653	Legmeerplein				park				
+way	6316270	52.3544204	4.8963858	Sarphatipark				park				
+way	6316354	52.3779357	4.8308615	Gerbrandypark				park				
+way	6316518	52.4165564	4.9923661	Volgermeer				park				
+way	6326315	52.2999935	5.0034193	Gaasperzoom				park				
+way	7371071	52.3693640	4.8955839	Oudemanhuispoort				museum				
+way	7371675	52.3740717	4.8963005	Warmoesstraat				museum				
+way	9654329	52.3496935	5.0066614	Theo van Goghpark				park				
+way	9930897	52.3524680	4.9137384	Wibautpark				park				
+way	10212039	52.3594666	4.8892690	Eerste Weteringplantsoen				park				
+way	13308960	52.3521342	4.9866646	Diemerpark				park				
+way	13767894	52.3123543	4.9918708	Camperpark Amsterdam				hotel				
+way	21592446	52.3384961	4.9052216	Martin Luther Kingpark				park				
+way	23108728	52.3612839	4.8718724	Hollandsche Manege				museum	140	1054GT	Vondelstraat	
+way	23289623	52.3660400	4.9088605	J.W. van Overloopplantsoen				park				
+way	23935953	52.3872727	4.8723064	Westerpark				park				
+way	24979184	52.3748036	4.8517340	Erasmuspark				park				
+way	25029910	52.3786630	4.8527148	Theophilusplantsoen				park				
+way	25029914	52.3799302	4.8521175	Hertspieghelplantsoen				park				
+way	25649083	52.3491162	4.8741264	Adama van Scheltemaplein				park				
+way	25649232	52.3490063	4.8704509	Veroneseplantsoen				park				
+way	25653454	52.3465659	4.8733838	Prof. Durrerplantsoen				park				
+way	25800735	52.3634416	4.8800662	Leidsebosje				park				
+way	25809009	52.3625175	4.8812383	Leidsebosje				park				
+way	25965389	52.3574015	4.8816080	Museumplein				park				
+way	26037982	52.3427278	4.8817930	Beatrixpark				park				
+way	26169893	52.3587238	4.8915130	H.M. van Randwijkplantsoen				park				
+way	26237022	52.3841327	4.9141471	Spreeuwenpark				park				
+way	26341034	52.3687861	4.8898510	Spui				museum				
+way	26446429	52.3836803	4.9043447	Tolhuistuin				park				
+way	26493165	52.3484142	4.8102513	Kasterleepark				park				
+way	26516487	52.3282052	4.8942355	Amstelpark				park				
+way	26658363	52.3694385	4.8900683	Begijnhof				museum				
+way	27416022	52.3480196	4.8699693	Raphaëlplein				park				
+way	27688080	52.3691245	4.9253757	Oostenburgerpark				park				
+way	27921691	52.3648271	5.0689559	Fort Pampus Batterij				museum				
+way	29989787	52.3598609	4.8849957	Rijksmuseum				museum				
+way	31527079	52.3666432	4.9077753	Hortus Botanicus				museum	2a	1018DD	Plantage Middenlaan	
+way	33207504	52.3871630	4.8807561	Domela Nieuwenhuisplantsoen				park				
+way	33831435	52.3473750	4.9372789	Robert Kochplantsoen				park				
+way	34079065	52.3418978	4.8247807	Dutch Design Hotel Artemis				hotel	2	1066EP	John M. Keynesplein	
+way	35702981	52.3560461	4.8079226	Dwaze Moeders plein				park				
+way	37649124	52.3898196	4.8754791	Spaarndammerplantsoen				park				
+way	41821878	52.4033958	4.9074621	Buiksloterbreekpark				park				
+way	43063237	52.3668471	4.7996134	Loek Loevendie Ballpark				stadium				
+way	44508819	52.3579082	4.8798353	Stedelijk Museum Amsterdam				museum	10	1071DJ	Museumplein	
+way	45981486	52.3495573	4.8312625	Staalmanpark				park				
+way	46696080	52.3562088	4.8790441	Concertgebouw				theatre	2	1071LN	Concertgebouwplein	
+way	46879746	52.3111629	4.9861526	Campanile				hotel				
+way	49014142	52.3846960	4.9588952	Sportpark Schellingwoude				park				
+way	57855651	52.3435074	4.8540614	Olympisch Stadion				stadium		1076DE	Olympisch Stadion	
+way	57857255	52.3395989	4.8076893	Velodrome				stadium				
+way	57857390	52.3727728	4.9003161	Waag				museum	4	1012CR	Nieuwmarkt	
+way	57857592	52.3743606	4.8980721	Oude Kerk				museum	23	1012GX	Oudekerksplein	
+way	57857987	52.3671501	4.9038182	Joods Museum				museum	1	1011PL	Nieuwe Amstelstraat	
+way	57858502	52.3750450	4.8962774	Beurs van Berlage				museum	243	1012ZJ	Damrak	
+way	57858572	52.3465827	4.8307733	Corendon Amsterdam New-West				hotel	7	1066BP	Aletta Jacobslaan	
+way	57859248	52.3763582	4.9022377	Schreierstoren				museum	94	1012AE	Prins Hendrikkade	
+way	57859504	52.3612353	4.9663703	Gemeenlandshuis				museum				
+way	57860095	52.3489759	4.8426427	Best Western				hotel	250	1059VD	Voorburgstraat	
+way	57860670	52.3415976	4.7922697	Molen van Sloten				museum				
+way	57861363	52.3675391	4.9053431	Portugese Synagoge				museum				
+way	57862728	52.3670594	4.8932212	Munttoren				museum				
+way	57862882	52.3493423	4.8566854	Haarlemmermeerstation				museum				
+way	57863115	52.3643635	4.8819472	Stadsschouwburg Amsterdam				theatre	26	1017PT	Leidseplein	
+way	57863677	52.3743175	4.9041337	Scheepvaarthuis				museum				
+way	57863916	52.3668241	4.9068805	Drie-klimaten-kas				museum				
+way	57864086	52.3720391	4.9056582	Montelbaanstoren				museum	2	1011KX	Oudeschans	
+way	57867313	52.3925940	4.8687560	WestCord Art Hotel				hotel	302	1013ZX	Spaarndammerdijk	
+way	57867539	52.3800918	4.8543378	Podium Mozaïek				theatre				
+way	61096610	52.3554539	4.8757817	zuiderMRKT				market				
+way	63634718	52.3769523	4.7912431	Park De Kuil				park				
+way	66681688	52.3522552	4.9171100	Afrikanerplein				park				
+relation	1458682	52.3143453	4.9417137	Johan Cruijff ArenA				stadium	1	1100DL	Johan Cruijff Boulevard	
+way	73998749	52.3689314	4.8644127	Zimmerterrein				park				
+way	74041901	52.3455801	4.9008396	Merwedeplein				park				
+way	74079422	52.3745221	4.8761360	Tweede Marnixplantsoen				park				
+way	74081622	52.3878553	4.8863778	Toon Ylandplantsoen				park				
+way	74600914	52.3332954	4.8120870	Nieuwe Meer Westzijde, Oeverlanden				beach				
+way	74603474	52.3660063	4.8283914	Kröller-Müllerpark				park				
+way	74603967	52.3633759	4.8346465	Spoorpark				park				
+way	74604095	52.3466236	4.7860752	Forintplantsoen				park				
+way	74605361	52.3341658	4.8140344	Nieuwe Meer, Noordoever				beach				
+way	75133039	52.4114383	4.9602724	't Uilenstekkie				hotel	1	1027AD	Termietergouw	
+way	78090886	52.3667239	4.8670305	Ten Katemarkt				market				
+way	94517266	52.3670490	4.8681580	De Hallen				museum				
+way	94756489	52.3731226	4.8926093	Dam				museum				
+way	99205257	52.3745627	4.8839192	Westerkerk				museum				
+way	99886132	52.3036105	4.9963963	Strand Zuidoever				beach				
+way	103826056	52.4029995	4.7472683	Eendenkooi Ruigoord				nature_reserve				
+way	112951656	52.3729905	4.9126958	Museumhaven				museum				
+way	114120359	52.3702928	4.8997483	Zuiderkerk				museum				
+way	114538342	52.3630341	4.8828737	De Balie				theatre	10	1017RR	Kleine-Gartmanplantsoen	
+way	126602802	52.3112889	4.9643548	Nelson Mandelapark				park				
+way	145953534	52.3669538	4.8914048	Bloemenmarkt				market				
+way	148606801	52.3557725	5.0002647	Brand Dirk Ochsepark				park				
+way	150387830	52.3542664	4.9865191	Strand Diemerpark				beach				
+way	152397136	52.3145612	4.9602164	Bijlmerparktheater				theatre	240	1102DR	Anton de Komplein	
+way	160184129	52.3869744	4.9551989	Schellingwouderpark				park				
+way	165538189	52.3596982	4.7945037	Botteskerkpark				park				
+way	168633830	52.3683408	4.8797235	De Looier				hotel	75	1016VD	Derde Looiersdwarsstraat	
+way	168680619	52.3728196	4.8936888	Nationaal Monument				museum				
+way	169173148	52.3975636	4.9442003	Baanakkerspark				park				
+way	171606064	52.4007435	4.8895310	Botel				hotel	3	1033RG	NDSM-pier	
+way	172224592	52.3619030	4.9875407	Proefeilandpark				park				
+way	174193863	52.3740674	4.8867154	Huis Bartolotti				museum				
+way	174439373	52.3830989	4.9028296	IJ-zaal				theatre				
+way	185124192	52.3846817	4.8941732	Room Mate Aitana Hotel				hotel	6	1013MM	IJdok	
+way	198456939	52.3944490	4.7630966	Geuzenbos				park				
+way	199199043	52.3681194	4.9201804	Werf 't Kromhout				museum	147	1018BJ	Hoogte Kadijk	
+way	211280649	52.3131020	4.9773148	Kruislaplantsoen				park				
+way	219160281	52.3891264	4.9320240	W.H. Vliegenbos				park				
+way	219166975	52.3619040	4.9506474	Flevopark				park				
+way	220886085	52.3718925	4.8700816	Bilderdijkpark				park				
+way	221028664	52.3783885	4.8764922	Frederik Hendrikplantsoen				park				
+way	221101231	52.3794025	4.8773352	Frederik Hendrikplantsoen				park				
+way	221174264	52.3791406	4.8757974	Frederik Hendrikplantsoen				park				
+way	221261837	52.3679732	4.8676710	Bellamyplein				park				
+way	229295363	52.3572033	4.9954489	Ed Pelsterpark				park				
+way	230377611	52.3584282	4.8711157	Vondelpark Openluchttheater				theatre				
+way	244424254	52.3717315	4.8609266	De Krommert				park				
+way	254152490	52.3717227	4.8229763	Sloterstrand				beach				
+way	254154642	52.3988670	4.8929030	Pllek				beach				
+way	258849298	52.3763212	4.8633870	Bolwerk				park				
+way	264902667	52.3775250	4.8534911	Wachterliedplantsoen				park				
+way	265853828	52.3970149	4.8772079	Theater Amsterdam				theatre	5	1013AP	Danzigerkade	
+way	265941744	52.3625053	4.8707030	Helmersplantsoen				park				
+way	266604553	52.3763820	4.8874563	Het Huis met den Hoofden				museum				
+way	266639539	52.3736048	4.8928180	Ice Bakery				ice_cream				
+way	266648964	52.3753979	4.8955635	Hotel The Exchange				hotel				
+way	266949472	52.3734588	4.8981942	de Wallen				museum				
+way	267001354	52.3704460	4.8976040	Compagnietheater				theatre				
+way	267091468	52.3737263	4.9000750	Fo Guang Shan He Hua Tempel				museum	110	1012BB	Zeedijk	
+way	267107837	52.3733558	4.9073651	Houseboat-Amsterdam				hotel	544	1011TE	Prins Hendrikkade	
+way	267565714	52.3647924	4.8811238	Melkweg				theatre	234a	1017PH	Lijnbaansgracht	
+way	268452889	52.3623362	4.8997607	Houseboat Sophia				hotel	1077P	1017JG	Prinsengracht	
+way	268452971	52.3609419	4.8982570	Frederik Park House				hotel				
+way	268782366	52.3721754	4.9080713	West-Indisch Pakhuis				museum				
+way	268998616	52.3629568	4.9040430	Houseboat Orpheus				hotel	4Z	1018XH	Nieuwe Prinsengracht	
+relation	3580875	52.3731449	4.8913360	Koninklijk Paleis				museum	147	1012RJ	Nieuwezijds Voorburgwal	
+relation	3583193	52.3678601	4.8951956	Universiteitstheater				theatre				
+relation	3584292	52.3719408	4.8983148	Wijnkopersgildehuis				museum				
+relation	3584291	52.3708811	4.8980067	Oost-Indisch Huis				museum				
+relation	3585280	52.3726571	4.8986313	Hotel 83				hotel				
+way	274024196	52.3905464	4.8886920	Najade Eco Houseboat				hotel	44	1013CR	Van Diemenkade	
+way	276179226	52.3432624	4.7930676	De luxe huisboot Amsterdam				hotel	5	1066ER	Akersluis	
+way	276233976	52.3831515	4.8462416	Dutchies Hostel				hotel				
+way	276328208	52.3662082	4.8759018	Houseboat Lady Jane				hotel	509	1054ZH	Jacob van Lennepkade	
+way	277095014	52.3587110	4.8788186	Conservatorium				hotel	50		Paulus Potterstraat	
+way	277113569	52.3542761	4.8819176	Hotel Cosmos				hotel	69A	1071RL	Frans van Mierisstraat	
+way	277121073	52.3549025	4.8773454	Conscious Hotel Museum Square				hotel				
+way	277153137	52.3504369	4.8769336	The Delphi - Amsterdam Townhouse - hotel				hotel	101-105	1077AN	Apollolaan	
+way	277950873	52.3686360	4.9374133	Museum Perron Oost				museum				
+way	278085464	52.3558590	4.9069412	Houseboat Ark van Amstel				hotel	1026	1091EE	Weesperzijde	
+way	278199006	52.3609658	4.9190048	Generator				hotel	57	1092AD	Mauritskade	
+way	280267607	52.3737919	4.9464185	Keesje Brijdeplantsoen				park				
+way	280327189	52.3405578	4.8199014	Siegerpark				park				
+way	280570031	52.4090156	4.9088795	Concertgemaal				theatre	213	1035PV	Landsmeerderdijk	
+relation	3697339	52.3625447	4.9216235	Koninklijk Instituut voor de Tropen				museum				
+way	282313424	52.2941659	4.9930515	Wethouder De Vriesplantsoen				park				
+way	288178953	52.3652918	4.9132435	Westermanplantsoen				park				
+way	289194550	52.3495528	4.7996992	Jan van Zutphenplantsoen				park				
+way	289194556	52.3449009	4.7908851	Corfuplantsoen				park				
+way	292575136	52.3616244	4.7601897	Lutkemeerpark				park				
+way	311450795	52.3484560	4.7801795	Iseoplantsoen				park				
+way	311453250	52.3542865	4.7776904	Seifertplein				park				
+way	311463611	52.3517967	4.7839208	Joop Woortmanplein				park				
+way	314540466	52.3631528	4.9272884	Dappermarkt				market				
+way	324827054	52.3723427	4.9142314	Amsterdam				museum				
+way	330805354	52.3796550	4.7791205	Picknickheuvel en evenemententerrein				park				
+way	336232404	52.3101724	4.9936688	Gaasperpark				park				
+way	337162781	52.3157750	4.9849049	Karspelplantsoen				park				
+way	338649319	52.3424271	4.8507578	Park de Schinkeleilanden				park				
+way	338752113	52.3504609	4.9299254	Park Frankendael				park				
+way	370750889	52.3701865	4.8088682	Ruige Riet				park				
+relation	18350395	52.3345022	4.8198029	De Oeverlanden				park				
+way	378141759	52.3595903	4.8872922	Carel Willinkplantsoen				park				
+way	388105856	52.3894131	4.8928146	Stenen Hoofd				park				
+way	399509800	52.3698308	4.9229502	Touwbaanpark				park				
+way	403847003	52.3551918	4.7996706	Stadspark Osdorp				park				
+way	424113114	52.3942106	4.9522059	De Groene Zoom				park				
+way	427610915	52.3811107	4.7639285	Kluut (2)				nature_reserve				
+way	427610917	52.3861109	4.7644758	De Kluut (1)				nature_reserve				
+way	433291433	52.3982053	4.9051196	Papaverplantsoen				park				
+way	435121578	52.3819170	4.8100659	Eendrachtspark				park				
+way	440337408	52.3755620	4.8393273	Willem Augustinpark				park				
+way	455467181	52.3730096	4.9488943	Pythonbrug				museum				
+way	465255064	52.3644841	4.9618455	Camping Zeeburg				hotel	20	1095KN	Zuider IJdijk	
+way	466963514	52.3907843	4.9300546	Camping Vliegenbos				hotel	138	1022AM	Meeuwenlaan	
+way	471111446	52.3662717	4.8636022	Caspar Flickhof				park				
+relation	6577680	52.3582033	4.8811434	Van Gogh Museum				museum	7	1071CX	Paulus Potterstraat	
+relation	7112728	52.3560540	4.8949678	Albert Cuyp-markt				market	1073		Albert Cuypstraat	
+way	487473058	52.3651679	4.8180926	Sloterpark				park				
+way	492870448	52.3431275	4.9527992	Voorlandpark				park				
+way	493003731	52.3793684	4.8867742	Noordermarkt				market				
+way	510750366	52.3615769	4.9054794	De Stadstuin				park				
+way	513915567	52.3856222	5.0121198	Camping De Badhoeve				hotel				
+way	526096116	52.3851501	4.9025304	Wilhelmina Druckerpark				park				
+way	533397113	52.3607013	4.9837298	Steigerpark				park				
+way	533755352	52.3894990	4.9100976	Pekmarkt				market				
+way	536787142	52.3546499	4.8179586	Piet Wiedijkpark				park				
+way	545029841	52.3453292	4.9307671	Darwinplantsoen				park				
+way	545030634	52.3535929	4.9389285	Galileïplantsoen				park				
+way	545032852	52.3662647	4.9066943	Hortusplantsoen				park				
+way	545039403	52.3869193	4.7976348	Lange Bretten				nature_reserve				
+way	545208783	52.3484210	4.9263027	Prins Bernhardpark				park				
+way	545209964	52.2909679	4.9746775	Snodenhoekpark				park				
+way	585781666	52.3732755	4.9006030	Chinatown				museum				
+way	601081859	52.3751545	4.8840978	Anne Frank Huis				museum	267	1016GV	Prinsengracht	
+way	601096321	52.3635809	4.9023579	Magere Brug				museum				
+way	604753359	52.3945936	4.9206347	Noorderpark				park				
+way	606929667	52.3753252	4.8982269	Warmoesstraat				museum				
+way	610234798	52.3692585	4.8963723	Oudemanhuispoort				museum				
+way	612004384	52.3588839	4.8921683	Tweede Weteringplantsoen				park				
+way	617085027	52.3925361	4.8486784	Ibis Amsterdam City West				hotel	36	1014AK	Transformatorweg	
+way	618322110	52.3355373	4.7992111	Heemtuin				park				
+way	671264366	52.3925567	4.8784188	Houthavenpark				park				
+way	674714104	52.3476897	4.9484841	Meerpark				park				
+way	679305805	52.3085783	5.0443555	De Groene Punt				park				
+way	680945864	52.3945159	4.8820512	BOAT & CO				hotel	500	1014ZG	Revaleiland	
+way	698772094	52.3574605	5.0141744	Strand IJburg				beach				
+way	712688223	52.3994563	4.9353314	Buikslotermeermarkt				market				
+relation	7350368	52.3291849	4.8734895	Gijsbrecht van Aemstelpark				park				
+way	737341484	52.3766948	4.9388315	Mien Ruysplantsoen				park				
+way	737380719	52.3731585	4.9345183	Rietlandpark				park				
+way	761319371	52.3767926	4.9049825	DoubleTree by Hilton Amsterdam Centraal Station				hotel	4	1011DK	Oosterdoksstraat	
+way	791431471	52.3953204	4.7753210	Havenpark				park				
+way	812982275	52.3225246	4.8771347	't Kleine Loopveld				park				
+way	817343463	52.3229537	4.9830421	Bijlmerweide				park				
+way	817343465	52.3249837	4.9769973	Professor Joop van Stigtpark				park		1103LB	Ganzenhoefpad	
+way	897155293	52.3382223	4.9170286	Bella Vistapark				park				
+way	916477494	52.4047186	4.9140675	Koopvaardersplantsoen				park				
+way	934776965	52.3854786	4.8466359	XO Hotels Park West				hotel				
+way	935620035	52.3831497	4.8461101	Dutchies Hostel				hotel				
+way	958720042	52.3837636	4.9089374	Park Buurthaven				park				
+way	964004661	52.3988573	4.8923238	NDSM Stadsstrand				park				
+way	969816155	52.3987690	4.9431585	Berend Seinen Heemtuin				park				
+way	977440742	52.3946658	4.8826196	Het Eikenhout				beach				
+way	996371677	52.3101759	4.9775044	Brasapark-Noord				park				
+way	1006090440	52.3826102	4.7775719	Arena				theatre				
+way	1006128783	52.3833033	4.7810266	Amfitheater				theatre				
+way	1038287092	52.3453613	4.7979766	Natuurpark Vrije Geer				park				
+way	1040051054	52.3995743	4.7992987	Buitenpolder				nature_reserve				
+way	1041465930	52.4091631	4.9201646	Parlevinkerpark				park				
+way	1056268798	52.4004280	4.9153285	Floraveld				park				
+way	1060143049	52.4072690	4.9960206	B&B Cows' Paradise				hotel				
+way	1083345562	52.2961361	4.9576493	Entreepark				park				
+way	1086541817	52.3438656	4.8501285	Parkeiland				park				
+way	1160050839	52.3824961	4.7831486	De Sport Camping				hotel	14	1067MC	Tom Schreursenweg	
+way	1162541509	52.3612471	4.7875042	Henriette Schwarzpark				park				
+way	1180944785	52.3040762	4.9747560	De Riethoek				park				
+way	1205031364	52.3861177	4.8997888	Oeverpark				park				
+way	1206330631	52.3877751	4.9010838	Graspark				park				
+way	1230678745	52.3632776	4.8834385	Kleine-Gartmanplantsoen				museum				
+way	1231991755	52.3639683	4.8823304	Leidseplein				museum				
+relation	14035050	52.3625902	4.8468290	Rembrandtpark				park				
+relation	17080648	52.3572052	4.8685818	Vondelpark				park				
+way	1268819095	52.3405013	4.9106851	Martin Luther Kingpark				park				
+way	1287492683	52.3720101	4.9147861	Het Scheepvaartmuseum				museum	1	1018KK	Kattenburgerplein	
+relation	20165014	52.3604086	4.8995659	Frederiksplantsoen				park				
+way	1295384860	52.3670587	4.8349404	Spoorpark Noord				park				
+way	1295738251	52.3270285	4.9038113	Over-Amstel				park				
+way	1297678315	52.3161884	5.0467144	Weespersluispark				park				
+way	1297682315	52.3191213	5.0508135	Gouwpark				park				
+way	1297687800	52.3191377	5.0391787	Park aan de Muiderslotlaan				park				
+way	1301270874	52.3451115	4.9313315	Bloementuin van Darwin				park				
+way	1302112241	52.3472731	4.9253994	Julianapark				park				
+way	1308646301	52.3610175	4.8347008	Spoorpark Zuid				park				
+way	1344387596	52.3404595	4.9163575	Park Somerlust				park				
+way	1382537914	52.3052716	4.9652771	Brasapark-Zuid				park				
+way	1384460612	52.3916586	4.9263553	Buurtpark 't Kommetje				park				
+way	1423270125	52.3711287	4.8904677	Postzegelpark				park				
+way	1463900791	52.3171850	4.9788006	Markt Kraaiennest				market				
+relation	20592332	52.3783762	5.0037448	Polder IJdoorn				nature_reserve				
+relation	20592349	52.3805238	5.0188366	Hoeckelingsdam				nature_reserve				
+way	1521075702	52.3848842	5.0073573	De Kinsel				nature_reserve				
+way	1521331790	52.3851697	5.0162616	Camping VRK				hotel				
+way	1527645492	52.3540459	5.0284235	Tagorepark				park				
+way	1559827494	52.3220917	4.9768333	Hilly Axwijkplantsoen				park				
+way	1571050241	52.3993342	4.8758218	Houthavens Botanique				park	11	1013AR	Minervahavenweg	
+relation	4			Badhoevedorp	8		NL					
+node	340024452	52.3291782	4.7854663	Corendon Village Amsterdam Schiphol Airport				hotel	275	1171PK	Schipholweg	
+node	2744761562	52.3345554	4.7737996	Hotel Herbergh Amsterdam Airport				hotel	259	1171CP	Sloterweg	
+node	2744768386	52.3358292	4.7795781	Hoeve				bakery	37	1171EA	Pa Verkuijllaan	
+node	2744877026	52.3341389	4.7978035	Amrâth Apart-Hotel Schiphol				hotel	2	1171JW	Meidoornweg	
+node	2744881026	52.3256567	4.7921469	Ibis budget Amsterdam Airport				hotel	185	1171PK	Schipholweg	
+node	2744881027	52.3250454	4.7938800	Ibis Schiphol Amsterdam Airport				hotel	181	1171PK	Schipholweg	
+node	5664603021	52.3333884	4.7720101	Ramada Amsterdam Airport Schiphol				hotel	299	1171VB	Sloterweg	
+node	13336610065	52.3384224	4.7795771	Markt Badhoevedorp				market				
+way	62923595	52.3422695	4.7716299	Wandelpark				park				
+relation	12470437	52.3267805	4.7577653	Luchthaven Schiphol				airport				
+relation	5			Broek in Waterland	8		NL					
+way	1384192418	52.4243240	5.0182997	Camping Stal Baco				hotel	5		Belmermeer	
+relation	6			Diemen	8		NL					
+node	1848746275	52.3338309	4.9572359	Bakkerij Kaandorp				bakery	22	1112PS	Kruidenhof	
+node	2830290534	52.3420541	4.9647377	De Omval				theatre	104	1111HL	Ouddiemerlaan	
+node	2830304616	52.3387857	4.9595481	De Hoop				theatre	23	1111BG	Hartveldseweg	
+node	2830312244	52.3374877	4.9666110	IJscuypje				ice_cream	49	1111PS	Muiderstraatweg	
+node	2831645030	52.3539150	4.9715296	The Duck of Amsterdam				hotel	428	1111TV	Zeezigt	
+node	2831646362	52.3497117	4.9775575	De Lekkere Dingen Bakker				bakery	5	1113HL	Gruttoplein	
+node	4572144309	52.3302026	4.9617029	Breadz				bakery	289	1112XH	Piet Mondriaansingel	
+node	7237434669	52.3422852	4.9628203	Stadsbakker Jongejans				bakery				
+node	9964047123	52.3404045	5.0131812	Saan Museum				museum	34	1111PP	Overdiemerweg	
+node	12893630905	52.3258386	4.9530656	Via Suites				hotel	20	1112XN	Diemerhof	
+way	55116422	52.3261243	4.9537525	Via Amsterdam				hotel	20	1112XN	Diemerhof	
+way	336028059	52.3358013	4.9838035	Penbos				park				
+way	336035519	52.3261589	4.9958836	Diemerbos				park				
+way	336048347	52.3442275	4.9890315	Diemerpolder				park				
+way	355478180	52.3470205	4.9643554	Natuurpark Spoorzicht				park				
+relation	11016885	52.3432819	4.9616327	Nelson Mandelapark				park				
+way	925954584	52.3452791	4.9721645	Schelpenpad				park				
+way	938896918	52.3528404	4.9675711	De Omloop				park				
+way	1312422204	52.3278880	4.9592123	Thérèse Schwartzepark				park				
+relation	7			Duivendrecht	8		NL					
+node	2827549183	52.3338124	4.9273377	Bastion Hotel Amsterdam Amstel				hotel	30	1114AC	Verlengde Van Marwijk Kooystraat	
+node	2827550266	52.3293466	4.9348575	Red Rose				hotel	4	1115DV	Roosmarijnhof	
+node	14369621753	52.3265410	4.9309095	Outside Inn				hotel	31	1114AK	Ellermanstraat	
+relation	8			Halfweg	8		NL					
+node	3511864885	52.3836442	4.7558259	De Keizerskroon				hotel	38	1165MA	Amsterdamsestraatweg	
+way	169514083	52.3957186	4.7535830	EuroParcs Spaarnwoude				hotel	2	1165NA	Zuiderweg	
+way	456607614	52.3831457	4.7497418	Stoomgemaal Halfweg				museum				
+way	1333553617	52.3947789	4.7415992	Recreatiegebied Houtrak				park				
+relation	9			Hoofddorp	8		NL					
+node	1143431133	52.3092986	4.7611811	MultiVlaai				bakery		1118AX	De Traverse	
+node	1168080345	52.3110007	4.7615486	Mercure Schiphol Terminal				hotel		1118CP		
+node	4833291573	52.3070375	4.7551722	Hilton Amsterdam Airport Schiphol				hotel	701	1118BN	Schiphol Boulevard	
+way	268641327	52.3093989	4.7558404	citizenM Schiphol Airport Hotel				hotel	2	1118BB	Jan Plezierweg	
+way	268645429	52.3086932	4.7602817	Sheraton Amsterdam Airport Hotel and Conference Center				hotel	101	1118BG	Schiphol Boulevard	
+relation	10			Landsmeer	8		NL					
+node	2874123765	52.4287487	4.9134836	Multi-ijs				ice_cream	2a	1121GX	Nieuwe Gouw	
+node	2874125914	52.4286985	4.9146282	Sjoerd van Willes				bakery	32	1121GX	Nieuwe Gouw	
+node	2874250782	52.4293360	4.9130634	Kloppenburg				bakery	1	1121GL	Marktplein	
+node	2874255973	52.4280409	4.9072839	Shippers				hotel	58	1121KH	Noorderbreek	
+way	75251703	52.4280421	4.9063495	Rietland				park				
+way	377909298	52.4246798	4.9144504	Wijkpark				park				
+way	573717122	52.4289383	4.9123820	Landsmeerse Vrijdagmarkt				market			Marktplein	
+way	892873537	52.4296015	4.9042176	Parkeiland Luyendijk				park				
+relation	11			Lijnden	8		NL					
+node	2744619113	52.3486800	4.7654531	Park Plaza Amsterdam Airport				hotel	1	1175RM	Melbournestraat	
+relation	12			Muiden	8		NL					
+node	2833808123	52.3301819	5.0697781	Bob Bakt				bakery	63	1398AC	Herengracht	
+node	4676464609	52.3300155	5.0696295	Pampus Impacteiland				museum	67	1398AD	Herengracht	
+relation	13			Oostzaan	8		NL					
+node	5918279465	52.4272640	4.8767314	Van der Valk Hotel Oostzaan-Amsterdam				hotel	1	1511MA	Westeinde	
+relation	14			Ouderkerk aan de Amstel	8		NL					
+node	300393693	52.2953173	4.9021655	Bakker Out				bakery	1	1191JB	Kerkstraat	
+node	3699953299	52.2955034	4.9024891	Historisch Museum Ouder-Amstel				museum	5	1191JB	Kerkstraat	
+node	6405623556	52.3164838	4.9083776	Bed en Bubbels Strandvliet				hotel	18		Binnenweg	
+node	12020315705	52.2968535	4.9036232	Ambrozijn				wine_shop	7A		Dorpsstraat	
+way	1327649542	52.2835528	4.9270677	Landje van Geijsel				nature_reserve				
+relation	15			Uitdam	8		NL					
+node	4340833711	52.4208504	5.0652492	B&B Water&Land				hotel				
+relation	16			Weesp	8		NL					
+way	173284477	52.2840928	5.0586031	Fort Hinderdam				nature_reserve				
+way	336049428	52.3436087	5.0254277	Diemer Vijfhoek				nature_reserve				
+relation	17			Zaandam	8		NL					
+node	2896536060	52.4288647	4.8398372	B&B Hotel Amsterdam-Zaandam				hotel	10	1505HX	Pieter Lieftinckweg	
+node	2896536452	52.4293387	4.8422345	Bastion Hotel Zaandam				hotel	278	1505HR	Wibautstraat	
+node	4003040352	52.4203220	4.8379717	ZAMU				museum	2	1505RS	Vulhuis	
+node	4003040364	52.4214436	4.8297516	Museum of Humanity				museum	10	1505RD	Ketelhuis	
+node	4003042222	52.4226857	4.8318236	Hembrug Museum				museum	14	1505RX	Kanonnenloods	
+node	4003042257	52.4218193	4.8317788	Yada Yada Market				market	19	1505RH	Grote Hulzen	
+node	5649944828	52.4295718	4.7899074	Banketbakkerij Landsaat				bakery	103	1507DG	Penningweg	
+node	11522289033	52.4224115	4.8190926	Podium De Flux				music_venue	48		Hemkade	
+way	636669571	52.4282963	4.8473289	Vijfhoekpark				park				
+relation	18			Zwanenburg	8		NL					
+node	2742063560	52.3821317	4.7421940	Mama				bakery	31	1161BV	Domineeslaan	
+node	2744575676	52.3759051	4.7472332	Claudia's Brood en Banket				bakery	126A	1161CT	Dennenlaan	
+node	2744577804	52.3756504	4.7498920	Hotel Zwanenburg				hotel	52	1161JX	Olmenlaan	
+way	278794825	52.3690478	4.7509779	Park Zwanenburg				park				
+way	1466327840	52.3899366	4.7334471	Spaarnwouderveen en Batterij				nature_reserve				

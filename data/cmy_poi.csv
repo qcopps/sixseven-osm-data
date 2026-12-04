@@ -1,0 +1,73 @@
+@type	@id	@lat	@lon	name	admin_level	postal_code	ref:INSEE	amenity	addr:housenumber	addr:postcode	addr:street	addr:place
+relation	1			Courmayeur	8		IT					
+node	1117737524	45.7912679	6.9427314	La Chaumière				restaurant				
+node	1119369191	45.7907325	6.9448974	Christiania				restaurant				
+node	2369796187	45.7915250	6.9713686	Du Parc				restaurant	1		Via Croux	
+node	2917172572	45.7961252	6.9828025	Baita Ermitage				restaurant				
+node	3301034656	45.7904625	6.9735343	Caffè della Posta				cafe	51	11013	Via Roma	
+node	3696655630	45.7908851	6.9714695	Ristorante La Padella				restaurant				
+node	4014494192	45.7931341	6.9670430	Club Haus 80's Courmayeur				nightclub				
+node	5200624321	45.7921864	6.9717260	La Terraza				restaurant				
+node	5494848522	45.7860327	6.9727678	La Bouche				bar				
+node	5495602922	45.7903558	6.9710683	Le Vieux Pommier				restaurant	25	11013	Piazzale Monte Bianco	
+node	6565094732	45.7926606	6.9762911	Ristorante Chalet Plan Gorret				restaurant				
+node	6721200785	45.7973705	6.9684399	Al Cumin. Ristorante				restaurant	32		Via dei Bagni	
+node	7151637094	45.7918407	6.9725065	Bar delle Guide				bar			Via Roma	
+node	7151637104	45.7921586	6.9722713	zillos				bar				
+node	7184827568	45.7922935	6.9724142	Bar centro				bar				
+node	7184827578	45.7934930	6.9713037	Lo scoiattolo				restaurant				
+node	7184827580	45.7911743	6.9732126	Dahu				bar				
+node	7184827581	45.7911320	6.9728821	Les Jorasses				restaurant				
+node	9399286093	45.8177887	6.9644585	La Palud				restaurant	17	11013	Strada La Palud	
+node	9714516500	45.8160261	6.9616473	Brasserie d' Entreves				restaurant	27	11013	Via Colle del Gigante	
+node	9931726128	45.7984235	6.9685624	Brasserie La Sapinière				restaurant	2	11013	Strada Larzey	
+node	9931730393	45.8119509	6.9598487	Bar cafeteria				bar				
+node	10009072086	45.7900661	6.9434473	Bar du soleil				pub				
+node	10009128933	45.7937169	6.9377588	Chez Ollier				restaurant				
+node	10981800233	45.7885417	6.9695067	La Boite				restaurant	14	11013	Route Della Margherita	
+node	11223032737	45.7882048	6.9645250	fuori pista - Pizzeria Ristorante Steakhouse				restaurant			Strada della Vittoria	
+node	12064983002	45.7929886	6.9662562	The Club				nightclub				
+node	12066741532	45.7906312	6.9715934	Ristorante Aria				restaurant	18	11013	Vicolo Dolonne	
+node	12896991942	45.7874086	6.9725528	Mont Frety				restaurant	21		Strada Regionale	
+node	12897006316	45.7878718	6.9727400	La Luge				restaurant	1		Strada Regionale	
+node	12920060593	45.8149990	6.9621485	La Maison de Filippo				restaurant	7	11013	Via Passerin D' Entreves	
+node	12921924704	45.8156922	6.9560565	Cafè des Alpinistes				bar	48	11013	Strada Statale 26 dir della Valle d'Aosta	
+node	14006195186	45.7885133	6.9731209	Café Roma				cafe				
+node	14006195187	45.7888391	6.9733538	Ristorante Cadran Solaire				restaurant				
+node	14006195195	45.7857978	6.9724036	Caffetteria Del Bianco				cafe				
+node	14006195197	45.7854848	6.9724114	Bar Carlo				bar				
+way	160891082	45.7904511	6.9718285	Ristorante Pizzeria du Tunnel				restaurant	80	11013	Via/Rue Circonvallazione	
+way	160977649	45.7934944	6.9659973	4810 Food				restaurant				
+way	160998337	45.7894742	6.9625628	Bar dello Skilyft				bar				
+way	161482776	45.8158040	6.9610150	La Bottega di Entreves				bar	7	11013	Scorciatoia Raccourci della Palud	
+way	161488425	45.8013471	6.9680048	Restaurant dei Camosci				restaurant				
+way	239195398	45.8059992	6.9473851	Ristorante Pré De Pascal				restaurant	2	11013	Località Pré de Pascal	
+way	1395823096	45.8148064	6.9623382	Bar de la Maison				cafe	5	11013	Via Passerin D' Entreves	
+relation	2			Gignod	8		IT					
+node	826160179	45.8186579	6.9647093	Restaurant				restaurant				
+node	4942474507	45.8292217	6.9832817	La Clotze				restaurant				
+node	6565047377	45.8189498	6.9651512	Dandelion				restaurant				
+node	7792380685	45.8137164	6.9577158	Il Ristorantino Bar-Pizze				bar		11013		
+node	12844576017	45.8183338	6.9635606	Ristorante Chalet Joli				restaurant	32		Strada la Palud	
+node	12915548653	45.8183151	6.9635557	Hotel Joli				restaurant	32		Strada la Palud	
+relation	3			Palleusieux	8		IT					
+node	9920916101	45.7695753	6.9851562	Café Crammont				cafe				
+node	9922645699	45.7698912	6.9845704	le Chapiteau 1861				restaurant				
+relation	4			Pré-Saint-Didier	8		IT					
+node	2051635857	45.7637426	6.9913750	Bar Trattoria Da Adriana				restaurant				
+node	8955169068	45.7827229	6.9737868	L'Etoile				restaurant	49	11010	Avenue Dent du Geant	
+node	9921441281	45.7636957	6.9859356	Ancien café Porro				cafe				
+node	11196283939	45.7629714	6.9920237	Lord Byron				restaurant				
+node	11196283941	45.7638021	6.9860056	Ancien Café				cafe	1		Rue Crammont	
+node	13101357583	45.7637293	6.9865930	Fernandell Brasserie Raclette				restaurant				
+node	14105055701	45.7586891	6.9847048	Parco Avventura Mont Blanc				cafe				
+relation	5			Étroubles	8		IT					
+node	1082755430	45.8037510	6.9347316	La Grolla				restaurant				
+node	1128704236	45.8002157	6.9239296	Capitan Des Alpes				restaurant				
+node	1128704844	45.8005548	6.9241375	Zerotta				restaurant				
+node	3686635073	45.8290012	6.9496778	Restaurant Bellevue				restaurant				
+node	8943819419	45.8020707	6.9309901	La Fotze				restaurant				
+node	11176229247	45.8171444	6.9525948	Sarni				restaurant				
+node	12996082936	45.8154733	6.9571453	Shatush				nightclub				
+way	77697398	45.7858851	6.9004117	Chalet Del Miage				cafe				
+way	777857674	45.7916676	6.9094733	Bar Roger & Richard Pramotton				bar				
