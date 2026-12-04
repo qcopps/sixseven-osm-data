@@ -2,7 +2,8 @@
 from an OSM extract, in the same format as scripts/extract.py, so the osm_import pipeline of the Six-seven
 database can process them (one pseudo-commune row per town, followed by the venues of that town).
 
-The country is the admin_level=2 boundary whose ISO3166-1 tag equals <iso2>; only venues inside it are kept
+The country is the admin_level=2 boundary whose ISO3166-1 tag equals <iso2> (or, when <iso2> holds a dash such as
+ES-AN, the boundary whose ISO3166-2 tag equals it: a region, from a regional extract); only venues inside it are kept
 (Geofabrik extracts overlap their neighbours, e.g. Kinshasa / Brazzaville across the river).
 
 Town of each venue, in this order:
@@ -15,6 +16,10 @@ Town of each venue, in this order:
   4. otherwise the nearest city / town / village, whatever the distance.
 
 Usage: python3 -I extract_country.py <input.osm.pbf> <out_dir> <code> <iso2> [--venues=<overture.tsv>]
+                                      [--kinds] [--no-country] [--bboxes=minlon,minlat,maxlon,maxlat;...]
+  --kinds      : the 16 new place kinds (scripts/kinds.py) instead of bars / pubs / cafés / restaurants.
+  --no-country : do not look for the country boundary (a city or regional extract): keep every venue of the file.
+  --bboxes     : keep only the venues inside one of these boxes (a city, a ski resort...).
   --venues : take the venues from this file (area/overture_venues.py) instead of OpenStreetMap; the OSM extract
              still gives the country, the towns, addresses and roads, and its own venues are used to drop the
              places OpenStreetMap already has (same or similar name within 150 m). Rows are written with the
@@ -32,6 +37,9 @@ from collections import Counter, defaultdict
 import osmium
 import shapely
 from shapely.geometry import MultiPolygon, Point, Polygon
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
+import kinds  # noqa: E402
 
 AMENITIES = {"bar", "pub", "cafe", "restaurant", "biergarten", "nightclub"}
 AMENITY_AS = {"hookah_lounge": "cafe"}          # shisha lounges: listed as cafés
@@ -127,8 +135,16 @@ def main():
     opts = dict(a[2:].split("=", 1) for a in sys.argv[1:] if a.startswith("--") and "=" in a)
     src, out_dir, code, iso = args[:4]
     os.makedirs(out_dir, exist_ok=True)
+    kinds_mode = "--kinds" in sys.argv
+    no_country = "--no-country" in sys.argv
+    boxes = [tuple(float(x) for x in b.split(",")) for b in opts.get("bboxes", "").split(";") if b.strip()]
+
+    def in_boxes(v):
+        return not boxes or any(b[0] <= v["lon"] <= b[2] and b[1] <= v["lat"] <= b[3] for b in boxes)
 
     def kind_of(t):
+        if kinds_mode:
+            return kinds.new_kind(t, guest=True)
         if t.get("_kind"):
             return t["_kind"]
         a = t.get("amenity")
@@ -141,15 +157,20 @@ def main():
     # ---- Pass A: venues, places, country and admin boundaries --------------------------------
     venues, places, admins = {}, [], []
     country, country_id = None, 0
-    fp = (osmium.FileProcessor(src).with_locations("flex_mem")
-          .with_areas(osmium.filter.KeyFilter("boundary", "amenity", "leisure"))
-          .with_filter(osmium.filter.KeyFilter("amenity", "boundary", "leisure", "place")))
+    if kinds_mode:
+        area_f = osmium.filter.TagFilter(("boundary", "administrative"), *kinds.AREA_TAGS)
+        keep_f = osmium.filter.KeyFilter(*kinds.KEYS, "place")
+    else:
+        area_f = osmium.filter.KeyFilter("boundary", "amenity", "leisure")
+        keep_f = osmium.filter.KeyFilter("amenity", "boundary", "leisure", "place")
+    fp = (osmium.FileProcessor(src).with_locations("flex_mem").with_areas(area_f).with_filter(keep_f))
     for o in fp:
         t = o.tags
         if o.is_area():
             if t.get("boundary") == "administrative" and t.get("name"):
                 lvl = t.get("admin_level", "")
-                if lvl == "2" and not o.from_way() and iso in (t.get("ISO3166-1"), t.get("ISO3166-1:alpha2")):
+                if not o.from_way() and ((lvl == "2" and iso in (t.get("ISO3166-1"), t.get("ISO3166-1:alpha2")))
+                                         or ("-" in iso and t.get("ISO3166-2") == iso)):
                     g = area_polygon(o)
                     if g is not None and not g.is_empty:
                         country, country_id = g, o.orig_id()
@@ -181,12 +202,14 @@ def main():
                 venues[f"way/{o.id}"] = {"type": "way", "id": o.id, "lat": lat, "lon": lon, "tags": dict(t)}
     print(f"pass A: {len(venues)} venues in the file, {len(places)} places, {len(admins)} admin areas, "
           f"country {iso} found: {country is not None}", flush=True)
-    if country is None:
-        sys.exit(f"country {iso} not found")
-
-    shapely.prepare(country)
-    kept = [v for v in venues.values() if country.contains(Point(v["lon"], v["lat"]))]
-    places = [p for p in places if country.contains(Point(p["lon"], p["lat"]))]
+    if no_country:
+        kept = [v for v in venues.values() if in_boxes(v)]
+    else:
+        if country is None:
+            sys.exit(f"country {iso} not found")
+        shapely.prepare(country)
+        kept = [v for v in venues.values() if in_boxes(v) and country.contains(Point(v["lon"], v["lat"]))]
+        places = [p for p in places if country.contains(Point(p["lon"], p["lat"]))]
     print(f"venues inside {iso}: {len(kept)}; places inside: {len(places)}", flush=True)
 
     if opts.get("venues"):

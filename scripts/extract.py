@@ -1,7 +1,9 @@
 """Build Overpass-compatible files (frXX_poi.csv, frXX_addr.csv, frXX_roads.json) for French départements
 from an OSM extract (.osm.pbf / .osm), so the existing osm_import pipeline in the database can process them.
 
-Usage: python3 -I extract.py <input.osm.pbf> <out_dir> <dep,dep,...> [lat0]
+Usage: python3 -I extract.py <input.osm.pbf> <out_dir> <dep,dep,...> [lat0] [--kinds]
+  --kinds : the 16 new place kinds (scripts/kinds.py: bakeries, parks, museums, hotels...) instead of the
+            bars / pubs / cafés / restaurants; files are then named kfrXX_*.
 """
 import json
 import math
@@ -12,6 +14,9 @@ from collections import defaultdict
 import osmium
 import shapely
 from shapely.geometry import MultiPolygon, Point, Polygon
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import kinds  # noqa: E402
 
 AMENITIES = {"bar", "pub", "cafe", "restaurant", "biergarten", "nightclub"}
 ROAD_EXCLUDED = {"motorway", "motorway_link", "trunk_link", "proposed", "construction", "platform", "steps",
@@ -56,15 +61,28 @@ def area_polygon(a):
 
 
 def main():
-    src, out_dir, deps = sys.argv[1], sys.argv[2], set(sys.argv[3].split(","))
+    kinds_mode = "--kinds" in sys.argv
+    argv = [a for a in sys.argv if not a.startswith("--")]
+    src, out_dir, deps = argv[1], argv[2], set(argv[3].split(","))
     os.makedirs(out_dir, exist_ok=True)
+    if kinds_mode:
+        def pick(t):
+            return kinds.new_kind(t)
+        area_f = osmium.filter.TagFilter(("boundary", "administrative"), *kinds.AREA_TAGS)
+        keep_f = osmium.filter.KeyFilter(*kinds.KEYS)
+    else:
+        def pick(t):
+            a = t.get("amenity")
+            return a if a in AMENITIES else None
+        area_f = osmium.filter.KeyFilter("boundary", "amenity")
+        keep_f = osmium.filter.KeyFilter("amenity", "boundary")
 
     # ---- Pass A: venues + communes -------------------------------------------------------------
     venues = {}      # osm_id -> dict
     communes = []    # (ref, id, name, postal_code, geom)
     fp = (osmium.FileProcessor(src).with_locations("flex_mem")
-          .with_areas(osmium.filter.KeyFilter("boundary", "amenity"))
-          .with_filter(osmium.filter.KeyFilter("amenity", "boundary")))
+          .with_areas(area_f)
+          .with_filter(keep_f))
     for o in fp:
         t = o.tags
         if o.is_area():
@@ -74,24 +92,28 @@ def main():
                 g = area_polygon(o)
                 if g is not None and not g.is_empty:
                     communes.append((t.get("ref:INSEE"), o.orig_id(), clean(t.get("name")), clean(t.get("postal_code")), g))
-            elif t.get("amenity") in AMENITIES and t.get("name"):
+            elif pick(t) and t.get("name"):
                 key = f"relation/{o.orig_id()}"
                 if key not in venues:
                     locs = [(n.lat, n.lon) for ring in o.outer_rings() for n in ring]
                     if locs:
                         lat, lon = bbox_center(locs)
-                        venues[key] = {"type": "relation", "id": o.orig_id(), "lat": lat, "lon": lon, "tags": dict(t)}
+                        venues[key] = {"type": "relation", "id": o.orig_id(), "lat": lat, "lon": lon, "tags": dict(t), "kind": pick(t)}
             continue
-        if t.get("amenity") not in AMENITIES or not t.get("name"):
+        k = pick(t)
+        if not k or not t.get("name"):
             continue
         if o.is_node():
-            venues[f"node/{o.id}"] = {"type": "node", "id": o.id, "lat": o.location.lat, "lon": o.location.lon, "tags": dict(t)}
+            venues[f"node/{o.id}"] = {"type": "node", "id": o.id, "lat": o.location.lat, "lon": o.location.lon, "tags": dict(t), "kind": k}
         elif o.is_way():
             locs = way_locs(o)
             if locs:
                 lat, lon = bbox_center(locs)
-                venues[f"way/{o.id}"] = {"type": "way", "id": o.id, "lat": lat, "lon": lon, "tags": dict(t)}
+                venues[f"way/{o.id}"] = {"type": "way", "id": o.id, "lat": lat, "lon": lon, "tags": dict(t), "kind": k}
     print(f"pass A: {len(venues)} venues, {len(communes)} communes", flush=True)
+    if kinds_mode:
+        from collections import Counter
+        print("kinds: " + str(dict(Counter(v["kind"] for v in venues.values()))), flush=True)
 
     # ---- Venue -> commune -> département -------------------------------------------------------
     tree = shapely.STRtree([c[4] for c in communes])
@@ -113,7 +135,7 @@ def main():
     if not kept:
         return
 
-    lat0 = float(sys.argv[4]) if len(sys.argv) > 4 else sum(v["lat"] for v in kept) / len(kept)
+    lat0 = float(argv[4]) if len(argv) > 4 else sum(v["lat"] for v in kept) / len(kept)
     K = 111320 * math.cos(math.radians(lat0))
     Y = 111132.954 - 559.822 * math.cos(math.radians(2 * lat0)) + 1.175 * math.cos(math.radians(4 * lat0))
 
@@ -199,7 +221,7 @@ def main():
     for v in kept:
         by_dep[v["dep"]][v["commune"]].append(v)
     for d, per_commune in sorted(by_dep.items()):
-        code = "fr" + d.lower()
+        code = ("kfr" if kinds_mode else "fr") + d.lower()
         lines = [header]
         for ci, vs in sorted(per_commune.items(), key=lambda kv: communes[kv[0]][0]):
             ref, cid, cname, cpc, _ = communes[ci]
@@ -207,7 +229,7 @@ def main():
             for v in vs:
                 t = v["tags"]
                 lines.append("\t".join([v["type"], str(v["id"]), f"{v['lat']:.7f}", f"{v['lon']:.7f}", clean(t.get("name")),
-                                        "", "", "", t.get("amenity"), clean(t.get("addr:housenumber")),
+                                        "", "", "", v["kind"], clean(t.get("addr:housenumber")),
                                         clean(t.get("addr:postcode")), clean(t.get("addr:street")), clean(t.get("addr:place"))]))
         with open(os.path.join(out_dir, f"{code}_poi.csv"), "w", encoding="utf-8") as f:
             f.write("\n".join(lines) + "\n")
