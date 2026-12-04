@@ -2,13 +2,17 @@ film 10000
 serie 4000
 livre 5459
 bd 2907
+  retry 1 HTTP Error 504: Gateway Timeout
+  retry 2 HTTP Error 504: Gateway Timeout
+  retry 3 HTTP Error 504: Gateway Timeout
 album 4000
 jeu_societe 421
 jeu_video 1609
-spectacle 1
-festival 1677
+spectacle 73
+festival 1478
 club 5000
+club_rugby 106
 artiste 3767
-plat 1736
-boisson 619
-genders 185
+plat 1727
+boisson 597
+genders 169
