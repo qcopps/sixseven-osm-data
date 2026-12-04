@@ -28,11 +28,11 @@ jobs:
       max-parallel: 2
       matrix:
         include:
-          - { name: es-asturias, extract: europe/spain/asturias, iso: ES-AS, codes: "esas kesas", args: "" }
-          - { name: es-castilla-y-leon, extract: europe/spain/castilla-y-leon, iso: ES-CL, codes: "escl kescl", args: "" }
-          - { name: es-extremadura, extract: europe/spain/extremadura, iso: ES-EX, codes: "esex kesex", args: "" }
-          - { name: london, extract: europe/united-kingdom/england/greater-london, iso: GB, codes: "kldn", args: "--no-country" }
-          - { name: cortina, extract: europe/italy/nord-est, iso: IT, codes: "ctn kctn", args: "--no-country --bboxes=12.08,46.50,12.19,46.58" }
+          - { name: es-madrid, extract: europe/spain/madrid, iso: ES-M, codes: "esmd kesmd", args: "" }
+          - { name: es-navarra, extract: europe/spain/navarra, iso: ES-NA, codes: "esnc kesnc", args: "" }
+          - { name: austria-ski, extract: europe/austria, iso: AT, codes: "atski katski", args: "--no-country --bboxes=12.34,47.42,12.45,47.48;10.22,47.11,10.32,47.15;10.25,46.99,10.33,47.04" }
+          - { name: berlin, extract: europe/germany/berlin, iso: DE, codes: "kber", args: "--no-country" }
+          - { name: stockholm, extract: europe/sweden, iso: SE, codes: "ksto", args: "--no-country --bboxes=17.85,59.25,18.20,59.40" }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -94,5 +94,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data logs
           git commit -m "Place files: new kinds, Spain, ski resorts, cities (data © OpenStreetMap contributors, ODbL)" || echo "nothing to commit"
-          git pull --rebase origin main
+          git pull --rebase -X theirs origin main
           git push
