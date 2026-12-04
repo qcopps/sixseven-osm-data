@@ -1,3 +1,7 @@
-pass A: 13614 venues in the file, 196 places, 188 admin areas, country ES-M found: False
-country ES-M not found
-FAILED: esmd
+pass A: 118184 venues in the file, 8674 places, 8485 admin areas, country ES-MD found: True
+venues inside ES-MD: 13604; places inside: 195
+metropolitan areas: 13 Coslada, Parla, Torrejón de Ardoz, Alcorcón, Fuenlabrada, Leganés, Móstoles, Alcobendas, San Sebastián de los Reyes, Valdemoro, Getafe, Alcalá de Henares, Madrid
+kinds: {'restaurant': 7494, 'pub': 1575, 'bar': 2201, 'cafe': 2093, 'nightclub': 212, 'biergarten': 29}
+town source: {'metro': 10894, 'addr_city': 593, 'near': 2088, 'nearest': 29}; 173 towns
+biggest towns: Madrid 8775, Torrejón de Ardoz 348, Fuenlabrada 332, Alcalá de Henares 331, Leganés 209, Getafe 202, Collado Villalba 168, Coslada 168, Móstoles 164, Alcorcón 163, Pozuelo de Alarcón 158, Las Rozas de Madrid 136, Rivas-Vaciamadrid 125, Majadahonda 121, Alcobendas 118, San Fernando de Henares 99, Colmenar Viejo 93, San Sebastián de los Reyes 81, Aranjuez 79, Pinto 73, Tres Cantos 70, Galapagar 67, San Lorenzo de El Escorial 65, Boadilla del Monte 65, Villaviciosa de Odón 59
+esmd: 13604 venues in 173 towns, 49214 addresses, 41320 roads
