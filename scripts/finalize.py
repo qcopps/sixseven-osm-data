@@ -432,6 +432,10 @@ def process(v, a, segs, country):
     return dict(hn_n=hn_n, hn_ok=hn_ok, hn_on=hn_on)
 
 
+DXB = {'دبي': 'Dubai', 'ديرة': 'Dubai', 'الشارقة': 'Sharjah', 'عجمان': 'Ajman', 'الغدير': 'Al Ghadeer', 'غنتوت': 'Ghantoot',
+       'الليسيلي': 'Al Lisaili', 'لهباب': 'Lahbab', 'قريطيسه': 'Qurayteesah', 'قطاة': 'Qatah', 'نزوى': 'Nazwa'}
+
+
 def ke_fix(v):
     """Kenya: the file's « communes » are wards (« 3A », « Siana »). Town = nearest town of the existing
     Kenyan places within 40 km, else the ward; no ward as street; postcodes only from real addresses."""
@@ -466,6 +470,13 @@ def main():
         stats = process(v, a, segs, country) if v else {}
         if code == 'kkenya':
             ke_fix(v)
+        for m in v:
+            if code == 'kldn':
+                m['c_name'] = 'London'  # as every London place already in the app
+            elif code == 'kdxb' and m['c_name'] in DXB:
+                m['c_name'] = DXB[m['c_name']]
+            elif code == 'kbru' and m['c_name'] and ' - ' in m['c_name']:
+                m['c_name'] = m['c_name'].split(' - ', 1)[0].strip()  # « Ixelles - Elsene » -> « Ixelles »
         kinds_mode = code.startswith('k')
         rows = []
         for m in v:
