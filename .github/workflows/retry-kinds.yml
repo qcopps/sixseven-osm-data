@@ -1,0 +1,98 @@
+name: retry-kinds
+
+# Builds place files for the Six-seven app outside France (area/extract_country.py), December 2026:
+# - codes starting with "k": the 16 new place kinds (scripts/kinds.py), run with --kinds;
+# - other codes: bars / pubs / cafés / restaurants (Spain, ski resorts).
+# Each matrix line downloads one Geofabrik extract and builds every code of its "codes" list.
+# Data © OpenStreetMap contributors, ODbL.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/retry-kinds.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: retry-kinds
+  cancel-in-progress: false
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        include:
+          - { name: es-asturias, extract: europe/spain/asturias, iso: ES-AS, codes: "esas kesas", args: "" }
+          - { name: es-castilla-y-leon, extract: europe/spain/castilla-y-leon, iso: ES-CL, codes: "escl kescl", args: "" }
+          - { name: es-extremadura, extract: europe/spain/extremadura, iso: ES-EX, codes: "esex kesex", args: "" }
+          - { name: london, extract: europe/united-kingdom/england/greater-london, iso: GB, codes: "kldn", args: "--no-country" }
+          - { name: cortina, extract: europe/italy/nord-est, iso: IT, codes: "ctn kctn", args: "--no-country --bboxes=12.08,46.50,12.19,46.58" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install libraries
+        run: |
+          pip install osmium==4.3.2 shapely
+          sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool
+      - name: Download the Geofabrik extract
+        run: |
+          mkdir -p dl out
+          curl -fsSL --retry 10 --retry-delay 60 --retry-all-errors -A "sixseven-osm-data (GitHub Actions)" \
+            -o dl/full.osm.pbf "https://download.geofabrik.de/${{ matrix.extract }}-latest.osm.pbf"
+          ls -la dl
+      - name: Keep only what the extraction reads
+        run: |
+          KINDS=$(python3 -I -c "import sys; sys.path.insert(0, 'scripts'); import kinds; print(' '.join(kinds.TAGS_FILTER))")
+          osmium tags-filter dl/full.osm.pbf nwr/amenity nwr/leisure=beach_resort $KINDS \
+            r/boundary=administrative n/place=city,town,village nwr/addr:housenumber w/highway -o dl/extract.osm.pbf --overwrite
+          rm dl/full.osm.pbf
+          ls -la dl
+      - name: Extract
+        env:
+          ARGS: ${{ matrix.args }}
+        run: |
+          set -o pipefail
+          for c in ${{ matrix.codes }}; do
+            K=""
+            case "$c" in k*) K="--kinds" ;; esac
+            # shellcheck disable=SC2086
+            python3 -I area/extract_country.py dl/extract.osm.pbf out "$c" "${{ matrix.iso }}" $K $ARGS 2>&1 | tee "out/log_${c}.txt" \
+              || echo "FAILED: $c" >> "out/log_${c}.txt"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kout-${{ matrix.name }}
+          path: out/
+          retention-days: 7
+
+  commit:
+    needs: extract
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+          pattern: kout-*
+          merge-multiple: true
+      - name: Commit the files
+        run: |
+          mkdir -p data logs
+          cp artifacts/*_poi.csv artifacts/*_addr.csv artifacts/*_roads.json data/ 2>/dev/null || true
+          cp artifacts/log_* logs/ 2>/dev/null || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data logs
+          git commit -m "Place files: new kinds, Spain, ski resorts, cities (data © OpenStreetMap contributors, ODbL)" || echo "nothing to commit"
+          git pull --rebase origin main
+          git push

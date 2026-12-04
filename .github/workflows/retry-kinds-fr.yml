@@ -1,0 +1,81 @@
+name: retry-kinds-fr
+
+# Builds, for each French département, the files of the 16 new place kinds of the Six-seven app
+# (bakeries, parks, museums, hotels, stadiums... see scripts/kinds.py) + nearby addresses and named
+# roads, from the Geofabrik OpenStreetMap extracts: data/kfrXX_*. Data © OpenStreetMap contributors, ODbL.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/retry-kinds-fr.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: retry-kinds-fr
+  cancel-in-progress: false
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        include:
+          - { region: auvergne, deps: "03,15,43,63" }
+          - { region: corse, deps: "2A,2B" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install libraries
+        run: pip install osmium==4.3.2 shapely
+      - name: Download the Geofabrik extract
+        run: |
+          mkdir -p dl out
+          curl -fsSL --retry 10 --retry-delay 60 --retry-all-errors -A "sixseven-osm-data (GitHub Actions)" \
+            -o dl/region.osm.pbf "https://download.geofabrik.de/europe/france/${{ matrix.region }}-latest.osm.pbf"
+          ls -la dl
+      - name: Extract venues, addresses and roads
+        run: |
+          set -o pipefail
+          python3 -I scripts/extract.py dl/region.osm.pbf out "${{ matrix.deps }}" --kinds 2>&1 | tee "out/log_k_${{ matrix.region }}.txt"
+      - name: Keep the log even on failure
+        if: failure()
+        run: |
+          mkdir -p out
+          echo "FAILED: ${{ matrix.region }}" >> "out/log_k_${{ matrix.region }}.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kout-${{ matrix.region }}
+          path: out/
+          retention-days: 7
+
+  commit:
+    needs: extract
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+          pattern: kout-*
+          merge-multiple: true
+      - name: Commit the files
+        run: |
+          mkdir -p data logs
+          cp artifacts/kfr*_* data/ 2>/dev/null || true
+          cp artifacts/log_* logs/ 2>/dev/null || true
+                    git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data logs
+          git commit -m "New place kinds per département (data © OpenStreetMap contributors, ODbL)" || echo "nothing to commit"
+          git pull --rebase origin main
+          git push
