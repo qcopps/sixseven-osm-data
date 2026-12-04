@@ -1,0 +1,1300 @@
+@type	@id	@lat	@lon	name	admin_level	postal_code	ref:INSEE	amenity	addr:housenumber	addr:postcode	addr:street	addr:place
+relation	1			Bergshamra	8		SE					
+node	6597652087	59.3814731	18.0350393	Bergis				bakery				
+way	101334601	59.3824272	18.0251259	Picassoparken				park				
+relation	19801009	59.3846944	18.0324236	Svedenparken				park				
+way	309824327	59.3719886	18.0485522	Äpple- och Salixklonarkivet				park				
+way	1448536298	59.3770486	18.0356825	Fjärilsparken				park				
+way	1450076643	59.3746891	18.0363707	Tivoliparken				park				
+relation	2			Danderyd	8		SE					
+node	61277266	59.3906446	18.0136132	Orangerimuseet				museum				
+node	2305426859	59.3885240	18.0151378	Museet för drottning Kristinas kröningsekipage				museum				
+relation	10630963	59.3906688	17.9903191	Igelbäckens naturreservat				nature_reserve				
+way	1072304830	59.3973433	18.0353142	Mörby park				park				
+relation	3			Djursholm	8		SE					
+way	78043262	59.3850820	18.0790316	Gränsgärdet				park				
+way	78043823	59.3904387	18.0695290	Stockhagen				park				
+relation	15014996	59.3896767	18.1109548	Sandviksbadet				park				
+relation	15014999	59.3896364	18.1115884	Sandviksbadet				beach				
+relation	4			Drottningholm	8		SE					
+node	304582331	59.3230723	17.8850832	Drottningholms Slottsteater				theatre				
+node	343391620	59.3250139	17.8878310	Museum de Vries				museum				
+node	842056965	59.3485171	17.8694519	Kvarnvikens kvarn & såg				museum	51	161 03	Kanaans väg	
+node	946691125	59.3229646	17.8847880	Teatermuseum				museum				
+node	4065873759	59.3229269	17.9159232	Kärsögården				hotel				
+node	9466083761	59.3453199	17.8867434	Ferm				bakery	27b	168 48	Grundtvigsgatan	
+node	9592123856	59.3475522	17.8829427	Kaskad				cinema	3	168 48	Blackebergsplan	
+way	23520881	59.3231966	17.8808716	Engelska parken				park				
+way	24224534	59.3364948	17.9024485	Ängby camping				hotel		168 52	Blackebergsvägen	
+way	42770441	59.3368970	17.8972893	Ängbybadet				park				
+way	81984870	59.3171419	17.8785900	Kina slott				museum				
+way	216961185	59.3408345	17.8773347	Ljunglöfska slottet				museum		168 52	Ljunglöfsvägen	
+way	220232078	59.3182091	17.8778004	Vakttältet				museum				
+relation	3182815	59.3216586	17.8868233	Drottningholms slott				museum				
+way	665954037	59.3330765	17.9206928	Ryssmurskogen				park				
+relation	8467810	59.3276119	17.8686514	Lovö naturreservat				nature_reserve				
+relation	14437333	59.3368700	17.9138739	Judarskogen				nature_reserve				
+relation	15631889	59.3319669	17.8922589	Kärsöns naturistbad				beach				
+relation	5			Ekerö	8		SE					
+node	8915900378	59.2534968	17.8568830	Slagsta Gate Hotell				hotel	1	14553	Fågelviksvägen	
+way	97014978	59.2578771	17.8797320	Vårbybadet				beach				
+relation	6			Eriksberg	8		SE					
+node	2194659708	59.2854549	17.9201861	Sätra Hotel				hotel				
+node	11991479959	59.2854194	17.9201503	Danshe Hostel				hotel				
+way	103249558	59.2920213	17.9073410	Sätraskogens naturreservat				nature_reserve				
+way	475702094	59.2861390	17.9205172	Gård med lekplats				park				
+way	557788484	59.2893054	17.9052986	Water tower resting area				park				
+way	741743697	59.2870683	17.9099160	Bredsätra lekplats- och parkområde				park				
+relation	7			Huddinge	8		SE					
+node	901236759	59.2669654	17.9101328	Filmstaden Heron City				cinema	2	141 75	Dialoggatan	
+node	2473257905	59.2658190	17.9153800	Hotel Dialog				hotel				
+node	10697344377	59.2649611	17.9752122	Långsjöbadet				beach				
+way	98734498	59.2635543	17.9061860	Hotell Månen				hotel				
+way	206189639	59.2517969	17.9254661	Gömmarens badplats				beach				
+relation	1463764	59.2582784	17.9204458	Gömmaren				nature_reserve				
+way	647439018	59.2538826	17.9848125	Lugna parken				park				
+way	647439020	59.2532522	17.9769303	Grodanparken				park				
+way	664863103	59.2661071	17.9663713	Dinosaurieparken				park				
+way	675472400	59.2522006	18.0009502	Kungsklippan				park				
+way	675472402	59.2571050	17.9990361	Kräpplaparken				park				
+way	675472406	59.2610790	17.9581227	Drejarparken				park				
+way	677254563	59.2521242	17.9750219	Milstensparken				park				
+way	777348741	59.2522347	17.9707356	Repslagarens Lekpark				park				
+way	777348742	59.2513613	17.9714595	Roddarparken				park				
+way	1075404382	59.2507049	18.0289145	Rågsvedsparken				park				
+relation	10424979	59.2515493	18.0332649	Rågsveds naturreservat				nature_reserve				
+relation	8			Järfälla	8		SE					
+node	2105804914	59.3942462	17.8578733	Björkeby Hembageri				bakery	1		Lundavägen	
+node	4376971226	59.3656601	17.8548356	Hesselby Slott Hotell				hotel				
+node	12112478793	59.3704520	17.8598036	Livington Hotel				hotel				
+way	25114965	59.3972272	17.8953224	Erikslund				park				
+way	27160281	59.3917170	17.8953092	Tenstadalen				park				
+way	76844389	59.3654651	17.8545646	Hässelby slott				museum				
+way	486665021	59.3985719	17.8736196	Vålbergaparken				park				
+way	565539391	59.3743006	17.8674938	Vinsta park				park				
+way	983965837	59.3933701	17.8940305	Dyvingeparken				park				
+relation	9			Kungshättan	8		SE					
+way	24492952	59.3002188	17.9251891	Mälarhöjdsbadet				beach				
+way	89615997	59.2964900	17.9229011	Bredäng Camping Stockholm				hotel				
+way	114355076	59.2946137	17.9249633	Bredängs Vandrarhem				hotel	51	127 31	Stora Sällskapets Väg	
+way	447580125	59.2970815	17.9335864	Bredängsparken				park				
+relation	10			Lidingö	8		SE					
+node	253352150	59.3675026	18.1504754	Hotel Ariston				hotel				
+node	299430534	59.3600925	18.1205659	Hotel Foresta				hotel				
+node	299720137	59.3649188	18.1271176	Lidingö Arena Hotell				hotel	35	181 33	Stockholmsvägen	
+node	353054016	59.3560453	18.1697157	Lidingö Hotell & Utbildningscentrum				hotel		181 41	Kottlavägen	
+node	1571439065	59.3667052	18.1360170	Lidingö museum				museum	26A	181 32	Lejonvägen	
+node	9800246413	59.3647725	18.1295523	Lidingö Bröd & Pâtisserie				bakery	40 B	181 32	Stockholmsvägen	
+node	9807487075	59.3434845	18.1518097	Lidingö Glass				ice_cream	1	181 55	Brostugevägen	
+way	23218624	59.3646435	18.1217496	Torsviksparken				park				
+way	23218752	59.3652388	18.1341726	Centrumparken				park				
+way	26771788	59.3589592	18.1214489	Millesgården				museum	32	181 34	Herserudsvägen	
+way	27469978	59.3725438	18.1286495	Krokusparken				park				
+way	41959628	59.3561624	18.1309293	Kosterparken				park				
+way	61816478	59.3555792	18.1496969	Mosstorpsparken				park				
+way	102353700	59.3645015	18.1397806	Sagateatern				theatre	6	181 32	Sagavägen	
+way	548777039	59.3658495	18.1394461	Sagaparken				park				
+way	548777041	59.3656808	18.1426934	Beleparken				park				
+way	1317011473	59.3474705	18.1459100	Larsbergsparken				park				
+relation	18290186	59.3807009	18.1130055	Sticklinge Naturreservat				nature_reserve				
+relation	11			Nacka	8		SE					
+node	717701608	59.3081626	18.1363719	Papa Lee Bakery				bakery	1	131 36	Finntorpsvägen	
+node	842293233	59.3069737	18.1182570	ProfilHotels Nacka				hotel	84	131 54	Värmdövägen	
+node	1189254371	59.3131195	18.1802325	Bageri Kaveln				bakery	15		Skvaltans väg	
+node	2392169655	59.3053029	18.1217511	Filmstaden Sickla				cinema	19	131 54	Marcusplatsen	
+node	2477700558	59.3184735	18.1649951	Hotell J				hotel	36	131 52	Augustendalsvägen	
+node	4864598481	59.3050150	18.1750650	Hobbit Stockholm				hotel	91		Lillängsvägen	
+node	5227209453	59.3222975	18.1486291	Thielska galleriet				museum				
+node	8898318634	59.3287553	18.1765232	Allmogebåtarna				museum				
+node	10963974600	59.3163100	18.1400077	Robin Delselius bageri				bakery	47	131 31	Tre Kronors Väg	
+node	11288861156	59.3029493	18.1332618	Petit Plaisir				bakery				
+node	11673271769	59.3166266	18.1611586	Skeppsbro bageri brödbil				bakery				
+node	14239276382	59.3101711	18.1305143	Svindersvik				museum	15	13135	Svindersviksvägen	
+relation	6378765	59.3217930	18.1885073	Nyckelviken				nature_reserve				
+relation	5925720	59.3065698	18.1886166	Långsjöns naturreservat				nature_reserve				
+way	255842905	59.3228137	18.1886572	Nyckelviken				park				
+way	266384862	59.3185688	18.1650375	Hotel J				hotel				
+way	266384863	59.3180909	18.1653671	Hotel J				hotel	1		Ellenviksvägen	
+way	284815781	59.3060947	18.1537727	Dalénparken				park				
+way	287507560	59.3171285	18.1551645	Njuta Spa & Klinik				hotel	16	131 52	Fabrikörvägen	
+way	307563348	59.2870284	18.1731677	Källtorps Trädgård				park				
+way	447686617	59.3077332	18.1887950	Långsjöbadet				beach				
+way	576863797	59.3144637	18.1549243	Djungelparken				park				
+way	676628128	59.3055073	18.1475876	Ekuddsparken				park				
+way	1032865019	59.3045621	18.1948603	Illerparken				park				
+way	1186052372	59.3131523	18.1468596	Ryssbergens naturreservat				nature_reserve				
+relation	12			Nya Kungshatt	8		SE					
+node	567173644	59.2767156	17.9077790	Billströms				bakery				
+node	567173646	59.2764964	17.9071009	Torghandel				market				
+node	864899762	59.2731682	17.9088599	Scandic Skärholmen				hotel	2	127 48	Oxholmsgränd	
+node	1670752763	59.2760439	17.9050901	Stockholms stadsteater Skärholmen				theatre				
+node	11991696753	59.2766640	17.9039581	Petra Sweets				bakery				
+node	12669983001	59.2744147	17.9079436	SKHLM Konsthall				museum	16		Storholmsgatan	
+way	97163692	59.2874748	17.8918468	Sätra strandbad				beach				
+way	99902255	59.2714365	17.8991867	Västerholmsparken				park				
+way	589842836	59.2795183	17.9011943	Lillholmsparken				park				
+way	827829614	59.2742274	17.9008038	Perennparken				park		12747		
+relation	13			Sollentuna	8		SE					
+node	462114043	59.3937030	17.9033027	Tensta konsthall				museum	10	163 64	Taxingegränd	
+way	12371066	59.3965368	17.9050980	Nydalsparken				park				
+way	535238891	59.3999197	17.9529814	The Studio Hotel				hotel	2		Skalholtsgatan	
+way	979358169	59.3958027	17.9453832	Ärvingeparken				park				
+relation	14			Solna	8		SE					
+node	254673412	59.3660820	18.0306067	Fjärilshuset Haga Ocean				museum		169 70	Fjärilshuset i Hagaparken	
+node	304572565	59.3644729	18.0304628	Haga Parkmuseum				museum				
+node	304574173	59.3610244	18.0160446	Olle Olsson Hagalund-museet				museum	2		Spetsgatan	
+node	1687109912	59.3670518	17.9818630	Filmstaden Råsunda				cinema	9		Greta Garbos väg	
+node	2140186682	59.3597160	17.9772100	Best Western Solna Business Park				hotel	2	171 41	Englundavägen	
+node	2627336423	59.3804499	18.0073239	Solna Park & Hotel				hotel	7	17067	Vallgatan	
+node	3463077003	59.3659341	17.9950274	Du Bon Pain				bakery	5	16954	Tottvägen	
+node	3564299653	59.3598923	18.0002590	Best Western Plus Park City Solna				hotel	11	17125	Hotellgatan	
+node	3927753168	59.3530968	17.9973650	Kosterheds konditori				bakery				
+node	4210655352	59.3711433	18.0035738	SF Mall of Scandinavia				cinema		16979		
+node	4863554783	59.3533102	18.0088234	Asplund Hotel Apartments				hotel	6		Gunnar Asplunds Allé	
+node	5443214965	59.3496841	17.9866911	Forenom				hotel	64		Storgatan	
+node	6184841067	59.3819734	18.0005984	Sweets Bakery				bakery	53	17067	Kolonnvägen	
+node	6201645157	59.3658097	18.0396709	Prins Gustafs monument				museum				
+node	6586768241	59.3633487	17.9989146	Solna hembygdsmuseum				museum				
+node	6945152200	59.3878458	17.9928765	Statarmuseet				museum				
+node	6949732379	59.3701905	18.0032230	Honeycomb				ice_cream				
+node	6949737611	59.3709439	18.0033162	Roji Monster Ice Cream				ice_cream				
+node	6994186580	59.3710449	18.0035142	Frost				ice_cream				
+node	7873319507	59.3630436	18.0231893	Hotel Giò				hotel	1	16967	Råsundavägen	
+node	9958992661	59.3633458	18.0187199	Bakery & Spice				bakery	1	16967	Slottsvägen	
+node	9973289442	59.3710062	18.0034422	Gelatonova				ice_cream				
+node	10248413386	59.3592607	18.0014281	SKOG				ice_cream				
+node	11314902648	59.3597012	17.9826944	Aiden				hotel	1-3	171 41	Smidesvägen	
+way	5347325	59.3862669	18.0173347	Confidencen				theatre		170 79		
+way	5348234	59.3796206	18.0098966	Scandic Järva Krog				hotel	2		Vallgatan	
+way	23513032	59.3685364	18.0131854	Lilla Frösunda park				park				
+way	23999385	59.3692133	18.0312759	Hagastrand, Autograph Collection				hotel	15		Frösundaviks allé	
+way	24239453	59.3626180	18.0391272	Gustav III:s paviljong				museum				
+way	37769108	59.3666658	17.9861551	Maria Wines park				park				
+way	38079659	59.3647114	17.9947539	Stråket				park				
+way	38208647	59.3639785	17.9946802	Råsunda torg				park				
+way	38898774	59.3633324	18.0349688	Pelouse				park				
+way	40398852	59.3541164	17.9982893	Best Western Hotel Solna				hotel	21	17163	Bangatan	
+way	40407555	59.3526034	18.0094000	The Lab Hotel				hotel				
+relation	551226	59.3633833	18.0396864	Haga slott				museum				
+way	103225154	59.3842019	18.0104549	Ulriksdals naturreservat				nature_reserve				
+way	125741856	59.3753820	18.0106272	Fröfjärdsparken				park				
+way	139866076	59.3693641	17.9991647	Lövdalsparken				park				
+way	139866082	59.3682721	18.0023211	Vasalundsparken				park				
+way	148212373	59.3904224	18.0165397	Ulriksdals slott				museum		17079	Slottsallén	
+way	156432751	59.3627111	17.9890046	Robert Brobergs plats				park				
+way	157426776	59.3657879	17.9946459	Slottsparken				park				
+way	157427207	59.3656966	17.9931041	Solparken				park				
+way	194699561	59.3720883	18.0029847	Quality Hotel Strawberry Arena				hotel	1	169 56	Råsta strandväg	
+way	242237986	59.3658819	17.9967058	Nyckelparken				park				
+way	256398673	59.3533135	18.0067486	Lundbyparken				park				
+way	328394165	59.3656485	18.0123933	Fröparken				park				
+way	352835803	59.3774446	18.0124553	The Winery Hotel				hotel	20	169 74	Rosenborgsgatan	Järva krog
+way	484323917	59.3808861	18.0010354	AC Hotel Stockholm Ulriksdal				hotel	41	170 67	Kolonnvägen	
+way	691149952	59.3453996	17.9904566	Huvudsta strandbad				beach				
+way	704030982	59.3622346	17.9997012	AIK-parken				park				
+way	746259777	59.3601585	18.0078029	Plaskis				park				
+way	796304695	59.3581004	18.0014829	Eric Grates park				park				
+way	842822599	59.3656903	18.0306506	Haga Ocean Fjärilshusets park				park				
+way	889249573	59.3733383	17.9976227	Comfort Hotel Solna				hotel	48	169 56	Evenemangsgatan	
+relation	13011640	59.3722854	17.9896003	Råstasjöns naturreservat				nature_reserve				
+relation	14277501	59.3630171	18.0339006	Hagaparken				park				
+relation	14505265	59.3520582	17.9875330	Huvudstafältet				park				
+relation	14583218	59.3581274	17.9933702	Skytteholmsfältet				park				
+relation	14584210	59.3550934	17.9990885	Huvudsta torg				park				
+relation	14608168	59.3598533	17.9980938	Skytteholmsparken				park				
+relation	14737142	59.3683653	17.9860027	Näckrosparken				park				
+way	1182852893	59.3572544	17.9760000	Grow Hotel				hotel	30	171 54	Landsvägen	
+relation	1932910	59.3725041	18.0005625	Strawberry Arena				stadium				
+way	1314025901	59.3733387	17.9960218	Återbruksparken				park				
+relation	15			Solsidan	8		SE					
+way	460734665	59.2757046	17.8683316	Johannesdalsbadet				beach		127 41		
+way	704356963	59.2633123	17.8761244	vårby gård slott park				park		14346	Vårbackavägen	
+relation	16			Stockby	8		SE					
+way	61830773	59.3519491	18.1594815	Högsätraängen				park				
+way	157368744	59.3483377	18.1751679	Barnbadsparken				park				
+relation	17			Stockholm	8		SE					
+node	29703192	59.3325806	18.0571438	Nordic Light Hotel				hotel				
+node	29775128	59.3249529	18.0706429	Gamla stan				museum				
+node	29808948	59.3321323	18.0568394	Hotel C Stockholm				hotel				
+node	29808950	59.3328266	18.0584124	Freys Hotel				hotel				
+node	29813781	59.3333624	18.0571915	Elite Hotel Adlon				hotel				
+node	29834768	59.3359019	18.0552614	City Backpackers				hotel				
+node	29834771	59.3338761	18.0623949	Scandic Klara				hotel				
+node	29834884	59.3375930	18.0575656	Hotel Bentleys				hotel				
+node	29835251	59.3391875	18.0546312	Lilla Rådmannen				hotel				
+node	29835254	59.3370249	18.0536673	Unique Hotel				hotel				
+node	29835539	59.3329767	18.0575564	Central Hotel				hotel				
+node	29835543	59.3313779	18.0580445	Radisson Blu Royal Viking				hotel				
+node	29835546	59.3306504	18.0596278	Thon Hotel Vasa				hotel				
+node	29856190	59.3288904	18.0618296	Sheraton Hotel				hotel				
+node	29898032	59.3263494	18.0840004	Moderna museet				museum				
+node	29898117	59.3272996	18.0833585	Teater Galeasen				theatre				
+node	29898128	59.3309043	18.0769820	Strand				hotel				
+node	47704184	59.3690466	18.0540033	Naturhistoriska riksmuseet				museum				
+node	158692114	59.3329836	18.1113401	Villa Källhagen				hotel				
+node	248846432	59.3204755	18.0692448	Hilton Stockholm Slussen				hotel				
+node	248913932	59.3528674	18.0516224	Carl Eldhs Ateljémuseum				museum				
+node	248913943	59.3518365	18.0433779	Stallmästaregården				hotel				
+node	249241210	59.3346948	18.0533268	Clarion Hotel Sign				hotel				
+node	255277892	59.2624831	18.1009574	Ta Inn				hotel				
+node	271677694	59.2896757	17.9539419	Good Morning+ Hägersten				hotel	131	129 44	Västertorpsvägen	
+node	271876645	59.3296435	18.0699588	Kungliga Operan				theatre				
+node	277148333	59.3145650	18.0736646	Scandic Malmen				hotel				
+node	279804327	59.3219796	18.0257709	Bellmanmuséet				museum				
+node	289823565	59.2727447	17.9174113	Scandic Kungens kurva				hotel		141 75	Ekgårdsvägen	
+node	289851448	59.3347609	18.0802581	Armémuseum				museum				
+node	290945823	59.3277194	18.0252690	Rålambshovsparkens amfiteater				theatre				
+node	300162703	59.3258668	18.0715057	Obelisken				museum				
+node	300237394	59.3686826	18.0545521	Cosmonova				cinema				
+node	300261971	59.3296107	18.0754902	Grand Hôtel				hotel				
+node	304577359	59.3238321	18.0730173	Judiska muséet				museum				
+node	304578099	59.3385327	18.0566136	Strindbergsmuseet				museum				
+node	304586910	59.3152528	18.0193235	Färgfabriken				museum				
+node	304600134	59.3172955	18.0706768	Almgrens Sidenväveri & Museum				museum				
+node	304602016	59.3195947	18.0712613	Stadsmuseet i Stockholm				museum				
+node	304603696	59.3240854	18.0680012	Postmuseum				museum				
+node	304603697	59.3249600	18.0678712	Forum för levande historia				museum				
+node	304603727	59.3252155	18.0708309	Nobelprismuseet				museum				
+node	304606190	59.3266147	18.0730777	Livrustkammaren				museum				
+node	304607835	59.3274107	18.0710534	Tre Kronor				museum				
+node	304608689	59.3287664	18.0643695	Konstakademien				museum	27	111 52	Jakobsgatan	
+node	304609719	59.3294531	18.0672982	Medelhavsmuseet				museum				
+node	304610243	59.3297418	18.0653366	Dansmuseet				museum				
+node	304624735	59.3337201	18.0783005	Scenkonstmuseet				museum	2	114 51	Sibyllegatan	
+node	312626313	59.3313346	18.0451911	Amaranten				hotel				
+node	312842042	59.3290771	18.0434275	Fabrique				bakery				
+node	318562190	59.3379068	18.0796379	Mornington				hotel				
+node	320540632	59.3313500	18.0310944	Scandic Go, Sankt Eriksgatan 20				hotel				
+node	332787966	59.2779217	18.0055049	Älvsjö Konditori & Bageri				bakery	204	12534	Johan Skyttes Väg	
+node	360759275	59.3330999	18.0749378	Rose				nightclub				
+node	369971305	59.3319653	18.0805298	Hotel Diplomat				hotel				
+node	369971884	59.3322185	18.0801530	Hotel Esplanade				hotel				
+node	369976808	59.3321771	18.0738967	Berns				nightclub				
+node	370939230	59.3325130	18.0733328	China Teatern				theatre				
+node	373371230	59.3436011	18.0864392	Home Hotel Tapto				hotel				
+node	373464853	59.3369084	18.0889484	Maxim				theatre				
+node	373780532	59.3272883	18.0907683	Museifartygen				museum				
+node	373785100	59.3252064	18.0989394	Hasselbacken				hotel	20	115 21	Hazeliusbacken	
+node	373824733	59.3243553	18.0966026	Teatern Gröna Lund				theatre				
+node	410525920	59.3378596	18.0745212	Park				cinema				
+node	410545369	59.3365547	18.0721376	Spy Bar				nightclub				
+node	410559672	59.3382126	18.0685788	Crystal Plaza				hotel				
+node	410565506	59.3374721	18.0697935	Elite Stockholm Plaza				hotel				
+node	410578696	59.3364433	18.0713869	Kung Carl				hotel				
+node	410641247	59.3239086	18.0628764	Mälardrottningen				hotel				
+node	413513849	59.3417236	18.0478785	Olympiateatern				theatre				
+node	415981773	59.3334674	18.0560276	Oscarsteatern				theatre				
+node	415981774	59.3333991	18.0557611	Fasching				nightclub				
+node	415981779	59.3331016	18.0545885	Comfort Hotel Xpress Stockholm Central				hotel				
+node	418223672	59.3243597	18.0679361	Victory				hotel				
+node	418243352	59.3257152	18.0693072	Lady Hamilton Hotel				hotel				
+node	418327301	59.3228579	18.0727659	Café Järntorget				ice_cream				
+node	426931991	59.3140545	18.0711342	Filmstaden Söder				cinema				
+node	432619504	59.3355120	18.0537512	Strindbergs Intima Teater				theatre				
+node	434473552	59.3027314	18.1040411	Vivels bageri				bakery				
+node	442049900	59.2975284	18.0526946	Bio Kontrast				cinema				
+node	444829122	59.3304542	18.0589485	Nils Ericson				museum				
+node	444843007	59.3305494	18.0588355	Stockholms Centrals gamla klocka				museum				
+node	449795371	59.3443172	18.0448409	Bergstrands Bageri				bakery	46A		Frejgatan	
+node	449884311	59.3361365	18.0683826	Rigoletto				cinema				
+node	449884326	59.3357978	18.0668629	Golden Hits				nightclub				
+node	449884345	59.3360580	18.0670248	Saga				cinema				
+node	454221014	59.3324168	18.0285348	Nivå 22				nightclub				
+node	459818879	59.3270736	18.1081255	Glasslunden				ice_cream				
+node	462630509	59.3183691	18.0742598	Södra Bar				nightclub				
+node	469866403	59.3330745	18.0590756	City Lodge				hotel				
+node	470495623	59.3346725	18.0615011	Haymarket				hotel				
+node	471851902	59.3419967	18.0516722	Liselotte Hembageri				bakery				
+node	473586114	59.3364469	18.0582505	Bageri Norrmalm				bakery				
+node	474987953	59.3391066	18.0598191	Grand				cinema				
+node	475149315	59.3394880	18.0625944	Kom Hotel				hotel				
+node	480987679	59.3373495	18.0462204	Crafoord Place Hostel				hotel	10	113 61	Hälsobrunnsgatan	
+node	492838631	59.3476487	18.0491638	Time Hotel				hotel				
+node	497171119	59.3312579	18.0655598	Downtown Camper by Scandic				hotel				
+node	502969206	59.3164541	18.0720313	S:T Paul Bageri				bakery				
+node	503503210	59.3423835	18.0467435	Ibis Styles Stockholm Odenplan				hotel				
+node	503503234	59.3422118	18.0578370	Svea Hostel				hotel				
+node	507149966	59.3296527	18.0446318	Ö2SCENKONST				theatre				
+node	507149970	59.3290522	18.0451210	Pipersgatan 4				theatre				
+node	510605892	59.3292815	18.0417916	Nomadcave				hotel				
+node	530742536	59.3152993	18.0306705	Bio Rio				cinema				
+node	532019857	59.3389757	18.0677236	Sture				cinema				
+node	534288014	59.3019888	18.0075991	Tellus				cinema				
+node	536526128	59.3400417	18.0474755	Hostel Dalagatan				hotel				
+node	540398560	59.3182960	18.0251784	Reimersholme Hotel				hotel				
+node	552514090	59.3099391	18.0751017	Gunnarssons konditori				bakery				
+node	552514135	59.3128375	18.0743990	Victoria				cinema				
+node	638423934	59.3327325	18.0449179	City Hostel				hotel				
+node	640304816	59.3170907	18.0632071	Haga				bakery				
+node	640305033	59.3188061	18.0633685	Guldapan				nightclub				
+node	660471762	59.3082954	18.0901758	Orionteatern				theatre				
+node	661084628	59.3342601	18.0331089	Fabrique				bakery				
+node	661187358	59.3340297	18.0326099	Hotel Fridhem				hotel				
+node	666042101	59.3157835	18.0343107	Fabrique				bakery				
+node	670381805	59.3303437	18.0457845	Kungsholmens Glassfabrik				ice_cream				
+node	681691821	59.3467329	18.0397808	Elite Palace Hotel				hotel				
+node	681710318	59.3287315	18.0337424	Säsong Bageri				bakery				
+node	683449712	59.3357817	18.0318967	Les petits boudins				bakery				
+node	706164194	59.3374682	18.0090969	Bröd & Salt				bakery				
+node	714200435	59.2778337	18.0702211	Maudes hotel				hotel	3		Svedmyraplan	
+node	719637799	59.2836695	18.0731601	Gateau				bakery	85		Enskedevägen	
+node	722557041	59.2932424	17.9676542	Lundins				bakery				
+node	727578345	59.3015247	18.1053502	Park Inn Hammarby Sjöstad				hotel				
+node	727631942	59.3054932	18.1207440	Dieselverkstaden				theatre				
+node	729911176	59.2872071	18.1089401	Konditori Santa Fé				bakery	1		Söderarmsvägen	
+node	734235339	59.3313659	18.0214150	Marriott Courtyard				hotel				
+node	735442528	59.2949645	18.0326978	Brunnby Hotell				hotel	7		Brunnbyvägen	
+node	762643727	59.3389051	18.0390877	Wasa Park				hotel				
+node	762643756	59.3380916	18.0401313	Eva Funck's dockteater				theatre				
+node	762680572	59.3404288	18.0381839	Giljotin				theatre				
+node	762680604	59.3403285	18.0374329	Påfågeln				theatre				
+node	764582294	59.3212991	18.0253960	Långholmen				hotel				
+node	767116836	59.3473749	18.0668901	Krümel shop				bakery				
+node	768871132	59.3438882	18.0868842	ett bageri				bakery				
+node	769286704	59.3450519	18.0557021	Lilla brunn				hotel				
+node	772404257	59.3240397	17.9565490	Gelato Scarfó				ice_cream	12	167 65	Ålstensgatan	
+node	772629838	59.3438561	18.0560757	Teaterverket				theatre				
+node	778311113	59.3455466	18.0393814	La Bonne Femme				bakery				
+node	778311560	59.3395435	18.0474365	Brunkebergs Bageri				bakery				
+node	798553173	59.3073234	18.0749144	Clarion Hotel Stockholm				hotel				
+node	798553654	59.3367705	18.0564634	Scandic Norra Bantorget				hotel				
+node	806864906	59.3320788	18.0529716	Kungsbron				hotel				
+node	810035234	59.3331156	18.1184726	Polismuseet				museum				
+node	810035242	59.3332127	18.1170010	Riksidrottsmuseum				museum				
+node	842869218	59.2808290	18.0135116	Sure Hotel by Best Western				hotel	218	125 44	Götalandsvägen	
+node	846109905	59.3362441	18.0535769	Scala				theatre				
+node	867361548	59.3375888	18.0533655	Bema				hotel				
+node	868261113	59.3180039	18.0847007	Fotografiska				museum	22	11645	Stadsgårdshamnen	
+node	882394075	59.3117349	18.0716662	La Venezia				ice_cream	22		Västgötagatan	
+node	884569874	59.2935361	18.0316090	Tidermans bagarbod				bakery				
+node	885657620	59.3092346	18.0160709	Liljeholmens Stadshotell				hotel				
+node	891847381	59.3125839	18.0583102	Gelato				ice_cream				
+node	899377731	59.3390304	18.0846294	Tösse				bakery				
+node	1007902207	59.3246621	18.0753489	Hotell Gamla Stan				hotel				
+node	1046739587	59.3423348	18.0624407	Birger Jarl				hotel				
+node	1085498347	59.3184295	18.0477736	Dockteatern Tittut				theatre				
+node	1092471973	59.3258137	18.0846543	Arkitektur- och designcentrum				museum				
+node	1096582660	59.3388894	18.0972255	Valhallabageriet				bakery				
+node	1111632093	59.3003070	17.9967518	Söderbergs bageri				bakery	55	126 36	Cedergrensvägen	
+node	1131279946	59.3413505	18.1113945	STF Stockholm/Gärdet Vandrarhem				hotel				
+node	1144620909	59.3158367	18.0559592	Fabrique				bakery				
+node	1151507535	59.3177878	18.0526453	Tribunalen				theatre				
+node	1153158102	59.3269683	18.0562959	Engelbrektsstatyn				museum				
+node	1154163024	59.3037562	18.0949784	Bröd & Salt				bakery				
+node	1154914763	59.3299289	18.0559409	Waterfront Hotel				hotel				
+node	1177113915	59.3345675	18.0864911	Storgatans café & bageri				bakery				
+node	1186968935	59.3213969	18.0527645	Patricia				nightclub		11825	Söder Mälarstrand	
+node	1211022052	59.3184677	18.0582517	Folkoperan				theatre				
+node	1211022427	59.3185828	18.0592171	Hornsgatan				hotel				
+node	1211022506	59.3202778	18.0694455	Guldgränd				hotel				
+node	1234015481	59.2624592	18.0841689	Teater Moment				theatre	117			Gubbängstorget
+node	1241136436	59.3325149	18.1188400	Tekniska museet				museum				
+node	1246189002	59.3192432	18.0715139	Anno 1647				hotel				
+node	1246189037	59.3184417	18.0710128	Fabrique				bakery				
+node	1246189047	59.3159051	18.0722940	Stikki Nikki				ice_cream				
+node	1246702436	59.3384125	18.0683754	Zita				cinema				
+node	1246702442	59.3353939	18.0600785	Skandia				cinema				
+node	1255318556	59.3177340	18.0550359	Teater Tr3				theatre				
+node	1256871243	59.3085337	18.0801900	Skanstulls vandrarhem				hotel				
+node	1258006329	59.3186882	18.0760567	Sjöfartshotellet				hotel				
+node	1259515456	59.3171059	18.0759528	Mosebacke				hotel				
+node	1313029527	59.2994582	18.0173078	Hotel Metro Stockholm AB				hotel	14		Vretensborgsvägen	
+node	1334695742	59.3158165	18.0838880	Eight Rooms				hotel				
+node	1346751913	59.3339764	18.0769835	Fabrique				bakery				
+node	1348515178	59.3138723	18.0738979	Göta Lejon				theatre				
+node	1352870825	59.2916408	18.0795017	Slakthuset				nightclub	6		Slakthusgatan	
+node	1354120898	59.3155915	18.0788669	Nofo Hotel				hotel				
+node	1354120921	59.3152226	18.0771843	Hotel Söder				hotel				
+node	1382112691	59.3334572	18.0738859	Nobis				hotel				
+node	1383446156	59.3343827	18.0766187	Hotel Riddargatan - ProfilHotels				hotel				
+node	1393925970	59.3370599	18.0728385	Anglais				hotel				
+node	1393925985	59.3364918	18.0734568	Sturecompagniet				nightclub				
+node	1422123882	59.3133231	18.0705651	Baras ställe				nightclub				
+node	1425549937	59.3247487	18.0875948	Skeppsholmen				hotel				
+node	1429311519	59.3358401	18.0593197	Queen's Hotel				hotel				
+node	1432188790	59.3381753	18.0572997	Fabrique				bakery				
+node	1433722473	59.3371159	18.0637715	Birka Hotel				hotel				
+node	1433722480	59.3414585	18.0597009	Hotel Hellsten				hotel				
+node	1433722541	59.3413478	18.0594812	Rex				hotel				
+node	1439606371	59.2787465	18.0079536	Hotel Expo				hotel	190	12534	Johan Skyttes Väg	
+node	1451163424	59.3337451	18.0555916	Scandic Grand Central				hotel				
+node	1457186252	59.3422485	18.0500792	Pygméteatern				theatre				
+node	1467953289	59.3400702	18.0623471	Green Rabbit				bakery				
+node	1476007025	59.3273849	18.0816743	Östasiatiska museet				museum				
+node	1477543914	59.3248058	18.0687837	Hotel Sven Vintappare				hotel				
+node	1478208836	59.3420123	18.0481755	Intiman				theatre				
+node	1488609361	59.3359370	18.0778826	Tysta Mari				bakery				
+node	1488998568	59.3289891	18.0770973	Lydmar				hotel				
+node	1508674366	59.3173419	18.0840997	Dur & Moll				theatre				
+node	1511437174	59.3488774	18.1135223	Scandic Södra Kajen				hotel				
+node	1518434575	59.3443340	18.0575551	Brot				bakery				
+node	1541177382	59.3073459	18.0770682	Staybar				nightclub				
+node	1547924149	59.3278597	18.1038554	Delsbogården				museum				
+node	1547924215	59.3274191	18.1049739	Moragården				museum				
+node	1547974379	59.3260287	18.1049039	Engelska Parken				museum				
+node	1547983180	59.3246932	18.1071454	Hazelius grav				museum				
+node	1548045556	59.3279665	18.1055589	Fäbodvallen				museum				
+node	1548045560	59.3265160	18.1036859	Bollnästorget				museum				
+node	1548045577	59.3260727	18.1081818	Motjärnsgruvan				museum				
+node	1548045603	59.3264778	18.1093566	Finngården				museum				
+node	1548045722	59.3260249	18.1074603	Motjärn				museum				
+node	1548045731	59.3255829	18.1078385	Oktorpsgården				museum				
+node	1548045769	59.3265338	18.1074871	Bergsmansgården				museum				
+node	1550839744	59.3182338	18.0637690	Rival				hotel				
+node	1559519173	59.2974609	18.0510949	Vår Teater				theatre				
+node	1576009829	59.3265006	18.0813253	Bergrummet				museum	5		Svensksundsvägen	
+node	1588253628	59.3268891	18.1026982	Älvrosgården				museum				
+node	1595429808	59.3465040	18.0611424	Clas på hörnet				hotel				
+node	1595429836	59.3453463	18.0568480	Hotel Ruth				hotel				
+node	1617791540	59.3322770	18.0733569	Berns				hotel				
+node	1660607871	59.2999075	18.0316903	Årstaberg				hotel				
+node	1675164936	59.3336157	18.0812329	Riddarbageriet				bakery				
+node	1680541216	59.3351714	18.0824030	Home Hotel Wellington				hotel				
+node	1687539641	59.3213716	18.0567392	LogInn19				hotel		11825	Söder Mälarstrand	
+node	1687539660	59.3214165	18.0592459	Rygerfjord				hotel		11825	Söder Mälarstrand	
+node	1706342263	59.3147189	18.1093495	Marina Tower				hotel				
+node	1708073926	59.3357807	18.0881895	Elverket				theatre				
+node	1734187020	59.3409510	18.0755070	Scandic Park				hotel				
+node	1735712246	59.3361532	18.0937638	Banérbageriet				bakery				
+node	1741554634	59.3303049	18.0773611	Örlogshotellet				hotel				
+node	1743438837	59.3394598	18.0881812	Valhallabageriet				bakery				
+node	1751496239	59.3403879	18.0884082	Karlaplan				hotel				
+node	1754241927	59.3230648	18.0700061	Scandic Gamla Stan				hotel	25	11128	Lilla Nygatan	
+node	1778361749	59.3225079	18.0721631	Kolingen				nightclub				
+node	1778361759	59.3247162	18.0685650	Stikki Nikki				ice_cream				
+node	1779515442	59.3253003	18.0689702	Lord Nelson				hotel				
+node	1779515459	59.3236154	18.0715158	Glassbar				ice_cream				
+node	1782675341	59.3229268	18.0747100	Dockside				hotel				
+node	1815123227	59.3275418	18.0720537	Gustav III:s antikmuseum				museum				
+node	1844157697	59.3414737	18.1124273	BizApartment Gärdet				hotel	67	115 28	Sandhamnsgatan	
+node	1844498178	59.3044996	18.0787038	Trädgården				nightclub				
+node	1873229167	59.3486109	18.0641410	Arcadia				hotel				
+node	1937145796	59.3331022	18.0751904	Fou				nightclub				
+node	1939971506	59.3400834	18.1140302	Musik- och teaterbiblioteket				museum	100	115 28	Tegeluddsvägen	
+node	1972892274	59.3178369	18.0498643	Svedjan Bageri				bakery				
+node	1981420217	59.3318988	18.0645062	Stockholms Stadsteater				theatre	5	111 51	Beridarebanan	
+node	1984216192	59.3446339	18.0573513	Fabrique				bakery				
+node	2045175521	59.3362985	18.0613944	Le Violon Dingue				bakery				
+node	2106971722	59.3263371	18.0720615	Skattkammaren				museum				
+node	2129439288	59.3414361	18.0381289	Stora Bageriet				bakery	88		Sankt Eriksgatan	
+node	2129439289	59.3414735	18.0393721	Lederman				theatre				
+node	2138126267	59.3354867	18.0596622	Stockholm Inn				hotel				
+node	2163836012	59.3402498	18.0345991	Bröd & Salt				bakery				
+node	2178855503	59.3367918	18.0700010	Brunnsgatan fyra				theatre				
+node	2178855508	59.3371838	18.0681098	Nalen Klubb				theatre				
+node	2178855511	59.3371750	18.0679447	Stacken				music_venue				
+node	2212900018	59.3237915	18.0734005	Old Town Lodge				hotel				
+node	2242928761	59.3220516	18.1334976	Frihetens Port				museum				
+node	2271964073	59.3367169	18.0588966	Stikki Nikki				ice_cream				
+node	2282477423	59.2839176	18.1142096	Reflexen Bio & teater				theatre				
+node	2282477424	59.2844932	18.1135391	Turteatern				theatre				
+node	2328267047	59.3270286	18.0937996	Spritmuseum				museum				
+node	2329855114	59.3361235	18.0560735	Dansens hus				theatre				
+node	2336793891	59.3300067	18.0710838	Café Opera				nightclub				
+node	2352376058	59.2811197	17.9861644	Fru Marias Bak				bakery	77	12533	Svartlösavägen	
+node	2391655745	59.3251707	18.0701500	Gyllene Geten				hotel				
+node	2407774345	59.3167371	18.0614786	SLM Stockholm				nightclub				
+node	2420180749	59.3397033	18.0592105	Bröd & Salt				bakery				
+node	2423442705	59.3251826	18.0812714	STF Stockholm Skeppsholmen Vandrarhem				hotel				
+node	2441872774	59.3294704	18.0890937	Junibacken				museum				
+node	2447537977	59.3363438	18.0624290	Fabrique				bakery				
+node	2467341275	59.3404336	18.0593069	Bröd & Salt				bakery				
+node	2483671165	59.3384371	18.0749593	Eden Park				hotel				
+node	2493835532	59.3248939	18.0969509	Backstage Hotel				hotel				
+node	2505020252	59.3056160	18.1234525	Robin Delselius Bageri				bakery	18		Simbagatan	
+node	2516118059	59.2907368	18.0848609	Solidaritet Arema				nightclub	69	121 77	Arenavägen	
+node	2554667713	59.3432331	18.0501776	StikkiNikki				ice_cream				
+node	2569866476	59.3344932	18.0831580	Pärlan				hotel				
+node	2571339524	59.3125448	18.0758741	Bus, Barnens Underjordiska Scen				theatre				
+node	2571793104	59.3329243	17.9820100	Brioche				bakery				
+node	2576206534	59.3423228	18.0493753	Fabrique				bakery				
+node	2583977850	59.3412995	18.0482960	Gateau				bakery				
+node	2640316823	59.3341458	18.0164151	Sky Hotel Apartments				hotel				
+node	2712381010	59.3304721	18.0570573	Gateau				bakery				
+node	2734287093	59.3018292	17.9387574	Mälarhöjdens friluftsteater				theatre				
+node	2764950216	59.3375994	18.0620924	Miss Clara				hotel				
+node	2786032153	59.2568369	18.0270893	Dimas				bakery	2	124 65	Rågsvedstorget	
+node	2815016756	59.3028153	18.0877020	Motel L - Hammarby Sjöstad				hotel	41	120 30	Hammarby Allé	
+node	2874947561	59.3343105	18.0591334	Scandic no.53				hotel				
+node	2888592297	59.3029801	18.0882960	Apartments by Ligula				hotel	47	120 30	Hammarby Allé	
+node	2941061242	59.3414595	18.0435136	Aliasteatern				theatre				
+node	2941061260	59.3418272	18.0415186	Stockholms Improvisationsteater				theatre				
+node	2961348196	59.3176543	18.0329537	Amore				ice_cream				
+node	2988582414	59.3226015	18.0952282	Twister				museum				
+node	2988582415	59.3226916	18.0964781	Kvasten				museum				
+node	2988601073	59.3248529	18.1007959	Tobak- och Tändsticksmuseum				museum				
+node	2988628220	59.3265806	18.0949292	Vikingaliv				museum				
+node	2988661746	59.3226268	18.0958550	Blå Tåget				museum				
+node	2988661755	59.3233209	18.0966288	Vilda musen				museum				
+node	3005672396	59.3396905	18.0908616	Thelins				bakery				
+node	3071561806	59.2564482	18.1065310	Sköndals Konditori				bakery	7		Spritsvägen	
+node	3075818342	59.3454456	18.0677652	Ett Hem				hotel				
+node	3146402438	59.3184997	18.0712883	Sia glassbar				ice_cream				
+node	3224443704	59.2838475	18.0425030	Gamla Östberga Bageri				bakery	2	125 74	Stamgatan	
+node	3269166761	59.3177267	18.0466675	Hellstens malmgård				hotel				
+node	3413053658	59.3172175	18.0871094	Stigbergets borgarrum				museum				
+node	3447003536	59.3137180	18.0739373	Thelins				bakery				
+node	3449056344	59.3312158	18.0697877	Kungsträdgården				hotel				
+node	3455914603	59.3170160	18.0460870	Acco Hostel Stockholm				hotel				
+node	3470883232	59.2589640	18.0953834	Teater Tiddelipom				theatre				
+node	3572790698	59.3103293	18.0749150	Fabrique				bakery				
+node	3583936510	59.3087211	18.0791657	Sofo Hotel				hotel				
+node	3637529492	59.3104148	18.0859935	ZebraDans				theatre				
+node	3639599595	59.3107671	18.0785806	Hotel Point				hotel				
+node	3664767497	59.3153108	18.0633038	Tre små rum				hotel				
+node	3736581519	59.3359403	18.0592049	Playhouse				theatre				
+node	3738050884	59.3409333	18.0588277	Gelato Sosta				ice_cream				
+node	3836021162	59.3247393	18.0727208	Castanea Old Town Hostel				hotel				
+node	3857568201	59.3317010	18.0495167	Kennys gelato				ice_cream				
+node	3939393020	59.2591854	18.0955505	BAK				bakery	3	123 60	Söndagsvägen	
+node	3951697030	59.3257952	18.1005498	Skansens bageri				bakery				
+node	3958530343	59.3362913	18.0639544	&hotel				hotel				
+node	3958530344	59.3369479	18.0626565	Hotel with Urban Deli				hotel				
+node	4020607808	59.3236305	18.0686159	Fabrique				bakery				
+node	4073144538	59.2943035	18.1093962	Bonne Femme				bakery			Malmövägen	
+node	4100034049	59.3310250	18.0594166	Scandic Continental				hotel				
+node	4139293190	59.3356294	18.0309241	Stockholm Hostel				hotel				
+node	4163663816	59.3360741	18.0286617	Aiden by Best Western Stockholm City				hotel				
+node	4198640989	59.3349373	18.0278783	Haga tårtcompani & bageri				bakery				
+node	4252689705	59.3250843	18.0744785	Castle House Inn				hotel				
+node	4307792288	59.3358575	18.0507213	Generator Stockholm				hotel				
+node	4512076605	59.3288399	17.9724425	Gateau				bakery	8		Västerled	
+node	4581111990	59.3202222	18.1145539	Prins Eugens Waldemarsudde				museum				
+node	4587668399	59.3166409	18.0623869	Hellstens glashus				hotel				
+node	4639800678	59.3401173	18.0906094	Thelins take-away				bakery				
+node	4691067101	59.3244746	18.0686441	RAMILTON Old Town Hostel				hotel				
+node	4738568138	59.3239239	18.0710417	Ben & Jerry's				ice_cream				
+node	4778164021	59.3483544	18.0490603	PK Impro Comedy Club				theatre				
+node	4836280929	59.3364016	18.0550415	Scandic Go Upplandsgatan				hotel				
+node	4856346615	59.3263597	18.0686198	Letiz Gelato				ice_cream				
+node	4890455139	59.3234967	18.0716885	Gamla Stans Konfektyr & Glass				ice_cream				
+node	4966783259	59.3242346	18.0750571	Skeppsbron				hotel				
+node	5003761035	59.3536335	18.0888230	Stikki Nikki				ice_cream				
+node	5009869721	59.3229733	18.0753592	Bröd & Salt				bakery		11130	Skeppsbron	
+node	5030661216	59.3185537	18.0634829	Stikki Nikki				ice_cream				
+node	5073724779	59.3310321	18.0670047	Hobo				hotel				
+node	5073724780	59.3313646	18.0669698	At Six				hotel				
+node	5120450301	59.3254962	18.0740041	Gamla Stans Glass & Café				ice_cream				
+node	5128799397	59.3228335	18.0728686	Bröd & Salt				bakery				
+node	5139444477	59.3248546	18.0761422	Skeppsbro bageri				bakery	21	111 30	Skeppsbron	
+node	5166412919	59.3364826	18.0608642	Hötorget Hotel				hotel				
+node	5249082483	59.3077265	18.0283402	Brot				bakery				
+node	5310281386	59.3067644	18.0311486	Allgotths				ice_cream				
+node	5484382064	59.3248926	18.1005657	Restauration Gubbhyllan				museum				
+node	5691289619	59.3151093	18.0842000	Robin Delselius Bageri				bakery				
+node	5744885230	59.3184635	18.0480458	Stockholm Classic Hotell				hotel				
+node	5758650423	59.3020114	18.1021877	Magnus Johanssons				bakery				
+node	5760827183	59.3402097	18.0373588	Bio Capitol				cinema				
+node	5834017602	59.3213473	18.0512900	Gustaf af Klint				hotel		11825	Söder Mälarstrand	
+node	5843923173	59.3363702	18.0766696	Fabrique				bakery				
+node	6017784727	59.2982980	18.0791375	Stenungsbageri				bakery				
+node	6147685279	59.3228912	18.0950434	Jetline Milkshakes				ice_cream				
+node	6185619635	59.3006904	18.0125892	Bageri & Konditori				bakery				
+node	6191623912	59.3259805	18.1002996	Arbetarbostaden				museum				
+node	6314621512	59.3034552	17.9557577	Bellmanskällan				museum				
+node	6346576962	59.3073358	17.9608333	Klubbensborg				hotel				
+node	6428110662	59.3407754	18.0417236	Snö				ice_cream				
+node	6488829904	59.2908192	18.0839438	Backdoor				nightclub				
+node	6635177776	59.3065373	17.9886227	Örnsbergs Bageri och Konditori				bakery				
+node	6859058723	59.3302501	18.0585457	Gateau				bakery				
+node	6859058724	59.3302395	18.0587404	Fabrique				bakery				
+node	6859092792	59.3307477	18.0576093	Vete-Katten				bakery				
+node	6863422794	59.3144592	18.0324384	Debaser				nightclub				
+node	7010915776	59.3314659	18.0563544	Bröd & Salt				bakery				
+node	7036061525	59.3481278	18.0460468	Vinverket				wine_shop				
+node	7063108295	59.3335005	18.0251576	Niro Apart Hotel				hotel				
+node	7103307624	59.3398333	18.0371708	Bröd & Salt				bakery				
+node	7127961006	59.3461069	18.0436306	Stora Skuggans Bageri				bakery				
+node	7132659434	59.3450237	18.0421266	Ritorno				bakery				
+node	7168770010	59.3450380	18.0565274	Crêperie & logi				hotel				
+node	7222082417	59.3416924	18.0479127	Olympiateatern				theatre				
+node	7222082421	59.3416743	18.0479291	Teaterverket				theatre				
+node	7223067425	59.3410224	18.0331734	Bollos Bakery				bakery				
+node	7271560653	59.3341484	18.0558784	Vasateatern				theatre				
+node	7271857998	59.3403492	18.0400798	Dog Bakery				bakery				
+node	7271858020	59.3401987	18.0394495	Fabrique				bakery				
+node	7486209507	59.3194076	18.0714709	Frantz				hotel	5		Peter Myndes Backe	
+node	7488716812	59.3433608	18.0565391	at 108 hotel				hotel				
+node	7595751474	59.2628110	18.0849605	Italienaren i Gubbängen (Morelliamo)				ice_cream	102	122 45	Gubbängsvägen	
+node	7624970537	59.3427941	18.0359511	Karlbergs vin & cigarr compagnie				wine_shop				
+node	7861674697	59.2932164	18.0598187	Cafe Josephine Baker				bakery	20	12047	Kassörsgränd	
+node	7903386067	59.2990672	18.0717108	Spigamadre				bakery				
+node	8549786758	59.3071582	18.1069444	Bryggans glasskiosk				ice_cream				
+node	8875469934	59.3313940	18.0746346	Bank				hotel				
+node	9025050917	59.3255627	18.0690052	Café Muren				ice_cream				
+node	9043763417	59.3250149	18.0680664	Sänkdalens Glass				ice_cream				
+node	9056301856	59.3308115	18.0726399	Kungsträdgårdens glass				ice_cream				
+node	9285548278	59.3157589	18.0340858	Bagar'n				bakery				
+node	9331944545	59.3057608	18.0314771	Bonne Femme				bakery				
+node	9348320431	59.3408977	18.0354581	Zona Fria Paletas Gourmet				ice_cream				
+node	9352937598	59.2570265	18.0812255	Robsal				ice_cream				
+node	9380291439	59.2924230	18.0801310	Slaktkyrkan				nightclub				
+node	9457854572	59.3060441	18.0066425	Bio Aspen				cinema	100A	126 49	Hägerstensvägen	
+node	9465114287	59.3311110	18.0483486	Komet				bakery				
+node	9691380093	59.2762527	18.1317911	Lilla B				bakery	4	128 45	Svartågatan	
+node	9784760140	59.3341702	18.0675391	Mr Cake				bakery				
+node	9787592477	59.3171631	18.0881712	Finmans kalasglass				ice_cream				
+node	9850655944	59.3362440	18.0711256	Bröd & Salt				bakery				
+node	10011872118	59.3026734	18.0107858	Presensimpro				theatre				
+node	10093317829	59.3371713	18.0579873	S:t Paul bageri				bakery				
+node	10225532672	59.2625237	18.0138133	Söt & Sur Bageri				bakery	14		Hagsätra torg	
+node	10751283010	59.3263360	18.0950794	Museum of Wrecks				museum				
+node	11005807867	59.3271235	18.0908760	S/S Sankt Erik				museum				
+node	11005807868	59.3273640	18.0903033	Finngrundet				museum				
+node	11005807869	59.3269918	18.0903784	HMS Spica				museum				
+node	11005807870	59.3273503	18.0909638	Bernhard Ingelsson				museum				
+node	11030237551	59.3102380	18.0749749	La Gelateria SoFo				ice_cream				
+node	11037646347	59.3143524	18.0669187	Sladoled				ice_cream				
+node	11039944916	59.3268410	18.0947738	Kennys Gelato				ice_cream				
+node	11107390518	59.3383070	18.0248413	Gelato Crema				ice_cream				
+node	11154427633	59.3252723	18.0000315	Västra Primusparken				park		112 62	Primusgatan	
+node	11174532937	59.3379630	18.0671116	Två systrars bageri				bakery				
+node	11238019437	59.3317342	18.0597065	Fabrique				bakery				
+node	11254898643	59.3546500	18.0932601	Duschparken				park				
+node	11254952737	59.3344251	18.0638182	Paradox Museum Stockholm				museum				
+node	11293052732	59.3369358	18.0715504	The Sparrow Hotel				hotel				
+node	11387401404	59.3459810	18.0361247	Blique by Nobis				hotel				
+node	11422931836	59.3454951	18.0968372	Gullegårdens glutenfria bageri				bakery				
+node	11583945961	59.2988740	17.9906205	Telefonfabriken				theatre				
+node	11755146899	59.3075997	17.9609557	Lilla krogen				hotel	22			
+node	11755151076	59.3074146	17.9597992	Gröna boden				hotel				
+node	11755168121	59.3076570	17.9609887	Fader Höks krog				hotel	24			
+node	11755716970	59.3076978	17.9599331	Gröna boden				hotel				
+node	11883745009	59.3184422	18.0705708	Aryam				ice_cream				
+node	11935087496	59.3404518	18.0090187	Queen's Gelateria & Café				ice_cream				
+node	12002692195	59.3165350	18.0339131	Snö				ice_cream				
+node	12009122532	59.2718121	18.0071515	Quality Office				hotel				
+node	12009158515	59.2569877	18.0270457	BullBon				bakery				
+node	12015128774	59.3397630	18.0669779	Brunkebergs bageri & bistro				bakery				
+node	12016529953	59.2806306	18.0072964	Bonne Femme				bakery	2	125 47	Spikskogatan	
+node	12025350050	59.3002591	17.9965646	Söderbergs Bageri				bakery	55	126 36	Cedergrensvägen	
+node	12025361080	59.2988747	17.9919336	Söderbergs Bageri Telefabriken				bakery	9	126 26	Tellusgången	
+node	12027839557	59.2986025	18.0030213	Vinkällan				wine_shop				
+node	12030837060	59.2921606	18.0826068	Upplevelse Museet				museum	3	12177	Arenaslingan	
+node	12032817236	59.2989199	18.0139799	Bröd & Salt				bakery				
+node	12032985532	59.2848791	18.0902286	Lilla gungans glass				ice_cream	9		Stora Gungans väg	
+node	12045664465	59.3593093	18.0930696	Hantverksbageriet				bakery				
+node	12106188144	59.3019106	18.1246904	Sickla strand				beach				
+node	12112058729	59.3322664	18.0082438	Glossy Cakes				bakery				
+node	12131299541	59.3330723	18.0642330	Avicii Experience				museum				
+node	12150307994	59.3418746	18.1114328	Nomad Gärdet				hotel				
+node	12150307995	59.3265429	18.0813887	Stockholm Toy Museum				museum				
+node	12161355401	59.3427672	18.1172273	Sauerbee				bakery				
+node	12163401910	59.3280696	17.9359636	Kea Bageri				bakery				
+node	12447181571	59.3194487	18.0740640	Citybox Stockholm				hotel				
+node	12496741844	59.2925699	18.0799038	Hus 7				nightclub	10	12162	Styckmästargatan	
+node	12525838195	59.3348101	18.0610582	Fabrique				bakery				
+node	12525852017	59.3353950	18.0639360	Andetag				museum				
+node	12525871101	59.3335623	18.0569823	Fabrique				bakery				
+node	12539019803	59.3362970	18.0769094	Bröd & Salt				bakery				
+node	12542739363	59.2692071	17.9598955	Josef’s glass				ice_cream				
+node	12578670514	59.3361791	18.0741215	Gateau				bakery				
+node	12688487397	59.3461214	18.0339660	Gelatonova				ice_cream				
+node	12693239115	59.3406700	18.0324525	Malvas glutenfria hantverksbageri				bakery				
+node	13063344779	59.3222750	18.1018064	La Frabrique				bakery				
+node	13114144401	59.3308223	18.0483964	Nomad City Hostel				hotel				
+node	13143137343	59.3421183	18.1111804	Nomad Gärdet				hotel	2	115 28	Sehlstedtsgatan	
+node	13157714441	59.3410974	18.0930288	Bondens egen Marknad				market				
+node	13201364896	59.3346624	18.0751811	Story Hotel Riddargatan				hotel				
+node	13319294222	59.3299304	18.0580878	Mr Cake				bakery				
+node	13326044077	59.3359134	18.0255434	Bonne Femme				bakery				
+node	13354485881	59.3387888	18.0547252	Hotel Villa Dahlia				hotel				
+node	13356441885	59.3355413	18.0779255	Hotel Villa Dagmar				hotel				
+node	13357801369	59.3394028	18.0805798	Bröd & Salt				bakery				
+node	13359851127	59.3404399	18.0306335	Gräddnos Gelateria				ice_cream				
+node	13365634805	59.3179146	18.0319756	Bageri Pomona				bakery				
+node	13370655767	59.3187238	18.0717190	Bellmanhuset				museum				
+node	13372995795	59.3123349	18.0576912	Bröd & Salt				bakery				
+node	13381467724	59.3403151	18.0399277	Miniteatern				theatre				
+node	13383754401	59.2990500	18.0175753	Studio Västberga				theatre	5	12630	Vretensborgsvägen	
+node	13414118333	59.2922355	18.0306353	Älvsjö Stadshotell				hotel	20		Brunnbyvägen	
+node	13446019501	59.3379832	18.0862703	Bio Fågel Blå				cinema				
+node	13522213601	59.2922642	18.0301715	Dåndimpen				bakery	8	12044	Fiskhallsvägen	
+node	13703349152	59.3370921	18.0424675	Svergies museum om Förintelsen				museum				
+node	13712250017	59.3118092	17.9863397	Vintervikens Glass & Kaffestuga				ice_cream				
+node	13836755973	59.3084551	18.0897213	Svedjan Bageri				bakery				
+node	13878924901	59.3474553	18.1107759	House of Q				nightclub	1	11541	Malmvägen	
+node	13899187260	59.3324214	18.0702639	Icecream Bar				ice_cream				
+node	13912278810	59.3387467	18.0394710	Sweets by Camilla				bakery				
+node	13927039922	59.2923637	18.0911934	Blåsut hudrastgård				park				
+node	13943354810	59.3459644	18.0640257	Valhallabageriet				bakery				
+node	13975229327	59.3486219	18.0343724	KJ's Cookies				bakery	8		Ninni Kronbergs Gata	
+node	14099436487	59.3224070	18.0731423	Green Praline				bakery				
+node	14110244928	59.3149293	18.0717392	Lejonet & Björnen				ice_cream				
+node	14177701760	59.3337341	18.0762054	Noppe Bar				nightclub				
+node	14260896790	59.3571124	18.0911187	Gasometer				theatre	15	115 43	Gasverksvägen	
+node	14356669896	59.3199400	18.0622833	Komet				bakery				
+node	14416180701	59.3459253	18.0485658	Drottning Silvias Konsertsal				music_venue				
+way	4231062	59.3321816	18.0353357	Kronobergsparken				park				
+way	4490129	59.3418996	18.0547366	Observatorielunden				park				
+way	4490182	59.3381597	18.0544755	Tegnérlunden				park				
+way	4490189	59.3310959	18.0716083	Kungsträdgården				park				
+way	4490217	59.3376958	18.0900951	Karlaplan				park				
+way	4490230	59.3393197	18.0730616	Humlegården				park				
+way	4490351	59.3137564	18.0390052	Drakenbergsparken				park				
+way	4490454	59.3402146	18.0562636	Spökparken				park				
+way	4491030	59.3529688	18.0498632	Bellevueparken				park				
+way	4692617	59.3450040	18.0396667	Vanadisplan				park				
+way	4692623	59.3397262	18.0430020	Vasaparken				park				
+way	4880009	59.3686067	18.0447927	Bergianska trädgården				park				
+way	4968783	59.3324173	18.0745701	Berzelii park				park				
+way	5174887	59.3333265	18.1004239	Berwaldhallen				music_venue				
+way	5179105	59.3296035	18.0332468	Pontonjärparken				park				
+way	5192110	59.3431521	18.0961523	Tessinparken				park				
+way	5192172	59.3248928	18.0999659	Cirkus				theatre				
+way	7266977	59.3172082	18.0373441	Högalidsparken				park				
+way	7267135	59.3182000	18.0408882	Kristinehovsparken				park				
+way	7272620	59.3130237	18.0626380	Timmermansparken				park				
+way	8049504	59.3257708	18.0704120	Storkyrkan				museum				
+way	8049509	59.3241405	18.0716956	Tyska kyrkan				museum				
+way	8049544	59.3259253	18.0657214	Riddarhuset				museum				
+way	10366571	59.3320586	18.1029863	Kruthusplan				park				
+way	10502251	59.3325018	18.1158101	Sjöhistoriska museet				museum				
+way	10502303	59.3325579	18.1207098	Etnografiska museet				museum		115 27		
+way	12619907	59.3151230	18.0739390	Björns trädgård				park				
+way	14863743	59.2891477	18.0896733	Sofielundsplan				park				
+way	14869751	59.3045503	18.0758146	Eriksdalsbadet				stadium				
+way	15242769	59.3495177	18.0696015	Triangelparken				park				
+way	15741374	59.3131451	18.0491373	Tantolunden				park				
+way	15802854	59.3437945	18.0644498	Ellen Keys Park				park				
+way	15808018	59.3108869	18.0680509	Rosenlundsparken				park				
+way	16095343	59.3262632	18.0664411	Bondeska palatset				museum				
+way	16628498	59.3097876	18.0707370	Helgalunden				park				
+way	16737328	59.3122851	18.0833764	Nytorget				park				
+way	16738224	59.3091223	18.0852663	Lilla Blecktornsparken				park				
+way	16738512	59.3068860	18.0864694	Stora Blecktornsparken				park				
+way	16739692	59.3060629	18.0823075	Tullgårdsparken				park				
+way	16740217	59.3066453	18.0734381	Eriksdalslunden				park				
+way	16892248	59.2979368	17.9872538	Parkteatern Hägersten				theatre				
+way	16893953	59.3139155	18.0595106	Bergsgruvan				park				
+way	17024416	59.3086602	18.0709049	Tjurberget				park				
+way	17024878	59.3070639	18.0930256	Anna Lindhs Park				park				
+way	17086512	59.3145635	18.0682968	Fatbursparken				park				
+way	18779818	59.3350797	18.0631695	Konserthuset				theatre				
+way	19874435	59.3135567	18.0551309	Ånghästparken				park				
+way	20679943	59.3474435	18.0738081	Borggården				park				
+way	20687433	59.3425383	18.0773330	Stureparken				park				
+way	20688383	59.3441665	18.0625449	Jarlaplan				park				
+way	21572941	59.3454265	18.0670949	Balders Hage				park				
+way	23066936	59.3490342	18.0428654	Sankt Eriksparken				park				
+way	23066989	59.3533987	18.0943715	Motalaparken				park				
+way	23427065	59.3579095	18.0915339	Spårvägsmuseet				museum	1	115 42	Gasverkstorget	
+way	23620148	59.3254947	18.1017945	Sollidenscenen				theatre				
+way	23620152	59.3257711	18.1025106	Ölands-Kvarnar				park				
+way	23841408	59.3252829	18.0645746	Hessensteinska palatset				museum				
+way	23841414	59.3254082	18.0637420	Stenbockska palatset				museum				
+way	23841420	59.3246833	18.0645814	Riddarholmskyrkan				museum				
+way	24004446	59.2722665	18.1121860	Laduplan				park				
+relation	6824442	59.3080919	17.9930895	Aspuddsparken				park				
+way	24210110	59.3332829	18.0770237	Dramaten				theatre				
+way	24210240	59.3283838	18.0647488	Rosenbadsparken				park				
+way	24210274	59.3323383	18.0614987	Åhléns				museum				
+way	24223695	59.2993934	18.0421323	Snigelparken				park				
+way	24488725	59.3204662	18.0612661	Ivar Los park				park				
+way	24488928	59.3288394	18.0541909	Yngve Larssons park				park				
+way	24488974	59.3341461	18.0414687	Grubbensparken				park				
+way	24538425	59.3174610	18.0821800	Cornelisparken				park				
+way	24548398	59.3169957	18.0816130	Glasbrukstäppan				park				
+way	24548614	59.3152686	18.0792973	Droskan				park				
+way	24606774	59.3207213	18.0600951	Mariaberget				park				
+way	24606984	59.3198096	18.0472088	Skinnarviksparken				park				
+way	24844016	59.3148511	18.0882998	Stig Claessons Park				park				
+way	24968329	59.3284862	18.0781967	Nationalmuseum				museum				
+way	25431325	59.2936091	18.0832128	Avicii Arena				stadium				
+way	26545078	59.3349915	18.0245847	Sankt Göransparken				park				
+way	26545221	59.3228861	18.0348812	Långholmens klippbad				beach				
+way	27288534	59.3281416	18.0913889	Vasamuseet				museum				
+way	27318682	59.2703742	18.0910827	Olympiaplan				park				
+way	27486762	59.3461741	18.1991815	Sälgparken				park				
+way	27738885	59.3184278	18.0743141	Södra Teatern				theatre				
+way	27742012	59.3252875	18.0802275	Af Chapman				museum				
+way	28307166	59.3300263	18.0484177	Kungsklippan				park				
+way	28710435	59.3347906	18.0417756	Grubbens trädgård				park				
+way	28748945	59.2717146	17.9851412	Bergtorpskärret				park				
+way	28953992	59.3269265	18.0549134	Stadshusträdgården				park				
+way	28975068	59.3282447	18.0399714	Landstingsparken				park				
+way	28975074	59.3274967	18.0349430	Norr Mälarstrand				park				
+way	28976758	59.3278013	18.0376544	Fågelbärsgården				park				
+way	29136332	59.3307738	18.0257299	Sysslomansparken				park				
+way	29424635	59.3342239	17.9785277	The Nooq Alvik				hotel	9		Vidängsvägen	
+way	30049682	59.3286773	18.0245261	Rålambshovsparken				park				
+way	30131687	59.3509622	18.0336850	Sjukhusparken				park				
+way	30269298	59.2818451	18.0094825	Prästgårdsparken				park				
+way	30421650	59.2849008	18.0872849	Lilla Triangelparken				park				
+way	30678312	59.3179246	18.0744588	Mosebacke Torg				park				
+way	30720604	59.3262315	18.0175304	Mariebergsparken				park				
+way	30798524	59.3140217	18.0810372	Axel Landquists Park				park				
+way	30842518	59.3293280	18.0017468	Karlfeldtsparken				park				
+way	31064411	59.3314480	18.0058796	Fredhällsparken				park				
+way	31064426	59.3312710	18.0012022	Tora Dahls Park				park				
+way	31068228	59.3162350	18.0866548	Stigbergsparken				park				
+way	31068381	59.3111065	18.0939736	Tengdahlsparken				park				
+way	31891861	59.2765966	18.0109712	Best Western Royal Star Hotel				hotel	1	125 30	Mässvägen	
+way	31977260	59.2927300	18.0839291	Quality Hotel Globe				hotel	7	121 26	Arenaslingan	
+way	32148217	59.2980727	18.0426623	Storsjöparken				park				
+way	32635866	59.3301467	18.0159155	Konradsbergsparken				park				
+way	32809817	59.3330428	18.0112072	Kristinebergsparken				park				
+way	32857595	59.3353783	18.0001807	Kristinebergsparken				park				
+way	32959418	59.3341384	18.0044785	Kristinebergs slottspark				park				
+way	33057905	59.3445662	18.0734838	Lill-Jans Plan				park				
+way	33114307	59.3271183	18.0977017	Biologiska museet				museum		115 21		
+relation	60822	59.3148473	18.0446114	Zinkensdamm				hotel				
+relation	93398	59.3348465	18.0901504	Historiska museet				museum		114 60		
+way	33275424	59.3248966	18.0965661	Abbamuseet				museum	68	115 21	Djurgårdsvägen	
+way	33747456	59.2782080	17.9899785	Vivelparken				park				
+way	34290893	59.3376193	18.0371666	Atlastäppan				park				
+way	34590009	59.3251085	18.0629590	Wrangelska palatset				museum				
+way	35205103	59.3195636	18.0351643	Pålsundsparken				park				
+way	35205940	59.3370910	18.0426248	Bonniers konsthall				museum				
+way	35772490	59.3255557	18.0705592	Storkyrkans gård				park				
+way	35977280	59.3188684	18.0734932	Tunnelbacken				park				
+way	35977282	59.3093896	18.0807840	Bjurholmsplan				park				
+way	37079169	59.3170609	18.0781300	Katarina kyrka				museum				
+way	37261017	59.2997303	18.0375376	Storängsparken				park				
+way	37265277	59.3197050	18.0710600	Södra stadshuset				museum				
+way	37700479	59.2971975	18.0727537	Grynkvarnsparken				park				
+way	37733250	59.2931287	18.0682823	Lindeparken				park				
+way	38108580	59.3431529	18.0177750	Karlbergs slottspark				park				
+way	38549885	59.2914832	18.0459653	Årstafältet				park				
+way	39231006	59.3113793	18.1002894	Mandelparken				park				
+way	39729116	59.2886585	18.0661200	Enskedeparken				park				
+way	40287418	59.3290200	18.0782846	Museiparken				park				
+way	40392850	59.2816979	18.1015460	Magnebergsparken				park				
+way	40392852	59.2807191	18.1040457	De Gamlas lund				park				
+way	40444747	59.3003183	18.0465983	Årstaliden				park				
+way	40465155	59.3113031	18.0853324	Malongenparken				park				
+way	40595370	59.2956612	18.0332412	Capital Hotel				hotel	6		Marknadsvägen	
+way	40821321	59.3210770	17.9973156	Broparken				park				
+way	40859302	59.3320470	18.0649268	Kulturhuset				museum				
+way	41079299	59.3256312	18.0729847	Tessinska palatset				museum				
+way	41156373	59.3148075	18.0065505	Gröndalslunden				park				
+way	41591369	59.3182560	18.0549811	Bysistäppan				park				
+way	41679275	59.3403033	18.0661629	Karl Staaffs Park				park				
+way	41957109	59.3319946	18.0180125	Holmiaparken				park				
+way	41981591	59.3463582	18.0605110	Monica Zetterlunds Park				park				
+way	41985612	59.3438721	18.0339112	Solvändan				park				
+way	42330563	59.2843789	18.0401100	Stamparken				park				
+way	42430091	59.3023665	18.0484316	Årstaliden				park				
+way	42452551	59.3455839	18.0468082	Enkehusparken				park				
+way	43476953	59.3309261	18.0425853	Rådhusparken				park				
+way	46934908	59.3102156	18.1305018	Svindersvik				museum				
+way	48399121	59.3271539	18.1035888	Tingvallen				museum				
+way	48565113	59.3123053	18.0195869	Trekantsparken				park				
+way	49705532	59.3324197	18.0159355	Thorildsplan				park				
+way	49744847	59.3225975	18.0901455	Kastellet				museum				
+way	50090307	59.3025258	18.0077305	Julikullen				park				
+way	51256797	59.3171089	17.9561985	Ålstensbacken				ski_resort				
+way	54237496	59.3287690	18.0307719	Rinmansgården				park				
+way	54237497	59.3283622	18.0333817	Chapmansgården				park				
+way	54237498	59.3285685	18.0320813	Pontonjärgården				park				
+way	54237501	59.3281669	18.0347031	Jaktvarvsgården				park				
+way	55795378	59.2967003	18.0601013	Vättersparken				park				
+way	55821497	59.3394094	18.0317235	Triangelparken				park				
+way	56140532	59.3320467	18.0497462	Kungsbroplan				park				
+way	56259253	59.3372267	18.0025484	Kristinebergs strandpark				park				
+way	60413347	59.3097017	18.0774416	Gotlandsparken				park				
+way	62228204	59.3432247	18.0327000	Väringatäppan				park				
+way	62228209	59.3440437	18.0309471	Norrbackatäppan				park				
+way	65084741	59.2919783	18.0765884	Fållan				park				
+way	67028084	59.3451034	18.0369947	Hedemoratäppan				park				
+way	67028110	59.3437607	18.0381822	Sätertäppan				park				
+way	68798471	59.2759797	18.1190541	Lagmansplan				park				
+way	70379121	59.3118748	18.0384466	Tanto strandbad				beach				
+way	70585327	59.3065421	18.1163221	Fanny Udde				park				
+way	79473957	59.2872131	17.9688071	Kerstin Hesselgrens park				park				
+way	85651506	59.3269777	17.9729318	Äppelvikstorget				park				
+way	86702287	59.3012376	18.0124440	Midsommarparken				park				
+way	87995424	59.3164445	18.0289279	Lindvallsplan				park				
+way	92557500	59.3071058	17.9618209	Klubbensborgs camping				hotel	27	12939	Klubbensborgsvägen	
+way	93976577	59.3265821	18.0806764	Batteriparken				park				
+way	103223875	59.3405331	18.1675336	Kappsta				nature_reserve				
+way	106815222	59.2931629	18.0749978	Slakthusplan				park				
+way	107162130	59.3047071	18.0963902	Lumaparken				park				
+way	108507585	59.3244504	18.0636399	Sparreska palatset				museum				
+way	109764458	59.3098541	18.0625667	Rosenlundsparken				park				
+way	110107994	59.3090605	18.0640707	Tideliustäppan				park				
+way	110244662	59.3157530	18.0687066	Johan Helmich Romans Park				park				
+way	110453488	59.2846350	18.0814267	Kyrklunden				park				
+way	111569808	59.2849997	18.0623020	Vårflodsparken				park				
+way	111695248	59.3173601	18.0700986	Repslagarparken				park				
+way	111863302	59.2822764	18.0828215	Margaretaparken				park				
+way	112501537	59.2948883	18.0818848	Hovet				stadium				
+way	113082585	59.2996602	18.0840896	Kolerakyrkogården				park				
+way	113623923	59.2814355	18.0869178	Tvillingkrokarna				park				
+way	114007374	59.2856746	18.0866344	Triangelparken				park				
+way	114587278	59.2985200	18.0480966	Årstafruns park				park				
+way	114712309	59.2858453	18.0845573	Fågelkärrsberget				park				
+way	115022998	59.2813592	18.0299881	Örby slottspark				park				
+way	116405219	59.2838643	18.0910640	Magnebokroken				park				
+way	116405221	59.2823777	18.0918981	Stålkroken				park				
+way	116405222	59.2858720	18.0902553	Sandsborgskroken				park				
+way	116418157	59.2830408	18.0759644	Häradsdomaren				park				
+way	116532148	59.2735834	18.0588372	Tanneforsparken				park				
+way	116535188	59.2759329	18.0362143	Aspöparken				park				
+way	116631981	59.2726487	18.0547630	Aspvirket				park				
+way	116631984	59.2766596	18.0491810	Farfarstäppan				park				
+way	116635681	59.2799428	18.0892584	Kvitterkroken				park				
+way	116637139	59.2827632	18.0875137	Tistelkroken				park				
+way	116637140	59.2825193	18.0894895	Fagerängskrokarna				park				
+way	116637143	59.2853499	18.0883602	Grepstigen				park				
+way	116637146	59.2812283	18.0822012	Mellankrokarna				park				
+way	116761751	59.2909042	18.0911049	Blåsutparken				park				
+way	116761755	59.2933537	18.0891461	Blåsutparken				park				
+way	117576834	59.2974976	18.0697183	Steningeparken				park				
+way	118490407	59.2908658	18.0237257	2home Stockholm South				hotel	20		Åbyvägen	
+way	118695184	59.3314453	17.9821674	Scandic Alvik				hotel		167 51	Gustavslundsvägen	
+way	120288396	59.3282505	18.0704581	Strömparterren				park				
+way	120358577	59.2769427	18.0158538	Scandic Talk Hotel				hotel	2		Mässvägen	
+way	124255734	59.3329611	18.0787824	H M Konungens Hovstall				museum				
+way	124974581	59.3283254	18.0217308	Västerbroplan				park				
+way	125374875	59.3295209	18.0656072	Jafaris				ice_cream				
+way	125398890	59.3078534	18.0864039	Blecktornsplan				park				
+way	125398891	59.3080388	18.0875868	Blecktornsplan				park				
+way	125919528	59.3113626	18.0804651	Nackas Hörna				park				
+way	127168565	59.3007783	18.0036549	Svandammsplan				park				
+way	127395070	59.3028304	18.0033686	Enbacken				park				
+way	128226459	59.2807533	18.0548004	Helens Bed and Breakfast				hotel	15	12243	Östrandsvägen	
+way	129148516	59.3250759	18.0859282	Svensksundsparken				park				
+way	129791848	59.2679418	18.0224985	Turingeparken				park				
+way	130196231	59.3350044	18.0543435	Norra Bantorget				park				
+way	135177288	59.3393723	18.0385480	Sankt Eriksplan				park				
+way	136356307	59.2664900	18.0473707	Bandängsparken				park				
+way	137165681	59.3395913	18.0439144	Sven-Harrys konstmuseum				museum				
+way	137550815	59.3169278	18.0865456	Anna Lindhagens Täppa				park				
+way	137550858	59.3168902	18.0840745	Blockmakarens hus				museum	21	116 28	Stigbergsgatan	
+way	141433537	59.3256366	18.1002881	Krukmakeriet				museum				
+way	141433538	59.3257071	18.0997821	Mekaniska Verkstaden				museum				
+way	141433541	59.3254513	18.0998176	Snickeriet				museum				
+way	141463240	59.3246058	18.1044657	Baltic Sea Science Center				museum				
+way	141844590	59.3287624	18.0672841	Sagerska huset				museum				
+way	141889090	59.3413393	18.0666405	Eriksbergsparken				park				
+way	142039924	59.3218687	18.0343393	Långholmens amfiteater				theatre				
+relation	279567	59.3290337	18.0675637	Arvfurstens palats				museum				
+way	145662484	59.3289090	18.1173340	Rosendals slott				museum				
+way	148827963	59.2809938	18.0442982	Sturebyhöjden				park				
+way	151113215	59.3273191	18.1038422	Tingvallsscenen				museum				
+way	154909171	59.2806132	18.0485715	Tussmöteparken				park				
+way	156514464	59.3213827	18.0614082	Den Röda Båten				hotel	10	11820	Söder Mälarstrandskajen	
+way	157414174	59.3082278	18.0961935	Barnängsparken				park				
+way	157771516	59.3452275	18.0883489	Starrbäcksängen				park				
+way	157921121	59.3482271	18.1059197	Finlandsparken				park				
+way	161185703	59.3361274	18.0727208	Svampen				museum				
+way	161242027	59.2840303	18.0247324	Ringdanskroken				park				
+way	162457322	59.3436535	18.0704026	Danderydsplan				park				
+relation	2171352	59.3305453	18.0764379	Bååtska palatset				museum				
+way	166870842	59.3260445	18.0739291	Flemingska palatset				museum				
+way	169468005	59.2831582	18.0272566	Park Folkets Hus				cinema	181	12535	Götalandsvägen	
+way	169551304	59.2823547	18.0311456	Örby Slottsplan				park				
+way	170363224	59.3259283	18.0696217	Axel Oxenstiernas palats				museum				
+relation	34394	59.3269411	18.0716277	Stockholms slott				museum	1		Slottsbacken	
+way	178895733	59.3254977	18.0722271	Bollhustäppan				park				
+way	179040770	59.3048416	18.1213553	Marcusplatsen				park				
+way	180373066	59.3028718	18.0016820	Avanti Hotel				hotel	16	126 36	Cedergrensvägen	
+way	181711709	59.3153207	18.0102387	Sannadalsparken				park				
+way	182573305	59.3454198	18.0925830	Olaus Petriparken				park				
+relation	2440883	59.3332771	18.0745279	Hallwylska palatset				museum	4	111 47	Hamngatan	
+way	188925068	59.3125325	18.1053956	Danviksparken				park				
+relation	5856650	59.2943688	18.1002037	Tidaholmsparken				park				
+way	193461738	59.2910971	18.0844776	3Arena				stadium				
+way	199550567	59.3412093	18.0208129	Karlbergs slottspark				park				
+way	199550569	59.3409209	18.0181546	Karlbergs slottspark				park				
+way	199710565	59.3011308	17.9701825	Edvard Swartz plan				park				
+way	201238705	59.2799621	17.9911334	Långbrogårdsparken				park				
+way	208187273	59.2739233	18.0240543	Blåklockan				park				
+way	210872321	59.2798577	17.9978112	Viktoriaparken				park				
+way	210875090	59.2790581	17.9951597	Viktoriaparken				park				
+way	216381476	59.2855596	17.9873810	Pälsängen				park				
+way	216495558	59.2878101	18.0096789	Klackparken				park				
+way	219876895	59.2797047	18.0074551	Lerkrogsparken				park				
+way	221730758	59.3251647	18.0817217	Amiralitetsparken				park				
+way	222258693	59.2866519	18.0862245	Fågelkärrskroken				park				
+relation	5872519	59.2694297	18.1213004	Skarpnäcksfältet				park	15	128 34	Horisontvägen	
+way	225531137	59.2949019	18.0078403	Elektraparken				park				
+way	235197919	59.3321550	18.1158129	Museiparken				park				
+way	235739344	59.3113577	18.1047810	Anders Franzéns park				park				
+way	236128556	59.3277296	18.0939097	Galärparken				park				
+way	236981156	59.3079974	17.9794352	Myrberget				park				
+way	241721408	59.2996871	17.9692947	Georg Dahlqvists park				park				
+way	244321278	59.3401181	18.0112383	Brovaktarparken				park				
+way	244439481	59.3390548	18.0084115	Nelly Sachs Park				park				
+way	244439482	59.3403966	18.0078546	Hornsbergs strandpark				park				
+way	248628230	59.2562628	18.0824215	Nisses park				park				
+way	255446767	59.2737087	18.1214728	Träsket				park				
+way	262308176	59.3436947	18.0841422	Kasernparken				park				
+way	269993133	59.3021870	18.1070050	Sjöstadsparterren				park				
+way	269993134	59.3028321	18.1050942	Sjöstadsparterren				park				
+way	269993135	59.3025361	18.1060125	Sjöstadsparterren				park				
+way	273732183	59.3716291	18.0585911	Ravinen				park				
+way	274120399	59.2762634	18.0055977	Stockholm Best Residence				hotel	13		Herr Stens Väg	
+way	279351405	59.3539832	18.1034722	Dianaparken				park				
+way	279461396	59.3574541	18.0884971	Gasverksparken				park				
+way	283132048	59.2766380	18.0038433	Standarkullen				park				
+way	304275102	59.3499099	18.0554093	Blåkråkan				park				
+way	308285776	59.3470413	18.0710371	Gasqueparken				park				
+way	308779715	59.3525009	18.0650840	Maskinparken				park				
+way	314122194	59.3576572	18.0861479	Husarviksparken				park				
+way	316746123	59.3394630	17.9904680	Minnebergsparken				park				
+way	321472316	59.3205448	18.0596598	Olle Adolphsons park				park				
+way	326279598	59.2834900	18.1123476	Kärrtorpsparken				park				
+way	326282776	59.3235086	18.0721418	Junotäppan				park				
+way	330616953	59.3138844	18.0709138	Torinetäppan				park				
+way	331969216	59.2952282	18.1076434	Willy Brandts park				park				
+way	340366098	59.3290712	17.9686651	Västerledstorget				park				
+way	343542180	59.3335481	17.9843235	Tranebergsparken				park				
+way	343546975	59.3365791	17.9803498	Lekparken				park				
+way	345758266	59.3236094	17.9428736	Einar Forseths park				park				
+way	346675413	59.3177256	18.0804021	Solrosparken				park				
+way	348345482	59.3291499	18.0938662	Nordiska museet				museum				
+way	353053349	59.3111646	18.0735343	Åsötorget				park				
+way	356922225	59.3099543	18.0678314	Blekingetäppan				park				
+way	360453016	59.3401975	18.0538054	Vegaparken				park				
+way	369174304	59.3204090	17.9640632	Smedslättstorget				park				
+way	374377103	59.2645198	18.0913640	Gubbängsparken				park				
+way	381272506	59.3380057	18.0433291	Västra Parken				park				
+way	385510774	59.3266117	17.9785442	Snäckparken				park				
+way	388141880	59.3218513	17.9687858	Kämpakumlet				park				
+way	391512209	59.2954036	18.1175239	Ronnebyparken				park				
+relation	5860668	59.2921784	18.1130391	Skanörparken				park				
+way	401767667	59.3482358	18.0319537	Elite Hotel Carolina Tower				hotel				
+way	409283552	59.3539236	18.1013718	Hagelbössan				park				
+way	423410542	59.3480063	18.0753481	Engelska parken				park				
+relation	8224314	59.3319154	18.1015489	Nobelparken				park				
+way	430071730	59.3565689	18.0967684	Hubertusplan				park				
+way	445143866	59.3500613	18.0432612	Tullhusparken				park				
+relation	6635512	59.3015298	17.9653634	Krausparken				park				
+relation	6824489	59.3063067	17.9991389	Botvidsparken				park				
+way	466593319	59.2805176	18.0140732	Motel L Älvsjö				hotel	209	12544	Götalandsvägen	
+way	469494906	59.3448549	18.0866518	Starrbäcksängen				park				
+way	480894598	59.3002418	18.0443229	Dellen				park				
+way	481785690	59.3133074	18.1232613	Finnboda park				park				
+relation	7144090	59.3141363	18.1066455	Hospitalsparken				park				
+way	487482110	59.3331054	18.0064254	Äppelparken				park				
+way	488481294	59.3595451	18.0767624	Fiskartorpets Hoppbacke				ski_resort				
+way	495710159	59.3594478	18.0913737	Strandparken				park				
+way	498358664	59.3107035	18.1143894	Gropen				park				
+way	502190886	59.3056246	18.0720428	Eriksdalsbadet				stadium				
+way	544226043	59.2953161	18.0489282	Sandfjärdsparken				park				
+relation	7910800	59.3372646	18.0977263	Gustav Adolfsparken				park				
+way	562055787	59.3068742	18.1070093	Lugnets terrass				park				
+relation	7953298	59.3394034	18.1121858	Ladugårdsgärdet				park				
+way	563254195	59.3525565	18.0585444	Venusparken				park				
+way	563254210	59.3522997	18.0563327	Roslagsparken				park				
+way	563254214	59.3510285	18.0621321	Ruddammsparken				park				
+relation	8107897	59.2809249	17.9732464	Långbroparken				park				
+way	579429837	59.2803942	18.0802018	Svampvägenparken				park				
+way	587592992	59.3211298	17.9432112	Grönviksskälet				park				
+way	587592993	59.3208147	17.9418852	Pinden				park				
+way	587597757	59.3236109	17.9468782	Mossdungstäppan				park				
+way	587603885	59.3249715	17.9426252	Virvelbacken				park				
+way	587776256	59.3264455	17.9630549	Myrmarksplan				park				
+way	598335831	59.3034398	18.1032730	Sjöstadsparterren				park				
+way	598612593	59.3038491	18.1021409	Sjöstadsparterren				park				
+way	604663387	59.3037282	18.0722269	Sprallen				theatre				
+way	606136946	59.3048161	18.0993607	Sjöstadsparterren				park				
+way	606136947	59.3043523	18.1007346	Sjöstadsparterren				park				
+way	606160991	59.3038766	18.0282568	Sjövikskröken				park				
+way	608088101	59.3549943	18.0894278	Hästhagsparken				park				
+way	610272029	59.3033494	18.0808932	Fredriksdalstorget				park				
+relation	8457730	59.3036636	18.0561637	Årstaskogen - Årsta holmar naturreservat				nature_reserve				
+way	619890786	59.3017803	18.0985851	Biz Apartment Hammarby Sjostad				hotel				
+way	646479561	59.3502767	18.0691305	L-parken				park				
+way	662370988	59.3267587	18.1073353	Vasslandsboden				museum				
+relation	417898	59.3169307	17.9543087	Ålstensskogen				park				
+way	665880189	59.3017722	18.0289414	Zachrisbergsparken				park				
+relation	9248348	59.3182116	18.0628995	Mariatorget				park				
+way	678517872	59.3313026	17.9302492	Brålunden				park				
+way	680473356	59.3245302	17.9379140	Thalialunden				park				
+way	689936777	59.3089043	18.0064475	Sigfridslunden				park				
+way	695998364	59.2979280	18.0460962	Siljansparken				park				
+way	697417687	59.3321488	18.0160568	Bryggar-Annas Täppa				park				
+way	733897730	59.3023808	18.1217504	Sickla strandpark				park				
+way	734924472	59.3031581	18.1168216	Sickla Allé				park				
+way	749348744	59.3027492	18.0923644	Bröderna Hedlunds Park				park				
+way	749348754	59.3032900	18.0956579	Bröderna Hedlunds Park				park				
+way	749348756	59.3039176	18.0965590	Japanska körsbärsträd				park				
+way	749348757	59.3039895	18.0951762	Japanska körsbärsträd				park				
+way	749348774	59.3016131	18.1021183	Lugnets Allé				park				
+way	751534088	59.3175769	18.0611021	Sankt Paulsparken				park				
+way	754371092	59.3347815	18.0621726	Hötorget				market				
+way	755754325	59.3481010	18.0368862	Norra Stationsparken				park				
+way	760073438	59.3426964	18.0489880	Odenplan				market				
+way	760073439	59.3433473	18.0537843	Spelbomskans Torg				market				
+way	765691191	59.3484286	18.0361335	Norra Stationsparken				park				
+way	777348743	59.2779730	17.9493624	Parken i Jacobslund				park				
+way	777348748	59.2705374	17.9544256	Gärdsmygsvägens Lekpark				park				
+way	787552711	59.3165968	17.9985673	Seglarparken				park				
+relation	11144024	59.3411234	18.0220271	Karlbergs slott				museum				
+way	816795279	59.3328674	18.1158477	Kanongården				museum				
+relation	11489583	59.3486194	18.0537811	Vanadislunden				park				
+way	845655116	59.3153936	18.0692283	Fatbursparken				park				
+relation	11517611	59.3046612	18.0352269	Äventyrsparken				park				
+way	891581958	59.3599266	18.0921012	Båthusparken				park				
+way	903080052	59.3170534	18.0860124	Stigbergstäppan				park				
+way	904823442	59.3300402	18.0070670	Rudbecksparken				park				
+way	914812807	59.3574060	18.0874897	Jaktparken				park				
+way	914812817	59.3581344	18.0894457	Kontorsparken				park				
+way	919120424	59.3497479	17.8554145	Kanaanbadet				park				
+way	924802953	59.3243723	18.0733205	Baggensgatans park				park				
+way	964332781	59.2897141	18.1185069	Björkhagsparken				park		12153	Halmstadsvägen	
+way	976047765	59.3090098	18.0032968	Alvastraparken				park				
+way	976050485	59.3123853	18.0026452	Mörtviksparken				park				
+way	976052140	59.3075021	17.9969974	Ura-Kaipas Lund				park				
+way	980119248	59.3021111	18.0125861	Bergsparken				park				
+way	981292058	59.3556195	18.0568818	Albanoparken				park				
+way	981310459	59.3041837	18.1205045	Home Hotel Tapetfabriken				hotel				
+way	981946994	59.3222330	18.0894876	Kastellparken				park				
+way	982830849	59.2818036	17.9998876	Kabelverksparken				park				
+way	983649415	59.3176250	18.0458984	Ansgarieparken				park				
+way	983872252	59.3184931	18.0776689	Katarina Kyrkobacke				park				
+way	983878541	59.3164298	18.0537270	Samarittäppan				park				
+way	984897697	59.2978966	18.0039972	Radiusparken				park				
+way	985132240	59.2832397	18.0011766	Medaljongparken				park				
+way	985136457	59.3296127	17.9753725	Alléparken				park				
+way	985137091	59.3276096	17.9744994	Fjärilskroken				park				
+relation	9961012	59.2549012	18.0316184	Rågdalen				park				
+way	1055989175	59.3266951	18.0180887	Fria Ukrainas plats				park				
+relation	14143353	59.3107459	18.0914646	Vitabergsparken				theatre				
+relation	14143346	59.3114021	18.0892100	Vita bergen				park				
+relation	11517609	59.3040105	18.0285347	Årstabergsparken				park				
+relation	14247215	59.3349547	17.9885870	Tranebergsängen				park				
+relation	14373170	59.2995535	18.1110287	Hammarbybacken				ski_resort				
+relation	8466908	59.2826894	18.1478588	Nackareservatet				nature_reserve				
+relation	1463766	59.3518633	17.8555571	Grimsta naturreservat				nature_reserve				
+relation	14528355	59.3403220	18.0221796	Karlbergs slottspark				park				
+way	1097511245	59.3254290	18.0749424	Hôtel Reisen				hotel				
+way	1121095831	59.2942341	18.1058233	Plommonparken				park				
+relation	10631205	59.2876639	18.1299655	Nackareservatet i Stockholm				nature_reserve				
+relation	16160289	59.2931575	18.0568216	Väständaparken				park				
+way	1266218400	59.2748437	17.9205428	Best Western Plus Kungens Kurva				hotel	214	141 70	Gamla Södertäljevägen	
+way	1275499071	59.2874219	18.0993938	Dalenparken				park				
+way	1299955739	59.3343220	18.0622681	Gelato Bar				ice_cream				
+way	1299955749	59.3344485	18.0626797	Filmstaden Sergel				cinema				
+way	1305987482	59.3010398	18.0055787	Svandammsparken				park				
+way	1317007926	59.3425271	18.1598331	Dalénumparken				park				
+way	1330500102	59.2633042	18.0054215	Hagsätraskogens naturreservat				nature_reserve				
+relation	19314693	59.3063207	18.0281957	Fredsborgsparken				park				
+relation	19318969	59.3076892	18.0260312	Blomsterdalen				park				
+way	1417493051	59.3117074	18.0975507	Tvätt-Malins Park				park				
+relation	19645528	59.3268176	18.0019488	Östra Primusparken				park		112 62		
+relation	19683366	59.3239205	18.0091561	Luxparken				park				
+relation	10631431	59.2664326	17.9892958	Älvsjöskogen				nature_reserve				
+way	1502219087	59.3113041	17.9878570	Vintervikens badplats				beach				
+relation	21288970	59.3257088	18.0626068	Schering Rosenhanes palats				museum				
+way	1568598268	59.2679117	18.0693025	Majroskogens naturreservat				nature_reserve				
+relation	21910280	59.3177352	17.9591887	Ålstensskogen och Storskogens naturreservat				nature_reserve				
+relation	18			Stocksund	8		SE					
+way	15072951	59.3812319	18.0524746	Fröken Najas rosenbågar				park				
+way	1049140489	59.3803949	18.0555078	Cedergrenska tornet				museum	2	18279	Kungsvägen	
+way	1516689412	59.3783392	18.0660768	Täcka udden				park				
+relation	19			Sundbyberg	8		SE					
+node	264900088	59.3409957	17.9249468	Åkeshovs slott				museum				
+node	408748980	59.3465299	17.9655633	Mornington Bromma				hotel	30	168 53	Norrbyvägen	
+node	624674449	59.3647340	17.9628285	Sundbybergs museum				museum				
+node	1744615307	59.3552640	17.9710200	Café Black Olive				bakery				
+node	1831307863	59.3634958	17.9667658	Bio Bristol				cinema	39		Sturegatan	
+node	1868936681	59.3642263	17.9772321	Konditori Droppen				bakery				
+node	2571793119	59.3376949	17.9377505	Glass & choklad				ice_cream				
+node	3402696802	59.3609630	17.9694100	Bageri Passion				bakery				
+node	3425029654	59.3407278	17.9247346	Åkeshovs slott				hotel				
+node	4376967917	59.3408564	17.9639705	Ulfsunda Slott				hotel				
+node	5190016595	59.3514086	17.9593769	Vivells				bakery	24		Ranhammarsvägen	
+node	5599705125	59.3926465	17.9555596	Kymlingestenen				museum				
+node	7833270648	59.3571236	17.9577821	Sveriges VVS-museum				museum				
+node	7991781613	59.3631304	17.9679160	ApartDirect				hotel	35	17231	Sturegatan	
+node	8405383746	59.3593676	17.8868062	Nice Bageri				bakery	3	162 53	Långseleringen	
+node	9682485503	59.3537356	17.9564620	Biz Apartment Bromma				hotel				
+node	11972193477	59.3384782	17.9390630	Vivels konditori				bakery				
+node	12012010362	59.3616459	17.8743993	Scoops				ice_cream				
+node	12027945433	59.3400419	17.9409048	First Hotel Brommaplan				hotel	135	168 74	Kvarnbacksvägen	
+node	12104114623	59.3634914	17.9791780	2Home Hotel Solna				hotel	175		Råsundavägen	
+node	12108566020	59.3605147	17.9706646	Bröd & Salt				bakery				
+node	12141656401	59.3612510	17.8809096	Ådalen, Parklek				park				
+node	12153890465	59.3614110	17.9647304	SKOG				ice_cream	62	172 65	Landsvägen	
+node	12287803414	59.3655679	17.9631777	Käcks bageri				bakery	20		Vegagatan	
+node	13207236201	59.3643060	17.9769187	Burek				bakery	4	172 78	Tulegatan	
+node	13307933350	59.3615939	17.9673135	Story Hotel Signalfabriken, Part of JdV by Hyatt				hotel	1	172 67	Sundbybergs torg	
+node	14073154473	59.3618621	17.8740372	Nostalgimuseum				museum				
+way	25747724	59.3654397	17.9673648	Tornparken				park				
+way	27139527	59.3855431	17.9237428	Rinkebydalen				park				
+way	27157282	59.3896699	17.9089703	Enbacksparken				park				
+way	35408508	59.3883541	17.9357391	Hinderstorpsparken				park				
+way	37948565	59.3656518	17.9805403	Artur Lundkvists park				park				
+way	44637943	59.3583783	17.9659323	Tuvanparken				park				
+way	46977706	59.3638991	17.8760033	Solursparken				park				
+way	46977714	59.3627087	17.8711371	Trappan				theatre	43	162 65	Vällingby torg	
+way	58368149	59.3625462	17.8714475	Filmstaden Vällingby				cinema	39	162 65	Vällingby torg	
+way	132001330	59.3718949	17.8716419	Nälstaslätten				park				
+way	132658646	59.3811183	17.8937915	Svandammen				park				
+way	138888867	59.3390981	17.9553982	Lillsjöparken				park				
+way	156375363	59.3594354	17.9600621	Brommavik Hotell				hotel	45	168 67	Karlsbodavägen	
+way	157601107	59.3677464	17.9771121	Storskogsparken				park				
+way	163571734	59.3579150	17.9479188	Best Western Plus Bromma				hotel				
+way	164676148	59.3859312	17.9485353	Ursviks Holme				park				
+way	191473345	59.3909525	17.9246347	Askebyparken				park				
+way	191476595	59.3894605	17.9308716	Norra Stadsparken				park				
+way	195173996	59.3635539	17.9478260	Annedalsparken				park				
+relation	6010059	59.3467777	17.9217981	Kyrksjölöten				nature_reserve				
+way	309780470	59.3621510	17.9444496	Lönnebergaparken				park				
+way	310165416	59.3844144	17.8979738	Solhöjds skogen				park				
+way	316262284	59.3379523	17.9614517	Grottparken				park				
+way	319775618	59.3499930	17.8983900	Björklundshage				park				
+way	319775633	59.3451469	17.9016872	Ängbylunden				park				
+way	322112164	59.3547800	17.9156524	Murlindan				park				
+way	327887421	59.3454067	17.9702851	The Nooq Bromma				hotel	2-4		Voltavägen	
+way	331882441	59.3698960	17.8984754	Palmérsparken				park				
+way	339163693	59.3748035	17.9062084	Gribbyparken				park				
+way	340775071	59.3729324	17.9581569	Duvboparken				park				
+relation	5264737	59.3901343	17.9151048	Spångadalen				park				
+way	379308969	59.3593494	17.9506730	Flyttblockshöjden				park				
+way	400303145	59.3577071	17.9022504	Halvmåneparken				park				
+way	404661397	59.3536436	17.8843312	Alnötorget				park				
+way	415875067	59.3865249	17.9272170	Södra Stadsparken				park				
+way	482121024	59.3588395	17.9025004	Klockhusparken				park				
+way	556597609	59.3558071	17.9070582	Björnparken				park				
+relation	7982602	59.3640706	17.9565800	Marabouparken				park				
+way	566843137	59.3402690	17.9619556	Lillsjöplan				park				
+relation	8294241	59.3830966	17.9831078	Spegeldammsparken				park				
+way	624051728	59.3853636	17.9844120	Naturlekparken				park				
+relation	9692923	59.3447673	17.9106586	Karsvikshage				park				
+way	825495557	59.3569119	17.9727859	Stamgårdsparken				park				
+way	921668271	59.3516276	17.9005259	Runstensplan				park				
+way	976690293	59.3460482	17.8920470	Ängby Kyrkpark				park				
+way	976993045	59.3812710	17.9092160	Tvätt-Anders Park				park				
+way	976993046	59.3817277	17.9065127	Mjölnarparken				park				
+way	980118605	59.3606170	17.9575440	Sol och Måne				park				
+way	981647942	59.3899792	17.9195465	Rinken				park				
+way	1065700464	59.3826899	17.9517339	Forskarparken				park				
+relation	14331061	59.3666221	17.9574121	Furuparken				park				
+relation	14730601	59.3661579	17.9717275	Stenbrottsparken				park				
+relation	14924574	59.3662901	17.9494326	Mamma Muparken				park				
+way	1145070453	59.3676703	17.9508374	Duvmossen				park				
+relation	15825395	59.3783569	17.9311643	Rissne gård				park				
+relation	13011639	59.3717112	17.9723508	Lötsjön-Golfängarnas naturreservat				nature_reserve				
+relation	14737136	59.3720041	17.9726623	Golfängarna				park				
+relation	15998621	59.3667139	17.9381463	Solvalla				stadium				
+relation	5650383	59.3545270	17.9404056	Stockholm-Bromma flygplats				airport	168 67		Ulvsundavägen	
+relation	16004116	59.3670882	17.9204704	ödetomten				park				
+relation	10630962	59.3901350	17.9653653	Igelbäcken i Sundbyberg				nature_reserve				
+way	1198801161	59.3665350	17.9542068	Granparken				park	8A	172 75	Granlidsvägen	
+way	1346187955	59.3813707	17.9842538	Västergårdsparken				park				
+way	1362869147	59.3385806	17.9386795	Skeppsbro bageri				bakery				
+relation	19799450	59.3376983	17.9227457	Ryssmurängen				park				
+relation	21855447	59.3749775	17.9526613	Rissne ängars naturreservat				nature_reserve				
+relation	20			Tranholmen	8		SE					
+way	4875989	59.3669269	18.0761583	Stora Skuggans Amfiteater				theatre				
+way	98367075	59.3724950	18.0692397	Ekhagens strandbad				beach				
+relation	19785203	59.3797756	18.0810618	Svanholmsparken				park				
+way	369400119	59.3771581	18.0877931	Grottviken				beach				
+way	1202765205	59.3749253	18.0801219	Södra badstrand				beach				
+relation	21			Älta	8		SE					
+node	11195016578	59.2642493	18.1328808	Hotel City Living				hotel				
+way	150076403	59.2679012	18.1994122	Strålsjöbadet				beach				
+way	186289851	59.2661712	18.1319218	Brandparken				park				
+way	187858820	59.2684464	18.1297522	Skarpnäcksparken				park				
+way	299571950	59.2565340	18.1925918	Evalund				park				
+way	378033357	59.2596751	18.1730770	Strandparken				park				
+way	542372697	59.2654931	18.1376131	Skarpnäcks Skatepark				park				
+way	713181956	59.2590042	18.1222313	Vackra Nannas park				park				
+way	741247606	59.2663831	18.1550611	Klisätra ängar				park				
+relation	10631203	59.2663809	18.1900109	Älta mosse-Strålsjön				nature_reserve				
+relation	10631204	59.2673489	18.1984983	Strålsjön-Erstavik				nature_reserve				

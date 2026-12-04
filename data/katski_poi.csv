@@ -1,0 +1,401 @@
+@type	@id	@lat	@lon	name	admin_level	postal_code	ref:INSEE	amenity	addr:housenumber	addr:postcode	addr:street	addr:place
+relation	1			Aurach bei Kitzbühel	8		AT					
+way	197890918	47.4200496	12.4185897	Alpenhof				hotel	6	6371	Paß-Thurn-Straße	
+relation	2			Gaschurn	8		AT					
+node	321616958	47.0330659	10.3229007	Tannenhof				hotel				
+relation	3			Grub	8		AT					
+node	8856559164	47.4768321	12.3838550	Haus Walswegen				hotel				
+relation	4			Ischgl	8		AT					
+node	320494980	47.0125446	10.2916407	Hotel Garni Andreas				hotel				
+node	322900357	47.0121091	10.2891843	Germania				hotel				
+node	508401361	47.0076205	10.2842568	Pension Zangerl				hotel				
+node	508409038	47.0126625	10.2895505	Apart Vereina				hotel				
+node	508410653	47.0118763	10.2909293	Hotel Sonne				hotel	57	6561	Dorfstraße	
+node	611254739	47.0136670	10.2954044	Piz Buin				hotel	16	6561	Dorfstraße	
+node	884252724	47.0121585	10.2913973	Hotel Garni St. Nikolaus				hotel	8	6561	Kirchenweg	
+node	919587339	47.0077244	10.2850056	Seiblishof				hotel				
+node	1105445452	47.0129278	10.2925784	Hotel Garni Pfeifer				hotel				
+node	1105445466	47.0130375	10.2930195	Apart Chamins				hotel				
+node	1105445469	47.0137570	10.2932640	Madlein				hotel				
+node	1105445493	47.0132574	10.2933867	Hotel Garni Austria				hotel				
+node	1668627827	47.0346326	10.3225117	Apart Ebene				hotel	11	6561	Ebeneweg	
+node	1838724237	47.0125512	10.2923708	Garni Eveline				hotel	1	6561	Brunnenweg	
+node	1838724437	47.0111424	10.2908628	Gletscherblick B&B				hotel	12	6561	Kirchenweg	
+node	1838724890	47.0126044	10.2899686	Alpenflora				hotel	3	6561	Bachweg	
+node	1838724911	47.0126335	10.2924207	Alplig				hotel	3	6561	Brunnenweg	
+node	1838725067	47.0124822	10.2907588	Chesa Monte				hotel	30	6561	Dorfstraße	
+node	1838725640	47.0142488	10.2938592	Hotel Vista Allegra KG				hotel	8	6561	Grist	
+node	2143041211	47.0144700	10.2960535	Olympia				hotel	7	6561	Prennerweg	
+node	2234565918	47.0131973	10.2937577	Hotel Elizabeth				hotel	4	6561	Fimbabahnweg	
+node	2269889406	47.0073366	10.2862631	Corinna				hotel	4	6561	Äußerer Kapellenweg	
+node	2968327530	47.0081632	10.2853970	Gramaser				hotel				
+node	3783315368	47.0144529	10.2968686	Hotel Garni Vogt				hotel	17	6561	Dorfstraße	
+node	3874298925	47.0144628	10.2934120	Solaria				hotel	39	6561	Dorfstraße	
+node	4507296555	47.0126659	10.2906215	Trisanna				hotel				
+node	4507296559	47.0118647	10.2905731	Central				hotel				
+node	4507296565	47.0115661	10.2905442	Alphotel Salner				hotel				
+node	4507296566	47.0123704	10.2903808	Stefanie				hotel				
+node	4507296570	47.0115568	10.2893863	Helvetia				hotel				
+node	4507296571	47.0112768	10.2894652	Arosa				hotel				
+node	4507296588	47.0111981	10.2911413	Hotel Charly				hotel				
+node	4692262968	47.0114206	10.2908576	Seilbahnmuseum				museum				
+node	4757383629	47.0145849	10.2949394	Nevada				hotel				
+node	5252049651	47.0086955	10.2873247	Hotel Seespitz				hotel				
+node	5382558822	47.0094917	10.2905461	Hotel Garni Villa Mark				hotel				
+node	6276637081	47.0109068	10.2886162	Baguette				bakery				
+node	6796792276	47.0120872	10.2866715	Hotel Mirabell				hotel				
+node	6796839631	47.0206394	10.3025209	Versaler Hof				hotel				
+node	6796839632	47.0119878	10.2864797	Zalwonder				hotel				
+node	6796855621	47.0165537	10.2974551	Hotel Ischgl				hotel				
+node	6796875493	47.0151611	10.2924499	Hotel Belvedere				hotel				
+node	7022642549	47.0098592	10.2895479	Kurz				bakery				
+node	7022739182	47.0120020	10.2903607	Trofana Tenne				nightclub				
+node	7022739198	47.0111386	10.2904279	Alt Paznaun				hotel	60	6561	Dorfstraße	
+node	8536922753	47.0106505	10.2908360	PostHorndl				nightclub				
+node	9367414915	47.0157947	10.2938454	Fatlar				hotel	4	6561	Sankt Antoniusweg	
+node	9444703816	47.0138706	10.2920692	Hotel Eldorado				hotel				
+node	10240283774	47.0281187	10.3165576	The Ischgl Lodge				hotel	33	6561	Waldhofweg	
+node	11844635736	47.0081388	10.2855661	Livingroom - Table Dance Bar				nightclub				
+node	12005621299	47.0160733	10.2977528	Haus Wintertraum				hotel				
+node	12185789473	47.0101489	10.2918084	Brigitte				hotel	3	6561	Oberer Kirchenweg	
+node	12389782995	47.0072600	10.2831227	Hotel Kristall				hotel				
+node	12389782996	47.0070872	10.2827351	Hotel Verwall				hotel				
+node	12389782999	47.0078078	10.2863641	Hotel Casa Sulai				hotel				
+node	12431420725	47.0079633	10.2818616	Hotel Apart collina				hotel				
+node	12468849992	47.0160934	10.2925587	Hotel Antony				hotel				
+node	12497570780	47.0090798	10.2894044	Hotel Persura				hotel				
+node	12578345558	47.0150035	10.2938314	Hotel Garni Tyola				hotel				
+node	12630832826	47.0144720	10.2942090	Hotel Alpina				hotel	22	6561	Dorfstraße	
+node	12728438899	47.0113943	10.2900790	Haus Enzian				hotel				
+node	12731524572	47.0074623	10.2838950	Hotel Garni Tanzer				hotel	109	6561	Dorfstraße	
+node	13446573501	47.0131859	10.2926996	Ferienwohnung Pfeifer				hotel	5	6561	Bichlweg	
+node	13517049481	47.0109735	10.2910457	Goldener Adler				hotel	19	6561	Kirchenweg	
+node	13545149709	47.0075279	10.2865800	Alpenhotel Erika				hotel				
+node	13614433195	47.0105000	10.2901983	Christine				hotel	68	6561	Dorfstraße	
+node	13684114980	47.0148014	10.2958363	Hotel Sylvia				hotel				
+node	13736721103	47.0100409	10.2921939	Hotel Alpvita Piz Tasna				hotel				
+node	13765604133	47.0071603	10.2855018	Hotel Garni Alpenblick				hotel				
+way	85346028	47.0075892	10.2836196	Hotel Garni Schmid				hotel	111	6561	Dorfstraße	
+way	85346039	47.0066619	10.2832207	Hotel Montanara				hotel	123	6561	Dorfstraße	
+way	85346056	47.0125625	10.2896371	Funtana				hotel	4	6561	Bachweg	
+way	85346094	47.0078960	10.2846457	Hotel-Garni Zangerl				hotel	101	6561	Dorfstraße	
+way	85346106	47.0111462	10.2932340	Patteriol				hotel	1	6561	Kalvarienweg	
+way	86669584	47.0096828	10.2891915	Silvretta				hotel	74	6561	Dorfstraße	
+way	86669605	47.0100745	10.2876613	Sporthotel Almhof				hotel	1	6561	Bodenweg	
+way	86669610	47.0098304	10.2873806	Gidis Hof				hotel	3	6561	Bodenweg	
+way	86669611	47.0092918	10.2873785	Hotel Pazanella				hotel	86	6561	Dorfstraße	
+way	86669612	47.0098895	10.2889765	Ferienglück				hotel	7	6561	Silvrettaplatz	
+way	86669614	47.0096753	10.2876686	Fortuna				hotel	76	6561	Dorfstraße	
+way	86669622	47.0095182	10.2893326	Yscla				hotel	73	6561	Dorfstraße	
+way	86669624	47.0103167	10.2885780	24 Steps				hotel	3	6561	Silvrettaplatz	
+way	86669626	47.0101262	10.2888163	Astoria				hotel	5	6561	Silvrettaplatz	
+way	155811399	47.0091507	10.2898501	Mathias Schmid Museum				museum	33	6561	Stöckwaldweg	
+way	173046475	47.0162548	10.2967892	Hotel Garni Ida				hotel	1	6561	Unterer Nederweg	
+way	173046478	47.0142643	10.2945747	Hotel Garni Alpenhof				hotel	4	6561	Florianplatz	
+way	173046517	47.0156477	10.2930301	Tina				hotel	3	6561	Johannesweg	
+way	173046539	47.0164127	10.2957306	Hotel Garni Litzner				hotel	18	6561	Unterer Nederweg	
+way	173046551	47.0164261	10.2971186	The Hotel				hotel	16	6561	Silvrettastraße	
+way	173046631	47.0123442	10.2910993	Dorfschmiede				hotel	51	6561	Dorfstraße	
+way	173046638	47.0133908	10.2935214	Alma				hotel	14	6561	Bichlweg	
+way	173046642	47.0126136	10.2929406	Sonnberg				hotel	10	6561	Brunnenweg	
+way	173046649	47.0134046	10.2940712	Golfais				hotel	33	6561	Dorfstraße	
+way	173046657	47.0166424	10.2957047	Hotel Garni Passeier				hotel	16	6561	Unterer Nederweg	
+way	173046658	47.0123055	10.2931899	Fliana				hotel	8	6561	Fimbabahnweg	
+way	173046659	47.0152002	10.2942589	Rätikon				hotel	1	6561	Mühlweg	
+way	173046672	47.0129733	10.2920846	Arnika				hotel	5	6561	Eggerweg	
+way	173046674	47.0160040	10.2942500	Hotel Garni Bernina				hotel	6	6561	St. Antoniusweg	
+way	173046677	47.0180662	10.2958659	Hotel Garni Kardona				hotel	15	6561	St. Antoniusweg	
+way	173046688	47.0136660	10.2943220	Monte Bianco				hotel	31	6561	Dorfstraße	
+way	209224203	47.0072397	10.2836791	Hotel Schlosshof				hotel	8	6561	Pasnatschweg	
+way	209395137	47.0091351	10.2884529	Hotel Tirol				hotel	77	6561	Dorfstraße	
+way	209395154	47.0079664	10.2852217	Victoria				hotel	2	6561	Maria Schnee Weg	
+way	209395157	47.0070385	10.2857991	Hotel Garni Waldschlössl				hotel	3	6561	Innerer Kapellenweg	
+way	209395166	47.0093344	10.2889925	Hotel Garni Montana				hotel	75	6561	Dorfstraße	
+way	209395171	47.0084057	10.2878234	Schlosshotel				hotel	85	6561	Dorfstraße	
+way	209395172	47.0092334	10.2871033	Urezza				hotel	88	6561	Dorfstraße	
+way	209395175	47.0090974	10.2868606	Maria Theresia				hotel	90	6561	Dorfstraße	
+way	209395177	47.0090241	10.2864145	Alpenhotel Ischglerhof				hotel	92	6561	Dorfstraße	
+way	209395178	47.0088607	10.2860479	Hotel Lasalt				hotel	94	6561	Dorfstraße	
+way	209395179	47.0085158	10.2865330	Trofana				hotel	95	6561	Dorfstraße	
+way	209395180	47.0087301	10.2857787	Albona				hotel	96	6561	Dorfstraße	
+way	209395182	47.0085921	10.2853869	Hotel Salnerhof				hotel	98	6561	Dorfstraße	
+way	209398905	47.0119524	10.2902411	Trofana Alpin				hotel	14	6561	Bachweg	
+way	209398910	47.0140100	10.2876043	Garni Edelweiss				hotel	18	6561	Brandweg	
+way	209398921	47.0103929	10.2922451	Hotel Garni Bellevue				hotel	4	6561	Stöckwaldweg	
+way	209398931	47.0115292	10.2908514	Hotel Angelika				hotel	59	6561	Dorfstraße	
+way	209398934	47.0105475	10.2911152	Hotel Post				hotel	67	6561	Dorfstraße	
+way	209630144	47.0222674	10.3026331	Hotel Gipfelherz				hotel	52	6561	Versahlweg	
+way	246635035	47.0116824	10.2923586	Jägerhof				hotel	11	6561	Eggerweg	
+way	246635052	47.0100212	10.2894703	Hotel Mondin				hotel	70	6561	Dorfstraße	
+way	246635059	47.0120869	10.2910831	Bäckerei Konditorei Kurz				bakery	53	6561	Dorfstraße	
+way	246635061	47.0128636	10.2897454	Mutta				hotel	1	6561	Bachweg	
+way	1008030864	47.0341970	10.3230704	Stadl Chalet				hotel	12	6561	Ebeneweg	
+relation	5			Kitzbühel	8		AT					
+node	1947673986	47.4474196	12.3905611	Hotel Tiefenbrunner				hotel				
+node	2093564130	47.4455582	12.3913967	Museum Kitzbühel				museum	32	6370	Hinterstadt	
+node	2130895643	47.4430740	12.3953562	Pension Linda				hotel				
+node	2175893850	47.4458219	12.3885183	Hotel Resch				hotel				
+node	2785376111	47.4454508	12.3952681	Gästehaus Maier				hotel	5c	6370	Hammerschmiedstraße	
+node	2785377436	47.4449538	12.3953512	Lions Bar				nightclub				
+node	3107293862	47.4506186	12.3894037	Gartenhotel Erika in Kitzbühel				hotel	21	6370	Josef-Pirchl-Straße	
+node	4051581799	47.4560913	12.3741474	Hotel Restaurant Seebichl				hotel	37	6370	Seebichlweg	
+node	4352686195	47.4465102	12.3903539	Tiroler Bauernstandl				market				
+node	4740264294	47.4395051	12.3997210	Baguette				bakery	58	6370	Jochberger Straße	
+node	5351504896	47.4468012	12.3916933	Slab Kitz				nightclub	20	6370	Im Gries	
+node	6149309208	47.4262001	12.4208457	Grand Tirolia				hotel	10	6370	Eichenheim	
+node	8013142406	47.4442850	12.3987450	Krampusmuseum				museum				
+node	8152107556	47.4442775	12.3939505	Snowbunnys Backpackers				hotel	30		Bichlstraße	
+node	8852133051	47.4486263	12.3805177	Erlenhof				hotel				
+node	8852133056	47.4431169	12.3966642	Pension Schmidinger				hotel				
+node	8852133060	47.4409350	12.3934534	Hotel Garni Christophorus				hotel				
+node	8852133061	47.4370891	12.3961860	Haus Friedl				hotel				
+node	8852133062	47.4342899	12.3933401	Pension Feiersinger				hotel				
+node	8852133063	47.4377961	12.4046051	Astlingerhof				hotel				
+node	8852133071	47.4589997	12.4070389	Adlerhof				hotel				
+node	8852593662	47.4560973	12.3517558	Landhaus Gasteiger				hotel				
+node	8852593665	47.4504721	12.3915805	Haus Pankratz				hotel				
+node	8852593677	47.4408549	12.3864428	Pension Hinterseer				hotel				
+node	8853084480	47.4468336	12.3992271	Pension Wallner				hotel				
+node	8853084481	47.4486045	12.4048599	Unterleitenhof				hotel				
+node	8853084490	47.4440910	12.3954300	Hölzl				bakery				
+node	8853084497	47.4460765	12.3923825	Pension Kometer				hotel				
+node	8853084498	47.4460099	12.3921831	Pension Koller				hotel				
+node	8853084499	47.4468654	12.3922026	Dewalds Weinladen				wine_shop				
+node	8853084500	47.4466175	12.3918701	Schmidt				bakery				
+node	8855792838	47.4495737	12.3930215	Pension Rainhof				hotel	17		Hornweg	
+node	8855792847	47.4450910	12.3958933	Gästehaus Maria Hilde				hotel				
+node	9509763127	47.4439676	12.3963920	Belle Kitz				hotel	1	6370	Knappengasse	
+node	11518808270	47.4430137	12.3887122	LaMonte Luxury Apartments				hotel	1	6370	Maurachfeld	
+node	11930200786	47.4457517	12.3903479	Hotel Goldener Greif				hotel				
+node	11989423750	47.4525869	12.3889705	Pension Hörl				hotel	60	6370	Josef-Pirchl-Straße	
+node	12422801582	47.4535874	12.3902285	HENRI Hotel Kitzbühel				hotel	1	6370	Bahnhofplatz	
+node	12478641307	47.4485855	12.3916110	Cuore Di Gelato Italiano				ice_cream				
+node	13809707099	47.4460995	12.3901535	Safestay Kitzbühel Centre				hotel	1	6370	Franz-Reisch-Straße	
+way	93767394	47.4531644	12.3814259	Hotel Schloss Lebenberg				hotel	17	6370	Lebenbergstraße	
+way	93767901	47.4484446	12.3855740	Kitzhof				hotel	8	6370	Schwarzseestraße	
+way	93768325	47.4446023	12.3946332	Schwarzer Adler				hotel				
+way	93820409	47.4433047	12.3884680	Schweizerhof				hotel	4	6370	Hahnenkammstraße	
+way	93820411	47.4428352	12.3884482	Kaiserhof				hotel	5	6370	Hahnenkammstraße	
+way	93820571	47.4445626	12.3938990	Hotel Maria Theresia, Kitzbühel				hotel	15	6370	Bichlstraße	
+way	93821491	47.4663765	12.3873528	Landhotel Vordergrub				hotel	14	6370	Walsenbachweg	
+way	146900323	47.4464114	12.3900501	Filmtheater Kitzbühel				cinema	18	6370	Hinterstadt	
+way	172854351	47.4482868	12.3922133	Gamshof				hotel	7	6370	Franz-Erler-Straße	
+way	194138510	47.4361633	12.3932970	Hahnenhof				hotel	18	6370	Hausstattfeld	
+way	211160026	47.4479661	12.3852945	Pension Mühlbergerhof				hotel	6	6370	Schwarzseestraße	
+way	211160049	47.4479423	12.3859826	Pension Jägerhof				hotel	22	6370	Kirchgasse	
+way	225781233	47.4470358	12.3909394	Hotel Strasshofer				hotel	11	6370	Vorderstadt	
+way	225789423	47.4454391	12.3921834	Weisses Rössl				hotel	5	6370	Bichlstraße	
+way	226294398	47.4488925	12.3858850	Kitzhof				hotel	15	6370	Pfarrau	
+way	226299091	47.4448311	12.3854336	Rasmushof				hotel	15	6370	Hermann Reisch Weg	
+way	226299107	47.4423996	12.3879638	Pension Kalberger				hotel	9	6370	Hahnenkammstraße	
+way	229010019	47.4409576	12.3928678	Hotel Ludwig				hotel	6	6370	Marchfeldgasse	
+way	229072688	47.4415528	12.3924989	Hotel Edelweiss				hotel	2a	6370	Marchfeldgasse	
+way	230270118	47.4366587	12.4050559	Entstrasser				hotel	97	6370	Jochberger Straße	
+way	230378850	47.4540907	12.3967961	Tennerhof				hotel	26	6370	Griesenauweg	
+way	230535818	47.4362686	12.4106336	Kitz Garni boutique hotel				hotel	44	6370	Bichlnweg	
+way	230540191	47.4322814	12.4262618	Hotel Bichlhof				hotel	153	6370	Bichlnweg	
+way	237090183	47.4639827	12.3917185	Bauernhausmuseum Hinterobernau				museum	91	6370	Römerweg	
+way	237091784	47.4593631	12.3930841	Kitz-Chalet				hotel	50	6370	Römerweg	
+way	253102960	47.4592289	12.3618479	Bruggerhof				hotel	24	6370	Reither Straße	
+relation	11126224	47.4415231	12.4005453	Tennisstadion Kitzbühel				stadium				
+way	317589552	47.4463796	12.3882609	Villa Licht				hotel	8	6370	Franz-Reisch-Straße	
+way	317864555	47.4434630	12.3928253	Grand Hotel				hotel			Malinggasse	
+way	505741141	47.4425370	12.4016999	Amphitheater Schloss Kaps				theatre				
+way	576084682	47.4445620	12.3887664	Legenden Park				park				
+way	576084683	47.4445395	12.3881974	Japanischer Garten				park				
+way	576084686	47.4452208	12.3908161	Kitzbühel City Park				park				
+way	576084688	47.4587174	12.3725796	Schwarzsee Natural Fitness Park				park				
+way	973594314	47.4565075	12.4289351	Schutzzone Birkhuhn/Auerhuhn				nature_reserve				
+way	973594321	47.4283782	12.3446000	Schutzzone Objektschutzwald				nature_reserve				
+way	973594322	47.4546647	12.4298096	Schutzzone Rothirsch/Reh				nature_reserve				
+way	973594325	47.4237100	12.3643302	Schutzzone Objektschutzwald				nature_reserve				
+way	973594329	47.4208620	12.3837728	Schutzzone Objektschutzwald				nature_reserve				
+way	973594332	47.4266375	12.3647371	Schutzzone Objektschutzwald				nature_reserve				
+way	973594339	47.4270841	12.3612508	Schutzzone Objektschutzwald				nature_reserve				
+way	1001105119	47.4599913	12.3620904	Bruggerhof				hotel	24	6370	Reither Straße	
+way	1241157902	47.4484305	12.3869782	Pfarrau Park				park				
+way	1339424353	47.4450722	12.3904333	Volksschulpark				park				
+way	1523051926	47.4569528	12.3732608	Alpenhotel Kitzbühel				hotel	37a	6370	Seebichlweg	
+way	1523493871	47.4434751	12.4042433	Schlosshotel Kitzbühel				hotel	7	6370	Ried Kaps	
+way	1565544757	47.4551738	12.3709553	Naturschutzgebiet Moor am Schwarzsee				nature_reserve				
+way	1565544758	47.4598352	12.3692632	Naturschutzgebiet Moor am Schwarzsee				nature_reserve				
+relation	21574781	47.4579825	12.3692632	Naturschutzgebiet Moor am Schwarzsee				nature_reserve				
+way	1570562138	47.4297322	12.3925124	Schutzzone Objektschutzwald				nature_reserve				
+way	1572187789	47.4599965	12.3686327	Geschützter Landschaftsteil Nördliches Schwarzseeufer				nature_reserve				
+relation	6			Rehbühel	8		AT					
+node	9110789467	47.4334101	12.4221546	Gasthaus zum Rehkitz				hotel				
+relation	7			Reith bei Kitzbühel	8		AT					
+node	2150477781	47.4724917	12.3443729	Kitzbühel Residences - Suiten & Chalets + Hotel Service & SPA				hotel	53	6370	Kitzbüheler Straße	
+node	2763892199	47.4775717	12.3484151	Hotel Pointer				hotel				
+node	3328773649	47.4762856	12.3418970	Neumayr				bakery				
+node	3741926272	47.4652478	12.3526088	Schloss Münichau				hotel	1	6370	Münichau	
+node	8679974327	47.4642624	12.3437333	Thainerhof				hotel	26	6370	Griesbachweg	
+way	106366105	47.4759685	12.3427602	Dorfresort Kitzbühel by Alps Resorts				hotel	14	6370	Dorf	
+way	253196447	47.4670964	12.3454705	Garni Zimmermann				hotel	48	6370	Griesbachweg	
+relation	8			Sankt Jakob am Arlberg	8		AT					
+node	10956663051	47.1381636	10.2759602	Eden Rock				hotel				
+node	11496870902	47.1391186	10.2813492	Arlenhof				hotel				
+node	11496910174	47.1400822	10.2813496	Tenne				hotel				
+node	11496910175	47.1403890	10.2822565	Pension Friedheim				hotel				
+way	193564882	47.1402152	10.2851835	Pfeffermühle				hotel				
+way	696039457	47.1443913	10.3169621	Landschaftspark Ganderau				park				
+way	973595051	47.1309627	10.2856406	Wildruhefläche Rendl				nature_reserve				
+relation	9			St. Anton am Arlberg	8		AT					
+node	604668583	47.1443883	10.3077431	Bergwelt				hotel	6	6580	Römerweg	
+node	684739225	47.1269482	10.2623625	Haus Tanun				hotel	7	6580	Alte Arlbergstraße	
+node	684739315	47.1301624	10.2666753	Schwarzer Adler				hotel	35	6580	Dorfstraße	
+node	1036627282	47.1288573	10.2661855	Sporthotel				hotel				
+node	1036627304	47.1287887	10.2654315	Hotel Post				hotel	2	6580	Walter-Schuler-Weg	
+node	1038516730	47.1349922	10.2733988	Biwak				hotel				
+node	1038516868	47.1242695	10.2483724	Mooserkreuz				hotel				
+node	1043988829	47.1281052	10.2636651	Anton				hotel	4	6580	Kandaharweg	
+node	1082888898	47.1230694	10.2476727	Haus Sattelkopf				hotel	5	6580	Verwallweg	
+node	1920238058	47.1256850	10.2574593	Hotel Montjola				hotel				
+node	2039527021	47.1250355	10.2548345	Narnia				hotel	4	6580	Hochgastigweg	
+node	2039561277	47.1357246	10.2743486	Reselehof				hotel	18	6580	Nassereinerstraße	
+node	2039561307	47.1283830	10.2665004	Rosanna				hotel	63	6580	Arlbergstraße	
+node	2039567526	47.1257655	10.2599075	Schollberg				hotel	42	6580	Alte Arlbergstraße	
+node	2039567530	47.1269878	10.2626025	Roman Falch				hotel	5	6580	Alte Arlbergstraße	
+node	2039567553	47.1269069	10.2622812	Schwendinger				hotel	9	6580	Alte Arlbergstraße	
+node	2047679862	47.1405652	10.2833182	Lexa				hotel	68	6580	St. Jakober Dorfstraße	
+node	2047679864	47.1377239	10.2759363	Chalet Windegg				hotel	72	6580	Nassereinerstraße	
+node	4602851989	47.1321446	10.2701942	Edelweiss				hotel	86	6580	Dorfstraße	
+node	4756754598	47.1426755	10.2907965	Hotel Garni Keim				hotel	109	6580	St. Jakober Dorfstraße	
+node	6594854143	47.1380634	10.2740584	San Antonio				hotel	38	6580	Nasserreinerstraße	
+node	6640990939	47.1298357	10.2663511	Montana				hotel	31	6580	Dorfstraße	
+node	6653759631	47.1297695	10.2666096	m3				hotel	56-58	6580	Dorfstraße	
+node	6677387838	47.1330778	10.2713149	Hotel Goldenes Kreuz				hotel				
+node	7158923409	47.1291865	10.2659510	Pete				hotel	17	6580	Dorfstraße	
+node	10732151571	47.1267696	10.2625233	Wunderbar Lodge				hotel				
+node	10969679511	47.1361447	10.2742628	Haus*W*Kindl				hotel	22	6580	Nassereinerstraße	
+node	10969679513	47.1363613	10.2734576	Appartements Schütz Hauser				hotel	21	6580	Nassereinerstraße	
+node	10969679514	47.1374651	10.2735430	Sonneneck				hotel	41	6580	Nassereinerstraße	
+node	10969679515	47.1385538	10.2745912	Haus Pitzi				hotel	59	6580	Nassereinerstraße	
+node	10969679516	47.1382167	10.2748716	Raffl Appartements				hotel	60	6580	Nassereinerstraße	
+node	10969679517	47.1382406	10.2751568	Schlosskopf Suiten				hotel	62	6580	Nassereinerstraße	
+node	10969679518	47.1381864	10.2755908	Markus Traxl				hotel	66	6580	Nassereinerstraße	
+node	10969679519	47.1384823	10.2756291	Seppaler				hotel	67	6580	Nassereinerstraße	
+node	10969679520	47.1383116	10.2763004	Haus Brunelle				hotel	78	6580	Nassereinerstraße	
+node	10978596389	47.1445498	10.3053531	Chalet Alpinum				hotel	187		St Jakober Dorfstraße	St Jakob
+node	10978696221	47.1443767	10.3016489	Pension Jägerhof				hotel	165		St Jakober Dorfstraße	St Jakob
+node	10978696222	47.1446247	10.3019694	Pension Jägerhof				hotel	4		Oberganderweg	St Jakob
+node	10978713923	47.1425650	10.3019375	Hotel Tirolerhof				hotel	3		Landauerweg	St Jakob
+node	10978713924	47.1426300	10.3022025	Hotel Siess				hotel	5		Landauerweg	St Jakob
+node	10978713925	47.1426558	10.3025395	Hotel Auhof				hotel	7		Landauerweg	St Jakob
+node	10978713927	47.1433580	10.3001769	Haus Tirol				hotel	174		St Jakober Dorfstraße	St Jakob
+node	10978720502	47.1273180	10.2507291	Haus Christoph				hotel	35		Dengertstraße	
+node	10978769064	47.1282338	10.2567985	Schweiger Hotel Garni				hotel	9		Unterer Mooserweg	
+node	10978973209	47.1422542	10.2929445	Gästehaus Klimmer				hotel	144		St Jakober Dorfstraße	St Jakob
+node	10978973210	47.1424779	10.2938630	Pension Alber Hof				hotel	143		St Jakober Dorfstraße	St Jakob
+node	11014199309	47.1379529	10.2751206	Schlosskopf Chalet				hotel	64	6580	Nassereinerstraße	
+node	11014199310	47.1378747	10.2737736	Chalet 47				hotel	47	6580	Nassereinerstraße	
+node	11324072370	47.1387736	10.2765040	Artmis				hotel	84	6580	Nassereinerstraße	
+node	11324072371	47.1390520	10.2775754	Haus Joggabichl				hotel	90	6580	Nassereinerstraße	
+node	11328809410	47.1308797	10.2698178	Haus Sepp Gruber				hotel				
+node	11383295267	47.1359742	10.2738221	Pension Christopherus				hotel	11	6580	Nassereinerstraße	
+node	11383307478	47.1353736	10.2739922	Landhaus Habicher				hotel	5	6580	Nassereinergasse	
+node	11410853065	47.1350784	10.2730454	Hotel Gabl				hotel	6	6580	Nassereinergasse	
+node	11459448111	47.1284501	10.2642990	Nozawa Onsen Platz				park		6580	Hannes-Schneider-Weg	
+node	11496893950	47.1382906	10.2783751	Chalet Lena				hotel	34	6580	Ing.-Gomperz-Weg	
+node	11496893951	47.1388492	10.2787079	Mountain Spa Residences				hotel	15	6580	Ing.-Gomperz-Weg	
+node	11496893952	47.1385847	10.2786377	Mountain Spa Residences				hotel	17	6580	Ing.-Gomperz-Weg	
+node	11496936585	47.1404065	10.2833894	Gletscherblick				hotel	2	6580	Bacherweg	
+node	12213411165	47.1280899	10.2644707	Anthony's Life & Style				hotel	3	6580	Dorfstraße	
+node	13013425702	47.1252472	10.2595886	Hotel Patteriol				hotel	8	6580	Brandliweg	
+node	13142694598	47.1374189	10.2738311	Chalet Hochkar				hotel	39	6580	Nassereinerstraße	
+node	13694400885	47.1298613	10.2672158	Hotel am Dorfplatz				hotel				
+node	13988581570	47.1289112	10.2657694	Kathi's BackWerk				bakery	15	6580	Dorfstraße	
+way	89596210	47.1243958	10.2556034	Kertess				hotel	39	6580	Alte Arlbergstraße	
+way	89596217	47.1256361	10.2586194	Grischuna				hotel	32	6580	Gastigweg	
+way	89699338	47.1240279	10.2537848	Karl Schranz				hotel	76	6580	Alte Arlbergstraße	
+way	90073962	47.1283821	10.2638689	Skihotel Galzig				hotel	5	6580	Hannes-Schneider-Weg	
+way	181098807	47.1324103	10.2707927	Hotel Arlberg				hotel	90	6580	Dorfstraße	
+way	193336625	47.1223011	10.2524849	Scheibler				hotel	5	6580	Carl-Schuler-Weg	
+way	193336629	47.1236319	10.2546981	Mooser Living				hotel	33	6580	Arlbergstraße	
+way	193336646	47.1229443	10.2548768	Gasthof Freisleben				hotel	8	6580	Arlbergstraße	
+way	193352546	47.1251425	10.2554635	Haus Anton Schranz				hotel	10	6580	Hochgastigweg	
+way	193352552	47.1241651	10.2550832	Haus Stemberger				hotel	43	6580	Alte Arlbergstraße	
+way	193352562	47.1245827	10.2546057	Shanti				hotel	74	6580	Alte Arlbergstraße	
+way	193352563	47.1240860	10.2557895	Lux Alpinae				hotel	41	6580	Arlbergstraße	
+way	193352567	47.1252984	10.2563489	Susanne				hotel	16	6580	Hochgastigweg	
+way	193352582	47.1248296	10.2575883	Alkira				hotel	27	6580	Alte Arlbergstraße	
+way	193352585	47.1249248	10.2552443	Zirbelhof				hotel	5	6580	Gastigweg	
+way	193354669	47.1266637	10.2615203	Albona				hotel	24	6580	Alte Arlbergstraße	
+way	193354677	47.1252406	10.2589675	Haus Markus Strolz				hotel	21	6580	Alte Arlbergstraße	
+way	193354682	47.1256915	10.2595525	Elisabeth				hotel	48	6580	Alte Arlbergstraße	
+way	193354690	47.1262964	10.2603996	Haus Pepi Eiter				hotel	34	6580	Alte Arlbergstraße	
+way	193354693	47.1256359	10.2573836	Antonia				hotel	23	6580	Gastigweg	
+way	193354697	47.1253712	10.2587050	Ludwig Strolz				hotel	54	6580	Alte Arlbergstraße	
+way	193354700	47.1264786	10.2607787	Berghof				hotel	58	6580	Gastigweg	
+way	193354708	47.1253557	10.2599761	Haus Bergkristall				hotel	6	6580	Brandliweg	
+way	193354715	47.1249691	10.2572280	Haus Juen				hotel	64	6580	Alte Arlbergstraße	
+way	193354720	47.1253225	10.2592407	Haus Flatscher				hotel	19	6580	Alte Arlbergstraße	
+way	193354728	47.1268315	10.2611712	Almjur				hotel	61	6580	Gastigweg	
+way	193354730	47.1262211	10.2606325	Haus Kleinhans				hotel	32	6580	Alte Arlbergstraße	
+way	193354733	47.1268676	10.2616407	Ehrenreich				hotel	18	6580	Alte Arlbergstraße	
+way	193359814	47.1271287	10.2617699	Haus Olympia				hotel	3	6580	Rudi-Matt-Weg	
+way	193359815	47.1275071	10.2628651	Ullrhaus				hotel	2	6580	Alte Arlbergstraße	
+way	193359817	47.1273243	10.2626632	Haus Kandahar				hotel	6	6580	Alte Arlbergstraße	
+way	193359819	47.1274549	10.2624096	Haus Mattle				hotel	4	6580	Alte Arlbergstraße	
+way	193359820	47.1273647	10.2621011	Haus Lisun				hotel	4	6580	Rudi-Matt-Weg	
+way	193359823	47.1272865	10.2621969	Haus Genewein				hotel	2	6580	Rudi-Matt-Weg	
+way	193360281	47.1270038	10.2637865	Pepis Skihotel				hotel	2	6580	Dorfstraße	
+way	193360283	47.1271589	10.2629379	Bergheim				hotel	1	6580	Alte Arlbergstraße	
+way	193360286	47.1276926	10.2632547	Angelika				hotel	1	6580	Kandaharweg	
+way	193361927	47.1284404	10.2634255	Bergschlössl				hotel	13	6580	Kandaharweg	
+way	193361944	47.1292203	10.2668896	Grieshof				hotel	20	6580	Im Gries	
+way	193361952	47.1279850	10.2659057	Rundeck				hotel	59	6580	Arlbergstraße	
+way	193361955	47.1292942	10.2663906	Schneiderhof				hotel	52	6580	Dorfstraße	
+way	193361964	47.1290477	10.2673941	Zwei Jahreszeiten				hotel	15	6580	Im Gries	
+way	193361969	47.1272644	10.2639582	Hotel Sailer				hotel	4	6580	Dorfstraße	
+way	193372227	47.1283655	10.2651596	Alte Post				hotel	11	6580	Dorfstraße	
+way	193372228	47.1298195	10.2668017	Kristall				hotel	60	6580	Dorfstraße	
+way	193372234	47.1299240	10.2686792	Haus Bachseite				hotel	6	6580	Stockiweg	
+way	193372242	47.1301082	10.2687514	Erwin Falch				hotel	3	6580	Stockiweg	
+way	193372251	47.1296114	10.2677008	Himmlhof				hotel	9	6580	Im Gries	
+way	193372279	47.1304004	10.2682143	Landhaus Albert Murr				hotel	2	6580	Marktstraße	
+way	193372281	47.1293972	10.2675362	Mössmer				hotel	11	6580	Im Gries	
+way	193372285	47.1294448	10.2680809	St. Antoner Hof				hotel	69	6580	Arlbergstraße	
+way	193372291	47.1297641	10.2672438	Grieserin				hotel	10	6580	Im Gries	
+way	193372950	47.1311478	10.2686530	Haus Inge				hotel	76	6580	Dorfstraße	
+way	193372957	47.1313562	10.2676117	Hotel Banyan				hotel	55	6580	Dorfstraße	
+way	193374329	47.1329915	10.2679871	Hotel Garni Landhaus Strolz				hotel	17	6580	Sonnenwiese	
+way	193374330	47.1325798	10.2678630	Haus Morgensonne				hotel	6	6580	Sonnenwiese	
+way	193374346	47.1313604	10.2655173	Haus Wiesenheim				hotel	1	6580	Sonnenwiese	
+way	193374347	47.1309920	10.2706802	Tyrol				hotel	77	6580	Arlbergstraße	
+way	193374353	47.1313487	10.2682091	Montfort				hotel	57	6580	Dorfstraße	
+way	193374354	47.1322045	10.2674240	Haus Battisti				hotel	2	6580	Sonnenwiese	
+way	193376973	47.1312790	10.2711105	Valluga				hotel	79	6580	Arlbergstraße	
+way	193376994	47.1318651	10.2690241	Fallesin				hotel	69	6580	Dorfstraße	
+way	193407999	47.1352304	10.2727338	Arlmont				hotel	1	6580	Am Alten Hof	
+way	193408004	47.1344219	10.2734376	Parseierblick				hotel	101	6580	Dorfstraße	
+way	193408015	47.1358415	10.2745865	Chalet Regina				hotel	16	6580	Nassereinerstraße	
+way	193408020	47.1360521	10.2770789	Alpenland				hotel	6	6580	Nassereinerstraße	
+way	193408028	47.1353810	10.2734306	Alpenleben				hotel	4	6580	Nassereinergasse	
+way	193408043	47.1355419	10.2745484	Nassereinerhof				hotel	1	6580	Nassereinerstraße	
+way	193408931	47.1370420	10.2793959	Haus Gerda				hotel	41	6580	Untere Nassereinerstraße	
+way	193408939	47.1368559	10.2791939	Hotel Rosa Canina				hotel	39	6580	Untere Nassereinerstraße	
+way	193437340	47.1325355	10.2671804	Haus am Fang				hotel	9	6580	Sonnenwiese	
+way	193554890	47.1388781	10.2808102	Steinbock				hotel	13	6580	St. Jakober Dorfstraße	
+way	193561203	47.1422684	10.3006513	Haus Zangerl				hotel	26	6580	Ganderweg	
+way	193561219	47.1441368	10.3017193	Hof am Platzli				hotel	1	6580	Ganderweg	
+way	193562172	47.1422904	10.2891906	Stanton Hostel				hotel	102	6580	St. Jakober Dorfstraße	
+way	193563523	47.1404911	10.2849940	Haus Rosa				hotel	4	6580	Timmlerweg	
+way	193564860	47.1405898	10.2816442	Bacherhof				hotel	27	6580	St. Jakober Dorfstraße	
+way	193564875	47.1407124	10.2828744	Gletscherblick				hotel	35	6580	St. Jakober Dorfstraße	
+way	193565639	47.1384219	10.2775551	Ernst Falch				hotel	26	6580	Ing.-Gomperz-Weg	
+way	193565648	47.1395409	10.2770907	Tannenhof				hotel	98	6580	Nassereinerstraße	
+way	193569006	47.1373679	10.2738304	Chalet Gamskar				hotel	39	6580	Nassereinerstraße	
+way	193569022	47.1380714	10.2736151	Arlen Lodge				hotel	49	6580	Nassereinerstraße	
+way	193604581	47.1276572	10.2604941	Museum St. Anton				museum	10	6580	Rudi-Matt-Weg	
+way	195058369	47.1269757	10.2528198	Kösslerhof				hotel	1	6580	Mooserweg	
+way	195058397	47.1282724	10.2545606	Kaminstube				hotel	14	6580	Mooserweg	
+way	654795919	47.1224346	10.2532224	Stanton Lodge				hotel	2	6580	Schulerhofweg	
+way	1008041357	47.1251990	10.2580543	Sattelblick				hotel	60	6580	Alte Arlbergstraße	
+way	1008041359	47.1282354	10.2662225	Andino				hotel	61	6580	Arlbergstraße	
+way	1008041360	47.1366444	10.2767177	Chalet Silver Fox				hotel	17	6580	Untere Nassereinerstraße	
+way	1266753892	47.1395033	10.2850320	Appartement Flopi				hotel	16b	6580	Timmlerweg	
+way	1417204495	47.1257186	10.2607950	Lott-Park				park				
+way	1458467084	47.1363239	10.2788128	VAYA				hotel	8	6580	Untere Nassereinerstraße	
+relation	10			St. Christoph	8		AT					
+way	973595041	47.1123441	10.2262905	Wildruhefläche Stani-Verwall				nature_reserve				

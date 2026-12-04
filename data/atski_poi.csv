@@ -1,0 +1,220 @@
+@type	@id	@lat	@lon	name	admin_level	postal_code	ref:INSEE	amenity	addr:housenumber	addr:postcode	addr:street	addr:place
+relation	1			Aurach bei Kitzbühel	8		AT					
+way	197889891	47.4208979	12.4170342	Aurach				restaurant	2	6371	Paß-Thurn-Straße	
+relation	2			Gaschurn	8		AT					
+node	249309600	46.9910377	10.3238479	Pardorama				restaurant				
+relation	3			Grub	8		AT					
+node	12999146685	47.4677894	12.3771465	Gasthaus Steuerberg				restaurant				
+relation	4			Ischgl	8		AT					
+node	611254721	47.0130375	10.2936236	Schatzi Bar				bar				
+node	689914191	47.0096317	10.2889748	Kuhstall				pub				
+node	884252734	47.0121410	10.2916085	Hotel Garni Almfried				restaurant				
+node	1105445485	47.0128797	10.2928294	Salner				restaurant				
+node	1838724944	47.0131423	10.2951439	Kitzloch Ischgl				restaurant	3	6561	Galfeisweg	
+node	1838725434	47.0110817	10.2905036	Dorf-Cafe				restaurant	60	6561	Dorfstraße	
+node	2269872432	47.0080236	10.2851342	meets				restaurant	2	6561	Maria Schnee Weg	
+node	2968327531	47.0082645	10.2854761	Grillalm				restaurant				
+node	3342750294	47.0136184	10.2952258	Nikis Stadl				pub	16	6561	Dorfstraße	
+node	4381931294	47.0118182	10.2909183	Restaurant Sunnalm				restaurant	57	6561	Dorfstraße	
+node	4507296572	47.0101803	10.2898063	Gourmetrestaurant Stiar				restaurant				
+node	4507296583	47.0104658	10.2907529	Ursprung				restaurant				
+node	4507296585	47.0108977	10.2909823	Golden Eagle				pub				
+node	4507296689	47.0112100	10.2915275	Kiwi				bar				
+node	4757383630	47.0144877	10.2949949	Nevada Alm				pub				
+node	4796374824	47.0098592	10.2887251	Nikos Hexenküche				bar	7	6561	Silvrettaplatz	
+node	4796610626	47.0095503	10.2892915	Stüva				restaurant				
+node	4932947321	47.0102971	10.2902096	Lucy Wang				restaurant		6561		
+node	6797487369	47.0115445	10.2906714	Salners Sportcafe				cafe				
+node	6797514588	47.0123726	10.2910150	Cafe Lounge Dorfschmiede				cafe				
+node	6797514592	47.0126457	10.2921262	Eggerstüberl				restaurant				
+node	6797551780	47.0117781	10.2906099	Fuchsloch				bar				
+node	6797551781	47.0117403	10.2906964	Tiroler Stube				restaurant				
+node	6797572648	47.0126032	10.2934626	Prenner				restaurant	6	6561	Fimbabahnweg	
+node	6797572649	47.0129360	10.2947978	Wedl Alm				bar				
+node	7022739179	47.0090462	10.2870225	Geris Pub				pub				
+node	7022739180	47.0084311	10.2876051	Schlosslounge				bar				
+node	7022739181	47.0094893	10.2891908	Space 73				bar				
+node	7022739182	47.0120020	10.2903607	Trofana Tenne				nightclub				
+node	7022739199	47.0057305	10.2836273	Waldbad Cafe				cafe				
+node	7104850253	47.0094300	10.2883121	fire & ice				restaurant				
+node	7104862854	47.0109309	10.2906583	Höllboden				restaurant	62	6561	Dorfstraße	
+node	7104873750	47.0095933	10.2891184	Bärafalla				restaurant	74	6561	Dorfstraße	
+node	7104873751	47.0082622	10.2878688	Weinstube				restaurant				
+node	7104875645	47.0168623	10.2946037	Castello Bar & Bistro				restaurant				
+node	8536922752	47.0105679	10.2908499	Bar 67				bar				
+node	8536922753	47.0106505	10.2908360	PostHorndl				nightclub				
+node	9026298916	47.0084411	10.2853048	Salnerhof				restaurant				
+node	9026299531	47.0090112	10.2875725	Plangger Delikatessen				restaurant	79	6561	Dorfstraße	
+node	9028151651	47.0093141	10.2879415	Winkler				pub				
+node	11443129515	47.0123793	10.2932933	Freeride				bar				
+node	11844635736	47.0081388	10.2855661	Livingroom - Table Dance Bar				nightclub				
+node	12431384542	47.0130895	10.2887301	Trattoria Silvretta				restaurant				
+node	12431420726	47.0096802	10.2896533	Bistro Guxa				restaurant				
+node	13386342227	47.0214707	10.3033374	Alpenstern				restaurant				
+way	86669607	47.0093510	10.2876738	Pazze Nova				bar	84	6561	Dorfstraße	
+way	209395145	47.0083279	10.2874321	Romatic Champagner Hütt'n				bar				
+way	209395176	47.0083042	10.2869298	Trofana Alm				restaurant	91	6561	Dorfstraße	
+way	209398904	47.0121736	10.2902866	Loba				restaurant	12	6561	Bachweg	
+way	209630142	47.0267225	10.3096216	Hotel - Restaurant Talblick				restaurant	5	6561	Vergrössweg	
+relation	5			Kitzbühel	8		AT					
+node	276647635	47.4460883	12.3905055	Jimmy's				bar	22	6370	Hinterstadt	
+node	967973340	47.4266237	12.3723597	Hochkitzbühel bei Tomschy				restaurant	1	6370	Am Hahnenkamm	
+node	1080698365	47.4707528	12.4390251	Obere Reintalalm				restaurant				
+node	1947673967	47.4451403	12.3926320	S'Kitz				restaurant				
+node	2175893911	47.4459200	12.3897821	Sporthotel Reisch				restaurant				
+node	2175893912	47.4465803	12.3904902	Caffè Beluna				cafe				
+node	2175893928	47.4466746	12.3903186	Highways Music Bar				bar				
+node	2175893953	47.4468922	12.3899752	Pano Brot & Kaffee				cafe	12	6370	Hinterstadt	
+node	2175893992	47.4474480	12.3903975	Goldene Gams				restaurant				
+node	2175894124	47.4467512	12.3906920	centro				cafe				
+node	2175894214	47.4458111	12.3908765	Kortschak				cafe				
+node	2578522921	47.4453234	12.3940559	Don Luigi				restaurant	12	6370	Graggaugasse	
+node	2691431510	47.4477520	12.3916233	1st Lobster				restaurant				
+node	2785377436	47.4449538	12.3953512	Lions Bar				nightclub				
+node	3385874267	47.4471273	12.3908683	The Pub				pub	9	6370	Vorderstadt	
+node	3385875946	47.4429425	12.3876727	Streifalm				bar				
+node	3385875948	47.4456808	12.3893595	Stamperl				bar				
+node	4051581248	47.4560129	12.3743010	Restaurant Seebichl				restaurant	37	6370	Seebichlweg	
+node	4578221272	47.4491676	12.3824867	ecKing				cafe				
+node	4656668886	47.4482231	12.3902034	Cafe Schatzi Kitzbühel				cafe		6370	Untere Gänsbachgasse	
+node	4742900573	47.4440892	12.3951577	Flannigans				pub				
+node	4777573622	47.4460333	12.3891863	The Londoner				bar				
+node	5039389725	47.4548229	12.3678078	Pipino's				restaurant	4	6370	Am See	
+node	5351504896	47.4468012	12.3916933	Slab Kitz				nightclub	20	6370	Im Gries	
+node	8486268079	47.4463805	12.3905062	Leo Hillinger Wineshop & Bar				bar				
+node	8841911245	47.4464963	12.3912384	Bastians Bar & Bakery				cafe				
+node	8852133052	47.4438561	12.3847374	Red Bull				restaurant				
+node	8852133053	47.4435749	12.3888567	Hahnenkamm Pavillon				bar				
+node	8852133055	47.4428202	12.3879119	Mocking				restaurant				
+node	8852593660	47.4558747	12.3660634	Cafe Sunshine				cafe	5a	6370	Am See	
+node	8853084491	47.4445356	12.3945086	Neuwirt				restaurant				
+node	8853084494	47.4449037	12.3929264	Zinnkrug				restaurant				
+node	8853084502	47.4482068	12.3905278	Eggerwirt				restaurant	12	6370	Untere Gänsbachgasse	
+node	8853084504	47.4484214	12.3905007	Alt Kitzbühel				restaurant				
+node	8853084505	47.4484819	12.3899514	Lois Stern				restaurant				
+node	8853084506	47.4486967	12.3901438	El Dorado				bar				
+node	8853084508	47.4468508	12.3892563	Il Gusto				restaurant				
+node	8853084515	47.4458512	12.3912008	La Gondola				restaurant				
+node	8853104119	47.4462338	12.3907171	Glockenspiel				restaurant				
+node	8853104124	47.4460395	12.3899938	Fünferl				pub				
+node	8855792839	47.4489861	12.3917231	Evi Cafe und Feines				cafe				
+node	8855792840	47.4490055	12.3921476	Lanna Thai Imbiss				restaurant	8	6370	Hornweg	
+node	9155945793	47.4466479	12.3896122	Hutschpferd Palais				restaurant	8	6370	Obere Gänsbachgasse	
+node	9199244899	47.4488004	12.3917003	Woodys Stadelbar				bar				
+node	9199270778	47.4500288	12.3947695	Cafe Phoenix am Hornplatzl				cafe				
+node	10899010303	47.4465272	12.3912196	H'ugo's				restaurant				
+node	11396333770	47.4419605	12.3995593	Genuss Catering Ralf & Stefan				restaurant	1	6370	Schloßbergstraße	
+node	11423375667	47.4461714	12.3902886	Take Five				bar				
+node	11518743793	47.4429839	12.3887487	LaMonte Bistro & Restaurant				restaurant	1	6370	Maurachfeld	
+node	11634195734	47.4455293	12.3911736	KC750 - Kultur Cafe Kitzbühel				cafe				
+node	12003620924	47.4474839	12.3899129	Kisini				cafe	1		Kirchgasse	
+node	12306878863	47.4492219	12.3902952	Asia Markt				restaurant				
+node	12306878865	47.4496936	12.3898896	El Moro				restaurant				
+node	12309148106	47.4430753	12.3995201	The Clubhouse				restaurant				
+node	12328315422	47.4474146	12.3889869	Shang Hai				restaurant				
+node	12478684411	47.4475137	12.3915721	Simple				restaurant				
+node	13131433420	47.4540214	12.3905709	Kitzbüheler's Bahnhof's Kaffee				cafe				
+node	13361628489	47.4459228	12.3910236	LÖW's Deli				restaurant				
+node	13485446050	47.4432956	12.3894198	Legenden Cafe				cafe				
+node	13709722974	47.4321454	12.3484390	Gasthof Fleckalm				restaurant				
+node	14095338419	47.4515841	12.3730390	Eurotours Kantine				restaurant	8	6370	Kirchberger Straße	
+way	118900241	47.4755224	12.4301508	Kitzbüheler Horn Gipfelhaus				restaurant	10	6370		Ried am Horn
+way	142678288	47.4670713	12.4291031	Alpenhaus				restaurant				
+way	142757417	47.4351664	12.4369454	Oberaigen				restaurant	104	6370	Oberaigenweg	
+way	173696060	47.4330785	12.4226721	Wirtshaus zum Rehkitz				restaurant	30	6370	Am Rehbühel	
+way	207157148	47.4668924	12.4340007	Hornköpflhütte				restaurant	8	6370		Ried am Horn
+way	225776547	47.4463243	12.3909641	Huberbräu-Stüberl				restaurant	18	6370	Vorderstadt	
+way	225776552	47.4462779	12.3907612	Glockenspiel				bar	13	6370	Hinterstadt	
+way	228963415	47.4275389	12.3724490	Hocheckhütte				restaurant	3	6370	Hahnenkamm	
+way	228966858	47.4214496	12.3661396	Sonnenbühel				restaurant	11	6370	Hahnenkamm	
+way	228966862	47.4235662	12.3652982	Hahnenkamm Stüberl				restaurant	17	6370	Hahnenkamm	
+way	228966866	47.4224948	12.3630235	Berghaus Tyrol				restaurant	21	6370	Hahnenkamm	
+way	228971075	47.4378764	12.3722641	Seidlalm				restaurant	24	6370	Ried Ecking	
+way	228972276	47.4421597	12.3804219	Ganslernalm				restaurant	21	6370	Ried Ecking	
+way	230368391	47.4425753	12.4024910	Monti e Mare				restaurant	5	6370	Ried Kaps	
+way	238039300	47.4494123	12.4180404	Berg-Gasthof Hagstein				restaurant	95	6370	Hagsteinweg	
+way	253023674	47.4527232	12.3425027	Schwedenkapelle				restaurant	67	6370	Klausenbach	
+way	338114104	47.4328971	12.3475717	Fleckalm Schirmbar				bar				
+way	1522935293	47.4573617	12.3723549	Steghaus				restaurant	37a	6370	Seebichlweg	
+relation	6			Rehbühel	8		AT					
+node	1080698437	47.4358817	12.4351997	Rosi´s Sonnbergstuben				restaurant	101		Oberaigenweg	
+relation	7			Reith bei Kitzbühel	8		AT					
+node	1045716850	47.4702818	12.3483611	Restaurant s'Pfandl				restaurant	69	6370	Kitzbüheler Straße	
+node	2150477747	47.4732439	12.3446474	Tischlerwirt				restaurant	46	6370	Kitzbüheler Straße	
+node	2175893795	47.4656060	12.3522364	Schloss Münichau				restaurant				
+node	3328669409	47.4762680	12.3422358	Reitherwirt				restaurant	16	6370	Dorf	
+node	9666484320	47.4763701	12.3445238	Anna				restaurant				
+way	205079656	47.4578659	12.3435209	Achenstüberl				restaurant	9	6365	Hennleiten	
+relation	8			Sankt Jakob am Arlberg	8		AT					
+node	1036627176	47.1400903	10.2849095	Pfeffermühle				restaurant				
+node	1915803387	47.1399215	10.2895313	baguette				cafe				
+node	5575676454	47.1292444	10.2934706	Rendlalpe				restaurant				
+node	11001246916	47.1396825	10.2778468	Thorny's Barn				bar				
+relation	9			St. Anton am Arlberg	8		AT					
+node	597388085	47.1282797	10.2507303	Sennhütte				restaurant	503	6580	Dengert	
+node	597388086	47.1294567	10.2524218	Arl One				restaurant	625	6580	St. Anton	
+node	684739304	47.1298020	10.2668207	Arlberger Dorfstub'n				restaurant	60	6580	Dorfstraße	
+node	1036627136	47.1400646	10.2764362	Robi's Rodelstall				restaurant	112	6580	Nassereinerstraße	
+node	1036627249	47.1272366	10.2638814	Sailer				cafe				
+node	1036627256	47.1300710	10.2669287	Aquila				restaurant	62	6580	Dorfstraße	
+node	1039461245	47.1345298	10.2730389	Sonnegg				restaurant				
+node	1039461264	47.1275916	10.2646301	Pomodoro				restaurant	14	6580	Dorfstraße	
+node	1041582770	47.1361792	10.2632006	Thony's				restaurant				
+node	1042502217	47.1296844	10.2665626	Hazienda				pub	56	6580	Dorfstraße	
+node	1042502270	47.1299158	10.2667201	Bobo's				pub	60	6580	Dorfstraße	
+node	1043988767	47.1304336	10.2654253	ben.venuto				restaurant	11	6580	Hannes-Schneider-Weg	
+node	1043988835	47.1280071	10.2635981	Anton Bar				restaurant	4	6580	Kandaharweg	
+node	1077207078	47.1294796	10.2562654	Krazy Kanguruh				pub				
+node	1179509827	47.1349123	10.2727833	Fanghouse				bar	6	6580	Nassereinergasse	
+node	1964923391	47.1278723	10.2672569	Skiing Buddha				restaurant	1	6580	Bahnhofstraße	
+node	1964924999	47.1279745	10.2675358	Sports Lounge				bar				
+node	4815375131	47.1276384	10.2603895	Museum Restaurant				restaurant				
+node	5318918343	47.1373532	10.2503008	Restaurant Himmeleck				restaurant				
+node	5318918344	47.1372365	10.2503437	Gampenbar				bar				
+node	5324134286	47.1302133	10.2670807	Murrmel				bar	64	6580	Dorfstraße	
+node	5927850329	47.1300737	10.2672236	Pub 37				bar	4	6580	Im Gries	
+node	6168878144	47.1378074	10.2741140	San Antonio				restaurant	38	6580	Nasserreinerstraße	
+node	6640990938	47.1310790	10.2683772	Fuhrmann Stube				restaurant	74	6580	Dorfstraße	
+node	6640990941	47.1298840	10.2664956	Niki's Weinbar				restaurant	31	6580	Dorfstraße	
+node	6654518172	47.1300549	10.2673928	Der Grieswirt				restaurant	4	6580	Im Gries	
+node	7099902207	47.1268040	10.2616865	Fahrner Stub’n				restaurant				
+node	7099903458	47.1291300	10.2660465	Pete				cafe	17	6580	Dorfstraße	
+node	7102101235	47.1265734	10.2618178	Floriani				restaurant				
+node	7139625224	47.1312568	10.2682424	Maximilian				restaurant	57	6580	Dorfstraße	
+node	7158923408	47.1297648	10.2673668	Trödlerstube				restaurant	10	6580	Im Gries	
+node	7172693012	47.1294366	10.2561128	Taps				pub				
+node	7710543676	47.1314928	10.2684850	Dolce Vita				restaurant	61	6580	Dorfstraße	
+node	9048339227	47.1274207	10.2640297	Jules				restaurant	6	6580	Dorfstraße	
+node	9048339228	47.1280435	10.2648257	Anthony's Pizzeria & Pub				restaurant	3	6580	Dorfstraße	
+node	9599955257	47.1281642	10.2662501	Al Fuego				restaurant	61	6580	Arlbergstraße	
+node	9663465539	47.1278969	10.2635100	Square Bar				bar				
+node	9665480128	47.1280942	10.2656323	Plangger				cafe				
+node	9667104662	47.1355142	10.2744098	Nassereiner Hof				restaurant	1	6580	Nassereiner Straße	
+node	9667153999	47.1380317	10.2737349	Theo's Restaurant & Bar				restaurant	49	6580	Nassereinerstraße	
+node	9668963744	47.1292555	10.2661160	Café Schneider				restaurant	19	6580	Dorfstraße	
+node	9671520713	47.1313225	10.2688049	Alibi				pub	78	6580	Dorfstraße	
+node	9671540707	47.1315145	10.2685370	Endlich				restaurant	61	6580	Dorfstraße	
+node	9671546107	47.1299591	10.2664833	bar cuba				bar	33	6580	Dorfstraße	
+node	9675178523	47.1294036	10.2679731	Raffl’s				restaurant	69	6580	Arlbergstraße	
+node	10760777633	47.1285134	10.2659252	Bodega				restaurant	40	6580	Dorfstraße	
+node	10818867893	47.1290949	10.2663233	Q-Dinner Club Taste the Night				bar				
+node	10970176997	47.1395822	10.2769791	Tannenhof				restaurant	98	6580	Nassereinerstraße	
+node	11104179405	47.1275652	10.2671011	Bistro am Bahnhof				cafe				
+node	11496910173	47.1399211	10.2815853	Tenne				restaurant	21	6580	St. Jakober Dorfstraße	
+node	11801293167	47.1288057	10.2655770	Giggls Cafe & Bar				bar				
+node	14237788190	47.1254255	10.2573989	Lorenz				restaurant	27	6580	Gastigweg	
+way	181123121	47.1480300	10.2497779	Kapall Restaurant				restaurant	271	6580		St. Anton
+way	193334669	47.1226738	10.2514821	Waldhof				restaurant	40	6580	Stadleweg	
+way	193354735	47.1262969	10.2579826	Arpuria				restaurant	37	6580	Gastigweg	
+way	193354736	47.1267055	10.2617109	Schindler				restaurant	16	6580	Alte Arlbergstraße	
+way	193360288	47.1277433	10.2636361	Galzig Bistrobar				restaurant	2	6580	Kandaharweg	
+way	193434463	47.1215574	10.2583139	Bifangalm				restaurant	617	6580		St. Anton
+way	193554914	47.1386624	10.2804156	Hotel die Arlbergerin				restaurant	11	6580	St. Jakober Dorfstraße	
+way	195058331	47.1282021	10.2566031	Griabli				restaurant	7	6580	Unterer Mooserweg	
+way	195058332	47.1277779	10.2570960	Mooserwirt				pub	2	6580	Unterer Mooserweg	
+way	235099561	47.1356263	10.2770392	Bäckerei Ruetz				cafe	83	6580	Arlbergstraße	
+way	762697885	47.1282545	10.2648289	Village				restaurant				
+way	768252519	47.1286827	10.2635278	Basecamp				pub				
+relation	10			St. Christoph	8		AT					
+node	1918372749	47.1302927	10.2306932	Verwallstube				restaurant				
+node	5318918357	47.1306473	10.2305188	Patteriol Bar				bar				

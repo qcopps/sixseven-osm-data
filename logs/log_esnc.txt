@@ -1,3 +1,7 @@
 pass A: 1727 venues in the file, 282 places, 350 admin areas, country ES-NA found: False
-country ES-NA not found
-FAILED: esnc
+venues inside ES-NA: 1727; places inside: 282
+metropolitan areas: 1 Pamplona / Iruña
+kinds: {'restaurant': 730, 'pub': 199, 'cafe': 237, 'bar': 530, 'nightclub': 31}
+town source: {'near': 895, 'addr_city': 178, 'metro': 578, 'nearest': 76}; 201 towns
+biggest towns: Pamplona / Iruña 596, Tudela 64, Burlada / Burlata 56, Barañáin / Barañain 44, Elizondo 40, Tafalla 35, Altsasu / Alsasua 30, Estella-Lizarra 28, Mutilva / Mutiloa 26, Peralta / Azkoien 20, Olite / Erriberri 20, Villava / Atarrabia 20, Bera 19, Puente la Reina / Gares 17, Leitza 16, Sangüesa / Zangoza 15, Huarte / Uharte 14, Zizur Mayor / Zizur Nagusia 14, Lesaka 14, Sarriguren 13, Berriozar 13, Lekunberri 13, Lumbier 12, Doneztebe / Santesteban 12, Donamaria 12
+esnc: 1727 venues in 201 towns, 5517 addresses, 9861 roads

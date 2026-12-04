@@ -1,3 +1,7 @@
 pass A: 1525 venues in the file, 282 places, 350 admin areas, country ES-NA found: False
-country ES-NA not found
-FAILED: kesnc
+venues inside ES-NA: 1525; places inside: 282
+metropolitan areas: 1 Pamplona / Iruña
+kinds: {'museum': 144, 'hotel': 708, 'bakery': 151, 'cinema': 12, 'nightclub': 31, 'theatre': 18, 'wine_shop': 15, 'ice_cream': 10, 'park': 318, 'market': 8, 'beach': 7, 'stadium': 25, 'nature_reserve': 75, 'airport': 2, 'ski_resort': 1}
+town source: {'near': 960, 'nearest': 135, 'addr_city': 227, 'metro': 203}; 223 towns
+biggest towns: Pamplona / Iruña 239, Elizondo 65, Tudela 53, Estella-Lizarra 36, Puente la Reina / Gares 24, Olite / Erriberri 21, Corella 20, Barañáin / Barañain 20, Sangüesa / Zangoza 20, Tafalla 19, Altsasu / Alsasua 18, Zubiri 17, Villava / Atarrabia 17, Lintzoain 17, Larraintzar 17, Arantza 16, Narbarte 16, Auritz / Burguete 15, Aoiz / Agoitz 15, Berriozar 15, Zizur Mayor / Zizur Nagusia 15, Lesaka 15, Isaba / Izaba 14, Mutilva / Mutiloa 13, Ochagavía / Otsagabia 13
+kesnc: 1525 venues in 223 towns, 4245 addresses, 9933 roads
