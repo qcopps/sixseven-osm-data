@@ -1,0 +1,447 @@
+@type	@id	@lat	@lon	name	admin_level	postal_code	ref:INSEE	amenity	addr:housenumber	addr:postcode	addr:street	addr:place
+relation	118074			Ahun	8	23150	23001					
+node	3632991790	46.0855470	2.0453204	Maison Devoueze				bakery				
+node	3640048048	46.0852858	2.0453477	Le Lion d'Or				hotel				
+way	51000012	46.0920751	2.0319745	Le Château				museum				
+way	228542602	46.0615364	2.0372544	Château de Massenon				museum				
+way	228542605	46.0888135	2.0137782	Château de la Chezotte				museum				
+way	228543573	46.1106420	2.0411359	Château de Chantemille				museum				
+way	1067847289	46.0791800	2.0444875	Camping de Ahun				hotel				
+relation	118080			Anzême	8	23000	23004					
+node	1824649391	46.2599360	1.8869760	Le Péchadoire				hotel				
+node	7773343301	46.2663647	1.8637794	Le Suprême				bakery				
+relation	118088			Arfeuille-Châtain	8	23700	23005					
+way	228561516	46.0650520	2.4371412	Château de Châtain				museum				
+relation	118090			Ars	8	23480	23007					
+node	11374098220	46.0135387	2.0719469	Le Potager				hotel				
+relation	118092			Aubusson	8	23200	23008					
+node	1915845792	45.9558011	2.1674503	Hôtel le France				hotel				
+node	2874155015	45.9544316	2.1712634	Théâtre Jean Lurçat				theatre				
+node	6825806110	45.9574700	2.1716707	Pâtisserie Rullière				bakery				
+node	6849287999	45.9561060	2.1673307	La Noisettine				bakery				
+node	6849288001	45.9563037	2.1673410	Marché couvert				market				
+node	6849358525	45.9569290	2.1705164	Le chapitre				hotel				
+node	6849358526	45.9570918	2.1706246	Le Colbert				hotel				
+node	6850256419	45.9543338	2.1647949	La Beauze				hotel	14	23200	Avenue de la République	
+node	6850256460	45.9556329	2.1705117	Sauvanet				bakery				
+node	8820344660	45.9662232	2.1919152	Le X				nightclub				
+node	8941889087	45.9573268	2.1667868	Les Maisons du Pont				hotel				
+node	8942031317	45.9572766	2.1708204	Maison du Tapissier				museum				
+node	8942055413	45.9519882	2.1702289	La Cave des Seigneurs				wine_shop				
+node	9272104566	45.9577463	2.1727179	La Noisettine				bakery				
+node	10783951908	45.9575048	2.1669526	Am'Carta				museum				
+node	11062846474	45.9537373	2.1630022	Les Délices d'Alice				bakery				
+node	11078787524	45.9558185	2.1661198	Marché d'Aubusson				market				
+way	141233845	45.9565205	2.1700687	Le Colbert				cinema				
+way	187196507	45.9549643	2.1503128	potagers ouvriers				park				
+way	220465257	45.9562504	2.1718363	Vestiges du château				museum				
+way	225390299	45.9573572	2.1686010	Tour de l'horloge				museum				
+way	225390327	45.9540960	2.1663610	Cité Internationale de la Tapisserie				museum				
+way	225390350	45.9527065	2.1700220	Château Sallandrouze				hotel				
+relation	118125			Auriat	8	23400	23012					
+way	229743754	45.8664535	1.6529775	Château de Baconaille				museum				
+relation	118129			Auzances	8	23700	23013					
+node	14446466406	46.0266908	2.5002824	Boulangerie Patisserie				bakery				
+way	317161291	46.0268323	2.5011748	Au fournil Auzançais				bakery	17	23700	Rue Delaporte	
+way	317247044	46.0267245	2.5022900	Belligon				bakery	38	23700	Rue Saint-Jacques	
+relation	118178			Bellegarde-en-Marche	8	23190	23020					
+way	299058170	45.9814803	2.2941364	Musée Air Mémorial Creusois				museum				
+relation	118180			Bénévent-l'Abbaye	8	23210	23021					
+node	12070084255	46.1192571	1.6300626	Micro-Folie				museum				
+way	205375169	46.1195520	1.6276615	Scénovision				museum	18	23210		
+way	205375271	46.1181605	1.6294640	Au Plaisir du Palais				bakery				
+way	205375316	46.1214946	1.6255806	Le Donjon				hotel				
+way	205376061	46.1188115	1.6293220	Au Petit Moulin Creusois				bakery				
+relation	118181			Bétête	8	23270	23022					
+node	1864866543	46.3588259	2.0770657	Marché				market				
+node	1864866544	46.3587661	2.0774976	Salle des fêtes				cinema				
+relation	118188			Blessac	8	23200	23024					
+way	239926032	45.9744693	2.1447134	Château de la Forêt				museum				
+way	240166411	45.9562843	2.1297128	Relais des Forêts				hotel				
+way	240183045	45.9576493	2.1270809	Château de Blessac				museum				
+way	1201591955	45.9582495	2.1275140	Le Verger de Blessac				park				
+relation	118195			Bonnat	8	23220	23025					
+way	229792143	46.3377620	1.9017715	Château de Beauvais				museum				
+relation	3081007	46.3189990	1.8726365	Château de Grandsagne				museum				
+relation	118200			Bord-Saint-Georges	8	23230	23026					
+node	9403348052	46.2603046	2.2986128	La Mie De Bord				bakery				
+relation	118201			Bosmoreau-les-Mines	8	23400	23027					
+node	12070084256	46.0017799	1.7574423	Musée de la Mine				museum				
+relation	180975			Le Bourg-d'Hem	8	23220	23029					
+node	272841151	46.2985423	1.8240212	L'Age				hotel				
+way	25073695	46.2983522	1.8233146	Le Bourg d'Hem plage				beach				
+relation	118209			Bourganeuf	8	23400	23030					
+node	3350866475	45.9538320	1.7563931	Restes du château				museum				
+node	4577043789	45.9539906	1.7564233	Cinéma Claude Miller				cinema				
+node	6222152324	45.9496263	1.7563312	Musée de l'électrification				museum				
+node	9908360990	45.9536857	1.7552483	Boulangerie Patisserie Larau-Lailai				bakery				
+node	10997731172	45.9537043	1.7537201	Mrs Monday				bakery				
+node	10997759817	45.9537259	1.7549635	Hôtel des Chevaliers				hotel				
+node	12070084257	45.9527122	1.7601490	Le 3ème Copeau				museum				
+way	230312351	45.9539166	1.7567093	Tour Zizim				museum				
+relation	118217			Boussac	8	23600	23031					
+node	6877696653	46.3484003	2.2151976	Florentin Le bon pain				bakery				
+node	7357309075	46.3484411	2.2145813	Marché de Boussac				market				
+node	13186533550	46.3480901	2.2138934	Cinéma de Boussac				cinema		23600	Place de l'Hôtel de Ville	
+node	13190471212	46.3499273	2.2135064	Cave des Vignerons				wine_shop	21	23600	Rue Vincent	
+node	13956264261	46.3481841	2.2169499	Vacheyroux				bakery				
+way	189690871	46.3479703	2.2109815	Château de Boussac				museum				
+way	520902891	46.3493706	2.2184361	Square Pierre Leroux				park				
+way	1277595543	46.3477941	2.2143480	Marché Couvert				market	38	23600	Place de l'Hôtel de Ville	
+relation	180700			Boussac-Bourg	8	23600	23032					
+node	14039976301	46.3955301	2.1975138	La Ferme des Sources - Pain				bakery				
+way	196748061	46.3711207	2.1994106	Château de Poinsouze				hotel				
+way	230369967	46.3692314	2.2113438	Théatre de l'Écart				theatre				
+way	231989769	46.3508128	2.1876494	Creuse Nature				hotel				
+way	1093791989	46.3536843	2.1887862	Le Petit Patural				hotel				
+relation	118227			Brousse	8	23700	23034					
+way	240835221	45.9748493	2.4528877	Château de Brousse				museum				
+relation	118252			Bussière-Dunoise	8	23320	23036					
+node	3105644100	46.2504234	1.7795798	La Vergne				hotel				
+node	11369061589	46.2694288	1.8042980	Camping La Chevauchée				hotel				
+relation	118777			La Celle-Dunoise	8	23800	23039					
+node	1357728645	46.3083202	1.7671601	Les Sillons				hotel				
+way	1495894531	46.3093894	1.7748955	La Baignade				hotel				
+relation	118778			La Celle-sous-Gouzon	8	23230	23040					
+way	617614205	46.2193187	2.1949962	Jardins jeudis de la Spouze				park				
+relation	118780			La Cellette	8	23350	23041					
+way	73902218	46.4039107	2.0135992	Parc du Vieux Château				park				
+way	273330066	46.3994524	2.0359702	Camping & Atelier l'Églantier				hotel				
+relation	118278			Chamberaud	8	23480	23043					
+node	9803518881	46.0473648	2.0412241	Le Fournil des Saints				bakery				
+relation	118337			Chambon-sur-Voueize	8	23170	23045					
+node	4210456874	46.1882371	2.4262826	Drive À Vendredi				market				
+node	9271886666	46.1893775	2.4230952	Auberge de la Voueize				hotel				
+way	519444439	46.1864099	2.4344626	La Pouge				hotel				
+relation	118363			Chamborand	8	23240	23047					
+way	68471254	46.1534318	1.5707260	Restes du donjon				museum				
+relation	118367			Champagnat	8	23190	23048					
+node	920036649	46.0317727	2.2801847	La Naute				hotel				
+way	89031563	46.0178066	2.2827130	Félix Panis				bakery				
+relation	118377			Champsanglard	8	23220	23049					
+way	1263025038	46.2615346	1.8800944	Gites de Champsanglard				hotel				
+relation	118781			La Chapelle-Baloue	8	23160	23050					
+way	231707415	46.3591878	1.5760080	Château de La Chapelle-Baloue				museum				
+relation	118785			La Chapelle-Taillefert	8	23000	23052					
+way	1215031271	46.1019885	1.8343185	Le Gué Lavaud				hotel				
+relation	118382			Chard	8	23700	23053					
+way	242403165	45.9449770	2.4779988	Château de Chard				museum				
+relation	118388			Charron	8	23700	23054					
+way	1391794537	46.0310992	2.5519266	La Toile sous les Etoiles				hotel				
+relation	118393			Châtelus-le-Marcheix	8	23430	23056					
+node	6851546738	45.9983249	1.6031671	Camping des Lignières				hotel				
+way	231756999	45.9994384	1.6083732	Gîte d'étape				hotel				
+way	731591485	45.9942665	1.6070556	Plage de Châtelus le Marcheix				beach				
+relation	118394			Châtelus-Malvaleix	8	23270	23057					
+node	3112923851	46.3029383	2.0190898	La Roussille				hotel				
+relation	118787			La Chaussade	8	23200	23059					
+way	258357096	46.0076408	2.2340236	Château de l'Étang				museum				
+relation	118398			Chénérailles	8	23130	23061					
+node	3112982525	46.1037120	2.1602202	La Forêt				hotel				
+node	12277037739	46.1130359	2.1759199	Festival des Pains				bakery	23	23130	Grande Rue	
+relation	118403			Chéniers	8	23220	23062					
+node	12070155487	46.3220988	1.8280770	La Tuilerie de Pouligny				museum				
+way	669589689	46.3453357	1.8365890	Le Moulin de Piot				hotel				
+relation	118420			Clugnat	8	23270	23064					
+node	12070154862	46.3077332	2.1177506	Musée archéologique Michel Gallemard				museum				
+relation	118822			Le Compas	8	23700	23066					
+node	5861918486	46.0192813	2.4487029	Chapeau de Soleil				hotel				
+way	442445593	46.0121388	2.4660670	Moulin des Jarasses				hotel				
+relation	118788			La Courtine	8	23100	23067					
+node	2140275926	45.7152707	2.2465731	Au Petit Breuil				hotel				
+node	11085847562	45.7062113	2.2571495	Boulangerie Pâtisserie Aguilar				bakery				
+node	11085932249	45.7054067	2.2579994	La maison des souvenirs				museum				
+relation	118536			Crocq	8	23260	23069					
+node	5032525376	45.8673411	2.3693212	Boulangerie Patisserie Épicerie				bakery				
+node	7354979767	45.8682683	2.3669976	Marché de Crocq				market				
+node	8261203188	45.8615630	2.3679413	Les Petites Écuries				hotel	8			
+node	11763369530	45.8686084	2.3780382	Ancienne usine Chapal				museum				
+way	266243649	45.8695221	2.3677976	Tours de Crocq				museum				
+way	266278552	45.8674993	2.3695413	Château Cornudet				museum				
+way	266328283	45.8695373	2.3686160	Écomusée de la Pelletrie				museum				
+way	266332171	45.8683525	2.3671245	Square Georges Nigremont				park				
+relation	118563			Crozant	8	23160	23070					
+node	6172546492	46.3918991	1.6217363	Hôtel Lépinat				museum				
+node	11220561437	46.3922977	1.6207990	Gîte communal				hotel		23160		
+way	769933355	46.3884807	1.6198092	La Font Bonne				hotel				
+relation	118577			Dun-le-Palestel	8	23800	23075					
+node	11361519883	46.3052411	1.6643968	Eclatisserie				bakery				
+way	1203116185	46.3058751	1.6674258	Square				park				
+way	1471898143	46.3173196	1.6642849	Camping La Forêt				hotel				
+relation	118582			Évaux-les-Bains	8	23110	23076					
+node	1950696716	46.1789312	2.4890447	Camping municipal				hotel				
+node	1950709103	46.1824727	2.4869020	Grand Hôtel				hotel				
+node	11364032243	46.1449299	2.5095150	Domaine de la Couture				hotel				
+way	182907725	46.1707744	2.4846622	L'Alpha				cinema				
+way	327993882	46.1746076	2.4851827	Le St Blaise				bakery				
+relation	118587			Faux-la-Montagne	8	23340	23077					
+node	1872642061	45.7939586	1.9077396	Camping les Pitouilles - Centre de vacances de Broussas				hotel				
+node	2909398399	45.7931784	1.9090450	La Galère				nightclub				
+node	7341741598	45.7504476	1.9353975	Boulangerie Morel				bakery				
+way	1549110366	45.7511072	1.9368135	Camping du Puy de Faux				hotel				
+relation	118592			Felletin	8	23500	23079					
+node	917119556	45.8837575	2.1727267	Les délices d'Alice				bakery				
+node	2623911792	45.8832831	2.1731625	Au Relais du Parc de Millevaches				hotel				
+node	2632081845	45.8826330	2.1745433	Boulangerie SK				bakery				
+node	6788183375	45.8836818	2.1733494	Romain Bouteille				wine_shop				
+node	7329215587	45.8831198	2.1737609	La Noisetine				bakery				
+node	7332339751	45.8835453	2.1731410	Marché de Felletin				market				
+node	12059123835	45.8768326	2.1716196	Coopérative diamantaire La Felletinoise				museum				
+way	219939835	45.8845555	2.1726050	Chapelle Notre-Dame du Château				museum				
+way	258194321	45.8847678	2.1727275	Les Feuillantines				park				
+way	815882532	45.9209065	2.1650982	Camping des Combes				hotel				
+relation	118599			Flayat	8	23260	23081					
+way	263795113	45.7781465	2.3832016	Château de Flayat				museum				
+way	828557100	45.7835179	2.4286169	Camping de la Ramade				hotel				
+relation	118624			Fresselines	8	23450	23087					
+node	7798785385	46.3820656	1.6816410	Le Fournil de Clément				bakery				
+node	7798792985	46.3822288	1.6818806	Camping				hotel				
+node	12070155492	46.3817706	1.6815059	Espace Monet Rollinat				museum				
+relation	118663			Genouillac	8	23350	23089					
+node	13998297451	46.3536036	1.9913866	Le secret du bon pain				bakery	5	23350	Avenue de la Gare	
+relation	118669			Gentioux-Pigerolles	8	23340	23090					
+node	5770424877	45.7844980	1.9938701	La Bascule				market				
+way	176789465	45.8175537	1.9965172	Pont de Senoueix (pont Romain)				museum				
+relation	118748			Gouzon	8	23230	23093					
+node	7299740614	46.1924502	2.2415813	Le Lion d'Or				hotel				
+node	7299745419	46.1923027	2.2399299	Le Palais Breton				bakery				
+node	7796194578	46.1938877	2.2391295	La bouch'et de pain				bakery				
+way	232507550	46.2206837	2.2707560	Château de Périgord				museum				
+way	714941651	46.1880542	2.2385300	Camping de la Voueize				hotel				
+relation	118829			Le Grand-Bourg	8	23240	23095					
+node	717617804	46.1602585	1.6460924	Les Délices Creusois				bakery				
+node	9964188633	46.1601319	1.6458200	Marché				market				
+node	12070155494	46.2013553	1.6905000	Galerie de Peintures de Monsieur Forjan				museum				
+node	12813551657	46.1613955	1.6492011	Les Trois Coups				theatre				
+node	13637875302	46.1528921	1.6490396	Château de Collonges				museum				
+relation	118768			Guéret	8	23000	23096					
+node	817664825	46.1672892	1.8699905	Brit hotel confort				hotel				
+node	817727790	46.1678314	1.8700732	Le Fournil de Claude				bakery				
+node	1786627154	46.1698536	1.8673581	Le Sénéchal				cinema				
+node	6654601385	46.1760161	1.8746207	Histoire de pain				bakery				
+node	6731652986	46.1689375	1.8753879	Le Fournil Creusois				bakery	27			
+node	7357309078	46.1686432	1.8704665	Marché de la place Bonnyaud				market			Place Bonnyaud	
+node	7807020524	46.1705042	1.8676699	Sylvie et Didier Giraud				bakery				
+node	8841505288	46.1681812	1.8699579	L'atelier Papilles				bakery				
+node	8841530069	46.1837180	1.8893682	Marie Blachère				bakery				
+node	8844475495	46.1709621	1.8684443	Coté Millesimes				wine_shop				
+node	8844600562	46.1701985	1.8677169	Patisserie Villechalane				bakery	34	23000		
+node	8844600569	46.1710383	1.8685860	Coté Millesimes				wine_shop				
+node	12070154863	46.1690752	1.8699996	Pôle Arts Plastiques				museum				
+node	12097053326	46.1660137	1.8716472	Musée d'Art et d'Archéologie de Guéret				museum				
+way	67720955	46.1810652	1.8751990	Campanile				hotel				
+way	67722468	46.1806560	1.8762071	Ibis Styles Gueret				hotel				
+way	67725267	46.1823263	1.8832545	Pat à Pain				bakery				
+way	67725846	46.1718959	1.8727065	La guérétoise de spectacle - Espace Fayolle				theatre				
+way	67725973	46.1703162	1.8702445	Petit Théâtre à l'italienne				theatre				
+way	67729143	46.1725543	1.8819774	La 25e avenue				nightclub				
+way	382445953	46.1703734	1.8696265	Square Jorrand				park				
+way	786989346	46.1663008	1.8714277	Parc de la Sénatorerie				park				
+way	975590367	46.1838753	1.8757564	Hôtel Première Classe Gueret				hotel				
+way	1305902437	46.1759764	1.8824725	Parc Jouhet				park				
+way	1306102974	46.1613724	1.8749721	Square Benjamin Moloise				park				
+way	1306109515	46.1616713	1.8586808	Camping de Courtille				hotel				
+relation	118769			Issoudun-Létrieix	8	23130	23097					
+way	299708977	46.0543459	2.1609896	Château d'Hautefaye				museum				
+relation	118773			Jarnages	8	23140	23100					
+way	262771978	46.1808994	2.0852348	Halle				market				
+way	694531316	46.1836561	2.0820526	Parc des Promenades				park				
+way	790750421	46.1808842	2.0847464	Blanc Eric				bakery				
+way	790766393	46.1812358	2.0844875	L'Alzire				hotel				
+relation	180724			Jouillat	8	23220	23101					
+way	184880320	46.2575992	1.9357309	Château de Jouillat				museum				
+way	331218224	46.2577945	1.8918986	Plage de Lavaud				beach				
+relation	118815			Ladapeyre	8	23270	23102					
+way	175218119	46.2415580	2.0275525	Château la Chassagne				museum				
+way	175219153	46.2502905	2.0513555	Château de la Dauge				museum				
+relation	118818			Lavaveix-les-Mines	8	23150	23105					
+node	13017010837	46.0691062	2.0893404	Boulangerie Pâtisserie				bakery				
+way	286246618	46.0750871	2.0912640	Maison Faugeron				wine_shop	20	23150	Rue du Centre	
+relation	119131			Lépaud	8	23170	23106					
+way	484628491	46.2230777	2.3623367	Aéroport de Montluçon - Guéret				airport				
+relation	119301			Lussat	8	23170	23114					
+way	184399329	46.1800879	2.3145980	Réserve naturelle de l'étang des Landes				nature_reserve				
+way	184714936	46.1813913	2.3242652	Maison de la réserve				museum				
+relation	119302			Magnat-l'Étrange	8	23260	23115					
+way	198721203	45.7940545	2.2787882	Château de Magnat				museum				
+way	661042641	45.8184768	2.2869657	Château du Bost				museum				
+relation	119304			Mainsat	8	23700	23116					
+node	4210456872	46.0625860	2.3942293	Drive À Vendredi				market				
+way	315792748	46.0520695	2.3867373	Château de Mainsat				museum				
+relation	119317			Malleret-Boussac	8	23600	23120					
+way	232688570	46.3495747	2.1446626	Château de Beaufort				museum				
+relation	119160			Les Mars	8	23700	23123					
+way	304242688	45.9792676	2.4704336	Boulangerie Patisserie Geaix				bakery				
+relation	119323			Marsac	8	23210	23124					
+node	2056370786	46.0996954	1.5788564	Aire naturelle de camping de l’Ardour				hotel				
+way	201944611	46.0974258	1.5894880	Place Honoré Montenont				park				
+way	623916858	46.0962115	1.5874400	Au Plaisir du Palais				bakery	33	23210		
+relation	119327			Mautes	8	23190	23127					
+way	241802976	45.9347894	2.4154424	Ferme du Boisqueyreau				museum				
+relation	119337			Mérinchal	8	23420	23131					
+node	3026932467	45.9154877	2.4871215	Camping du château de la Mothe				hotel				
+node	11374098188	45.8819501	2.4931563	Les Soleils				hotel				
+way	255423326	45.9172627	2.4881651	Boulangerie Patisserie				bakery				
+relation	119123			Le Monteil-au-Vicomte	8	23460	23134					
+node	2278696188	45.9291687	1.9385249	Château du Monteil				museum				
+relation	119344			Mortroux	8	23220	23136					
+way	232789984	46.3974325	1.9137050	Le Sully				hotel				
+relation	119361			Moutier-d'Ahun	8	23150	23138					
+way	113546526	46.0904003	2.0550418	Église de l'Assomption-de-Notre-Dame				museum				
+relation	119369			Moutier-Malcard	8	23220	23139					
+way	322836195	46.3954149	1.9443225	Veï Lou Quéri				hotel				
+relation	119352			Moutier-Rozeille	8	23200	23140					
+way	799170922	45.9463082	2.1747365	La Croix Blanche				hotel				
+relation	119377			Naillat	8	23800	23141					
+way	326233598	46.2644464	1.6385108	Le Fournil				bakery				
+relation	180976			Noth	8	23300	23143					
+way	67662624	46.2337057	1.5886446	Le Fournil de Noth				bakery				
+relation	118806			La Nouaille	8	23500	23144					
+node	1960905358	45.8666827	2.0692457	Domaine de Banizette				museum				
+node	4805275544	45.8662450	2.0690376	Domaine de Banizette				museum				
+relation	119384			Nouhant	8	23170	23145					
+way	306594217	46.2767073	2.4014475	Maison forte du Fressineau				museum				
+relation	119395			Nouzerines	8	23600	23146					
+node	8881060751	46.3883640	2.1083584	La bonne auberge des lilas				hotel	1	23600	Rue des Lilas	
+relation	18476737			Parsac	8	23140	23149					
+node	7565369986	46.1977640	2.1850911	Brioche Dorée				bakery				
+way	1073810056	46.2371050	2.1006720	Camping La Semnadisse				hotel				
+relation	119442			Peyrat-la-Nonière	8	23130	23151					
+node	4210456873	46.0878388	2.2558717	Drive À Vendredi				market				
+way	310619849	46.0812086	2.2679360	Château de Mazeau				museum				
+way	310640753	46.0818489	2.2343148	Château du Chiroux				museum				
+relation	119497			Pontarion	8	23250	23155					
+node	12059143544	45.9974714	1.8501945	Delices du Thaurion				bakery				
+relation	119583			Puy-Malsignat	8	23130	23159					
+way	299688744	46.0374614	2.2352683	Château de Margeleix				museum				
+relation	119629			Rougnat	8	23700	23164					
+way	322645534	46.0635207	2.5294186	Château de Châteaubodeau				museum				
+way	820822622	46.0427208	2.4973096	Les Vergnes				hotel				
+relation	119640			Royère-de-Vassivière	8	23460	23165					
+way	176782873	45.7904412	1.8959048	Plage de Vauveix				beach				
+way	183977763	45.7925907	1.9038196	La Presqu'ile				hotel		23460		
+way	282146306	45.8038533	1.8928521	Plage naturiste du Maillereau				beach				
+way	282314924	45.8090341	1.8967927	Plage de Masgrangeas				beach				
+way	1221524477	45.8102627	1.8973816	Bois et Nature				hotel				
+way	1571148045	45.7884090	1.8990936	Les Terrasses du Lac				hotel				
+relation	120493			Sannat	8	23110	23167					
+way	297697137	46.1199271	2.4076743	Boulangerie				bakery				
+relation	120496			Sermur	8	23700	23171					
+node	4805275543	45.9570922	2.3976585	Domaine du château de La Combe				museum				
+way	304136083	45.9767523	2.4314069	Vestiges de la tour				museum				
+relation	118809			La Serre-Bussière-Vieille	8	23190	23172					
+way	526775390	46.0516642	2.3650450	Château de Chaumont				museum				
+relation	120497			Soubrebost	8	23250	23173					
+node	1900847567	45.9839951	1.8540095	La maison Martin Nadaud				museum				
+node	7784865586	45.9492250	1.8129868	Les Quatre Saisons				hotel				
+node	11374098221	45.9836650	1.8542270	Le Tairial				hotel				
+relation	120498			Soumans	8	23600	23174					
+way	308343866	46.2947083	2.3712820	Château de Bellefaye				museum				
+way	308373929	46.3013993	2.3071468	L'Epi d'Or				bakery				
+relation	118810			La Souterraine	8	23300	23176					
+node	2170906313	46.2307906	1.5063336	Hôtel Alexia				hotel				
+node	4561070881	46.2367321	1.4845454	Boulangerie Patisserie				bakery				
+node	4561209418	46.2372435	1.4869505	À la Porte Saint-Jean				hotel	2	23300	Rue des Bains	
+node	5424716840	46.2351076	1.4880645	La Maison des Pains				bakery				
+node	11375503296	46.2372691	1.4885185	L'Atelier des Saveurs				bakery				
+node	11375582389	46.2379844	1.4858558	Le Cellier de Pierre				wine_shop				
+node	13534465454	46.2357293	1.4840611	Hôtel Jinjaud				hotel				
+way	46967209	46.2381699	1.4866226	Square Xavier Beletout				park				
+way	66767191	46.2421943	1.5139235	Château de Bridiers				museum				
+way	67898644	46.2373784	1.4898760	Micro Folie				museum				
+way	67899566	46.2335908	1.4948020	Gite d'étape Le Coucher du Soleil				hotel	33	23300		
+way	67899641	46.2364587	1.4864082	L'Eden				cinema				
+way	461384928	46.2429255	1.5073405	Camping l'Aquarelle du Limousin				hotel				
+relation	15749829	46.2335616	1.4802043	Marais de la Chapuisette				park				
+relation	120279			Saint-Agnant-de-Versillat	8	23300	23177					
+node	10940342994	46.2789805	1.5104188	Boulangerie Moreau				bakery				
+way	329959471	46.2760511	1.5082186	Lanterne des Morts				museum				
+relation	119783			Saint-Amand	8	23200	23180					
+way	246869580	45.9760792	2.1917310	Château du Fôt				museum				
+relation	119796			Saint-Avit-de-Tardes	8	23200	23182					
+way	244390955	45.9311757	2.2861936	Château du Chier de Barmont				museum				
+relation	120004			Saint-Chabrais	8	23130	23185					
+node	12100929074	46.0965137	2.2012379	Hondencamping Balzine				hotel	7	23130		Balzine
+way	284321349	46.1005873	2.1881826	Château d'Etangsannes				museum				
+relation	120017			Saint-Dizier-la-Tour	8	23130	23187					
+way	661230849	46.1463450	2.1505383	Tumulus de l'An 1000				park				
+relation	9130061			Saint-Dizier-Masbaraud	8	23400	23189					
+node	11374098225	46.0260724	1.6569760	Domaine Les Filloux				hotel				
+way	311864429	46.0283396	1.7153576	Musée de la Résistance 39/45				museum				
+way	1277866389	46.0230083	1.7179721	Camping des Roches				hotel				
+relation	6837636			Fursac	8	23290	23192					
+way	68173844	46.1480400	1.5123391	Boulangerie Pâtisserie				bakery				
+way	68239534	46.1463227	1.5127762	Hôtel-restaurant Nougier				hotel				
+relation	120491			Sainte-Feyre	8	23000	23193					
+way	280447456	46.1387145	1.9152461	Boulangerie Patisserie				bakery				
+way	280885160	46.1393841	1.9140681	Hôtel des Voyageurs				hotel				
+way	1488544704	46.1390320	1.9192102	City stade				park		23000	Rue des Pommiers	
+relation	120488			Sainte-Feyre-la-Montagne	8	23500	23194					
+way	285805737	45.9068727	2.2298683	Château de Villefort				museum				
+relation	180735			Saint-Fiel	8	23000	23195					
+node	12070155472	46.2245524	1.9162222	Atelier Galerie Christian Girard				museum				
+relation	120029			Saint-Frion	8	23500	23196					
+way	271099916	45.8662157	2.2004675	Château du Bas-Bouteix				museum				
+relation	120031			Saint-Georges-Nigremont	8	23500	23198					
+node	11374098203	45.8265991	2.2888372	Le Moulin de Lascaux				hotel				
+relation	120309			Saint-Germain-Beaupré	8	23160	23199					
+way	320304632	46.3125124	1.5456014	Château de Saint-Germain-Beaupré				museum				
+way	323824996	46.3084925	1.5455819	Église Saint-Germain				museum				
+relation	120311			Saint-Goussaud	8	23430	23200					
+node	1891382189	46.0338113	1.5680747	Vestiges archéologiques de monuments gallo-romains du Puy-de-Jouer				museum				
+relation	120316			Saint-Hilaire-le-Château	8	23250	23202					
+way	182060093	45.9680264	1.9152544	Château de la Chassagne				museum				
+relation	120038			Saint-Julien-la-Genête	8	23110	23203					
+node	11369108001	46.1416796	2.4925156	Les Fresses				hotel				
+relation	120443			Saint-Laurent	8	23000	23206					
+way	315063098	46.1677423	1.9680936	Château de Cros				museum				
+relation	120199			Saint-Marc-à-Frongier	8	23200	23211					
+way	1570718159	45.9322340	2.1221727	Place de l’Ancien Presbytère				park				
+relation	120201			Saint-Marc-à-Loubaud	8	23460	23212					
+node	1875108229	45.8530093	1.9620878	Aire naturelle de camping de Pelletonges				hotel				
+node	5113009239	45.8450794	1.9685483	Aire naturelle de camping des Pondauds				hotel				
+way	177045428	45.8525640	1.9630786	Aire naturelle de Pelletanges				beach				
+relation	120450			Saint-Martin-Château	8	23460	23216					
+node	472477822	45.8615826	1.7988149	Cascade des Jarrauds				museum				
+way	196877090	45.8555231	1.7988269	Auberge de la cascade				hotel				
+relation	120504			Saint-Maurice-la-Souterraine	8	23300	23219					
+node	7843755674	46.2147883	1.4282496	Aux pains de nos ancêtres				bakery				
+way	67907084	46.2205753	1.4646518	Château de la Clairière				museum				
+relation	120234			Saint-Médard-la-Rochette	8	23200	23220					
+way	1225879667	46.0222894	2.1401592	La Perle				hotel				
+relation	120252			Saint-Oradoux-de-Chirouze	8	23100	23224					
+way	298759169	45.7395590	2.3413633	Camping municipal de l'Étang de Méouze				hotel				
+relation	120452			Saint-Pardoux-Morterolles	8	23400	23227					
+node	12070084261	45.9323797	1.8111768	La Grange Brodée				museum				
+relation	120259			Saint-Pardoux-les-Cards	8	23150	23229					
+node	920036751	46.1079042	2.1431145	Château de Villemonteix				museum				
+relation	120455			Saint-Pierre-Chérignat	8	23430	23230					
+node	11374098247	45.9598265	1.5958345	Le Mas Bellanger				hotel				
+relation	120454			Saint-Pierre-Bellevue	8	23460	23232					
+node	12805976901	45.8967278	1.8668848	Boulangerie Pâtisserie Epicerie				bakery				
+relation	120464			Saint-Priest-la-Feuille	8	23300	23235					
+way	1069539360	46.2023691	1.5350678	Éco-parc				park				
+relation	120466			Saint-Priest-la-Plaine	8	23240	23236					
+way	56158838	46.1917617	1.6254924	Aire de Sports et de Loisirs				park				
+relation	120474			Saint-Sébastien	8	23160	23239					
+node	1876063574	46.3872387	1.5231087	Camping municipal de Saint-Sébastien				hotel				
+node	12070155493	46.3999489	1.5649176	Klepsydra				museum				
+relation	120485			Saint-Sulpice-le-Dunois	8	23800	23244					
+way	321153458	46.3123478	1.7571897	Château de la Barde				museum				
+relation	180756			Saint-Vaury	8	23320	23247					
+node	4398829470	46.1958765	1.7518932	Lotissement Artisanal de la Jarrige				hotel				
+way	653710396	46.2040990	1.7557618	Parc de la Mairie				park				
+way	698185561	46.2000716	1.7593433	Au rendez-vous des gourmets				bakery				
+way	766734900	46.2197661	1.7613933	Camping municipal de Saint-Vaury				hotel				
+relation	120486			Saint-Yrieix-les-Bois	8	23150	23250					
+way	235056206	46.1080008	1.9447842	Château de Beaumont				museum				
+relation	120509			Tercillat	8	23350	23252					
+way	370233925	46.4121018	2.0495083	Château du Puy				museum				
+relation	120511			Toulx-Sainte-Croix	8	23600	23254					
+node	3061310165	46.3127964	2.2262915	Les Pierres Jaumâtres				museum		23600		
+relation	120515			Vallière	8	23120	23257					
+node	1870094623	45.9058575	2.0331437	Boulangerie Manoé				bakery				
+way	1430313884	45.9136669	2.0385406	Aire naturelle de camping Le Masvaudier				hotel				
+relation	120518			Vareilles	8	23300	23258					
+way	326872004	46.2994414	1.4669401	Château de Montlebeau				museum				
+way	327499954	46.3110856	1.4580785	Domaine de Vareilles				hotel				

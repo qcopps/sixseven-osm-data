@@ -1,0 +1,956 @@
+@type	@id	@lat	@lon	name	admin_level	postal_code	ref:INSEE	amenity	addr:housenumber	addr:postcode	addr:street	addr:place
+relation	1076916			Ainay-le-Vieil	8	18200	18002					
+way	256993781	46.6681725	2.5497720	Château d'Ainay-le-Vieil				museum	7		Rue du Château	
+relation	319312			Les Aix-d'Angillon	8	18220	18003					
+node	5713862356	47.1988302	2.5716714	Raoult				bakery				
+way	1462689258	47.2018949	2.5781313	Place de l'Espace Vert				park				
+way	1462689259	47.1975835	2.5706435	Square du Souvenir Français				park				
+way	1462689260	47.1971256	2.5710321	Place du Parc				park				
+relation	1755477			Apremont-sur-Allier	8	18150	18007					
+relation	6859722	46.9039671	3.0471355	Château d'Apremont-sur-Allier				museum				
+way	248436662	46.9057935	3.0459327	Parc Floral d'Apremont				park				
+relation	388818			Arçay	8	18340	18008					
+node	13995235710	46.9685140	2.3243183	Domaine Roux				wine_shop			Route de Levet	
+relation	191471			Argent-sur-Sauldre	8	18410	18011					
+node	1675023494	47.5591246	2.4462518	L'Argentis				cinema	216	18410	Place du Marché	
+node	3095180178	47.5687214	2.4407212	Les Petits Près				hotel				
+node	3095205681	47.5709876	2.4077961	Domaine d'Inyan				hotel				
+node	13704226947	47.5591745	2.4466589	Marché d'Argent-sur-Sauldre				market				
+node	13704459583	47.5604860	2.4487646	Musée des Métiers d'Antan				museum				
+node	13704620271	47.5610776	2.4469914	Boulangerie De Magalhäes				bakery	11	18410	Rue Nationale	
+node	13704624033	47.5590691	2.4488762	La Biscuit'rie				bakery	67	18410	Rue Nationale	
+node	13704969094	47.5602522	2.4481424	Chai Martin				wine_shop				
+node	13704990093	47.5594326	2.4460707	Kock				bakery	17	18410	Rue du 4 Septembre	
+way	252461256	47.5583111	2.4518321	Parc du Château				park				
+way	257095066	47.5615433	2.4473976	Théâtre Nout				theatre	3	18410	rue Nationale	
+way	257095188	47.5604560	2.4488145	Château de Saint-Maur				museum				
+way	671807611	47.5918330	2.3807758	Parc naturel départemental de l'Étang du Puits				park				
+way	1544030421	47.5852342	2.3757294	Plage Aquaplouf'				beach				
+relation	1083150			Argenvières	8	18140	18012					
+node	6051708849	47.1348817	3.0051558	Hôtel de la Marine				hotel	19	18140	Rue Saint-Martin	
+way	1216419219	47.1364505	3.0111199	Relai vélo				hotel				
+relation	907640			Assigny	8	18260	18014					
+way	257315989	47.4225895	2.7484185	Château de la Vallée				museum				
+relation	191486			Aubigny-sur-Nère	8	18700	18015					
+node	7557299486	47.4885146	2.4401215	Boulangerie Pâtisserie Kock				bakery				
+node	7557299488	47.4882683	2.4394639	Atomic Cinéma				cinema	25		Rue du Prieuré	
+node	7557299489	47.4882943	2.4390320	Pâtissier Chocolatier Baron Jean-Luc				bakery				
+node	13899266533	47.4885495	2.4394540	Boulangerie L'Art du Blé				bakery				
+node	13929732805	47.4878362	2.4389355	Boulangerie Pâtisserie des Dames				bakery				
+node	13929818762	47.4878256	2.4383943	Exposition du Vieil Aubigny				museum				
+node	13934976879	47.4884034	2.4418376	Cave des Stuarts				wine_shop				
+node	13935361002	47.4885113	2.4397375	Marché d'Aubigny-sur-Nère				market				
+node	13935361003	47.4896174	2.4390200	Marché d'Aubigny-sur-Nère				market				
+node	13997118790	47.4889105	2.4411805	Centre d'Interprétation de l'Auld Alliance				museum				
+way	208820038	47.4887815	2.4409592	Château des Stuarts				museum				
+way	286439108	47.4902005	2.4433809	Les Grands Jardins				park				
+way	286800152	47.4834993	2.4583135	Camping Les Étangs				hotel	4	18700	Route d'Oizon	
+way	286937901	47.4825743	2.4537667	Parc des Sports Joseph Morin				park				
+way	367860132	47.4857537	2.4365820	Le Champ de Mars				park				
+relation	1017113			Aubinges	8	18220	18016					
+node	14014367499	47.2277395	2.5866858	Domaine Olivier Foucher				wine_shop				
+node	14014424897	47.2297161	2.5852147	Domaine Leblanc				wine_shop				
+relation	108505			Avord	8	18520	18018					
+node	12659306929	47.0343845	2.6533494	Les Gourmandises de Flora & Tom				bakery				
+relation	300489			Bannay	8	18300	18020					
+node	11308388606	47.3857330	2.8850770	La Buissonière				hotel	58	18300	Rue du Canal	
+way	678907192	47.4073394	2.9158127	Camping de l'Île				hotel		18300	Ile de Cosne	
+relation	394514			Bannegon	8	18210	18021					
+node	3095225878	46.8091786	2.7317306	Le Pont de Sargy				hotel				
+way	448635147	46.8022328	2.7155000	Château de Bannegon				museum				
+way	978237968	46.8035874	2.7146718	Square Roger Cordebois				park				
+relation	9165095			Baugy	8	18800	18023					
+node	13912279764	47.0812479	2.7280336	Le Fournil du Berry				bakery				
+node	13912332327	47.0816737	2.7279081	Marché de Baugy				market				
+node	13912398629	47.0821658	2.7283156	Halle du Marché				market				
+node	13912754090	47.0816862	2.7276104	La Boîte à Pain de Baugy				bakery				
+way	1526480836	47.0810766	2.7317700	Stade André Guillemin				stadium				
+relation	1070925			Beffes	8	18320	18025					
+way	765895456	47.0978025	3.0067580	Vélocamping de Beffes				hotel		18320	Route de Chabrolles	
+relation	300466			Belleville-sur-Loire	8	18240	18026					
+node	2351369578	47.5081534	2.8510949	Terre de Loire				hotel	10	18240	Route de Beaulieu	
+way	64728686	47.5088290	2.8765706	Centre Nucléaire de Production d'Electricité de Belleville-sur-Loire				museum		18240	BP 11	
+way	273054770	47.4955043	2.8495621	Les Germains				hotel			Rue des Viviers	
+relation	153442			Bessais-le-Fromental	8	18210	18029					
+node	3095257633	46.7354327	2.7968336	Le Village Loisirs de Goule				hotel				
+relation	193110			Blancafort	8	18410	18030					
+node	13748245372	47.5329639	2.5315844	Chez Marie du Berry				theatre	21	18410	Rue Pierre Juglar	
+way	356106124	47.5317450	2.5341175	Château de Blancafort				museum				
+relation	300488			Boulleret	8	18240	18032					
+node	11744936069	47.4242239	2.8726009	Délices Et Tradition				bakery				
+node	14409774223	47.4224925	2.8701681	Zone de bivouac				hotel				
+way	138370541	47.4252155	2.8985215	Château du Pezeau				museum				
+relation	1863059	47.4105466	2.8876327	Château de Buranlure				museum	3	18240	Rue de Buranlure (D55)	
+relation	50312			Bourges	8	18000	18033					
+node	288926086	47.0837418	2.3945655	Hôtel d'Angleterre				hotel				
+node	288941360	47.0828845	2.4141658	Le Vent Des Moissons				bakery				
+node	571670546	47.0831417	2.3908142	Logis Hôtel Le Christina				hotel	5	18000	Rue de la Halle	
+node	678569407	47.0855272	2.4005374	Cinéma du Foyer Saint-François				cinema				
+node	1214745610	47.0932645	2.3942762	Arcane				hotel				
+node	1214745627	47.0933969	2.3937572	Hôtel du Berry				hotel				
+node	2963572321	47.0868035	2.3988052	Marché Saint-Bonnet				market		18000	Place Saint-Bonnet	
+node	3340167386	47.0861694	2.3984958	La Soupe aux Choux				theatre				
+node	3340167516	47.0862862	2.3986165	Le Fournil Saint-Bonnet				bakery				
+node	3453876099	47.0869463	2.3928458	Le Q				nightclub				
+node	3639383770	47.0861911	2.3962130	Musée Estève				museum				
+node	3874524844	47.0874277	2.3995633	Le Fournil Saint-Honoré				bakery				
+node	3874528930	47.1049867	2.4055575	Au fournil de la Chancellerie				bakery				
+node	3888340672	47.0703854	2.4130304	boulangerie Mourier				bakery				
+node	4059435489	47.0636312	2.3982550	Briocherie du Lac				bakery				
+node	4472224589	47.0896077	2.4241711	Château de Chappe				museum		18000	Chemin des Vignes de Chappe	
+node	4907602321	47.0848894	2.3947946	Pât à Pain				bakery				
+node	5264034744	47.0798356	2.4022868	Marronniers				market		18000	Place des Marronniers	
+node	5602679136	47.0629700	2.3864277	Stéphanie Bardou				bakery				
+node	6256811847	47.1032798	2.4108295	Au Fournil de Cap nord				bakery				
+node	6799312253	47.0811949	2.3922560	Boulangerie Pâtisserie Lefranc				bakery	62		Rue d'Auron	
+node	6969018361	47.0917060	2.4193706	La Mie Dorée				bakery				
+node	7156363048	47.0818731	2.3937716	Gipsy Club				nightclub	29		Rue d'Auron	
+node	7738188959	47.0844124	2.3954378	La Mie Câline				bakery				
+node	8817215701	47.0889811	2.3933064	Les Pains de Simon				bakery	44		Avenue Jean Jaurès	
+node	9079355939	47.0773330	2.3984562	Maison de la Culture				cinema				
+node	9948647937	47.0874940	2.3955981	Häagen-Dazs				ice_cream				
+node	10601168231	47.0801433	2.3909040	Au Fournil d’Auron				bakery				
+node	10724397967	47.0809598	2.3922096	La Sommelière				wine_shop				
+node	10789040082	47.0768469	2.4041036	Boulangerie Boulnois				bakery				
+node	11930212042	47.0633235	2.3867856	Saveur Des Marais				bakery				
+node	12779812172	47.0759547	2.3959985	Auditorium Corinne Dadat.				music_venue				
+node	12806076839	47.0829854	2.4002143	Les Petits Crus				wine_shop				
+node	13111251352	47.0810700	2.3638389	Marie Blachère				bakery				
+node	13745875085	47.0813830	2.3992003	Maison des Musées				museum	18	18000	Place Étienne Dolet	
+node	13749482314	47.0859931	2.3965744	Espace PITA - Play In Thé Attic				theatre	15	18000	Rue Édouard Branly	
+node	13833951287	47.0851195	2.3942089	Jaco				ice_cream	4b		Rue Jacques Cœur	
+node	14006062401	47.0932013	2.3942008	Chez Papa				bakery	22		Avenue Henri Laudier	
+node	14017244602	47.0787370	2.4107797	Résidence Igesa				hotel				
+node	14046246822	47.0834031	2.3955832	Éric Maginiau				wine_shop				
+node	14382279099	47.0849172	2.3950746	Les Beaux Arts				hotel				
+way	19385577	47.0899766	2.3959440	Jardin des Prés Fichaux				park				
+way	19385679	47.0809943	2.4001526	Jardin de l'Archevêché				park				
+way	26392901	47.1162005	2.3954278	Stade Jacques Rimbault				stadium				
+way	32870800	47.0901580	2.3941839	Hôtel de Bourbon				hotel	60-62	18000	Boulevard de la République	
+way	64597176	47.0837552	2.3939758	Théâtre Jacques-Cœur				theatre				
+way	64597720	47.0929134	2.3941875	Villa C				hotel	20	18000	Avenue Henri Laudier	
+way	64598100	47.0781295	2.3878946	La Féérie des Délices				bakery				
+way	64598295	47.0773556	2.3952012	Le 22 d'Auron				theatre				
+way	64598357	47.0850713	2.3983595	Musée des Arts Décoratifs				museum				
+way	64598582	47.0857010	2.4009430	Théâtre Saint-Bonnet				theatre				
+way	64598746	47.0832918	2.3899691	Halle au Blé				market				
+way	64599119	47.0784229	2.3943350	Muséum d'Histoire Naturelle				museum	3	18000	Allée René Ménard	
+way	64599957	47.0822297	2.3991780	Cathédrale Saint-Étienne				museum			place Étienne-Dolet	
+way	64600414	47.0818256	2.3880460	Ibis				hotel				
+way	64600429	47.0763158	2.3824093	Le Nadir				theatre				
+way	64602444	47.0912083	2.3845726	Hôtel Olympia				hotel				
+way	64602558	47.0849336	2.3826966	Méga CGR				cinema				
+way	64602752	47.0769510	2.3947863	Auberge de jeunesse de Bourges				hotel				
+relation	1016747	47.0842155	2.3936794	Palais Jacques Cœur				museum	10 bis	18000	Rue Jacques Cœur	
+way	64603634	47.0757676	2.3842710	Sélections et Millésimes				wine_shop				
+way	64604273	47.0822419	2.4003001	Marchi				bakery	110	18000	Rue Bourbonnoux	
+way	64604953	47.0852976	2.3927226	Musée du Berry				museum	4	18000	Rue des Arènes	
+way	64900239	47.1172328	2.4116501	Le Cottage				nightclub	16b	18000	Avenue de la Prospective	
+way	64994495	47.1244232	2.4032121	Place du 14 Juillet				market				
+way	65086385	47.1013418	2.3986292	Boulangerie du Moulon				bakery				
+way	65088857	47.1056407	2.4040971	Le Hublot				theatre				
+way	130810177	47.0472230	2.3473450	Ace Hôtel Bourges				hotel				
+way	130810220	47.0848163	2.3555978	L'Eden Club				nightclub				
+way	130810227	47.0472524	2.3423975	B&B Hôtel (1)				hotel	2	18000	Allée Charles Pathé	
+way	130810328	47.0700610	2.3814720	Maison Petit				bakery	5	18000	Rond-Point Henri Farman	
+way	130810346	47.0474984	2.3416645	B&B Hôtel (2)				hotel	4	18000	Allée Charles Pathé	
+way	130810451	47.0648440	2.3684530	Hôtel Kyriad				hotel				
+way	130810474	47.0465265	2.3420405	Hôtel Première Classe				hotel				
+way	130810786	47.0658885	2.3698635	Boulangerie Feuillette				bakery	144	18000	Avenue d'Issoudun	
+way	143454898	47.0820563	2.4119442	Parc Lahitolle				park				
+way	162305328	47.0695979	2.4150259	Musée du Train et des Équipages Militaires				museum				
+way	183082531	47.0902181	2.3933085	Jardin de la Légion d'Honneur				park				
+way	184264590	47.0596553	2.3910941	Musée de la Résistance et de la Déportation du Cher				museum				
+way	258849828	47.0597415	2.3707946	Aéroport de Bourges				airport				
+way	284137934	47.1027642	2.4176776	Parc paysager des Gibjoncs				park				
+way	299063744	47.0630000	2.3882551	Jardin Édouard André				park				
+way	299585671	47.0822668	2.3643642	Mariette				bakery	205		Rue Louis Mallet	
+way	359120696	47.0811995	2.3984436	Square du Cardinal Lefebvre				park				
+way	359181433	47.0830976	2.3967219	Square Louis XI				park				
+way	359361956	47.0848434	2.3916907	Jardin du Couvent des Ursulines				park				
+way	368841628	47.0800680	2.4038310	Boulangerie Des Maronniers				bakery	8	18000	Rue de Sarrebourg	
+way	373884194	47.1035378	2.4102144	Marché des Gibjoncs				market				
+way	406177395	47.0600651	2.4003759	Place Lewis Carroll				market				
+way	411410430	47.0737233	2.4039094	Jardin sous le vent				park				
+way	411410781	47.0728518	2.4041884	Cour d'honneur				park				
+relation	6731145	47.0772908	2.3989515	Descente de Séraucourt				park				
+way	531229241	47.0608697	2.4028769	Jardin de Lazenay				park				
+way	752856886	47.0489951	2.3452837	Hôtel Ibis Styles Bourges				hotel				
+relation	13830502	47.0896851	2.3962210	Théatre de verdure				theatre				
+way	1159052294	47.0732712	2.3945669	Camping de Bourges				hotel	26		Boulevard de l'Industrie	
+way	1290598695	47.0820611	2.4016675	Place Montaigne				park				
+way	1290599784	47.0824063	2.4004867	Square Gaëtan Gatian de Clérambault				park				
+way	1465373961	47.0745860	2.3965341	École De Cirque Le Nez Dans Les Étoiles				theatre	34		Rue Henri Sellier	
+way	1560807799	47.0663716	2.3781579	Square Maryse Bastié				park				
+relation	403492			Bouzais	8	18200	18034					
+way	361162006	46.7047620	2.4741935	Refuge Pèlerin "Voie de Vézelay"				hotel			Rue du Pont	
+relation	191433			Brécy	8	18220	18035					
+node	5522858460	47.1224101	2.6199201	Château de Brécy				museum				
+relation	191443			Brinay	8	18120	18036					
+node	821543080	47.1615988	2.1463353	Domaine des Grands Ormes				wine_shop				
+node	821543098	47.1664970	2.0810686	Domaine Bigonneau				wine_shop				
+node	7561496886	47.1640064	2.0808880	Domaines Jean Tatin				wine_shop				
+node	13991838725	47.1540931	2.1395629	Domaine Philippe Portier				wine_shop				
+node	13991838744	47.1546940	2.1537458	Domaine Pierre Duret				wine_shop				
+node	13991838749	47.1545706	2.1537549	Domaine Jean-Michel Sorbe				wine_shop				
+node	13991838759	47.1766953	2.1292738	Cave Romane de Brinay				wine_shop				
+node	13991851406	47.1534523	2.1535995	Domaine de L'Épine				wine_shop				
+node	13992178165	47.1781882	2.1238720	Domaine du Tonkin				wine_shop			Chemin de la Fontaine	
+relation	195647			Brinon-sur-Sauldre	8	18410	18037					
+node	13474206386	47.5584805	2.2650055	Les 5 Étangs				hotel				
+node	13652489322	47.5645531	2.2562211	La Halte Solognote				hotel	34	18410	Grande Rue	
+relation	403505			Bruère-Allichamps	8	18200	18038					
+node	2132372006	46.7693698	2.4329244	Boulangerie Pactat				bakery	28	18200	Avenue de Saint-Amand	
+way	277498755	46.7951234	2.4233355	Château de Châteaufer				museum				
+way	277498766	46.7948065	2.4237183	Ferme agroécologique				museum				
+way	319425239	46.7832665	2.4225790	Église du prieuré Saint-Étienne d'Allichamps				museum				
+relation	307858			Bué	8	18300	18039					
+node	3834644865	47.3098480	2.7933700	Domaine Jean-Max Roger				wine_shop				
+node	11237555637	47.3076465	2.7935505	Domaine Vincent Pinard				wine_shop				
+node	13923254943	47.3167594	2.7903993	Philippe Auchère				wine_shop				
+node	13923254971	47.3173505	2.7881554	Domaine Jean-Paul Balland				wine_shop				
+node	13923255404	47.3176232	2.7899204	Domaine Jean-Jacques Auchère				wine_shop				
+node	13923291583	47.3145816	2.7875746	Domaine Bailly-Reverdy				wine_shop				
+node	13923291585	47.3139595	2.7881870	Domaine Crochet Dominique & Janine				wine_shop				
+node	13923300537	47.3140292	2.7911463	Domaine Sylvain Bailly				wine_shop				
+node	13923406545	47.3088857	2.7935080	Domaine Pascal Balland				wine_shop				
+node	13923454789	47.3100682	2.7934114	Domaine du Carrou				wine_shop				
+node	13923454790	47.3081811	2.7918471	Domaine Chaumeau-Balland				wine_shop				
+node	13923535684	47.3147015	2.7873701	Domaine Sylvie & Joël Cirotte				wine_shop				
+node	13923552800	47.3156577	2.7865910	Domaine François Crochet				wine_shop				
+node	13923555273	47.3142626	2.7887491	Domaine Daniel Crochet				wine_shop				
+node	13923606242	47.3078920	2.7934232	Domaine Jean-Marc & Mathieu Crochet				wine_shop				
+node	13923640539	47.3108824	2.7917951	Domaine Lucien Crochet				wine_shop				
+node	13923658505	47.3149430	2.7908187	Domaine Pierre Girault & Fils				wine_shop				
+node	13923663321	47.3108053	2.7943024	Domaine Lemain-Pouillot				wine_shop				
+node	13924935765	47.3044979	2.7945185	Domaine Franck Millet				wine_shop				
+node	13925220165	47.3136051	2.7913276	Domaine Nicolas Millet				wine_shop				
+node	13925259625	47.3078060	2.7940344	Domaine Thierry Merlin-Cherrier				wine_shop				
+node	13925280304	47.3134254	2.7919617	Domaine Pierre Morin				wine_shop				
+node	13925281368	47.3172167	2.7867830	Domaine Jean-Paul Picard				wine_shop				
+node	13925348865	47.3144250	2.7919952	Domaine Patrick Raffaitin				wine_shop				
+node	13925357369	47.3000194	2.7888199	Domaine de Terres Blanches				wine_shop				
+node	13925391937	47.3155199	2.7881902	Domaine Gérard & Hubert Thirot				wine_shop				
+node	13925423654	47.3151492	2.7860648	Domaine Christian Thirot Fournier				wine_shop				
+node	14049748080	47.3143921	2.7914228	Domaine Michel Girault				wine_shop				
+node	14049748522	47.3018904	2.7953507	Domaine Gérard Millet				wine_shop				
+relation	394531			Bussy	8	18130	18040					
+node	5522858461	46.9041167	2.6234928	Château du Bussy				museum				
+relation	1248155			La Celette	8	18360	18041					
+node	5251228386	46.6352375	2.5466107	Aire de Pique-nique				park				
+relation	1766365			La Celle-Condé	8	18160	18043					
+node	13659132237	46.7693606	2.1708592	Musée Sitazin				museum				
+way	1133512777	46.7702183	2.1744829	Le Village de Cottages				hotel				
+relation	191465			Cerbois	8	18120	18044					
+node	13989682933	47.0999063	2.0971786	Domaine Didier Rassat				wine_shop				
+node	13995370507	47.0965618	2.1318134	Domaine de la Commanderie				wine_shop				
+node	14022357318	47.1151910	2.0932969	Domaine Alain Martin				wine_shop				
+relation	394523			Chalivoy-Milon	8	18130	18045					
+relation	4589850	46.8438415	2.7175715	Château d'Yssertieux				museum				
+relation	191451			La Chapelle-d'Angillon	8	18380	18047					
+way	43088015	47.3609212	2.4354056	Château de la Chapelle d'Angillon				museum				
+relation	191479			La Chapelle-Saint-Ursin	8	18570	18050					
+node	1871133536	47.0453144	2.3157821	Emmaus				market				
+relation	153456			Charenton-du-Cher	8	18210	18052					
+node	2199781122	46.7243799	2.6543385	La Grosse Forge				museum				
+node	8622582917	46.7310819	2.6379620	Jean Michel Mitterrand				bakery				
+relation	1904382			Chassy	8	18800	18056					
+node	5522858462	47.0312796	2.8409448	Château de Villiers				museum				
+relation	1074395			Châteaumeillant	8	18370	18057					
+node	7570968173	46.5333042	2.1947821	Domaine Lanoix				wine_shop				
+node	7570968184	46.5578906	2.2035412	Marché au Cadran				market	3	18370	Avenue de la Gare	
+node	11160453408	46.5636578	2.1957081	Marché de Châteaumeillant				market				
+node	11396166144	46.5636190	2.1950658	Cinémobile				cinema				
+node	13041548418	46.5599490	2.1948325	Musée des Vieux Métiers				museum				
+node	13143948698	46.5632653	2.1905431	Domaine des Tanneries				wine_shop				
+node	13144017016	46.5589283	2.1942780	Syndicat des vins de Châteaumeillant				wine_shop	1	18370	Rue Saint-Martin	
+node	13144017017	46.5614454	2.1902178	Domaine Angélique Gabrielle				wine_shop				
+node	13144087009	46.5630336	2.1961130	Domaine Morand				wine_shop	14	18370	Avenue de la République	
+node	13144088993	46.5548323	2.1603974	Domaine Saint-Just Michel				wine_shop		18370	Chemin Rural de la Justice à l'Hommée	
+node	13157958877	46.5607509	2.1948362	Le Four Chaud				bakery				
+node	13698309995	46.5620918	2.1968233	Au Mas Caron				bakery	9	18370	Rue de la Libération	
+node	13713656607	46.5608209	2.1866106	Domaine Le Pavillon				wine_shop				
+node	13801113154	46.5618012	2.2023688	Le Fournil de Karine et Grégory				bakery	6	18370	Rue Saint-Genest	
+node	14042272324	46.5609128	2.2230496	Domaine Nairaud-Suberville				wine_shop				
+node	14042272325	46.5608059	2.2229798	Bituriges Vins				wine_shop				
+node	14090223264	46.5723011	2.1944848	Domaine Les Parcelles				wine_shop			Les Abattoirs	
+way	274519344	46.5612625	2.1964755	Musée Émile Chénon				museum	10-12	18370	Rue de la Victoire	
+way	368758569	46.5687418	2.1870785	Camping L'Étang Merlin				hotel				
+way	1316605215	46.5691885	2.1886946	Stade George Dumas				stadium				
+relation	400106			Châteauneuf-sur-Cher	8	18190	18058					
+node	8756205663	46.8577884	2.3193353	Boulangerie Ligot				bakery				
+node	13898296721	46.8569552	2.3195237	Marché de Châteauneuf-sur-Cher				market				
+way	117520218	46.8587240	2.3199955	Château de Châteauneuf-sur-Cher				museum				
+way	834313485	46.8547925	2.3193353	Camping Municipal de l'Île				hotel	3	18130	Rue de l'Île	
+relation	1374211			Le Châtelet	8	18170	18059					
+node	13705524931	46.6411168	2.2896334	Biscuiterie Gourmandises Castelloises				bakery	11	18170	Route de Saint-Amand	
+way	449181382	46.6420649	2.2818873	Boulangerie Aubry				bakery	3	18170	Place du Marché	
+way	449186722	46.6210902	2.2641957	Musée de la Poterie				museum				
+relation	1708524			Le Chautay	8	18150	18062					
+way	360715122	46.9932280	2.9621540	Château des Réaux				museum				
+relation	1775108			Chezal-Benoît	8	18160	18065					
+node	13160532463	46.8268127	2.1134984	Joseph Frédéric				bakery	10	18160	Grande Rue	
+relation	388459			Civray	8	18290	18066					
+node	13995342131	46.9873090	2.2049206	Domaine du Coudray				wine_shop				
+way	368234790	46.9670873	2.1743295	Square de Wildpoldsried				park				
+relation	195649			Clémont	8	18410	18067					
+way	511883789	47.5674913	2.3047616	Au Fiurnkl de Clémont				bakery				
+relation	388892			Colombiers	8	18200	18069					
+node	3791250071	46.7007610	2.5367085	Château de la Salle				museum				
+relation	9165094			Corquoy	8	18190;18340	18073					
+way	77602214	46.8917741	2.2741972	Réserve biologique dirigée de Thoux				nature_reserve				
+relation	319311			Crézancy-en-Sancerre	8	18300	18079					
+node	3355943194	47.3029781	2.7465479	Paulin Roulin				hotel				
+node	9778877501	47.3154862	2.7636484	Domaine Sautereau				wine_shop				
+node	11450630277	47.3020953	2.7736823	Domaine Tassin				wine_shop				
+node	13929542836	47.3045185	2.7429418	Domaine Carlin-Pinson				wine_shop				
+node	13929552635	47.2991715	2.7671641	Domaine La Barbotaine				wine_shop				
+node	13929618365	47.3030009	2.7727894	Domaine Roger Champault & Fils				wine_shop				
+node	13929642970	47.2916019	2.7623189	Domaine Dominique Crochet				wine_shop				
+node	13929643306	47.3059185	2.7450803	Domaine Chevreau				wine_shop				
+node	13929662500	47.3081632	2.7645531	Domaine Daniel Chotard				wine_shop				
+node	13929663414	47.2995581	2.7677459	Domaine Jean Chotard				wine_shop				
+node	13938224530	47.3022498	2.7731600	Vignoble Dauny				wine_shop				
+node	13938224531	47.3026437	2.7738828	Alexandre & Antoine Vétois				wine_shop				
+node	13938243555	47.3055346	2.7665224	Domaine Guillerault-Fargette - Caves du Prieuré				wine_shop				
+node	13938253116	47.3064616	2.7658641	Cave Läetitia Ducroux				wine_shop				
+node	13938296765	47.3032419	2.7713002	Domaine René Malleron				wine_shop				
+node	13938316819	47.3145012	2.7632413	Domaine Durand				wine_shop				
+node	13938377330	47.3041732	2.7673863	Domaine La Gemière				wine_shop				
+node	13938420425	47.3076044	2.7513244	Domaine Moreux & Fils				wine_shop				
+node	13938431844	47.3070257	2.7640849	Domaine Jean Morin				wine_shop				
+node	13938431845	47.3215917	2.7488063	Domaine Gilles Millet				wine_shop				
+relation	108785			Crosses	8	18340	18081					
+node	14014458044	47.0077700	2.5390796	Domaine Minchin				wine_shop				
+relation	1707270			Cuffy	8	18150	18082					
+node	5522858463	46.9638463	3.0473998	Ensemble castral				museum				
+relation	1450202			Culan	8	18270	18083					
+node	5354737641	46.5475170	2.3456115	Au Pain Gourmand				bakery				
+node	11152866405	46.5438698	2.3526480	Maison Natale de Maurice Estève				museum	2	18270	Rue du Pont Romain	
+node	13158033694	46.5472801	2.3466391	Marché de Vesdun				market				
+way	193637308	46.5546164	2.3413063	Camping municipal de Culan				hotel				
+way	194775941	46.5512964	2.3507831	La Tuilerie				park				
+way	732115765	46.5462380	2.3522168	Château de Culan				museum				
+relation	391673			Dun-sur-Auron	8	18130	18087					
+node	5522858464	46.8842648	2.5209895	Domaine de la Périsse				museum				
+node	13658641649	46.8848462	2.5710607	La Boulangerie Pâtisserie Franck Cosyns				bakery				
+node	13658664950	46.8834815	2.5684906	Musée du Canal du Berry				museum				
+node	14046236061	46.8845385	2.5697880	Domaine du Chaillot				wine_shop				
+way	1525783071	46.8838255	2.5646404	Espace Ordre National du Mérite				park				
+relation	191428			Ennordres	8	18380	18088					
+way	543539516	47.4298635	2.3831429	Les Amis de Diane				hotel	7		Grande Rue	
+way	777517401	47.4280353	2.3781896	L'Arrachis				hotel				
+relation	1247244			Épineuil-le-Fleuriel	8	18360	18089					
+node	5522534474	46.5580931	2.5387779	Château de Cornançay				museum				
+node	6068880552	46.5583047	2.5825147	La Boule'Ange				bakery				
+way	362118837	46.5575435	2.5841055	Ancienne Ecole d'Alain Fournier				museum				
+way	362119630	46.5581525	2.5835490	Maison-École du Grand Meaulnes				museum	8	18360	Rue Alain Fournier	
+relation	403541			Farges-Allichamps	8	18200	18091					
+way	319447179	46.7606665	2.4169382	Château de la Brosse				museum				
+relation	108388			Farges-en-Septaine	8	18800	18092					
+node	5522534476	47.0724455	2.6622373	Château de Bois-Bouzon				museum				
+node	13995370897	47.0726086	2.6505370	Domaine Lecomte				wine_shop				
+relation	1247970			Faverdines	8	18360	18093					
+node	5522534477	46.6525533	2.4851418	Maison-forte de Chaudenay				museum				
+relation	191487			Foëcy	8	18500	18096					
+node	1813691683	47.1789696	2.1614907	Château de Foëcy				museum				
+node	2363331333	47.1791509	2.1595230	Jeune Épi				bakery				
+node	9439579621	47.1782766	2.1600843	Marché de Foëcy				market		18500	Rue Gaston Cornavin	
+relation	191432			Fussy	8	18110	18097					
+way	1562015462	47.1440782	2.4268797	Place du 8 mai 1945				park				
+relation	208035			Genouilly	8	18310	18100					
+way	337998330	47.2085515	1.9184650	Château de la Maisonfort				museum				
+relation	1707279			Germigny-l'Exempt	8	18150	18101					
+way	488335851	46.9282694	2.9161446	Château-Renaud				museum				
+relation	208033			Graçay	8	18310	18103					
+node	830344550	47.1426981	1.8457631	Musée de la Photo				museum				
+node	5522534478	47.1338685	1.8698698	Château de Coulon				museum				
+way	285402987	47.1427741	1.8432134	Jardin intergénérationnel				park				
+way	338013715	47.1445735	1.8466920	L'Écorce de Pain				bakery				
+way	765895308	47.1351267	1.8522691	Camping de Graçay				hotel				
+relation	1074309			Grossouvre	8	18600	18106					
+node	10961557986	46.8805420	2.9350178	Espace Métal				museum	2 bis	18600	Route de Vereaux	
+way	442933834	46.8782968	2.9349954	Les Délices de Grossouvre				bakery				
+relation	388894			La Groutte	8	18200	18107					
+way	361194914	46.6854660	2.5168365	La Maison du Chaufournier				museum				
+relation	1708438			La Guerche-sur-l'Aubois	8	18150	18108					
+node	2153138107	46.9400033	2.9591387	Camping Municipal de Robinson				hotel	2	18150	Rue de Couvache	
+node	2153295541	46.9501301	2.9474305	Patisserie				bakery				
+node	5522534480	46.9230087	2.9295596	Manoir de Chezelles				museum				
+node	12159932001	46.9562591	2.9670885	Le fournil du gravier				bakery				
+way	205359617	46.9505468	2.9448402	Parc Maurice Fuselier				park				
+way	283405890	46.9494123	2.9479618	Place du Maréchal de Lattre de Tassigny				park				
+way	447209962	46.9536109	2.9498224	Centre d'Interprétation de l'Architecture et du Patrimoine La Tuilerie				museum	27	18150	Rue du Lieutenant Petit	
+relation	301872			Henrichemont	8	18250	18109					
+node	3095363673	47.2912458	2.5385916	Le Petit Bois				hotel				
+node	3851362642	47.3054758	2.5309965	Demeure de Tanneries				hotel				
+way	68125817	47.2855912	2.5809089	Boulangerie de La Borne				bakery	29	18250	Grand' Route	
+way	68127091	47.2858839	2.5785198	Musée de La Borne				museum	17	18250	Grand' Route	
+way	228705708	47.3044961	2.5238298	Jardin du Jeu de Paume				park				
+way	914854138	47.2910028	2.5372504	Parc du Ptit Bois				park				
+relation	1248227			Herry	8	18140	18110					
+node	9534563627	47.2164301	2.9542304	Ludovic Montero				bakery				
+way	65714433	47.2388480	2.9624312	Réserve naturelle du Val de Loire				nature_reserve				
+relation	1066817			Humbligny	8	18250	18111					
+node	13938516026	47.2541310	2.6413883	Domaine de Champarlan				wine_shop				
+way	163753492	47.2535765	2.6617885	Château d'Humbligny				museum				
+relation	1085437			Ids-Saint-Roch	8	18170	18112					
+way	765893807	46.6895646	2.2349276	Familial				hotel				
+relation	191447			Ivoy-le-Pré	8	18380	18115					
+node	13995433667	47.3397257	2.4903705	Domaine Adèle Rouzé				wine_shop				
+way	69145377	47.3445084	2.4865690	Le fournil d'Ivoy				bakery	11	18380	Grande Rue	
+way	836862273	47.3595814	2.4410274	Le Paradis Nature				hotel				
+relation	307863			Jalognes	8	18300	18116					
+node	5522534481	47.2161113	2.7781835	Château de Pesselières				museum				
+node	13938520056	47.2357707	2.7685738	Domaine Maxime Mitri				wine_shop	3			
+relation	1066714			Jars	8	18260	18117					
+node	3074886875	47.3952363	2.6832206	Boulangerie Picquot Philippe				bakery				
+relation	1707863			Jouet-sur-l'Aubois	8	18320	18118					
+way	1389171943	47.0460542	2.9871306	Square de la mairie				park				
+relation	108788			Jussy-Champagne	8	18130	18119					
+way	487929683	46.9820339	2.6526316	Château de Jussy				museum				
+relation	191454			Lazenay	8	18120	18124					
+node	14022396242	47.0704644	2.0599655	Domaine Desroches				wine_shop				
+node	14022402919	47.0718606	2.0640629	Domaine Aujard				wine_shop				
+node	14022422476	47.0745384	2.0647161	Domaine Vincent				wine_shop				
+way	442579719	47.0647455	2.0415398	Dépendances du Château de la Ferté				museum				
+relation	300468			Léré	8	18240	18125					
+node	13668659348	47.4693344	2.8740401	Le Fournil Léréen				bakery	1	18240	Grande Rue	
+way	473885805	47.4721145	2.8725979	Église Collégiale Saint-Martin				museum				
+way	474050489	47.4642701	2.8550563	Château de Villattes				museum				
+relation	1772305			Lignières	8	18160	18127					
+node	13136889536	46.7525760	2.1732002	Boulangerie Soulas				bakery	2	18160	Rue de la République	
+node	13136992028	46.7506675	2.1764044	Les Bains-Douches de Lignières				theatre				
+node	13174899247	46.7508605	2.1726675	Cinemobil				cinema				
+node	13175053947	46.7518487	2.1776188	Marché de Lignières				market				
+node	13175116391	46.7519814	2.1769911	Belem Apart Hôtel				hotel	4 Bis		Rue Veuve Pateux	
+way	360351880	46.7865565	2.2308807	Château du Plessis				museum				
+way	360353192	46.7498415	2.1730235	A La Bonne Cave				wine_shop				
+way	360353237	46.7501180	2.1788405	Château de Lignières				museum				
+way	360354235	46.7558100	2.1751005	Jacques Dalloux				stadium				
+way	765890792	46.7555267	2.1737788	Camping-Car Park de Lignières				hotel				
+relation	191441			Limeux	8	18120	18128					
+way	543934080	47.0759800	2.1065635	Château de Saragosse				museum				
+relation	1083194			Loye-sur-Arnon	8	18170	18130					
+node	5522534484	46.6541164	2.3859939	Manoir des Girouettes				museum				
+way	734128737	46.6101263	2.3912652	Parc des arbres				park				
+way	734128783	46.6103248	2.3926226	Parc géométrique				park				
+way	734128800	46.6104371	2.3888407	Parc circulaire				park				
+relation	1248254			Lugny-Champagne	8	18140	18132					
+node	5522534485	47.1919210	2.8363723	Château de Billeron				museum				
+relation	388828			Lunery	8	18400	18133					
+node	12297085925	46.9574133	2.2520275	Musée De La Fonderie				museum				
+node	13995453485	46.9479573	2.2356367	Domaine Siret-Courtaud				wine_shop				
+node	13995453489	46.9478358	2.2355707	Domaine du Grand Rosières				wine_shop				
+relation	1248030			Maisonnais	8	18170	18135					
+way	502449292	46.6401387	2.2162309	Le Centre De La Presse				museum	63	18170	Rue de la Presse	
+relation	191457			Marmagne	8	18500	18138					
+node	7308417879	47.0954352	2.2425976	Paul				bakery				
+relation	191488			Massay	8	18120	18140					
+node	12877057947	47.1531949	1.9929131	Boulangerie Bravo				bakery				
+way	1391160908	47.1518550	1.9940786	Abbaye Saint-Martin de Massay				museum				
+relation	191467			Mehun-sur-Yèvre	8	18500	18141					
+node	2363322794	47.1447795	2.2166264	Le Fondant de Mehun				bakery	129	18500	Rue Jeanne d'Arc	
+node	11245236836	47.1451141	2.2173357	Ali Baba				bakery	37	18500	Place Jean Manceau	
+node	12573532459	47.1424693	2.2101970	Fournil du Saint-Syph				bakery	7	18500	Rue Jeanne d'Arc	
+node	13682834446	47.1448289	2.2180564	Boulangerie de l'Horloge				bakery	134	18500	Rue Jeanne d'Arc	
+node	13684547355	47.1444601	2.2142113	Hôtel Le Dormeux				hotel	5	18500	Rue Henri Boulard	
+node	13685418836	47.1433956	2.2169469	Marché de Mehun-sur-Yèvre				market				
+node	13686158015	47.1408528	2.2113643	Royal Music-Hall Palace				theatre	15		Rue André Brému	
+node	13931689699	47.1455942	2.2193324	Marché des producteur locaux				market				
+node	14045326459	47.1430536	2.2118261	Domaine Maxime Hubert				wine_shop				
+way	160267818	47.1426479	2.2166592	Château Charles VII				museum				
+way	160267825	47.1428809	2.2166172	Musée Charles VII				museum				
+way	283090357	47.1432011	2.2153656	Pôle de la porcelaine				museum				
+way	643945671	47.1480676	2.2193254	Camping de Mehun-sur-Yèvre				hotel				
+way	916215242	47.1416923	2.2145536	Jardins du Duc Jean de Berry				park				
+relation	402280			Meillant	8	18200	18142					
+way	319261207	46.7831890	2.5040379	Château de Meillant				museum	1	18200	Rue d'Uzay-Le-Venon	
+relation	319309			Menetou-Râtel	8	18300	18144					
+node	11237544337	47.3339156	2.7711059	Domaine Bernard Fleuriet et Fils				wine_shop				
+node	13942058012	47.3559015	2.7921322	Domaine Patrick Dezat				wine_shop				
+node	13942091423	47.3443513	2.7780543	Domaine Anthony & David Girard				wine_shop				
+node	13942091484	47.3344999	2.7669919	Domaine de la Forêt Gasselin				wine_shop				
+node	13942165837	47.3509674	2.7522001	Domaine Godon				wine_shop				
+node	13942165839	47.3504563	2.7522087	Chèvrerie Godon				wine_shop				
+node	13942228774	47.3510232	2.7548435	Inès Lauverjat				wine_shop	4		Rue de la Poste	
+node	13942228778	47.3510890	2.7548562	Alain Lauverjat				wine_shop	4		Rue de la Poste	
+node	13942228885	47.3557952	2.7923535	Thibaut & Maxime Pasdeloup				wine_shop	7			
+node	13942247004	47.3528438	2.7703266	Domaine Claude & Clément Roblin				wine_shop				
+node	13942258894	47.3529258	2.7699432	Domaine Denis Vacher				wine_shop				
+node	13942265847	47.3352365	2.7617492	Domaine Ruellet				wine_shop				
+node	13942311321	47.3502882	2.7578549	Domaine Jean-Pierre Vacher & Fils				wine_shop				
+relation	301871			Menetou-Salon	8	18510	18145					
+node	11078256776	47.2360903	2.5031550	Domaine de Châtenoy				wine_shop				
+node	11078256777	47.2292621	2.4849794	Domaine Jean Teiller				wine_shop				
+node	11078256778	47.2304015	2.4919065	Domaine Fraiseau-Leclerc				wine_shop				
+node	11079020210	47.2286767	2.5034002	Domaine Alain Assadet & Fils				wine_shop				
+node	11079020211	47.2309877	2.5039354	Domaine Philippe Gilbert				wine_shop				
+node	14014556623	47.2291900	2.4950690	Cave Brissez-Sennedot				wine_shop				
+node	14014563623	47.2244992	2.4899834	Domaine Chavet				wine_shop				
+node	14014596785	47.2228281	2.4960390	Cave Pascal & Pierre Bourgeois				wine_shop				
+node	14014605892	47.2411441	2.4788879	Domaine de Coquin				wine_shop				
+node	14014661613	47.2106333	2.4679122	Domaine de Dionet				wine_shop				
+node	14014672150	47.2378360	2.4861451	Domaine de la Gélinière				wine_shop				
+node	14014703934	47.2318788	2.4858024	Domaine Gogué				wine_shop				
+node	14014746554	47.2405170	2.5023529	Domaine Jean-François Jouanin				wine_shop				
+node	14014777185	47.2205042	2.4911098	Domaine Lavrat				wine_shop				
+node	14014779655	47.2244599	2.4896958	Domaine de L'Ermitage				wine_shop				
+node	14014792680	47.2029712	2.5079470	Domaine de Tasnières				wine_shop				
+node	14014856191	47.2345476	2.4896370	Domaine Château de Menetou-Salon				wine_shop				
+node	14014897471	47.2264596	2.4901050	Chais du Val de Loire				wine_shop				
+way	170722128	47.2348325	2.4912715	Château de Menetou-Salon				museum				
+way	212810765	47.2300833	2.5050659	Square Paul Gilbert				park				
+relation	307856			Ménétréol-sous-Sancerre	8	18300	18146					
+node	935398766	47.3174799	2.8570738	Boulangerie				bakery				
+node	6025749863	47.3177323	2.8570699	Le Floroine				hotel				
+node	13942696608	47.3156382	2.8507869	Domaine Gitton Père & Fils				wine_shop				
+node	13942748306	47.3253772	2.8462734	Domaine de L'Estang				wine_shop				
+node	13942749179	47.3156530	2.8545406	Domaine François Reverdy				wine_shop				
+node	13942808678	47.3178555	2.8545185	Domaine Lepresle				wine_shop				
+way	1307673402	47.3130124	2.8897503	Les îles de la Gargaude				nature_reserve				
+relation	191444			Méreau	8	18120	18148					
+node	9580224941	47.1645012	2.0504087	Boulangerie L. Blanvillain				bakery	10	18120	Av. des Reuilles	
+node	13995467669	47.1551504	2.0448715	Domaine de Chevilly				wine_shop				
+way	93107052	47.1984138	2.0556820	Parc d'autry				park				
+relation	191475			Méry-sur-Cher	8	18100	18150					
+node	13644891763	47.2463394	1.9886697	L'Echoppe Gourmande				bakery				
+relation	1066825			Montigny	8	18250	18151					
+node	13942812069	47.2399450	2.6814427	Domaine Auguste Natter				wine_shop				
+node	13942812070	47.2398433	2.6815103	Domaine Natter				wine_shop				
+relation	1017114			Morogues	8	18220	18156					
+node	3305521698	47.2829217	2.5768327	Musée Vassil Ivanoff				museum				
+node	3455241467	47.2415825	2.5962989	Dépôt de pain				bakery				
+node	14017449877	47.2402858	2.5957292	Domaine Pellé				wine_shop				
+node	14017473699	47.2323460	2.6050150	Domaine de Loye				wine_shop				
+node	14017587129	47.2405817	2.5866087	Domaine Remoortere				wine_shop				
+node	14017638205	47.2408541	2.5991687	Domaine Turpin				wine_shop				
+relation	191435			Morthomiers	8	18570	18157					
+relation	8283928	47.0424277	2.2983839	Réserve naturelle des Chaumes du Verniller				nature_reserve				
+relation	191436			Moulins-sur-Yèvre	8	18390	18158					
+way	483415418	47.1091882	2.5353914	Château de Maubranche				museum				
+relation	191437			Nançay	8	18330	18159					
+node	295002445	47.3499400	2.1955734	Les Sablés de Nançay				bakery		18330		
+node	11323909657	47.3514734	2.1958273	Hôtel l'Antilope				hotel		18330		
+node	12850555837	47.3525992	2.1815483	Les Sablés de Nançay				bakery				
+way	204640273	47.3514370	2.1958440	L'Antilope				hotel		18330		
+way	633596204	47.3537260	2.1858514	Camping municipal des Pins				hotel				
+way	862219281	47.3484336	2.1985543	Château de Nançay				museum				
+relation	1904423			Nérondes	8	18350	18160					
+node	2108073598	46.9973592	2.8203134	La boîte à pains de Nérondes				bakery				
+node	2108091723	46.9979203	2.8181828	Marché Samedi Matin				market				
+way	1040753225	46.9985190	2.8192008	Jardin Marguerite Garban				park				
+relation	1069770			Neuilly-en-Dun	8	18600	18161					
+node	4397320261	46.7840272	2.7770756	Château de Lienesse				museum				
+relation	1066797			Neuvy-Deux-Clochers	8	18250	18163					
+node	2897833755	47.2890042	2.6298813	La Cathédrale de Jean Linard				museum		18250		
+way	541761372	47.2879880	2.7234185	La Tour de Vesvre				museum				
+relation	191440			Neuvy-sur-Barangeon	8	18330	18165					
+node	4111097030	47.3004152	2.2328216	Château de Saint-Hubert				museum				
+node	13729726610	47.3136419	2.2582649	La Maison de l'Eau				museum			Route de Bourges	
+way	281849189	47.3137153	2.2577324	Parc du Moulin Gentil				park				
+way	296420148	47.3140756	2.2549015	Place du 8 Mai 1945				park				
+way	332203116	47.3055157	2.2754566	Musée Historimage				museum				
+relation	108791			Nohant-en-Goût	8	18390	18166					
+node	5519096646	47.0684974	2.5617582	Château du Préau				museum				
+relation	319307			Le Noyer	8	18260	18168					
+node	3095381078	47.3895107	2.6815475	La Balance - fermé pour rénovation				hotel				
+way	542299359	47.3504864	2.6816670	Château de Boucard				museum				
+relation	191445			Oizon	8	18700	18170					
+way	475477772	47.4230037	2.5220498	Château de la Verrerie				museum				
+relation	402874			Orval	8	18200	18172					
+node	2123900925	46.7242729	2.4619163	Relais Fasthotel				hotel		18200	Les Noix Brûlées	
+node	6183335436	46.7253232	2.4805660	Les délices d'Orval				bakery				
+relation	191474			Parassy	8	18220	18176					
+node	14017643391	47.2240945	2.5419606	Cave Jean-Michel Jacquet				wine_shop				
+node	14017702484	47.2531774	2.5459269	Domaine Jean-Paul Millet				wine_shop				
+relation	388865			Plaimpied-Givaudins	8	18340	18180					
+node	705128395	46.9976219	2.4522529	Boulangerie Les mains de Fé				bakery	1	18340	Rue des Gobbiers	
+relation	191482			Plou	8	18290	18181					
+node	14022373389	47.0000179	2.1216704	Domaine Dyckerhoff				wine_shop	8			
+node	14066567906	47.0399849	2.1628882	Ferme Pédagogique du Berry				museum				
+relation	394014			Le Pondy	8	18210	18183					
+node	13752272235	46.8042220	2.6507177	Musée du Moulin du Pondy				museum	2	18210	Impasse du Moulin	
+relation	191469			Preuilly	8	18120	18186					
+node	2201686582	47.0955958	2.1757489	Le fournil de preuilly				bakery	1	18120	Rue de la République	
+node	14022402997	47.0930158	2.1765280	Domaine Beurdin & Fils				wine_shop				
+way	1515000326	47.0941330	2.1799434	Les Jardins Partagés				park				
+relation	1248031			Préveranges	8	18370	18187					
+node	3095475594	46.4342222	2.2572217	Camping du Champ de Foire Préveranges				hotel				
+way	1434609678	46.4293605	2.2568101	Parc Henri Auvity				park				
+relation	191464			Quincy	8	18120	18190					
+node	13989806346	47.1327945	2.1574133	Odile Ponroy				wine_shop				
+node	13989806347	47.1327303	2.1574144	Château de Quincy				wine_shop				
+node	13990093609	47.1329973	2.1567153	Musée Villa Quincy				museum				
+node	13990093619	47.1331695	2.1570114	Villa Quincy				wine_shop				
+node	13990369670	47.1357836	2.1447464	Domaine des Bruniers				wine_shop				
+node	13990391438	47.1345168	2.1539364	Domaine Trotereau				wine_shop				
+node	13990400231	47.1358042	2.1449071	Domaine de Villalin				wine_shop				
+node	13990415041	47.1342820	2.1501284	Domaine Gaël Felix				wine_shop				
+node	13990415044	47.1341275	2.1495457	Domaine André Pigeat				wine_shop				
+node	13990423269	47.1338599	2.1564916	David Paepegaey				wine_shop				
+node	13990496165	47.1342083	2.1560826	Domaine Houssier				wine_shop				
+node	13995481789	47.1294688	2.1528346	Domaine Mardon				wine_shop				
+node	14022456211	47.1295960	2.1526660	Domaine Luc Tabordet				wine_shop				
+way	534279351	47.1326691	2.1580863	Château de Quincy				museum				
+way	534279527	47.1317782	2.1560100	Boulangerie de Quincy				bakery				
+relation	319310			Rians	8	18220	18194					
+node	12236471797	47.1846043	2.6132069	Boulangerie du Riannais				bakery	15	18220	Grande Rue	
+relation	1070591			Sagonne	8	18600	18195					
+node	13728082970	46.8500742	2.8259745	Musée Mansart				museum	2	18600	Place du Château	
+way	369200705	46.8500083	2.8264047	Château de Sagonne				museum	2	18600	Place du Château	
+relation	20444041	46.8500110	2.8262141	Château de Sagonne				museum				
+relation	546984			Saint-Amand-Montrond	8	18200	18197					
+node	1900677666	46.7237634	2.5095018	Aux 3 choux				bakery				
+node	2123768772	46.7363681	2.4882683	Le Noirlac				hotel				
+node	2125321168	46.7226507	2.5076782	Hôtel-Bar de l'Ecu				hotel	1	18200	Rue du Pont Pasquet	
+node	2126128294	46.7226973	2.5030324	Le Moderne				cinema	27	18200	Rue Henri Barbusse	
+node	2126224528	46.7223828	2.5037958	L'Armandois				hotel	7-9	18200	Rue Henri Barbusse	
+node	2126258013	46.7214136	2.5076450	Musée Saint-Vic				museum				
+node	2126266123	46.7206055	2.5056380	Marché couvert				market	10	18200	Cours Manuel	
+node	2126339775	46.7220537	2.5077641	Cédric & Céline				bakery	1	18200	Rue de la Tour	
+node	2126348678	46.7213531	2.5041296	Boulangerie-Pâtisserie La Chaumière				bakery		18200	Rue du Docteur Vallet	
+node	2127660705	46.7212996	2.5092400	Théâtre La Carrosserie Mesnier				theatre	3	18200	Rue Hôtel Dieu	
+node	2127862119	46.7232115	2.5019044	Franck Cosyns				bakery	26	18200	Rue Henri Barbusse	
+node	12174423066	46.7353385	2.4894902	Patapain				bakery				
+node	12337174027	46.7369673	2.4891553	Marie Blachère				bakery				
+node	13238872881	46.7228930	2.5005333	Les Châtaignes				bakery	76	18200	Rue du Docteur Coulon	
+node	13238953577	46.7240417	2.4988027	Le Pain Doré				bakery	31	18200	Avenue Jean Jaurès	
+node	13239690411	46.7216962	2.5051629	La Gaule et Cie				wine_shop	17	18200	Rue Porte Mutin	
+way	184406689	46.7212823	2.4931033	Château de Montrond				museum		18200		
+way	184411195	46.7243938	2.5299363	Pôle de l'Or - Pyramide des métiers d’art				museum	140	18200	Rue de la Cannetille	
+way	448804923	46.7252427	2.5009075	Hôtel Le Saint-Amand				hotel	80	18200	Rue Fradet	
+way	645683946	46.7185401	2.4895775	La Roche				hotel		18200	Route de la Roche	
+way	1489843926	46.7176955	2.5016223	Parc Montagnac				park				
+relation	307861			Saint-Bouize	8	18300	18200					
+way	211162948	47.2722403	2.9003302	Château de Lagrange-Montalivet				museum				
+relation	1017112			Saint-Céols	8	18220	18202					
+node	14022154135	47.2223176	2.6309138	Le Prieuré de Saint-Céols				wine_shop				
+relation	1084120			Saint-Christophe-le-Chaudry	8	18270	18203					
+way	505799385	46.5786216	2.3688628	Château de la Forêt-Grailly				museum				
+relation	50583			Saint-Doulchard	8	18230	18205					
+node	1885906441	47.1046441	2.3568678	La Féérie des Délices				bakery				
+node	4907439929	47.0975637	2.3821524	Pât à Pain				bakery	54 bis		Route d'Orléans	
+node	11246949941	47.1127212	2.3786156	Marie Blachère				bakery				
+node	12659376929	47.1002742	2.3727320	L’Atelier des Saveurs				bakery				
+way	216886901	47.1052899	2.3804476	Anais				hotel	60		Rue de Malitorne	
+way	216888174	47.1056450	2.3826730	Mariette				bakery	24	18230	Rue du Paradis	
+way	554992236	47.1219387	2.3674839	Hôtel The Originals Access				hotel		18230	champ poury	
+way	1490396321	47.1197654	2.3742653	ange				bakery				
+relation	191438			Saint-Éloy-de-Gy	8	18110	18206					
+node	14069852392	47.1411977	2.3617105	Château du Perron				hotel				
+relation	191463			Saint-Florent-sur-Cher	8	18400	18207					
+node	6700404585	46.9937260	2.2437655	Château de Saint-Florent-sur-Cher				museum				
+relation	319313			Sainte-Gemme-en-Sancerrois	8	18240	18208					
+node	13944848600	47.3945974	2.8195213	Vignobles Berthier				wine_shop				
+node	13947176763	47.4043924	2.8299350	Domaine de la Chézatte				wine_shop				
+node	13947200298	47.3936890	2.8425716	Château de Fontaine Audon				wine_shop				
+node	13947232149	47.4011221	2.8132408	Domaine de Germenoy				wine_shop				
+node	13947233454	47.3926743	2.8300902	Domaine Jérôme Godon				wine_shop				
+node	13947236242	47.4059418	2.8374664	Domaine des Guenoux				wine_shop				
+node	13947703373	47.4009516	2.8292537	Domaine Hervé Renat				wine_shop				
+node	13947732249	47.3957699	2.8168943	Domaine de Rome				wine_shop				
+node	13947751032	47.4040131	2.7947281	Domaine des Sardelles				wine_shop				
+relation	1248152			Saint-Georges-de-Poisieux	8	18200	18209					
+node	3097275448	46.6741153	2.4979122	Château de Poisieux				museum				
+relation	208032			Saint-Georges-sur-la-Prée	8	18100	18210					
+node	5517023965	47.2325719	1.9465757	Château de Rozay				museum				
+relation	50275			Saint-Germain-du-Puy	8	18390	18213					
+node	2957785613	47.0976737	2.4545879	Mariette				bakery				
+node	4918705408	47.0955753	2.4472693	Marie Blachère				bakery				
+way	178726626	47.0990096	2.4846392	Le Fournil de Saint-Germain				bakery			Avenue du Général de Gaulle	
+way	178727414	47.0969896	2.4477961	Club 81				nightclub				
+way	178729406	47.0988635	2.4888515	Du pain... au chocolat				bakery				
+relation	1766388			Saint-Hilaire-en-Lignières	8	18160	18216					
+node	13749911026	46.7369753	2.1789236	Musée des Arts et des Traditions Paysannes				museum	2	18160		
+way	1316088139	46.7372347	2.1793675	Château du Plaix				museum				
+relation	1450192			Saint-Jeanvrin	8	18370	18217					
+node	3659190422	46.5963166	2.2336095	Musée Michel Langlois				museum				
+relation	191448			Saint-Martin-d'Auxigny	8	18110	18223					
+node	8498026074	47.2041251	2.4176727	Place de la Mairie				market				
+node	8663146939	47.2039154	2.4176941	Le Fournil de Saint-Martin				bakery				
+way	1125377254	47.1972418	2.3995941	Camping Municipal les Plantes				hotel				
+way	1317876456	47.2046570	2.4170445	Square du Marronnier				park			route de Saint Palais	
+way	1317901308	47.2017953	2.4134883	Jardins Partagés				park	1		Rue du Pré Bertaus	
+relation	1450211			Saint-Maur	8	18270	18225					
+node	2791236684	46.5707264	2.2717841	Château du Grand-Besse				museum				
+node	10121404965	46.5937124	2.2954376	Les Bontemps				nightclub		18270	Route de Malakoff	
+relation	191427			Saint-Michel-de-Volangis	8	18390	18226					
+way	459210823	47.1237068	2.4747242	Château de Turly				museum				
+relation	195648			Sainte-Montaine	8	18700	18227					
+node	10831571122	47.4894500	2.3218119	Musée Marguerite-Audoux				museum	24	18700	Rue Principale	
+way	783155294	47.4886326	2.3210797	Camping de Sainte-Montaine				hotel		18700		
+relation	208038			Saint-Outrille	8	18310	18228					
+way	68566040	47.1441053	1.8424132	Jardins des Chanoines				park				
+way	68566044	47.1435484	1.8434754	Jardin Public de Blanche et René Davau				park				
+relation	555399			Saint-Pierre-les-Étieux	8	18210	18231					
+node	2199611136	46.7327911	2.6219715	Château de Saint-Pierre				museum				
+way	487515852	46.7120127	2.5957386	Château du Creuzet				museum				
+relation	304117			Saint-Satur	8	18300	18233					
+node	710886456	47.3385089	2.8665168	Hôtel de la Loire				hotel	2	18300	Quai de Loire Georges Simenon	
+node	3703062677	47.3398274	2.8556000	Hotel-Restaurant Le Laurier				hotel	29	18300	Rue du Commerce	
+node	9906163186	47.3383898	2.8367046	Les Jolies Quilles				wine_shop				
+node	10831702062	47.3395534	2.8565915	Place de la République				market				
+node	12915169401	47.3393621	2.8393129	Boulangerie de la Fontaine				bakery				
+node	13768618209	47.3401837	2.8549167	La Tulipe				bakery	24	18300	Rue du Commerce	
+node	13769320801	47.3391745	2.8370766	O'Repère				bakery				
+node	13944656081	47.3398952	2.8420345	Cave de La Cresle				wine_shop			Avenue de Fontenay	
+node	13944663455	47.3478712	2.8350130	Domaine Richard Bardin				wine_shop				
+node	13944665370	47.3396902	2.8541825	Domaine Gérard Fiou				wine_shop				
+node	13944711423	47.3511364	2.8611390	Domaine Julie & Patrick Noël				wine_shop				
+way	297784520	47.3422655	2.8666032	Les Portes de Sancerre				hotel				
+relation	1083204			Saint-Symphorien	8	18190	18236					
+node	3095564688	46.8139353	2.3021596	Camping de Saint-Symphorien				hotel				
+relation	1248021			Saint-Vitte	8	18360	18238					
+way	362920796	46.5471495	2.5338920	Salle De La Forge				museum				
+relation	304118			Sancerre	8	18300	18241					
+node	5656406227	47.3376438	2.7956036	Domaine Henri Bourgeois				wine_shop				
+node	5760646317	47.3308960	2.8387813	Le Lichou				bakery	8			Place du Beffroi
+node	6019708797	47.3321696	2.8368725	Hôtel du Rempart				hotel				
+node	11342028669	47.3296659	2.8380731	Domaine Vacheron				wine_shop				
+node	11361639809	47.3312401	2.8387436	Domaine Serge Laloue				wine_shop				
+node	11361666823	47.3312881	2.8388047	Rolland Tissier et Fils				wine_shop				
+node	11361747538	47.3322433	2.8402640	La Vigne et le Vin				wine_shop				
+node	11361754830	47.3293206	2.8382458	Vacheron et fils				wine_shop				
+node	11361761637	47.3319715	2.8398700	Aux Trésors de Bacchus				wine_shop				
+node	11361775963	47.3322607	2.8405259	Domaine La Moussière				wine_shop				
+node	11867024378	47.3302080	2.8501939	Domaine Joseph Mellot				wine_shop				
+node	12912432901	47.3324381	2.8374795	Boulangerie O'P'tit Repère				bakery				
+node	13727290560	47.3311563	2.8395941	Boutique-Hôtel Fólklore				hotel				
+node	13917512918	47.3320347	2.8367829	Les Vignes de Fanny				wine_shop				
+node	13917994514	47.3316489	2.8394405	Le Greniet à Sel - Domaine Vacheron				wine_shop				
+node	13917994516	47.3314416	2.8392745	Domaine Fouassier				wine_shop				
+node	13919543751	47.3321105	2.8374677	Vignerons La Cave				wine_shop				
+node	13919853271	47.3297283	2.8391566	Pâtisserie Hortensia				bakery				
+node	13919915658	47.3296239	2.8387900	Logis Saint-Père				hotel				
+node	13920093691	47.3306495	2.8382959	Maison des Sancerre				museum	3	18300	Rue du Méridien	
+node	13920392367	47.3308461	2.8392172	Vignobles Berthier				wine_shop				
+node	13920464437	47.3322847	2.8405772	Château de Sancerre				wine_shop				
+node	13922289073	47.3301870	2.8401370	Musée de la Maison				museum				
+node	13922333509	47.3306764	2.8403592	Tour des Fiefs				museum				
+node	13922433805	47.3310493	2.8397415	La Charcuterie				theatre				
+node	13922596231	47.3314044	2.8391761	Crus et Terroirs				wine_shop				
+node	13922596232	47.3313657	2.8391263	Domaine du Nozay				wine_shop				
+node	13923070851	47.3310400	2.8394982	Roger et Christophe Moreux				wine_shop				
+node	13923228476	47.3263331	2.8028887	Domaine Cherrier Père et Fils				wine_shop				
+node	13925369071	47.3380808	2.8027383	Domaine Pierre Martin				wine_shop				
+node	13925617128	47.3325019	2.8385919	Vue sur Vignes				wine_shop				
+node	13925836165	47.3315029	2.8411211	Les Hauts de Sancerre				hotel				
+node	13926005724	47.3343185	2.8293293	Domaine Bonnard				wine_shop				
+node	13926011276	47.3374494	2.8111318	Domaine Gérard Boulay				wine_shop				
+node	13926045511	47.3378782	2.8037191	Domaine André Neveu				wine_shop				
+node	13926073169	47.3376156	2.8016770	Domaine Roger & Christophe Moreux				wine_shop				
+node	13926099092	47.3376424	2.8003948	Domaine Hubert Brochard				wine_shop				
+node	13926183783	47.3380086	2.8000298	Domaine Gilles Lesimple & Fils				wine_shop				
+node	13926268302	47.3374214	2.7995005	Domaine Delaporte & Fils				wine_shop	37		Route de l'Orme	
+node	13926268303	47.3374307	2.7993051	Domaine Pascal Thomas				wine_shop				
+node	13926320802	47.3386171	2.7950122	Domaine Paul Thomas				wine_shop				
+node	13926363102	47.3377076	2.7976815	Hôtel Famille Bourgeois				hotel				
+node	13926405773	47.3378212	2.7970472	Domaine Serge Laporte				wine_shop				
+node	13926658410	47.3368599	2.7971439	Domaine François Cotat				wine_shop				
+node	13926658417	47.3382121	2.7976518	Domaine Christian Véron				wine_shop				
+node	13926658418	47.3366417	2.7968555	Domaine Édmond Vatan				wine_shop				
+node	13926658421	47.3365823	2.7965506	Domaine Thomas-Labaille				wine_shop				
+node	13926658426	47.3365520	2.7960370	Domaine Fontaine				wine_shop				
+node	13926760222	47.3253610	2.7989782	Domaine Georges Millerioux & Fils				wine_shop				
+node	13926760223	47.3266330	2.7990221	Domaine Roger Pinard & Fils				wine_shop				
+node	13926760224	47.3266560	2.7994323	Domaine Raffaitin-Planchon				wine_shop				
+node	13926799524	47.3264163	2.8014701	Domaine des Émois				wine_shop				
+node	13947794121	47.3281933	2.8308110	Domaine Fouassier				wine_shop				
+node	13947805544	47.3279532	2.8330192	Domaine Pascal Cotat				wine_shop				
+node	13947817086	47.3279204	2.8369978	Domaine Jacques Fleuriet				wine_shop				
+node	13947874370	47.3310768	2.8355035	Domaine Vincent Grall				wine_shop				
+node	13947911058	47.3365791	2.8169761	Domaine Pascal Jolivet				wine_shop				
+node	13948042417	47.3224300	2.8231941	Matthias Planchon				wine_shop			Avenue de Verdun	
+node	13948069036	47.3284580	2.8324107	Cave des Vins de Sancerre				wine_shop				
+node	13948100928	47.3372880	2.8288406	Domaine Roland Tissier et Fils				wine_shop	56		Rue Creuse	
+way	458291047	47.3336566	2.8376995	Hôtel Le Panoramic				hotel	113		Remparts des Augustins	
+way	458291825	47.3324822	2.8392108	Hôtel Le Clos Saint-Martin				hotel				
+way	458293223	47.3309661	2.8406307	Tour des Fiefs				museum				
+way	1450639542	47.3256588	2.8252993	Cave de Sancerre				wine_shop				
+relation	1069679			Sancoins	8	18600	18242					
+node	5517023969	46.8218192	2.8683718	Restes du donjon de Jouy				museum				
+way	307568503	46.8420386	2.9216130	Marché aux bestiaux				market				
+way	1125504792	46.8299303	2.9211064	Place du Champ-de-Foire				park				
+relation	1085145			Saulzais-le-Potier	8	18360	18245					
+node	3658253613	46.5983896	2.4951577	Festival des Pains				bakery	32	18360	Place du Marché	
+way	361335114	46.5907370	2.4767325	Château de la Lande				museum				
+relation	300261			Savigny-en-Sancerre	8	18240	18246					
+way	543532979	47.4422175	2.8091384	O' Repère Du Bon Pain				bakery				
+relation	319304			Sens-Beaujeu	8	18300	18249					
+node	7565862980	47.3261020	2.7079756	Boulangerie-Pâtissierie				bakery	4		Chemin du Château	
+way	490576578	47.3250841	2.7010387	Château de Beaujeu				museum				
+relation	1084621			Sidiailles	8	18270	18252					
+node	13128934424	46.5073496	2.3187159	Marché Estival de Sidiailles				market		18270		
+node	14018442586	46.5242676	2.3221241	Domaine Lasauzais				wine_shop				
+way	585776366	46.5238965	2.3213432	Le Fournil Fleuri				bakery		18270		Le Bouquet
+way	586426389	46.5081708	2.3172019	Camping Municipal de Sidiailles				hotel				
+relation	191478			Soulangis	8	18220	18253					
+node	14022209940	47.1831980	2.5166688	Domaine de Beaurepaire				wine_shop				
+relation	191466			Le Subdray	8	18570	18255					
+way	220485338	47.0095843	2.2946794	Jardin de la Mairie				park				
+relation	8400700	47.0102091	2.2940831	Place de l'Église				park				
+way	598201637	47.0444678	2.3327867	Hôtel F1				hotel				
+way	598201640	47.0440825	2.3317647	Novotel				hotel				
+way	598208360	47.0229810	2.2996475	Château de Sollier				hotel	110	18570	Le Sollier	
+way	598209368	47.0449495	2.3294668	Mister Bed				hotel				
+way	598209830	47.0448020	2.3321233	Ibis Budget				hotel				
+relation	907708			Sury-en-Vaux	8	18300	18258					
+node	5410665222	47.3618478	2.8144579	Domaine Bizet				wine_shop				
+node	13941653932	47.3599174	2.7954068	Léa & Rémi Joulin				wine_shop				
+node	13941680637	47.3605873	2.7984781	Domaine Jean &Thierry Moindrot				wine_shop				
+node	13941708698	47.3621627	2.7998230	Domaine Matthias & Émilie Roblin				wine_shop				
+node	13941712302	47.3615515	2.8005642	Domaine du Pré Semelé				wine_shop				
+node	13941728620	47.3599101	2.7977054	Domaine Pascal & Nicolas Reverdy				wine_shop				
+node	13941728959	47.3599630	2.7955599	Domaine Michel Vattan				wine_shop				
+node	13948130359	47.3741794	2.7959134	Domaine Agisson				wine_shop			Rue de la Fontaine Masson	
+node	13952004491	47.3643126	2.8125934	Domaine des Buissonnes				wine_shop				
+node	13952007010	47.3712621	2.7635104	Michel & Pierre-Albin Bedu				wine_shop				
+node	13952052417	47.3732121	2.8136694	Domaine Les Cartes				wine_shop				
+node	13952054339	47.3742871	2.8085296	Domaine des Chasseignes				wine_shop				
+node	13952068163	47.3763629	2.7879963	Domaine Éric Cottat				wine_shop				
+node	13952093447	47.3759720	2.8316905	Domaine Patrick Doucet				wine_shop				
+node	13952119291	47.3793602	2.8339995	Domaine Vincent Doucet				wine_shop				
+node	13952143380	47.3789653	2.7957080	Domaine Doudeau-Léger				wine_shop			Rue des Chaises	
+node	13952167215	47.3622384	2.8140225	Domaine Vincent Gaudry				wine_shop				
+node	13952218131	47.3790827	2.8259465	Domaine des Grandes Perrières				wine_shop				
+node	13952257411	47.3737827	2.8293154	Domaine des Grosses Pierres				wine_shop				
+node	13952275084	47.3571340	2.8131611	Domaine Jean & Michel Naudet				wine_shop				
+node	13952283215	47.3649718	2.8139805	Domaine Alain Gueneau				wine_shop				
+node	13952291221	47.3822951	2.7994926	Domaine de la Jolive				wine_shop				
+node	13952315499	47.3737113	2.8063693	Domaine Legros				wine_shop				
+node	13952367411	47.3640869	2.8140988	Domaine Jean-Marc & Romain Pastou				wine_shop				
+node	13955254341	47.3630397	2.8127642	Domaine Noël & Jean-Luc Raimbault				wine_shop				
+node	13955267138	47.3646312	2.8024135	Domaine Philippe Raimbault				wine_shop				
+node	13955293000	47.3790670	2.8348283	Domaine Yann Raimbault				wine_shop				
+node	13955304584	47.3726383	2.8150884	Domaine Raimbault-Cherbec				wine_shop				
+node	13955335822	47.3677594	2.8068399	Domaine Raimbault-Pineau				wine_shop				
+node	13955376965	47.3588288	2.8181566	Domaine Étienne & Sébastien Riffault				wine_shop				
+node	13955393340	47.3644747	2.8136638	Domaine Claude Riffault				wine_shop				
+node	13955422236	47.3694780	2.8077885	Moulin des Vrillères				wine_shop				
+node	13955423554	47.3664204	2.8038714	Château La Rabotine				wine_shop				
+node	13955451192	47.3573908	2.8126717	Domaine Michel Thomas & Fils				wine_shop				
+node	14005047069	47.3677093	2.8069494	Domaine Lucien Raimbault				wine_shop				
+relation	394455			Thaumiers	8	18210	18261					
+node	5517023970	46.8233857	2.6405784	Château de la Forêt				museum				
+relation	307857			Thauvenay	8	18300	18262					
+node	1507732236	47.3085779	2.8630238	Château du Carroux				museum				
+node	13955474970	47.3056705	2.8671295	Domaine Serge Laloue				wine_shop				
+node	13972061760	47.3084009	2.8631174	Château de Thauvenay				wine_shop				
+relation	1708536			Torteron	8	18320	18265					
+node	11497264446	47.0228598	2.9665641	Boulangerie				bakery				
+relation	1757176			Touchay	8	18160	18266					
+node	5517023971	46.7033297	2.2095421	Château de l'Isle-sur-Arnon				museum				
+node	13028630574	46.7126556	2.2101210	Marché de Noël				market				
+relation	191442			Trouy	8	18570	18267					
+node	5145174986	47.0093860	2.3573179	Copaline				bakery				
+way	1531029526	47.0094868	2.3565205	Parc des Petits Loups				park				
+relation	191458			Vailly-sur-Sauldre	8	18260	18269					
+node	1708457154	47.4586189	2.6508263	Marché de Vailly-sur-Sauldre				market				
+node	12236461705	47.4582347	2.6499653	Boulangerie Patisserie Leclerc				bakery				
+node	12236461706	47.4580083	2.6498465	Boulangerie Patisserie Au Chauboullon				bakery				
+node	13410197943	47.4565088	2.6456452	Musée Rétromécanique				museum				
+node	13928697871	47.4584552	2.6496634	Hôtel Le Cerf				hotel				
+relation	403552			Vallenay	8	18190	18270					
+node	1871363863	46.8010530	2.3719681	L’Art du Bon Pain				bakery	21	18190	Avenue Hubert Gaulier	
+way	319451194	46.7842815	2.4057060	Château de Bigny				museum				
+relation	319306			Veaugues	8	18300	18272					
+node	13972100257	47.2838914	2.7560668	Domaine du Briou				wine_shop				
+node	13972129914	47.2693312	2.7664372	Domaine des Brosses				wine_shop				
+node	13972156121	47.2837101	2.7571758	Domaine de Sarry				wine_shop				
+node	14022172986	47.2573810	2.7580480	Domaine Arnaud Lejus				wine_shop				
+relation	402318			Venesmes	8	18190	18273					
+way	323874192	46.8331611	2.3344281	Ancien château d'Aigues-Mortes				museum				
+relation	307764			Verdigny	8	18300	18274					
+node	7950001305	47.3535324	2.8159154	Domaine Bernard Reverdy & Fils				wine_shop				
+node	8355132067	47.3530022	2.7939571	Domaine Daniel Reverdy & Fils				wine_shop				
+node	11621990332	47.3459289	2.8092252	Domaine Fournier Père et Fils				wine_shop				
+node	11820073869	47.3552301	2.8147254	Domaine Arnaud et Stéphanie Dezat				wine_shop				
+node	13972140312	47.3519837	2.8103044	Domaine Paul Cherrier				wine_shop				
+node	13972185314	47.3523176	2.8086248	Domaine Cherrier Frères				wine_shop				
+node	13972219088	47.3451114	2.8104504	Domaine Denizot				wine_shop				
+node	13972228704	47.3528310	2.7933933	Domaine Étienne Daulny				wine_shop				
+node	13972481002	47.3533845	2.8118060	Domaine Firmin Dezat				wine_shop				
+node	13972588463	47.3489392	2.8096803	Domaine de la Garenne				wine_shop				
+node	13972602149	47.3517956	2.8164884	Domaine Fernand Girard & Fils				wine_shop				
+node	13972632392	47.3555726	2.8160685	Domaine Michel Girard & Fils				wine_shop				
+node	13972683304	47.3526434	2.8149751	Domaine des Trois Noyers				wine_shop				
+node	13972684588	47.3530991	2.8091645	Cave de la Petite Fontaine				wine_shop				
+node	13972732647	47.3453894	2.8079220	Domaine Roger Neveu & Fils				wine_shop				
+node	13972872839	47.3423618	2.8279012	Domaine La Perrière				wine_shop				
+node	13985868011	47.3475249	2.8079803	Domaine Pierre Prieur & Fils				wine_shop				
+node	13985904818	47.3447378	2.8079731	Domaine Paul Prieur				wine_shop				
+node	13985910535	47.3524486	2.7938006	Roger & Didier Raimbault				wine_shop				
+node	13985956362	47.3515505	2.8074567	Domaine Hippolyte Reverdy				wine_shop				
+node	13985972388	47.3518587	2.8110232	Domaine Jean Reverdy & Fils				wine_shop				
+node	13986002703	47.3527984	2.7936624	Domaine Reverdy-Cornu				wine_shop				
+node	13986019593	47.3532523	2.8132730	Domaine Pierre Riffault				wine_shop				
+node	13986019679	47.3537548	2.8093375	Domaine Reverdy-Ducroux				wine_shop				
+node	13986041391	47.3522158	2.8158087	Domaine Robinet				wine_shop				
+node	13986079082	47.3544120	2.8111069	Domaine Thomas & Fils				wine_shop				
+node	13986082677	47.3499429	2.8070916	Domaine de la Villaudière				wine_shop				
+node	13986088579	47.3520899	2.8114185	Domaine Tabordet				wine_shop				
+node	13986125923	47.3540917	2.8147407	André Vatan				wine_shop				
+relation	394446			Vernais	8	18210	18276					
+way	1504731427	46.7665740	2.7051584	Jardin d'Elisée Parc Floral				park				
+relation	1079347			Vesdun	8	18360	18278					
+node	3095680018	46.5412949	2.4261846	Au Soleil du Berry				hotel	26	18360	Chemin des Bergerolles	
+way	1461544344	46.5392330	2.4302615	Jardin du Centre de la France				park				
+relation	191434			Vierzon	8	18100	18279					
+node	306991099	47.2246696	2.0594579	Ciné Lumière				cinema				
+node	465196871	47.2213631	2.0658657	Arche Hôtel				hotel				
+node	468354978	47.2302607	2.0489781	Douceurs de Village				bakery				
+node	593557792	47.2165514	2.1037907	Hôtel Inn Design Vierzon				hotel	99	18100	Rue Étienne Marcel	
+node	593755972	47.2149371	2.1100033	Première Classe				hotel				
+node	597881510	47.2144329	2.1116175	Campanile				hotel				
+node	622149606	47.2249364	2.0603909	Musée de Vierzon				museum	11	18100	Rue de la Société Française	
+node	622149629	47.2257024	2.0599339	Bonne Nuit				hotel				
+node	630723165	47.2232460	2.0708204	Au Fondant de Vierzon				bakery				
+node	1732296993	47.2283847	2.0516145	Le Fondant de Vierzon Village				bakery				
+node	1736238103	47.2250973	2.0623696	Le Paris				bakery				
+node	2037121072	47.2278415	2.1184308	Manoir de la Gaillardière				museum				
+node	2038181346	47.2107313	2.0611475	Château de la Noue				museum				
+node	2412131520	47.2305623	2.0801481	La Farandole				bakery				
+node	4330638609	47.2314871	2.0809294	La farandole des pains				bakery				
+node	4529821570	47.2154244	2.0618640	Au Bon Pain				bakery				
+node	4529853479	47.2176873	2.0994951	Jean-Noël Lamirault				bakery				
+node	4529858493	47.2174136	2.0999782	Romain Dessolier				bakery				
+node	9981638777	47.2326481	2.0832393	Boulangerie Feuillette Vierzon				bakery				
+node	10002577117	47.2151496	2.1151280	Enzo Hotels by Kyriad				hotel				
+node	12189546888	47.2292304	2.0613569	La Décale				music_venue	31			
+node	13004765531	47.2285858	2.0577050	Résidence Orfea Vierzon				hotel	3	18100	Rue des Ateliers	
+node	13009633305	47.2283916	2.0610606	L'Excess Hotel				hotel	26	18100	Avenue Henri Brisson	
+node	13740197806	47.2330547	2.0860238	National Palace				theatre	96	18100	Rue des Établissements Merlin	
+way	36819445	47.2207171	2.0706592	Square Lucien Beaufrère				park				
+way	38668195	47.2351436	2.0833706	Marché du Mardi				market				
+way	39888329	47.2127359	2.0613863	Parc de la Noue				park				
+way	46424790	47.2252278	2.0606599	Les Jardins de la Française				park				
+way	49596150	47.2221806	2.0688338	Square des Remparts				park				
+way	79861778	47.2376859	2.0330793	La Clef de Sol				nightclub				
+way	84426832	47.2271434	2.0549126	Pat'à Pain				bakery				
+way	84888781	47.2232936	2.0644039	Mac Nab				theatre				
+way	87091043	47.2377175	2.0604603	Hôtel Continental				hotel				
+way	142902716	47.2460131	2.0682455	Break Hotel				hotel				
+way	219290550	47.2228391	2.0616055	Eden Hôtel				hotel	8		Rue Pierre Debournou	
+way	238543734	47.2098329	2.0816832	Bellon				hotel	115		Route de Bellon	
+way	373410196	47.2339581	2.0643120	Square Lénine				park				
+way	518594247	47.2461826	2.0670841	Ibis Styles				hotel				
+way	1067341554	47.2212325	2.0693667	Auditorium Albert-Collet				theatre				
+way	1564340420	47.2454476	2.0704663	B&B Hotel				hotel				
+relation	191453			Vignoux-sous-les-Aix	8	18110	18280					
+node	14022244540	47.1918068	2.4616372	Cave Prévost				wine_shop				
+relation	191480			Vignoux-sur-Barangeon	8	18500	18281					
+node	1400085682	47.2026514	2.1731513	Le Prieuré				hotel	2	18500	Rue Jean Graczyk	
+relation	191461			Villabon	8	18800	18282					
+node	5517023972	47.1133205	2.6795053	Château de Savoye				museum				
+relation	191439			Villeneuve-sur-Cher	8	18400	18285					
+way	765896087	47.0274092	2.2193845	La Noue de l'Anse				hotel				
+relation	307859			Vinon	8	18300	18287					
+node	13986154071	47.2927263	2.8349281	Domaine Marc Guérin				wine_shop				
+node	13986178846	47.2852160	2.8301395	Domaine Tom Hainguerlot				wine_shop				
+node	13986198616	47.2785226	2.8562169	La Clef du Récit				wine_shop				
+relation	391003			Vorly	8	18340	18288					
+relation	4610619	46.9319978	2.4794707	Restes du château de Bois-Sire-Amé				museum				
+relation	191430			Vouzeron	8	18330	18290					
+way	326877729	47.2547090	2.2361050	Château de Vouzeron				museum				
+way	1124953307	47.2605180	2.2221552	Place de la Mairie				park				

@@ -1,0 +1,1376 @@
+@type	@id	@lat	@lon	name	admin_level	postal_code	ref:INSEE	amenity	addr:housenumber	addr:postcode	addr:street	addr:place
+relation	76165			Aire-sur-l'Adour	8	40800	40001					
+node	566093988	43.7067925	-0.2610874	Le Patissier Gascon				bakery				
+node	2605913509	43.7006930	-0.2624949	Pâtisserie Daugé				bakery	1	40800		Place de la Cathédrale
+node	2810444101	43.7022069	-0.2625321	Larrieu				bakery	55		Rue Carnot	
+node	4039962775	43.6999964	-0.2652235	Cinéma Galaxie				cinema	18	40800	Avenue des Pyrénées	
+node	5631888200	43.7206209	-0.2636756	Alexandre Mallet				bakery	76		Avenue de Bordeaux	
+node	7942447008	43.7039734	-0.2594205	N'Atura Hôtel				hotel	28	40800	Avenue du 4 Septembre	
+node	11900435534	43.6912477	-0.2728034	Boulangerie Patisserie du Mas				bakery	53	40800	Avenue des Pyrénées	
+node	12383252670	43.7337797	-0.2662136	Boulangerie Firmin				bakery	2912	40800	Avenue de Bordeaux	
+node	13190298954	43.7397240	-0.2462132	Arènes de la Ganaderia Dussau				stadium		40800	Route de Lussagnet	
+way	151921904	43.7024451	-0.2590511	Arènes Maurice Lauche				stadium				
+way	151921931	43.6995544	-0.2627473	Halles d'Aire sur l'Adour				market		40800	Rue Henri Labeyrie	
+way	235330257	43.6986920	-0.2608652	Parc municipal				park				
+way	273386147	43.7030767	-0.2574137	Camping Les Ombrages				hotel				
+way	585997212	43.7081463	-0.2675002	Saligue des Étangs de Prentigarde				park				
+way	797180651	43.7024458	-0.2590479	Arènes Maurice Lauche				stadium				
+relation	76088			Amou	8	40330	40002					
+node	5236518422	43.5925513	-0.7459233	Boulangerie Azzopardi				bakery	7	40330	Rue Panecau	
+node	8408626900	43.5920262	-0.7474156	Marché d'Amou				market		40330	Place de la Técouère	
+node	8408719593	43.5901472	-0.7481012	Chez Jules				bakery	1		Avenue des Pyrénées	
+node	10939898786	43.5926870	-0.7477627	Hôtel Le Commerce				hotel	2	40330	Place de la Poste	
+way	139063839	43.5953325	-0.7453004	Château d'Amou				museum				
+way	139065420	43.5920917	-0.7488849	Arènes Jean Lafittau				stadium				
+way	769602498	43.5776747	-0.7459941	Champs de Goldi				park				
+relation	75974			Angresse	8	40150	40004					
+node	1123428605	43.6591945	-1.3681210	La Fournil d'Angresse				bakery		40150	Boulevard des Cigales	
+node	4701231480	43.6582468	-1.3586341	Le Délice de Clara				bakery	785	40150	Route de Tyrosse	
+way	720141648	43.6572479	-1.3739701	Église Saint-Pierre				museum				
+way	1287018173	43.6612680	-1.3563281	Houn De l'Or				hotel	440	40150	Route de Saubion	
+relation	1373183			Arengosse	8	40110	40006					
+node	8647447171	44.0054815	-0.7900333	Marché d'Arengosse				market				
+way	120260762	44.0061503	-0.7969926	Château de Castillon				museum				
+relation	117272			Argelos	8	40700	40007					
+node	13115210204	43.5842386	-0.6291025	Argelos				hotel	403	40700	Route du Luy de France	
+relation	1374419			Arue	8	40120	40014					
+node	5825837304	44.0353047	-0.4149766	Site de détente du Ginx				museum				
+relation	117278			Aubagnan	8	40700	40016					
+node	9575330712	43.6672313	-0.4873949	Copaline				bakery				
+relation	76257			Aureilhan	8	40200	40019					
+node	5763879216	44.2154490	-1.1961417	Farine et Chocolat				bakery	997	40200	Route des Lacs	
+way	35354554	44.2238066	-1.1945111	Camping Lac D'Aureilhan Mimizan				hotel				
+way	494207548	44.2172082	-1.1863370	Les Landes Bleues				hotel				
+way	494213906	44.2218778	-1.2021032	Rivage des Landes (Anciennement Domaine d'Eurolac)				hotel			Promenade de l'Étang	
+relation	75952			Aurice	8	40500	40020					
+node	4608158204	43.7860534	-0.5882362	Château d'Estignols				museum				
+relation	75859			Azur	8	40140	40021					
+node	4892038812	43.8027374	-1.2854567	Airial de Nogaro				museum				
+node	4947460257	43.7978737	-1.3019894	Amestoy Dominique				bakery	147		Avenue Émile Sescousse	
+node	8479595358	43.7988342	-1.3026235	Marché d'Azur				market		40140	Place de l'Église	
+node	12155972263	43.7843551	-1.3075354	Plage municipale d'Azur				beach				
+way	47667323	43.7859246	-1.3086309	La Paillotte				hotel	66	40140	Route des Camping	
+way	57011290	43.7937417	-1.2939009	Landes Azur				hotel	155	40140	Rue Henri Goalard	
+way	815948022	43.7964253	-1.3170008	Camping Pesson				hotel	921	40140	Route d'Azur	
+way	1095136366	43.7845494	-1.3032937	Camping Le Martin Pêcheur				hotel				
+way	1095136367	43.7829442	-1.3036364	Azurivage				hotel	720	40140	Route des Campings	
+relation	117271			Bahus-Soubiran	8	40320	40022					
+way	1360090434	43.6728272	-0.3528221	Arènes de Bahus-Soubiran				stadium				
+relation	117252			Bascons	8	40090	40025					
+node	2529344873	43.8453453	-0.4352996	Musée de la course landaise				museum				
+way	363145654	43.8215160	-0.4198099	Arènes Jean de Lahourtique				stadium				
+way	363145842	43.8216062	-0.4182342	Boulangerie Au Sucré Salé				bakery	589		Rue du Dr Dupouy	
+way	797204960	43.8503489	-0.4238671	Arènes du Quartier de Bostens				stadium				
+relation	75953			Bas-Mauco	8	40500	40026					
+way	454536944	43.7938049	-0.5582860	Alios Hôtel				hotel				
+relation	75900			Bégaar	8	40400	40031					
+node	4926334522	43.8278269	-0.8339327	Didier Bourdil				bakery				
+way	1115301167	43.8251570	-0.8562903	Arènes de Bégaar				stadium		40400	Chemin des Arènes	
+relation	2114464			Belhade	8	40410	40032					
+node	4608158209	44.3773220	-0.7006584	Château de Rochefort-Lavie				museum				
+relation	116820			Bélus	8	40300	40034					
+way	250531554	43.5903492	-1.1054931	Château de Gardera				museum				
+way	836115418	43.6041947	-1.1286029	Camping La Comtesse				hotel				
+relation	116825			Bénesse-lès-Dax	8	40180	40035					
+node	7645837333	43.6448802	-1.0455201	Atelier du Moulin				bakery				
+node	9597692618	43.6418222	-1.0380180	Théâtre de verdure				theatre		40180		
+relation	116819			Bénesse-Maremne	8	40230	40036					
+node	9642584069	43.6269540	-1.3725453	Le Bouchon de Maremne				wine_shop				
+node	9790535387	43.6334600	-1.3609337	Boulangerie Pâtisserie Patsy				bakery				
+node	9952647468	43.6275186	-1.3720438	La boulang’Drive				bakery				
+node	12471333155	43.6331421	-1.3611029	La Mitchuterie				bakery				
+way	881105508	43.6285073	-1.3717977	Motel des Landes				hotel				
+relation	1548011			Beyries	8	40700	40041					
+node	11898075969	43.5710732	-0.6367433	Refuge pèlerins				hotel				
+way	427045287	43.5629106	-0.6520841	Château de Beyries				museum				
+relation	76251			Bias	8	40170	40043					
+node	2242303400	44.1455516	-1.2190151	Marché de Bias				market		40170	Route de Lespecier	
+way	138469974	44.1439345	-1.2393900	Camping Le Tatiou				hotel				
+way	149171736	44.1455593	-1.2432576	Arènes				stadium				
+way	150367607	44.1353391	-1.2347806	Camping à la ferme Maia				hotel	1247	40170	Route de Jouanon	
+relation	76034			Biaudos	8	40390	40044					
+node	11900993196	43.5500698	-1.3041490	Marché de Biaudos				market		40390	Route du Bourg	
+relation	76227			Biscarrosse	8	40600	40046					
+node	618273390	44.3955112	-1.1665737	Le Renoir				cinema	43	40600	Rue Jules Ferry	
+node	618382358	44.4481353	-1.2533017	L'Oceana				nightclub	46	40600	Rue du Grand Vivier	
+node	870714529	44.4319685	-1.1561221	La Ferme d'En Chon				hotel				
+node	870800995	44.4407565	-1.1916952	La Caravelle				hotel				
+node	895876782	44.3996155	-1.1651713	Du Pin				bakery	195		Avenue de la République	
+node	1413887518	44.4558420	-1.2018170	Slow Village Biscarrosse Lac				hotel				
+node	1423018865	44.4448249	-1.2521492	Lou Pan d'Aqui				bakery	480	40600	Avenue de la Plage	
+node	1508590127	44.3893856	-1.1824169	Musée de l'Hydraviation				museum	332	40600	Avenue Louis Bréguet	
+node	1508590129	44.3891659	-1.1809553	Musée des Traditions				museum	216	40600	Avenue Louis Bréguet	
+node	1846704594	44.3949900	-1.1690524	Château de Montbron				museum				
+node	2429827509	44.4348477	-1.1480613	Aire naturelle de camping Lafargue Duport				hotel	1674	40600	Chemin de Mayotte	
+node	3855118760	44.4298116	-1.1746816	Hôtel CÔTE & LAC				hotel				
+node	3855118769	44.4089087	-1.1595660	La Toque cuivrée				bakery	126	40600	Route de Bordeaux	
+node	4606895957	44.3947566	-1.1652674	La pigne des pins				bakery	150		Rue Jules Ferry	
+node	4608163863	44.4075372	-1.1603592	Le 40				bakery	1168		Avenue de la République	
+node	5129351336	44.4400079	-1.1407005	Aire naturelle de camping Le Frézat				hotel	2583	40600	Chemin de Mayotte	
+node	5614143134	44.4434877	-1.2496940	L'Atelier by Lou Pan d'Aqui				bakery				
+node	5825837339	44.4475186	-1.2537171	Surf Museum				museum				
+node	7315975774	44.4446968	-1.2533051	L'Igloo du Sud				ice_cream				
+node	7316000888	44.4445560	-1.2535760	Chez Coco				ice_cream				
+node	7864694078	44.3959479	-1.1646296	Atlantide				hotel				
+node	8158244366	44.4078209	-1.1607179	La Mie Câline				bakery	1187		Avenue de la République	
+node	8339020976	44.4581381	-1.2544523	Le Vivier				beach				
+node	8659145711	44.3933041	-1.1674455	Marché de Biscarrosse ville				market		40600	Place du Marché	
+node	8659159556	44.4448384	-1.2507076	Marché de Biscarrosse plage				market		40600	Place Georges Dufau	
+node	9709370896	44.4050744	-1.1618170	Pâtisserie Peyrat				bakery	860	40600	Avenue de la République	
+node	9817283805	44.4444291	-1.2511788	Marché saisonnier de Biscarrosse plage				market		40600	Place Georges Dufau	
+node	9857625023	44.4414946	-1.2434776	Jardins de l'océan				hotel				
+node	9857632844	44.4518042	-1.2385210	La Forestière				hotel				
+node	10199752804	44.3925116	-1.1681879	L'Arcanson				theatre	61	40600	Rue du Lieutenant de Vaisseau Paris	
+node	12736140341	44.4442537	-1.2526933	Henriette et Olga				ice_cream	240	40600	Avenue de la Plage	
+way	73438544	44.4308690	-1.1716473	Camping de Navarrosse				hotel	712	40600	Chemin de Navarrosse	
+way	77006488	44.4597193	-1.2403370	Camping Le Vivier				hotel	681	40600	Rue du Tit	
+way	127813134	44.4623912	-1.1314445	arena				theatre				
+way	128428940	44.4384529	-1.2445107	Camping Plage Sud				hotel	230	40600	Rue des Bécasses	
+way	231613914	44.4612999	-1.1283473	Camping La Rive				hotel	6523	40600	Route de la Rive	
+way	300430653	44.4339597	-1.1318976	Aire naturelle de camping Les Bruyères				hotel	3725	40600	Route de Bordeaux	
+way	358903420	44.4565174	-1.2384071	Village de vacances "La Jaougue Soule"				hotel	370	40600	Rue du Tit	
+way	366784300	44.4369144	-1.1569115	Mayotte Vacances				hotel	368	40600	Chemin des Roseaux	
+way	426821300	44.3927059	-1.1687834	Hype Hotel				hotel	40	40600	Rue du Lieutenant de Vaisseau Paris	
+way	467443849	44.4274621	-1.1586961	Le Bimbo				hotel	176	40600	Chemin de Bimbo	
+way	467444646	44.4295282	-1.1587009	Les Fontaines de Nava				hotel	540	40600	Chemin de Bimbo	
+way	467451571	44.4258869	-1.1598963	Cantalaoude				hotel	172	40600	Chemin de Bimbo	
+way	467452180	44.4296017	-1.1557930	En Chon Les Pins				hotel	600	40600	Chemin d'En Chon	
+way	467454805	44.4296195	-1.1641448	Les Écureuils				hotel	646	40600	Chemin de Navarrosse	
+way	467457013	44.4640619	-1.1979605	Maguide				hotel	870	40600	Chemin de Maguide	
+way	472685520	44.3949640	-1.1621710	Parc Marie-Blanche Campillo-Mercader				park				
+relation	14423552	44.4297815	-1.1630245	Lou Galip				hotel	710	40600	Chemin de Navarrosse	
+way	607882934	44.3906908	-1.1602865	Le fournil de l'océan				bakery	619		Avenue du Maréchal Lyautey	
+way	720178151	44.4043550	-1.1493420	Camping Les Petits Ecureuils				hotel	254	40600	Chemin du Crastail	
+relation	16381466	44.4442947	-1.2559722	Grand Hôtel de la Plage				hotel	2	40600	Avenue de la Plage	
+relation	164072			Bostens	8	40090	40050					
+node	8441651339	43.9766751	-0.3767940	Parc Naturel Urbain Les Neuf Fontaines				park		40090		Airial Larousse
+node	8441651342	43.9790334	-0.3757581	Gîte pèlerin de Bostens				hotel				
+relation	164071			Bougue	8	40090	40051					
+node	8441625734	43.8908312	-0.3896790	Parc Naturel Urbain Mottes Castrales de Castets				park		40090	Castets	
+way	797202395	43.8887187	-0.3881914	Arènes Jean Fondeviole				stadium			Avenue de l'Armagnac	
+way	1385581165	43.8924030	-0.3889456	Parc Naturel Urbain Mottes Castrales de Castets				park		40090		Castet
+relation	76099			Brassempouy	8	40330	40054					
+way	327810486	43.6343952	-0.6935033	Préhistosite de Brassempouy				museum				
+way	1038758749	43.6343952	-0.6933257	ArchéoParc				park		40330		
+relation	1966738			Brocas	8	40420	40056					
+node	2250387848	44.0444707	-0.5356492	Marché de Brocas				market		40420	Place Robert Bézos	
+node	3206012196	44.0419357	-0.5422970	Camping municipal de l'Étang				hotel	40	40420	Rue de la Sablière	
+node	11886291898	44.0423389	-0.5423133	aire naturelle l'Etang des Forges				park		40420	Rue de l'Étang	
+way	209277132	44.0455721	-0.5345548	Château d'Aon				museum				
+way	209277154	44.0440858	-0.5312424	Hôtel de la Gare				hotel				
+way	209277261	44.0427044	-0.5410235	Musée des Forges				museum				
+way	355774106	44.0449326	-0.5445361	Arènes de Brocas				stadium				
+relation	1374450			Buanes	8	40320	40057					
+way	394391902	43.6996826	-0.4237665	Camping Barthon				hotel				
+relation	76063			Cagnotte	8	40300	40059					
+node	5208230921	43.5939388	-1.0680870	Refuge Pèlerin St Jaques				hotel				
+node	10911070383	43.6037647	-1.0835427	Musée du fruit				museum	157 bis		Route de Lesablère	
+relation	75932			Campagne	8	40090	40061					
+node	6447263785	43.8656476	-0.6398331	La baguette de Campagne				bakery	50		Route de Saint-Martin-d'Oney	
+relation	123663			Campet-et-Lamolère	8	40090	40062					
+node	4892038809	43.9183700	-0.6256253	Château de Campet				museum				
+relation	75896			Candresse	8	40180	40063					
+way	625525002	43.7140206	-0.9772441	Place du Presbytère				park				
+relation	75975			Capbreton	8	40130	40065					
+node	2182534880	43.6489829	-1.4430761	La Boulangerie des Plages				bakery		40130	Avenue du Maréchal de Lattre de Tassigny	
+node	2417632247	43.6392687	-1.4314720	Des idées gourmandes				bakery	6		Allées Marines	
+node	2417680217	43.6496469	-1.4459659	Plage du Prévent				beach				
+node	2417680226	43.6370697	-1.4497843	Plage des Océanides				beach				
+node	2417680230	43.6417672	-1.4475108	Plage de la Piste				beach				
+node	2417680233	43.6457966	-1.4456762	Plage du Santocha				beach				
+node	2418131833	43.6573900	-1.4460178	Plage de Notre-Dame				beach				
+node	2419203614	43.6501349	-1.4335998	Boulangerie du Port Copaline				bakery	5	40130	Avenue Maurice Martin	
+node	2421332389	43.6542225	-1.4423340	Hôtel Océan				hotel	85	40130	Avenue Georges Pompidou	
+node	2421338651	43.6544328	-1.4431596	Cap Glace				ice_cream		40130	Avenue Georges Pompidou	
+node	2421359818	43.6537305	-1.4448636	Izots Glacier				ice_cream				
+node	2425283847	43.6440143	-1.4304176	Nicolas Serrano				bakery	15	40130	Boulevard du Docteur Junqua	
+node	3024467934	43.6377298	-1.4258554	Au Crousti Pain				bakery	6	40130	Rue des Cyprès	
+node	3064180245	43.6408585	-1.4313258	Lucas				bakery		40130	Rue du Général de Gaulle	
+node	5690822333	43.6544539	-1.4434319	Xampi Artisan glacier Capbreton				ice_cream	2	40130	Rue de Madrid	
+node	5802462357	43.6430130	-1.4328604	Christelle				ice_cream				
+node	5802462553	43.6406017	-1.4315293	Hôtel le Balcon				hotel		40130	Place de l'Hôtel de Ville	
+node	5802462554	43.6410360	-1.4316560	B. Casano				bakery				
+node	7907663096	43.6532349	-1.4405593	Du Pain sur la Planche				bakery	110	40130	Rue des Pêcheurs	
+node	7908274731	43.6543693	-1.4428085	Christelle Glaces				ice_cream				
+node	7908280022	43.6535670	-1.4449264	Izots Glacier				ice_cream		40130		
+node	8294002175	43.6403157	-1.4300117	La Pergola				hotel	1	40130	Rue Depoge	
+node	8294003460	43.6485073	-1.4311619	Bleu Soleil				hotel	31	40130	Avenue du Maréchal Leclerc	
+node	8363739412	43.6541482	-1.4446979	Le Jardin des Anges				bakery		40130	Boulevard François Mitterrand	
+node	8364625026	43.6439498	-1.4320566	Le Délice de Clara				bakery	6	40130	Boulevard du Dr Junqua	
+node	9749058417	43.6384936	-1.4305577	Les halles du Marché				market		40130	Rue Esby	
+node	9805985829	43.6543790	-1.4430147	Pépé				ice_cream		40130	Avenue Georges Pompidou	
+node	9806275634	43.6542799	-1.4446284	Les Délices de l’estacade				ice_cream		40130	Boulevard François Mitterrand	
+node	9814946709	43.6537974	-1.4411548	Cave des Vignerons de Tursan				wine_shop	75	40130	Avenue Georges Pompidou	
+node	9858265470	43.6322161	-1.4299966	Boulangerie des Pins				bakery				
+node	9874160589	43.6409406	-1.4316966	Maison Pirouette				ice_cream	66	40130	Rue du Général de Gaulle	
+node	13013274679	43.6408993	-1.4312995	Le Coconuts				ice_cream				
+node	13015747414	43.6432828	-1.4326259	La Glace aux Fruits				ice_cream				
+node	13569105823	43.6422855	-1.4317107	Sable Chaud Pâtisserie créative				bakery	6	40130	Rue des Écoles	
+way	61031557	43.6233832	-1.4408247	La Pointe Siblu				hotel	Quartier La Pointe	40130	Quartier la Pointe	
+way	129038501	43.6496650	-1.4450776	Baya Hôtel et Spa				hotel	85	40130	Avenue du Maréchal de Lattre de Tassigny	
+way	129039126	43.6489715	-1.4361430	Hôtel du Cap				hotel	29	40130	Avenue Georges Pompidou	
+way	129043709	43.6214385	-1.4404276	Scène extérieure				theatre				
+way	129051336	43.6403560	-1.4319505	Le Rio				cinema		40130	Allées Marines	
+way	129054000	43.6479900	-1.4275290	Boulangerie des Cigales				bakery	55		Boulevard des Cigales	
+way	129054367	43.6414075	-1.4322910	Maison de l'Oralité et du Patrimoine				museum	54	40130	Rue du Général de Gaulle	
+way	129054691	43.6537655	-1.4439350	La Baïne				hotel	4	40130	Rue de Madrid	
+way	136163320	43.6518691	-1.4359852	Port de Capbreton				museum				
+way	148667396	43.6310242	-1.4267270	Arènes				stadium				
+way	148667415	43.6302491	-1.4350273	La Civelle				hotel	15	40130	Rue des Biches	
+way	233344667	43.6516532	-1.4460074	Plage Centrale				beach				
+way	233772796	43.6539206	-1.4400834	Marché aux poissons				market		40130	Avenue Georges Pompidou	
+way	301878863	43.6512927	-1.4351372	Port de Capbreton				museum				
+way	302170943	43.6400463	-1.4329520	Jardin public				park				
+way	438163145	43.6541136	-1.4279801	GCU Capbreton				hotel	7	44130	Rue des Campeurs	
+way	512624248	43.6308768	-1.4466883	Camping André Trigano Domaine de Fierbois				hotel		40130	Parc de Fierbois	
+way	692733308	43.6524383	-1.4288402	Bourret				hotel				
+way	873110223	43.6384867	-1.4306956	Marché de Capbreton				market		40130	Allées Marines	
+way	892677481	43.6397088	-1.4316373	Square Mouloudji				park				
+way	898020049	43.6413632	-1.4327152	Jardin de la MOP				park				
+way	1084119434	43.6503845	-1.4368973	Parc du mini golf				park				
+relation	75908			Carcen-Ponson	8	40400	40067					
+way	110298115	43.8457950	-0.8031450	Arènes de Ponson				stadium				
+relation	1376151			Cassen	8	40380	40068					
+node	8408864000	43.7615640	-0.8652695	Camping La ferme Bizençon				hotel				
+way	1167100390	43.7610165	-0.8593036	Chez Marie				bakery	87	40380	Route de Laouga	
+relation	1552441			Castaignos-Souslens	8	40700	40069					
+node	11123657623	43.5905552	-0.6512122	Boulangerie pâtisserie				bakery				
+relation	116833			Castelnau-Chalosse	8	40360	40071					
+node	5825921908	43.6649185	-0.8449093	Maison de la Vannerie				museum				
+relation	75866			Castets	8	40260	40075					
+node	4502601917	43.8817390	-1.1451495	Cinéma Le Kursaal				cinema				
+node	7388369439	43.8814128	-1.1483815	Patisserie boulangerie Lafargue				bakery				
+node	7388375744	43.8822699	-1.1471942	La Linxoise				bakery				
+node	7744123541	43.8831820	-1.1470794	Le Pain d'Ici				bakery				
+node	8647489207	43.8823416	-1.1473184	Marché de Castets				market		40260		Place Pierre Barrère
+way	232253481	43.8709440	-1.1377060	Hôtel Les Bruyères				hotel				
+way	1221039140	43.8704149	-1.1364262	greet hotel Castets Coeur des Landes				hotel				
+relation	116828			Cauneille	8	40300	40077					
+node	7930873074	43.5478425	-1.0532858	Les Chemins du Pain				bakery	50	40300	Chemin de la Briqueterie	
+way	178315042	43.5678331	-1.0782459	Domaine du Pourtaou et de la Gloriette (maison de Jean Rameau)				museum				
+relation	1376247			Caupenne	8	40250	40078					
+way	460026795	43.6837118	-0.7470876	Château de Caupenne				museum				
+relation	164061			Cazères-sur-l'Adour	8	40270	40080					
+node	8489313467	43.7592172	-0.3137532	Chip La Mie				bakery	266	40270	Rue Georges Randé	
+way	933901007	43.7618188	-0.3150887	Parc de la Mairie				park				
+way	1133451723	43.7553016	-0.3204341	Stade du Tremblant				stadium				
+relation	1377272			Clermont	8	40180	40084					
+node	5878560625	43.6521061	-0.8998497	Camping à la ferme Lagareste				hotel				
+node	12729693181	43.6614193	-0.9009841	Aux Grains de la Ferme				bakery	700	40180	Route de Leborde	
+relation	123664			Commensacq	8	40210	40085					
+node	12078680772	44.2180400	-0.8355836	Camping Baradis				hotel				
+way	1280573538	44.1996657	-0.8108158	Base de loisirs de Mexico				park				
+relation	74510			Créon-d'Armagnac	8	40240	40087					
+node	13392427413	43.9935299	-0.1024081	Boulangerie Chez Lartigue				bakery		40240		
+relation	75879			Dax	8	40100	40088					
+node	2980890333	43.7089185	-1.0541349	L'atelier du moulin				bakery	12	40100	Rue Saint-Vincent	
+node	2981108333	43.7111050	-1.0571960	Ibis Styles Dax Centre				hotel	4	40100	Avenue Eugène Milliès-Lacroix	
+node	4716175189	43.7093998	-1.0557053	Chez Jules				bakery	2		Place Camille Bouvet	
+node	4716180289	43.7088835	-1.0533953	La Mie Câline				bakery	34		Rue Saint-Vincent	
+node	4722262590	43.6919442	-1.0643524	Musée de l'ALAT et de l'hélicoptère				museum	58		Avenue de l'Aérodrome	
+node	4892454922	43.7010280	-1.0492641	Domaine du Sarrat				museum				
+node	5223344876	43.7095440	-1.0530232	Musée Georgette Dupouy				museum		40100	Passage du Présidial	
+node	5223344896	43.7105638	-1.0538641	Musée de Borda				museum	11 bis		Rue des Carmes	
+node	5279948606	43.6915271	-1.0509124	Marie Blachère				bakery				
+node	6045977520	43.6882982	-1.0392701	Camping à la ferme l'Orée du Bois				hotel	20		Route des Chasseurs	
+node	6793911649	43.7062440	-1.0403699	L'épi gaulois				bakery	192		Avenue Georges Clemenceau	
+node	6982919841	43.7088143	-1.0508903	L'Osasuna				nightclub	28	40100	Rue Saint-Pierre	
+node	7093319781	43.7109109	-1.0537240	Spécialité Madeleines de Dax				bakery	6	40100	Rue de la Fontaine Chaude	
+node	7137613317	43.6969092	-1.0677016	La Ronde des Pains				bakery	78		Route de Tercis	
+node	7141496039	43.7051340	-1.0606769	Le Pignon Landais				bakery	3		Avenue de la République	
+node	7639797186	43.7088957	-1.0506950	Boulangerie Pâtisserie Duval				bakery	25		Rue Saint-Pierre	
+node	7645729407	43.6949513	-1.0515359	Boulangerie - Pâtisserie de l'Océan				bakery	30	40100	Rue Joseph de Laurens	
+node	7997209143	43.7195344	-1.0524225	Gare O Toqué				bakery	180	40100	Avenue Saint-Vincent de Paul	
+node	8361694443	43.7108799	-1.0535368	Les intrépides				bakery	14	40100	Rue de la Fontaine-Chaude	
+node	8361694444	43.7108661	-1.0534779	Le pastis d'Amélie				bakery	16		Rue de la Fontaine Chaude	
+node	8361694446	43.7110447	-1.0531881	Madeleines Lamothe				bakery	8		Place de la Fontaine Chaude	
+node	8365047639	43.7090147	-1.0471210	Le Relais				hotel	30	40100	Rue de la Croix-Blanche	
+node	8408640912	43.7088866	-1.0511736	Les tourtières de Dax				bakery	15		Rue Saint-Pierre	
+node	8408853110	43.7134489	-1.0558839	Mille et une saveurs				bakery		40100	Place Maréchal Joffre	
+node	8409089033	43.7059147	-1.0356701	Leny's				bakery	13		Route de Montfort	
+node	8411216083	43.7047966	-1.0526707	Boulangerie Cho				bakery	2	40100	Rue Charles Despiau	
+node	8575079196	43.7104601	-1.0504503	Le Duplex				nightclub		40100	Cours Pasteur	
+node	8575215589	43.7068247	-1.0521428	Le Rich club				nightclub		40100	Rue Saint-Eutrope	
+node	11431881589	43.7109659	-1.0532801	Les cookies de Mathilde				bakery	19	40100	Rue de la Fontaine Chaude	
+node	11602517668	43.7023373	-1.0580017	Hôtel Jean le Bon				hotel	12-14	40100	Rue Jean le Bon	
+node	11602894621	43.7111417	-1.0525423	Hôtel Le Vascon				hotel	15	40100	Place de la Fontaine Chaude	
+node	11618365493	43.7076113	-1.0507229	Hôtel thermotel				hotel	3-5	40100	Cours du Maréchal Joffre	
+node	11893879316	43.7086342	-1.0483774	The Originals Les Thermes de l'Avenue				hotel	17 - 19	40100	Avenue Georges Clemenceau	
+node	11895051769	43.7110091	-1.0571275	Hôtel Miradour				hotel	4	40100	Avenue Eugène Milliès-Lacroix	
+node	12238166437	43.7080137	-1.0530198	Marché du dimanche				market		40100	Place Goussebaire Dupin	
+node	13285363716	43.7089016	-1.0535970	Le pain d'ici				bakery	28		Rue Saint-Vincent	
+node	13830494166	43.7091973	-1.0532871	Canelé Dax				bakery	15		Rue de Borda	
+way	146744647	43.7138465	-1.0555355	Le Grand Club				cinema	11	40100	Avenue du Sablar	
+way	146744685	43.7113245	-1.0548475	Hôtel Spa Le Splendid				hotel	2	40100	Cours de Verdun	
+way	146756329	43.7216170	-1.0504020	Résidence Orfea Dax				hotel		40990	Avenue de la Liberté	
+way	146760111	43.7080462	-1.0538727	Les Halles de Dax				market		40100	Place Roger Ducos	
+way	146763847	43.7086975	-1.0567290	Le Tuc d'Éauze				hotel	9	40100	Rue du Tuc-d'Éauze	
+way	146763992	43.7092648	-1.0488482	Hôtel résidence les écureuils				hotel	7	40100	Rue de la Croix-Blanche	
+way	146765112	43.7129335	-1.0500550	Arènes de Dax				stadium	1		Boulevard Paul Lasaosa	
+relation	1980825	43.7113480	-1.0525695	Hôtel Sarrailh				hotel	11	40100	Place de la Fontaine Chaude	
+way	146767415	43.6810610	-1.0940065	Domaine de l'Esperon				hotel	260	40100	Route de Tercis	
+way	146768186	43.7104730	-1.0486140	Grand Hôtel				hotel	1	40100	Rue de la Source	
+way	146768427	43.7104370	-1.0553970	Atrium				theatre		40100	Cours Maréchal Foch	
+way	147857935	43.7003198	-1.0487207	Parc du Sarrat				park		40100	Rue du Sel Gemme	
+way	171452559	43.7125243	-1.0512922	Parc Théodore Denis				park				
+way	171452562	43.7078566	-1.0520133	Square Max Moras				park				
+way	171452568	43.7092799	-1.0501859	Place des Salines				park				
+way	339870796	43.7059580	-1.0714152	Camping Le Bascat				hotel			Rue de Jouandin	
+way	771416442	43.6917737	-1.0753377	Parc de Mantes				park				
+way	797213274	43.7121878	-1.0458600	Stade Maurice Boyau				stadium				
+way	863507629	43.7105069	-1.0581721	Jardin de la potinière				park	19	40100	Avenue Eugène Milliès-Lacroix	
+way	967346289	43.7080299	-1.0532972	Carreau des halles				market		40100	Rue de la Halle	
+way	1010046973	43.7080723	-1.0535507	Lucas				bakery		40100	Place Roger Ducos	
+way	1018606859	43.7112693	-1.0726349	Les Chênes				hotel			Allée du Bois de Boulogne	
+way	1137249875	43.7109984	-1.0579347	Jardin de la Potinière				park				
+way	1137878276	43.7045047	-1.0380390	Le Bigbang				music_venue				
+way	1320107100	43.7080597	-1.0529196	Marché du samedi				market		40100	Carreau des Halles	
+way	1490476734	43.7033687	-1.0815491	Bois de Boulogne				park				
+relation	117269			Doazit	8	40700	40089					
+node	8482371958	43.6911457	-0.6458740	Boulangerie Épicerie Billaud				bakery				
+node	9788359559	43.6916572	-0.6509699	Les Gâteaux d'Emma				bakery				
+way	928445045	43.6902293	-0.6430926	Arènes de Doazit				stadium				
+relation	1379852			Duhort-Bachen	8	40800	40091					
+node	4608158205	43.7192122	-0.3020068	Château de Bachen				museum				
+way	223374153	43.7234916	-0.3221707	Arènes de Duhort-Bachen				stadium				
+way	392813510	43.7217320	-0.3286025	Château du Souilh				museum				
+way	392814352	43.7265906	-0.3409704	Château du Lau				museum				
+relation	74498			Escalans	8	40310	40093					
+way	1416528903	43.9833730	0.0336768	Château de Caumale				museum				
+relation	1552437			Escource	8	40210	40094					
+node	8532201393	44.1454252	-0.9672808	Bouheben				bakery	26	40210	Ancienne Route RN10	
+relation	1966748			Estibeaux	8	40290	40095					
+way	674505566	43.6000887	-0.9077213	Arènes Cantegrit				stadium				
+relation	117282			Eugénie-les-Bains	8	40320	40097					
+node	8021902378	43.6974496	-0.3774501	La Maison Rose				hotel	234	40320	Rue René Vielle	
+node	8021914290	43.6960106	-0.3804583	Les Prés d'Eugénie				hotel	334	40320	Rue René Vielle	
+node	8021950064	43.7002207	-0.3814949	Le Clos Nicolas				hotel	475	40320	Route de Nicolas	
+node	8032603410	43.6971782	-0.3768578	Maison Decerf				bakery	61	40320	Rue René Vielle	
+node	13361804949	43.6943164	-0.3749149	Musée Gaston Larrieu				museum				
+way	394406759	43.6968110	-0.3770796	Chez Léonie				hotel	113	40320	Rue René Vielle	
+way	394626251	43.6910739	-0.3721556	Camping des Sources				hotel	350	40320	Route du Mouliot	
+way	974102658	43.6957131	-0.3770169	Arènes d'Eugénie-les-Bains				stadium				
+relation	117281			Fargues	8	40500	40099					
+node	12731827912	43.7281078	-0.4749070	Aux Grains de la Ferme				bakery				
+relation	1379931			Le Frêche	8	40190	40100					
+way	480835932	43.9109961	-0.2651994	Maison Forte de Tampouy				museum	1050		Chemin du Pont de l'Île	
+relation	74505			Gabarret	8	40310	40102					
+node	4946186286	43.9858746	0.0088727	CM Patîsserie				bakery	51		Avenue du 21 Avril 1944	
+relation	2419112	43.9877795	0.0088765	Arènes de Gabarret				theatre				
+relation	19369165	43.9832871	0.0160463	La Chêneraie				hotel	454	40310	Avenue de la Chêneraie	
+relation	164055			Gaillères	8	40090	40103					
+way	448339171	43.9412983	-0.3726744	Au Cours des Landes				hotel				
+relation	1377356			Gamarde-les-Bains	8	40380	40104					
+node	4596326292	43.7327387	-0.8740032	Lespiauc Héléna				bakery				
+node	4597192612	43.7327294	-0.8732478	L'Auberge				hotel				
+node	8479318755	43.7333830	-0.8744257	Marché de Gamarde-les-Bains				market				
+way	797217556	43.7341070	-0.8737047	Arènes de Gamarde-les-Bains				stadium				
+relation	1782749			Garein	8	40420	40105					
+node	8655267855	44.0463849	-0.6514514	Marché de Garein				market				
+node	12650701844	44.0468078	-0.6524435	La Pause Garinoise				bakery				
+way	231081112	44.0460066	-0.6517683	Graine de Forêt - Centre de découverte d ela forêt des Landes				museum				
+relation	76254			Gastes	8	40160	40108					
+node	8659078894	44.3289476	-1.1482763	Marché saisonnier de Gastes				market		40160	Place des Commerces	
+node	8741770248	44.3262027	-1.1469305	Marché de Gastes				market		40160	Place des Commerces	
+way	303353636	44.3139558	-1.1720701	Siblu La Réserve				hotel	1229	40160	Avenue Félix Ducournau	
+way	465754963	44.3284237	-1.1449081	Les Prés Verts				hotel	657	40160	Avenue du Lac	
+way	465762572	44.3170879	-1.1377989	Les Echasses				hotel	193	40160	Rue de Bernadon	
+way	643198187	44.3131319	-1.1702968	Scène de spectacle				theatre				
+relation	1377353			Gaujacq	8	40330	40109					
+relation	1625429	43.6327120	-0.7596305	Château de Sourdis				museum				
+way	135153286	43.6278028	-0.7539503	Autruches de Chalosse Ferme du Houron				park				
+way	135153287	43.6277441	-0.7523111	Autruches de Chalosse Ferme du Houron				park				
+relation	117258			Geaune	8	40320	40110					
+node	8570885556	43.6378237	-0.3822703	Cave des Vignerons de Tursan				wine_shop	30	40320	Rue Saint-Jean	
+node	9341072323	43.6404154	-0.3779224	Marché de Geaune				market		40320	Place de l'Hôtel de Ville	
+node	10219908305	43.6405712	-0.3785558	Boulangerie Ducousso				bakery	24		Place de l'Hôtel de Ville	
+way	412448402	43.6358000	-0.3811926	Camping municipal				hotel	11	40320	Route de Clèdes	
+way	1117415152	43.6398815	-0.3797136	Jardin Médiéval				park				
+relation	116832			Goos	8	40180	40113					
+node	7908170663	43.7295367	-0.8996040	Boulangerie Pâtisserie Cadillon				bakery	55		Rue du Bourg	
+relation	117264			Grenade-sur-l'Adour	8	40270	40117					
+node	2098517107	43.7729572	-0.4287075	L'Amour du Pain				bakery	43	40270	Rue René Vielle	
+node	5825898223	43.7735786	-0.4306251	Pavillon de la Résistance et de la Déportation				museum				
+node	5825898224	43.7735292	-0.4314795	Petit Musée de l'Histoire Landaise				museum				
+node	5825898225	43.7725080	-0.4299800	Exposition Monseigneur Cassaigne				museum				
+node	8655055909	43.7726260	-0.4282740	Marché de Grenade-Sur-Adour				market		40270	Place des Tilleuls	
+node	9571370275	43.7726508	-0.4274230	Le Fournil Gourmand				bakery	38	40270	Rue René Vielle	
+node	13086474198	43.7728525	-0.4357226	Aire de Camping - Camping-Car Park				hotel	5		Rue Pierre de Coubertin	
+way	261096984	43.7810765	-0.4343400	La Marquèze - Patisseries				bakery				
+relation	76061			Habas	8	40290	40118					
+node	7966202375	43.5717282	-0.9307589	Boulangerie Pâtisserie Au fournil des filles				bakery	254	40290	Rue Centrale	
+node	13677306296	43.5715181	-0.9307626	Marché de Habas				market				
+way	1459266483	43.5713201	-0.9297769	La Sansglutenerie				bakery	167	40290	Rue Centrale	
+relation	76109			Hagetmau	8	40700	40119					
+node	8408703943	43.6533689	-0.5941974	Coudroy				bakery	164	40700	Rue Thiers	
+node	8579457494	43.6558250	-0.5920517	Marché de Hagetmau				market		40700	Rue Carnot	
+node	8834953963	43.6559305	-0.5920816	Cinéma Aquitaine				cinema	274	40700	Rue Carnot	
+node	8887903203	43.6587989	-0.6010742	Boulangerie Delpech				bakery	65	40700	Rue Saint-Girons	
+node	9675125774	43.6562763	-0.5946164	Boulangerie Pâtisserie Burgaudeau				bakery	191		Rue Pascal Duprat	
+node	9675127523	43.6555839	-0.5936055	Oh mon gâteau				bakery	81		Rue du Docteur Larquier	
+node	10769626618	43.6410199	-0.6193841	Boulangerie Boucheres				bakery			Z.I Poids Lourds Sud, Rocade Sud,	
+node	10769633073	43.6551204	-0.5924582	Maison Larrezet				bakery	18		Rue Victor Hugo	
+node	11173814812	43.6384397	-0.6324759	Les Lacs d'Halco				hotel			Route de Cazalis	
+way	638674869	43.6525975	-0.5918147	Arènes d'Hagetmau				stadium				
+way	881069935	43.6570110	-0.5909692	Jardins de Turré				park				
+relation	76044			Hastingues	8	40300	40120					
+node	7006212785	43.5411951	-1.1321568	Camping à la ferme - Ferme Lafond - Camping d’ilot				hotel				
+way	250016053	43.5272425	-1.1217875	Abbaye d'Arthous				museum				
+relation	75954			Haut-Mauco	8	40280	40122					
+way	1102384223	43.8240074	-0.5555229	Arènes				stadium				
+relation	75877			Herm	8	40990	40123					
+way	147453776	43.8200445	-1.1821340	Hôtel La Bergerie				hotel	150	40990	Chemin de la Bergerie	
+way	330047532	43.8234989	-1.1500665	Camping du Toy				hotel	1284		Route des Carroues	
+relation	76064			Heugas	8	40180	40125					
+node	8504040144	43.6439011	-1.0786111	Boulangerie Mouveaux				bakery	31		Route de Benesse	
+relation	965069			Hinx	8	40180	40126					
+node	7402096286	43.7016361	-0.9257638	Boulangerie Dassié				bakery	44	40180	Rte de Poyartin	
+node	8479316915	43.7023829	-0.9277840	Marché de Hinx				market			Place des arènes	
+way	144510299	43.7020812	-0.9276493	Arènes				stadium				
+way	144694545	43.7067355	-0.9299185	Château de Castéra				museum				
+relation	76191			Hontanx	8	40190	40127					
+way	1130661067	43.8246030	-0.2709614	Château d'Aon				museum				
+relation	116818			Josse	8	40230	40129					
+node	9838713219	43.6400588	-1.2353081	La boulange de Josse				bakery				
+relation	1379935			Labastide-d'Armagnac	8	40240	40131					
+node	3451005688	43.9690286	-0.1855476	L'Artisan Boulanger				bakery		40240	Place des Ormeaux	
+node	4485553509	43.9411169	-0.1760846	Ecomusée de l'Armagnac				museum				
+node	13004168083	43.9701754	-0.1855297	Chez Béa				ice_cream				
+way	482498467	43.9682328	-0.1856075	Château du Prada				museum	1		Cours Maubec	
+relation	76056			Labatut	8	40300	40132					
+node	8738689075	43.5501960	-0.9996228	La Station				bakery				
+relation	75977			Labenne	8	40530	40133					
+node	4889438722	43.5961768	-1.4617550	Le Four de Laben' Océan				bakery				
+node	6631450986	43.5906715	-1.4270427	Léo Boulangerie Pâtisserie				bakery				
+node	7402534731	43.5892707	-1.4273576	La Cave des Baïnes				wine_shop				
+node	7743328805	43.5912837	-1.4265471	La Vapeur				bakery		40530		
+node	7930965833	43.5953360	-1.4259404	Marché de Labenne				market		40530	Place de la République	
+node	8007048935	43.5940999	-1.4250128	Boulangerie Martin				bakery				
+node	8007201203	43.5862138	-1.4233197	Boulangerie Pains d'Epoque				bakery	22	40530	Rue de Toulet	
+node	8293805107	43.5954280	-1.4552875	Marché saisonnier - Labenne Océan				market		40530	Route Océane	
+node	9837968302	43.5901119	-1.4280285	Marie Blachère				bakery		40530		
+way	61031459	43.5949237	-1.4590019	Camping CE RATP				hotel				
+way	177689113	43.5958755	-1.4546656	Arènes Bernard Cazaux				stadium				
+way	209670169	43.5952445	-1.4286328	Les jardins du bourg				park				
+way	219707773	43.5932908	-1.4631615	La Mer				hotel	38	40530	Avenue de la Plage	
+way	233959747	43.5975454	-1.4622578	Vagues Océanes - Le Boudigau				hotel	45	40530	Avenue de la Plage	
+way	233959748	43.6038786	-1.4559901	Les Pins Bleus				hotel		40530	Rue des Pins Bleus	
+way	233959753	43.5988052	-1.4571408	Sylvamar Camping Resort & Spa				hotel	59	40530	Avenue de l'Océan	
+way	696751951	43.5944161	-1.4565957	Sud Land				hotel	60	40530	Route de l'Océan	
+way	1299541300	43.5993225	-1.4719410	La Casita				ice_cream				
+way	1305734271	43.5957242	-1.4293942	Parcc				museum		40530	Place Darmanté	
+way	1444481944	43.5961232	-1.4615969	Les frérots				ice_cream				
+relation	75966			Labouheyre	8	40210	40134					
+node	2318325131	44.2120384	-0.9183445	Maison des Champs				bakery	110	40210	Rue de la Coopérative	
+node	3922247453	44.2118150	-0.9198297	l'abri du pelerin				hotel	17	40210	Rue Jacques Berque	
+node	8746041216	44.2125133	-0.9187383	Marché de Labouheyre				market		40210		
+node	11958119068	44.2146947	-0.9244172	Maison de la photographie des Landes				museum	36	40210	Rue Félix Arnaudin	
+node	12064768737	44.2121639	-0.9197637	Maison Des Champs				bakery				
+way	477104467	44.2118499	-0.9195319	Le Félix				cinema		40210	Place de la mairie	
+way	743452372	44.2041868	-0.9169890	Le Plan Vert				park				
+way	1337690832	44.2041674	-0.9101204	Plage de Peyre				beach				
+relation	164052			Laglorieuse	8	40090	40139					
+node	8829806559	43.8689268	-0.3996200	Parc Naturel Urbain Zones humides de Limac				park		40090	Chemin du Lavoir	
+node	12921652162	43.8676026	-0.4052025	Théatre de verdure				theatre		40090		
+relation	1376224			Lahosse	8	40250	40141					
+way	144766804	43.7196870	-0.8011778	Château du Loumaing				museum				
+relation	75874			Laluque	8	40465	40142					
+way	115546378	43.8539947	-0.9946707	Musée de la Vie Rurale en Pays Landais				museum	32		Rue du 19 Mars 1962	
+way	925523440	43.8536473	-0.9934394	Marché de Laluque				market		40465	Place Saint Jean	
+relation	117273			Larrivière-Saint-Savin	8	40270	40145					
+node	13086445040	43.7699633	-0.4287256	Maison Decerf				bakery				
+node	13319486497	43.7657971	-0.4209023	Chapelle Notre Dame du Rugby				museum		40270	Route de la Chapelle	
+way	200769923	43.7701296	-0.4279097	Arènes Jean Durrieu				stadium				
+way	246673962	43.7657934	-0.4204794	Musée de la chapelle Notre Dame du rugby				museum				
+way	933819002	43.7698941	-0.4267241	Parc de la Mairie				park		40270		
+relation	75858			Léon	8	40550	40150					
+node	1319481011	43.8754468	-1.3024588	Marché de Léon				market	5	40550	Rue de la Poste	
+node	1319481040	43.8781434	-1.3025761	La Pomme de Pain				bakery				
+node	1319481041	43.8749696	-1.3024710	Au pain quotidien				bakery	14	40550	Place du Docteur Dufau	
+node	3709895371	43.8627259	-1.2742588	Aire naturelle Petit-Jean				hotel				
+node	7425742027	43.8789603	-1.3017339	Chai Flo				wine_shop	172	40550	Avenue du Marensin	
+node	8907385620	43.8749425	-1.3026128	Centre Culturel				cinema		40550	Place du Dr Dufau	
+node	9594284960	43.8601321	-1.3196847	Théâtre de verdure				theatre				
+node	10816751697	43.8735224	-1.3042255	Pastis Navarre				bakery				
+node	10976672744	43.8759461	-1.3028961	Le pain d'ici				bakery	80	40550	Grand Rue	
+way	118338778	43.8869021	-1.3195040	Plage du Lac de Léon				beach				
+way	173904573	43.8831062	-1.3150432	Punta Lago				hotel				
+way	173904574	43.8853309	-1.3168257	Lou Puntaou				hotel				
+way	367013494	43.8565270	-1.2730472	Aire Naturelle de Camping "Au Gat"				hotel				
+relation	1373254			Lesperon	8	40260	40152					
+node	8394268695	43.9641578	-1.0953856	Maison de la Gemme				museum				
+node	8718477332	43.9702167	-1.0926000	Marché de Lesperon				market				
+way	488246582	43.9697498	-1.0940279	Les Escalandes				hotel				
+way	815730192	43.9673694	-1.1294393	Le Laha				hotel				
+way	903805341	43.9684774	-1.0532891	Lou Payou				hotel				
+way	903807730	43.9751313	-1.0543110	Hôtel Paris Madrid **				hotel				
+relation	76232			Lévignacq	8	40170	40154					
+node	5825837302	44.0051950	-1.1661982	Maison du Patrimoine de Lévignacq				museum				
+relation	75871			Linxe	8	40260	40155					
+node	2971090733	43.9220840	-1.2479710	La Linxoise				bakery	254	40260	Route de l'Océan	
+node	2985796833	43.9205960	-1.2471425	Clos 85				hotel	85	40260	Route de l'Océan	
+node	2985798433	43.9210374	-1.2474021	Laussu Boulangeries Boulang Pat Herve				bakery	135	40260	Route de l'Océan	
+node	8629402643	43.9202574	-1.2459902	Marché de Linxe				market		40260	Place de l'Église	
+way	177859579	43.9326852	-1.2552815	Camping Lila				hotel	190	40260	Route de Mixe	
+relation	76233			Lit-et-Mixe	8	40170	40157					
+node	1308026748	44.0336728	-1.2573866	CinéLit				cinema	11		Rue de la Poste	
+node	2387462096	44.0317861	-1.2560947	Boulangerie Pareau				bakery	8		Rue d'Uza	
+node	4861967855	43.9918033	-1.2769541	La Glory				hotel				
+node	4861974339	44.0277155	-1.2261987	Camping à la ferme Pellica				hotel				
+node	5825837303	44.0330264	-1.2574369	Musée Landes d'Antan				museum				
+node	7405067542	44.0308590	-1.2571152	La Ronde des Pains				bakery	163	40170	Avenue du Marensin	
+way	126505746	44.0387367	-1.3345558	Camping municipal du Cap de L'Homy				hotel	600	40170	Avenue de l'Océan	
+way	186616972	44.0225644	-1.2799431	Camping Village Center Les Vignes				hotel				
+way	220359840	44.0122853	-1.2629708	Caravaland				hotel				
+way	224007958	44.0306197	-1.2593132	Camping Village Le Soleil des Landes				hotel				
+way	295150767	43.9987842	-1.2703987	Camping Lacoussade				hotel				
+way	428029655	44.0182178	-1.2675379	Camping Lassalle				hotel	205	40170	Chemin de Lassalle	
+relation	1374470			Louer	8	40380	40159					
+way	632136684	43.7639939	-0.8953616	Camping L'Étang de Laubanère				hotel				
+way	632167159	43.7625740	-0.8963983	Camping Entre les Thermes				hotel				
+relation	1379857			Retjons	8	40120	40164					
+way	479155273	44.1068609	-0.3070865	Hostellerie Landaise				hotel				
+relation	123654			Luglon	8	40630	40165					
+way	706977704	44.0705401	-0.7328412	Les Palafitos				hotel				
+relation	2169366			Luxey	8	40430	40167					
+node	1871903989	44.2632150	-0.5211727	Boulangerie Vallos				bakery				
+node	5129348498	44.2615596	-0.5155419	Aire naturelle Jean Persillon				hotel				
+node	5825837338	44.2649012	-0.5204641	Maison de l'Estupe Huc				museum				
+node	8651389081	44.2638704	-0.5189225	Marché de Luxey				market		40430	Place Saint-Roch	
+way	475708388	44.2654824	-0.5206420	Les Cigales				theatre	273	40430	Rue des Écoles	
+relation	75864			Magescq	8	40140	40168					
+node	7743854466	43.7808990	-1.2164036	Marché de Magescq				market				
+node	8294039326	43.7786534	-1.2180419	Le Relais de la Poste				hotel				
+way	651764193	43.7784714	-1.2172840	Boulangerie Cédric Leveau				bakery				
+way	651764199	43.7782292	-1.2165083	Arènes de Magescq				stadium				
+way	1540302721	43.7854291	-1.2264434	Aire Naturelle Haoud'ici				hotel				
+relation	117255			Maurrin	8	40270	40175					
+node	9889690360	43.8318114	-0.3538657	Le fournil de Maurrin				bakery				
+relation	1376246			Maylis	8	40250	40177					
+way	951662501	43.6974548	-0.6832932	Arènes de Maylis				stadium				
+relation	75884			Mées	8	40990	40179					
+node	10798939289	43.7214207	-1.1290962	Le Mées				bakery	78		Rue des Alouettes	
+way	611560074	43.7018255	-1.1093221	Parc de l'église				park				
+way	666684416	43.7050184	-1.1122204	Parc Dominique Arnaud				park				
+relation	75922			Meilhan	8	40400	40180					
+node	12587274662	43.8638509	-0.7063002	Boulangerie De Barros				bakery				
+relation	75854			Messanges	8	40660	40181					
+node	7635949433	43.8306861	-1.3667517	Camping à la ferme Chez Cazou				hotel	1900	40660	Route de la Côte d'Argent	
+node	8289797159	43.8145929	-1.3778460	Marché de Messanges				market		40660	Avenue de la Gemme	
+node	8289857015	43.8142972	-1.3784493	Marché de Messanges				market		40660	Route des Lacs	
+node	8348471604	43.8151035	-1.3778991	Le Fournil de l'Olivier				bakery	13	40660	Avenue des Lacs	
+node	8570885557	43.8022750	-1.3837764	Bergerie des vignerons de Tursan				wine_shop	4	40660	Chemin de Camentron	
+way	122221392	43.8001026	-1.4006192	Camping Village Resort & Spa Le Vieux Port				hotel	850	40660	Route de la Plage Sud	
+way	122221394	43.7973035	-1.4035423	Albret plage				hotel	100	40660	Chemin du Junca	
+way	123209213	43.8170120	-1.4056053	Plage Nord				beach				
+way	462561449	43.7986568	-1.3765729	Les Acacias				hotel	101	40660	Chemin du Houdin	
+way	462960131	43.8155845	-1.3901509	Camping de Moïsan				hotel	1077	40660	Avenue de l'Océan	
+way	466750076	43.7996264	-1.3919691	Camping de la Côte				hotel	361	40660	Chemin de la Côte	
+way	676331050	43.7958783	-1.3937294	Albret Paradis				hotel	375	40660	Route de la Plage Sud	
+way	676616318	43.7963662	-1.3819586	Camping Club Famille Lou Pignada				hotel	460	40660	Route du Quartier Caliot	
+way	696896262	43.8115322	-1.3797967	Camping Le Moussaillon				hotel	6	40660	Route des Lacs	
+way	898413948	43.8179014	-1.3833089	La Maison de la Prade				hotel	16	40660	Avenue de l'Océan	
+relation	123662			Mézos	8	40170	40182					
+node	286923612	44.0762027	-1.1682822	Le Fournil de Mézos				bakery		40170	Avenue de l'Océan	
+node	9732639464	44.0750382	-1.1661105	Marché de Mézos				market		40170	Avenue des Écoles	
+node	9857562610	44.0746860	-1.1559395	Cabaret Le Mirage				theatre		40170	Avenue de la Gare	
+way	37053988	44.0766928	-1.1676990	Place de l'Église				park				
+way	191313430	44.0736316	-1.1557897	Sen Yan				hotel				
+relation	76252			Mimizan	8	40200	40184					
+node	1707498256	44.2167932	-1.2966392	Hôtel Atlantique				hotel				
+node	1708045212	44.2027595	-1.2281405	La rose des vents				bakery	6	40200	Avenue de Bordeaux	
+node	1708045329	44.2026103	-1.2304177	Le Fournil de Véro et Laulau				bakery				
+node	1708066102	44.2005367	-1.2292241	Marché de Mimizan				market		40200	Place Félix Poussade	
+node	1708075856	44.2034541	-1.2358868	Maison du Patrimoine				museum		40200	Rue de l'Abbaye	
+node	2361466926	44.2130204	-1.2950015	Marché Couvert de Mimizan Plage				market		40200	Place du Marché	
+node	6504646096	44.2152575	-1.2970219	Hôtel de France				hotel				
+node	8337813631	44.2127404	-1.2944248	Jean Artisan Boulanger				bakery	8	40200	Place du Marché	
+node	8338699787	44.2137411	-1.2944666	La Croquandise				ice_cream				
+node	8338876668	44.2134206	-1.2938739	Hôtel Bellevue				hotel				
+node	9732554178	44.2123924	-1.2945292	Marché nocturne				market				
+node	9732564940	44.2123702	-1.2909270	Marché saisonnier de la plage				market		40200	Promenade de Segosa	
+node	9788497105	44.2159219	-1.2935801	Boulangerie les Ailes				bakery	18 bis	40200	Rue Assolant Lefèvre et Lotti	
+node	9804019511	44.1995173	-1.2295549	Boulangerie Pâtisserie du Marché				bakery	7	40200	Avenue de Bayonne	
+node	9804033992	44.1990039	-1.2299196	Amand'in Cakes				bakery	38	40200	Avenue de Bayonne	
+node	9850657648	44.2029750	-1.2282314	Farine et Chocolat				bakery	7	40200	Avenue de Bordeaux	
+node	10233296750	44.2040334	-1.2356508	Musée Prieuré				museum	39	40200	Rue de l'Abbaye	
+node	11068327105	44.2141084	-1.2956800	Glacier Milan				ice_cream				
+node	11468809770	44.2032962	-1.2275211	Berdoulet				bakery				
+node	11837480669	44.2142041	-1.2936415	Glaces Moustache				ice_cream				
+node	12061258120	44.2141369	-1.2964533	Le Petit Repair				ice_cream				
+node	12066817169	44.2136874	-1.2942639	Glacier Creperie				ice_cream				
+node	12207198432	44.2091687	-1.2924758	Single Fin				hotel	16		Avenue du Courant	
+node	13348326265	44.2007375	-1.2274023	Cinéma Le Parnasse				cinema				
+node	13917259152	44.2081220	-1.2958168	Hôtel Le Plaisance				hotel				
+way	123451555	44.2177056	-1.2850102	La Plage				hotel	9	40200	Boulevard de l'Atlantique	
+way	123452418	44.2156130	-1.2974426	Plage Nord				beach				
+way	227504338	44.2008120	-1.2272964	Le Parnasse				theatre				
+way	227504735	44.2147230	-1.2275378	Le coin du lac				hotel			Avenue du Lac	
+way	227510691	44.2136043	-1.2962224	Bar American				nightclub				
+way	227517886	44.2265369	-1.2197907	Château de Woolsack				museum				
+way	493948456	44.2193557	-1.2269884	Le Lac				hotel	108	40200	Avenue de Woolsack	
+way	493951126	44.1808383	-1.2284544	Les Écureuils				hotel				
+way	494206630	44.1792436	-1.2324952	La Maïade				hotel				
+way	494211942	44.1814162	-1.1812087	La Lande				hotel				
+way	494215475	44.2022171	-1.2906829	Marina Landes				hotel				
+way	494217571	44.1779610	-1.2230738	A la ferme				hotel				
+way	797318586	44.2111417	-1.2885396	Arènes de Mimizan				stadium				
+way	824117219	44.2074562	-1.2889310	Square Jean Claude Lesgoirres dit "Mousse"				park		40200		
+way	1041689573	44.2106331	-1.2750952	Aire de pique-nique des Trounques				park				
+way	1145086877	44.2167980	-1.2864674	Scène / Animation				theatre				
+way	1377444466	44.2170746	-1.2884085	Cévéo				hotel	18	40200	Rue des Marsouins	
+relation	76140			Miramont-Sensacq	8	40320	40185					
+node	6611972807	43.5944988	-0.3266621	Boulangerie-Epicerie				bakery	98		Rue de la Mairie	
+node	8995922118	43.5942659	-0.3263480	Gîte communal				hotel				
+relation	76062			Misson	8	40290	40186					
+node	5825921909	43.5858173	-0.9608075	Musée des Vieux Outils				museum				
+way	913529102	43.5849700	-0.9608085	Parc des Chênes de Bastère				park	220	40290	Route de Labatut	
+relation	75855			Moliets-et-Maâ	8	40660	40187					
+node	1324621265	43.8502482	-1.3562038	Le Fournil de l'Olivier				bakery	128	40660	Avenue des Lacs	
+node	1332641734	43.8490781	-1.3600628	Boulangerie Michau				bakery		40660	Rue du Général Caunègre	
+node	1718570299	43.8519571	-1.3848743	Ogi Berri				bakery	2380		Avenue de l'Océan	
+node	1718570351	43.8525911	-1.3890850	L'océan				hotel				
+node	1719418855	43.8518725	-1.3837384	Vagues océanes les cigales				hotel		40660	Avenue de l'océan	
+node	1720707244	43.8521892	-1.3871978	La Gourmandise				ice_cream				
+node	4873919327	43.8521326	-1.3858332	Lucas				bakery				
+node	5067459535	43.8487805	-1.3591920	Marché de Moliets et Maâ				market		40660	Place de l'Hôtel de Ville	
+node	8294085834	43.8455805	-1.3602115	Le Chill				hotel	160	40660	Avenue des Lacs	
+node	9643225149	43.8474764	-1.3583391	Bière du Huchet - La Grange aux Saveurs				wine_shop	1111	40660	Avenue des Lacs	
+node	9749040770	43.8491850	-1.3862961	Marché de Moliets et Maâ				market		40660	Rue du Marché	
+way	65709461	43.8809483	-1.3515527	Réserve naturelle du Courant d'Huchet				nature_reserve				
+way	112619456	43.8423973	-1.3972147	Plage des Chênes-Lièges				beach				
+way	122107046	43.8547263	-1.3868073	Camping Le Saint-Martin				hotel	2655	40660	Avenue de l'Océan	
+way	122107047	43.8537009	-1.3799104	Camping Les Cigales Vagues océanes				hotel	2290	40660	Avenue de l'Océan	
+way	175125855	43.8520480	-1.3710844	Arènes Avenue de l'océan				stadium				
+way	234222592	43.8531487	-1.3925520	Plage de la Balise				beach				
+way	386084663	43.8530590	-1.3874855	Camping le Saint Martin - Réception				hotel				
+way	675823327	43.8617788	-1.3429366	Landisland				hotel	1010	40660	Rue des Templiers	
+way	894316244	43.8495884	-1.3601365	Parc Magenta				park				
+relation	75945			Montaut	8	40500	40191					
+way	329429779	43.7410629	-0.6591593	Arènes				stadium				
+way	329429887	43.7402710	-0.6599768	Salle des Spectacles				theatre				
+way	881319690	43.7407059	-0.6593140	Place de l'Abbé Cassiet				park				
+way	1374378933	43.7400638	-0.6607381	Jardin Maubourguet				park				
+relation	150319			Mont-de-Marsan	8	40000	40192					
+node	276681104	43.8866780	-0.5003406	Les Pyrénées				hotel		40000	Avenue du Trente Quatrième Régiment d'Infanterie	
+node	277024354	43.8939802	-0.5139585	Théâtre du Péglé				theatre		40000	Rue du Commandant Pardaillan	
+node	566582316	43.8889417	-0.4639839	Maison Philot				bakery	1514	40000	Avenue de Villeneuve	
+node	566582771	43.8892074	-0.4632451	Hôtel Zanchettin				hotel	1565	40000	Avenue de Villeneuve	
+node	580649789	43.8924824	-0.4996667	Musée Dubalen				museum		40000	Rue Lacataye	
+node	582552840	43.8913563	-0.4988691	La Tourtière				bakery	7	40000	Allée Raymond Farbos	
+node	582579212	43.8863364	-0.4967987	Boulangerie Clemenceau L'abeille rit				bakery	233	40000	Avenue Georges Clemenceau	
+node	582587764	43.8864816	-0.4992992	La Siesta				hotel		40000	Avenue du Président John F. Kennedy	
+node	582587775	43.8872718	-0.4994518	Le Sablar				hotel	3	40000	Place Jean Jaurès	
+node	582600567	43.8887594	-0.5007924	Le Fournil Delicias				bakery	68	40000	Rue Léon Gambetta	
+node	584796755	43.8928821	-0.5051893	Leglise				bakery	1	40000	Place Porte Campet	
+node	586527101	43.8911447	-0.5014948	La Mie Câline				bakery	6	40000	Rue Léon Gambetta	
+node	595711887	43.9025663	-0.4803792	Hexagone				hotel				
+node	637037692	43.8950909	-0.4930281	Boulangerie Suiffet				bakery	392	40000	Avenue du Maréchal Foch	
+node	653153073	43.8933677	-0.4966109	Béatrice et Frédéric Hazera				bakery				
+node	658121242	43.8906321	-0.5013122	Delicia's				bakery	26	40000	Rue Léon Gambetta	
+node	658995584	43.8983025	-0.4872004	Hestia				hotel				
+node	658995625	43.9053750	-0.4738661	Campanile				hotel	1410	40000	Avenue du Maréchal Juin	
+node	1038145710	43.8966905	-0.4901808	La Tourtière				bakery	676		Avenue du Maréchal Foch	
+node	1352431453	43.8916951	-0.5063657	Le Paradise				nightclub				
+node	2614726658	43.8886775	-0.4995434	Aux Âmes Sucrées				bakery	7	40000	Place Saint-Roch	
+node	2624834639	43.8996461	-0.5045401	Les Gourmandises Montoises				bakery		40000	Avenue du Colonel K. W. Rozanoff	
+node	2671787101	43.8921159	-0.5016281	Théâtre Le Molière				theatre		40000	Place Charles de Gaulle	
+node	4924003693	43.8874323	-0.5012005	Le Grand Club				cinema	64	40004	Boulevard de la République	
+node	5194095921	43.8900894	-0.4972838	Refuge pèlerins de Mont-de-Marsan				hotel	2	40000	Rue Augustin Lesbazeilles	
+node	5825871641	43.8960514	-0.4920418	Musée du 34e Régiment d'Infanterie				museum				
+node	7596893481	43.8953166	-0.4974911	Théatre de verdure				theatre		40000		
+node	7747158324	43.8817993	-0.4872587	La Panetière				bakery	2	40000	Rue André Degoul	
+node	8441674385	43.8917313	-0.5029803	Parc Naturel Urbain des Berges de la Midouze				park		40000	Quai de la Midouze	
+node	10135461042	43.8869055	-0.4988326	La Maison Florence				bakery	49	40000	Avenue Georges Clemenceau	
+node	10136286412	43.8959815	-0.4911636	Aux Chants des Pains				bakery				
+node	11700774785	43.8942155	-0.5017029	Spot à ricochets				park				
+node	11700797609	43.8945990	-0.4995484	Jardin communal				park				
+node	11850006052	43.8911630	-0.5036348	Villa Mirasol				hotel	2	40000	Boulevard Ferdinand de Candau	
+node	12175636460	43.9078754	-0.4708018	Ibis Budget				hotel		40000	Avenue du Maréchal Juin	
+node	12862884181	43.8876372	-0.5018187	Théatre de verdure				theatre		40000	Boulevard de la République	
+way	25409326	43.8983494	-0.5090599	Parc Etienne Lacaze				park		40000	Allée Marie Christine Baillet	
+way	42165701	43.8951669	-0.4991512	Parc Jean Rameau				park		40000	Place Francis Planté	
+way	44675836	43.8901679	-0.4730604	Espace vert de Nahuques				park		40000	Allées de Nahuques	
+way	44915583	43.8980130	-0.4835726	Place de la Ferme de Baquarailhon				park				
+way	44916935	43.8982691	-0.4865102	Square du Bosquet				park				
+way	45016450	43.8915494	-0.4798514	Le Renaissance				hotel	225	40000	Avenue de Villeneuve	
+way	45080419	43.8929484	-0.4975869	Square des Anciens Combattants				park				
+way	45080697	43.8919382	-0.4981411	Promenade du 21 Août 1944				park				
+way	45103484	43.8921734	-0.4991624	Terrasses des Musées				park				
+way	45315084	43.8813811	-0.4847417	Square du Brésil				park		40000	Avenue du Houga	
+relation	372783	43.8898751	-0.4708655	Parc animalier de Nahuques				park		40000	Allée de Nahuques	
+way	45450628	43.8887711	-0.5018821	Jardin public Laulom				park		40000	Rue Cherche-Midi	
+way	48497216	43.8969309	-0.4907003	Place Bouheben				park				
+way	125156506	43.8889097	-0.4988406	Marché Saint-Roch				market		40000	Passage du Marché	
+way	125295898	43.8960684	-0.4972085	Espace Vert Moquel				park				
+way	231695099	43.8959382	-0.4910836	Aux Chants des Pains				bakery	584		Avenue du Maréchal Foch	
+way	239308292	43.8889095	-0.4995025	Crêpes Churros				bakery		40000	Place Saint-Roch	
+relation	11043540	43.8869160	-0.5032003	Marché des Arènes				market		40000	Allée Robert Monet	
+way	305514955	43.8861542	-0.5033416	Arènes du Plumaçon				stadium		40000	Place des Arènes	
+way	802649741	43.8954456	-0.4827546	Stade André-et-Guy-Boniface				stadium		40000	Avenue du Stade	
+way	1336969946	43.8878956	-0.5017939	Jardin public Laulom				park		40000	Boulevard de la République	
+way	1357167500	43.8828490	-0.4655516	Park Louis Armand				park		40000	Avenue Louis Armand	
+way	1433770901	43.8923526	-0.4990367	Musée Despiau-Wlérick				museum		40000	Rue Gaston Phoebus	
+relation	1376210			Montfort-en-Chalosse	8	40380	40194					
+node	7399401232	43.7112434	-0.8383144	Boulangerie Garcia				bakery	27			
+way	102615684	43.7110916	-0.8388225	Marché de la Halle à Montfort-en-Chalosse				market		40380	Place du Foirail	
+way	102618114	43.7157004	-0.8336410	Le Musée de la Chalosse				museum	480	40380	Chemin du Sala	
+way	921610385	43.7094064	-0.8237597	Aux Tauzins				hotel				
+relation	9068978			Morcenx-la-Nouvelle	8	40110	40197					
+node	1894636270	44.0334928	-0.9115771	Cinéma Cora Laparcerie				cinema		40110	Place Leo Bouyssou	
+node	1894653703	44.0322276	-0.9097360	Boulangerie Tachon				bakery	25		Rue Roger Salengro	
+node	1894654673	44.0310629	-0.9096609	Au péché mignon				bakery	36		Rue Roger Salengro	
+node	1894655152	44.0330688	-0.9101972	Le Fournil de Morcenx				bakery	25	40110	Rue Roger Salengro	
+node	1894706578	44.0085221	-0.8926791	Camping le Clavé				hotel	860		Route de Rion	
+node	1902534741	44.0136485	-0.8563792	Hôtel du Lac				hotel				
+node	8718476099	44.0333626	-0.9102918	Marché de Morcenx				market		40110	Place Aristide Briand	
+node	11898250854	44.0336509	-0.9099502	Philamande				bakery	8	40110	Place Aristide Briand	
+way	704509480	44.0358005	-0.9131447	Arènes de Morcenx				stadium				
+relation	19258647	44.0063283	-0.8635045	Réserve naturelle d'Arjuzanx				nature_reserve				
+relation	1966749			Mouscardès	8	40290	40199					
+way	674626613	43.5829575	-0.8809101	Arènes Jean-Pierre Rachou				stadium				
+relation	2114480			Moustey	8	40410	40200					
+node	6939757437	44.3591569	-0.7613383	Chez Céline et Joe				bakery	208	40410	Avenue Cousseau de Labarthe	
+way	1280585390	44.3659990	-0.7521518	Airial Lavigne				park	237	40410	Route de Lavigne	
+relation	116813			Mugron	8	40250	40201					
+node	8408591490	43.7506818	-0.7493284	Marché de Mugron				market			Place Frédéric Bastiat	
+node	8570885559	43.7459078	-0.7586812	Cave des vignerons de Tursan				wine_shop				
+node	10186217032	43.7499952	-0.7526022	Boulangerie Eric Garcia				bakery				
+node	10768599768	43.7507500	-0.7496275	Entracte				cinema				
+node	11977653948	43.7503177	-0.7505020	Martine-Blanchard				bakery				
+node	11977682614	43.7492635	-0.7460990	Auberge des Arènes				hotel				
+way	140102950	43.7495100	-0.7452790	Arènes de Condrette				stadium				
+way	515264029	43.7587463	-0.7547743	Camping de la Saucille				hotel				
+relation	75891			Narrosse	8	40180	40202					
+node	7575309662	43.6932303	-1.0100260	Au Fournil de Narrosse				bakery	197		Route des Pyrénées	
+node	8412087814	43.6959894	-1.0188023	Chez Christine et Victor				bakery	130	40180	Route des Pyrénées	
+relation	12762397	43.7013278	-1.0143324	Camping Le Vieux Platane				hotel	33-40		Rue Alphonse Daudet	
+relation	76093			Nassiet	8	40330	40203					
+way	1097018408	43.5998374	-0.6826762	Yourtes Lacroutz				hotel				
+relation	1376214			Nousse	8	40380	40205					
+node	11506764683	43.7266732	-0.8356369	Camping La Partence				hotel			Chemin la Partence	
+relation	75978			Ondres	8	40440	40209					
+node	4451719890	43.5625136	-1.4475260	Boulangerie-patisserie PaneHestia				bakery	2012	40440	Avenue du 11 Novembre 1918	
+node	4856216454	43.5645346	-1.4451552	Le Fournil des Chaouches				bakery	1717	40440	Avenue du 11 Novembre 1918	
+node	5396519212	43.5774218	-1.4882397	Ondres-Océan				beach		40440		
+node	5406130648	43.5689726	-1.4426154	Le Lodge				hotel	1180	40440	Avenue du 11 Novembre 1918	
+node	5619366922	43.5770753	-1.4872502	Parad'Ice				ice_cream		40440	Promenade de l'Océan	
+node	5692426874	43.5625962	-1.4463536	Marché de Ondres				market		40440	Place Richard Feuillet	
+way	234541707	43.5741557	-1.4836932	Camping Sandaya				hotel		40440	Avenue de la Plage	
+way	250536152	43.5686290	-1.4606797	Camping Lou Pignada				hotel	741	40440	Avenue de la Plage	
+way	494142227	43.5680521	-1.4588944	Camping Lou Pignada extension				hotel		40440	Avenue de la Plage	
+way	552158217	43.5773364	-1.4883799	Plage Ondres-Océan				beach		40440		
+way	583457873	43.5611277	-1.4466702	Jardin public Bernard Corrihons				park				
+way	645584890	43.5747877	-1.4715947	Camping Landae				hotel	221	40440	Chemin de la Montagne	
+way	645719177	43.5744400	-1.4683800	Parc résidentiel Green Resort				hotel	271	40440	Chemin de la Montagne	
+relation	1373243			Onesse-Laharie	8	40110	40210					
+way	211136167	44.0623232	-1.0730756	L'Orée des Landes				hotel				
+relation	116823			Orist	8	40300	40211					
+way	330334352	43.6476549	-1.1639115	Camping Port Carrere				hotel	60	40300	Route de Houron	
+relation	75976			Orx	8	40230	40213					
+way	65712372	43.6008935	-1.3813325	Réserve naturelle du Marais d'Orx				nature_reserve				
+way	1444861879	43.6035461	-1.3626065	Espace Robert Dicharry				park				
+relation	1874915			Ossages	8	40290	40214					
+way	950304857	43.5591481	-0.8822720	Le Jardin de l'Amitié				park				
+relation	1377294			Ozourt	8	40380	40216					
+node	8482527715	43.6652083	-0.8762551	Le Pastis de la Chalosse de la Maison Laborde				bakery	240		Avenue de la Chalosse	
+relation	76255			Parentis-en-Born	8	40160	40217					
+node	2017878021	44.3486096	-1.0723325	Marché de Parentis-en-Born				market		40160	Place du Général de Gaulle	
+node	2017878432	44.3498520	-1.0739103	Au Fournil Landais				bakery	46		Avenue Pasteur	
+node	2017878558	44.3484743	-1.0749543	Chez Guillaume				bakery	130	40160	Avenue du 8 Mai	
+node	2017879890	44.3490414	-1.0679715	Maison des Champs				bakery				
+node	7090467007	44.3493001	-1.0719931	Chez Flo - Hôtel				hotel	9	40160	Rue Saint-Barthelemy	
+node	9817283807	44.3486173	-1.0722670	Marché saisonnier de Parentis-en-Born				market		40160	Place du Général de Gaulle	
+node	9817283808	44.3486592	-1.0723101	Marché saisonnier nocturne de Parentis-en-Born				market		40160	Place du Général de Gaulle	
+way	39474346	44.3551138	-1.0289964	Aire Naturelle De Bôo				hotel				
+way	493931789	44.3468899	-1.1007075	Le Pipiou				hotel	382	40160	Route des Campings	
+way	493933245	44.3507146	-1.1081906	La Forêt Lahitte				hotel		40160	Route des Campings	
+way	493936005	44.3448846	-1.0923966	L'Arbre d'or				hotel	1037	40160	Route du Lac	
+way	493936007	44.3516882	-1.1106125	Calède				hotel	77	40160	Chemin de Pistole, Route de Calède	
+way	493941337	44.3507807	-1.1027326	Camping au Lac de Biscarrosse				hotel		40160	Route Théophile Gautier	
+way	1254160831	44.3462758	-1.0708621	Arènes Roland Portalier				stadium				
+way	1498236915	44.3460958	-1.1011956	Scène de spectacle				theatre				
+relation	74499			Parleboscq	8	40310	40218					
+way	478632505	43.9202590	0.0160668	Château de Laballe				museum				
+way	478679673	43.9429298	0.0341318	Château de Lacaze				museum	2196		Route Départementale 36	
+relation	1374462			Perquie	8	40190	40221					
+way	401605422	43.8756319	-0.2833912	Château de Ravignan				museum	505		Route de Zioubane	
+relation	116814			Pey	8	40300	40222					
+way	116790861	43.6293687	-1.2248550	Pont de la Marquèze				museum				
+relation	116810			Peyrehorade	8	40300	40224					
+node	8127139183	43.5452672	-1.1029710	Marché de Peyrehorade				market		40300	Place Aristide Briand	
+node	8411323597	43.5438548	-1.1040403	Cave le Vin au Vert				wine_shop	47	40300	Rue du Château	
+node	8738437163	43.5460485	-1.1115535	Boulangerie Clémentine				bakery	357	40300	Avenue du Général de Gaulle	
+node	8738489368	43.5448500	-1.1047265	Les Gourmandises de Nicolas				bakery	498	40300	Place Aristide Briand	
+node	8738514068	43.5519901	-1.1279618	Maison Tafernaberry				bakery				
+node	8738526589	43.5450482	-1.1033826	Maison Tafernaberry				bakery	100	40300	Place Aristide Briand	
+node	8907392362	43.5451174	-1.1027732	La Lutz				cinema	146	40300	Place Aristide Briand	
+node	13671414803	43.5450172	-1.1036795	Le Central				hotel	68	40300	Place Aristide Briand	
+way	250035751	43.5438665	-1.1043465	Château de Montréal ou Château d'Orthe				museum				
+way	250038403	43.5449655	-1.1012755	Domaine de Couillohe				wine_shop	61	40300	Rue Lembarry	
+relation	76135			Philondenx	8	40320	40225					
+way	1367124921	43.5636080	-0.4452456	Arènes de Philondenx				stadium				
+relation	76137			Pimbo	8	40320	40226					
+node	4482581005	43.5765763	-0.3790211	Gîte Communal				hotel				
+relation	2114469			Pissos	8	40410	40227					
+node	5050673727	44.3084398	-0.7787777	Hôtel de Pissos				hotel				
+node	6939757382	44.3086113	-0.7782885	Boulangerie Pachena				bakery				
+node	7852554250	44.3097208	-0.7627607	La Tauleyre				hotel				
+way	1486542221	44.3047504	-0.7685575	Camping L'Arriu				hotel				
+relation	116830			Pomarez	8	40360	40228					
+node	11036954613	43.6288822	-0.8293317	Marché de Pomarez				market				
+node	11037399409	43.6296586	-0.8301473	Boulangerie Moreau				bakery				
+node	11037399410	43.6288832	-0.8297475	Boulangerie Azzopardi				bakery				
+way	797344984	43.6279259	-0.8282866	Arènes de Pomarez				stadium				
+relation	76258			Pontenx-les-Forges	8	40200	40229					
+node	1588618608	44.2419498	-1.1220537	Le Fournil de Louis				bakery	110		Avenue de Mimizan	
+node	9732597098	44.2408663	-1.1208026	Marché de Pontenx				market		40200	Place Charles de Gaulle	
+way	386713527	44.2404045	-1.1196665	Hôtel les forges				hotel	93	40200	Avenue Gustave Caliot	
+way	588207049	44.2415070	-1.1210501	place du memorial				park				
+relation	75899			Pontonx-sur-l'Adour	8	40465	40230					
+node	5375887325	43.7875679	-0.9246847	Cinéma Grand Écran				cinema	61	40465	Place Hotel de Ville	
+node	5375887421	43.7876582	-0.9260836	Les gourmandises d'Anais				bakery	43		Avenue Robert Labeyrie	
+node	7467259064	43.7879813	-0.9251848	La Cigale et la Fournée - La Ronde des Pains				bakery		40465	Avenue du Marensin	
+way	114705273	43.7870510	-0.9016950	Réserve des Barthes				nature_reserve				
+way	114705275	43.7887740	-0.9054725	La Plaine des Barthes				nature_reserve				
+way	469065283	43.7873189	-0.9238036	Les Arènes de Pontonx				stadium				
+way	842153140	43.7962691	-0.9633517	Le Petit Pontbiel				hotel				
+way	905456348	43.7873345	-0.9255314	Marché traditionnel				market		40465	Place de la mairie	
+way	908882885	43.7860057	-0.9125733	Scène des Barthes				theatre				
+relation	76042			Port-de-Lanne	8	40300	40231					
+node	8367090032	43.5638160	-1.1777177	Les Chemins du Pain				bakery	2572	40300	RN 117	
+relation	1967744			Pouillon	8	40350	40233					
+node	8227684088	43.6096368	-0.9927647	Maison Defesche				bakery	435	40350	Boulevard des Sports	
+node	13372119198	43.6047778	-0.9965177	Au Fournil des Filles				bakery	2	40350	Rue Gambetta	
+way	116862243	43.6075081	-0.9974468	Arènes				stadium				
+way	1138293660	43.6329753	-1.0342893	Arboretum du Bassecq 2				park				
+relation	1376199			Poyanne	8	40380	40235					
+node	8482497038	43.7561067	-0.8163088	Boulangerie la Poyannaise				bakery				
+way	143528275	43.7574163	-0.8147785	Château de Poyanne				museum				
+relation	1374471			Préchacq-les-Bains	8	40465	40237					
+node	10300588237	43.7670889	-0.9302133	Hôtel Restaurant Le Clos Pité				hotel				
+way	143871200	43.7656755	-0.9330633	Thermes de Préchacq-les-Bains				hotel	1515			
+relation	1379851			Renung	8	40270	40240					
+way	946755675	43.7490022	-0.3624544	Arènes de Renung				stadium				
+relation	6838613			Rion-des-Landes	8	40370	40243					
+node	1910147769	43.9327693	-0.9223510	Le Relais de Rion				hotel				
+node	1910150723	43.9345695	-0.9229948	Boulangerie Jérôme Darricau				bakery	39		Rue du Commerce	
+node	1910150873	43.9348863	-0.9228231	Boulangerie Mauricomme Jean-Bernard				bakery	50		Rue Jeanne Dumora	
+node	11771835041	43.9361726	-0.9256243	Théâtre du Rex				theatre				
+way	115246033	43.9360915	-0.9256860	Cinéma Z				cinema	7		Rue de Mâa	
+way	115246982	43.9176600	-0.9162450	Villa Pomade				hotel	178		Avenue d'Albret	
+way	115248856	43.9346310	-0.9248950	Arènes de Rion-des-Landes				stadium				
+way	135390169	43.9337455	-0.9215330	Jardin Public				park				
+way	920119404	43.8913018	-0.9915143	Arènes de Boos				stadium				
+relation	116835			Rivière-Saas-et-Gourby	8	40180	40244					
+way	624213301	43.6820649	-1.1490784	Camping Lou Bascou				hotel				
+way	715421341	43.6871132	-1.1472345	Camping Bertranborde				hotel				
+relation	162265			Roquefort	8	40120	40245					
+node	1564463975	44.0353126	-0.3254354	Boulangerie Yves Fresquet				bakery	46		Rue des Cordeliers	
+node	5322802077	44.0329774	-0.3226320	Boulangerie Belmonte				bakery	114	40120	Rue Laubaner	
+node	9063714068	44.0341511	-0.3215332	Marché de Roquefort				market				
+way	96096660	44.0331890	-0.3167764	Arènes des Pins				stadium	360		Avenue du Docteur Jean Lamothe	
+way	479311154	44.0348596	-0.3213343	Au Grès des Vignes				wine_shop	72		Place du Pijorin	
+way	762715581	44.0341126	-0.3200572	Square Jean Cailluyer				park				
+relation	162252			Sabres	8	40630	40246					
+node	8394435196	44.1491471	-0.7393668	Cinéma L'Estrade				cinema	1	40630	Impasse Mona Cazes	
+way	276072391	44.1689457	-0.7814560	Le Four à pain				bakery				
+way	527647805	44.1438477	-0.7431758	Camping Domaine du Peyricat - UCPA				hotel				
+relation	116812			Saint-André-de-Seignanx	8	40390	40248					
+node	4937163732	43.5578119	-1.3526751	Boulangerie Michel et Corinne				bakery		40390	Place Andriou	
+way	630198446	43.5548251	-1.3617723	Camping Le Ruisseau				hotel				
+way	1502749884	43.5591337	-1.3540884	Théâtre de verdure				park				
+relation	116824			Saint-Aubin	8	40250	40249					
+node	10732594642	43.7128021	-0.6971064	Boulangerie Lagraulet				bakery				
+way	329422218	43.7170222	-0.7348146	Château de Poyaller				museum				
+relation	123659			Saint-Avit	8	40090	40250					
+node	2874036362	43.9181656	-0.4533030	La Mie de pain				bakery	40	40000	Allée du Broc	
+node	11964942056	43.9453630	-0.4048229	Ferme Terre de Vie				bakery	122	40090	Route de Roquefort	
+way	266023651	43.9180380	-0.4491135	B&b Hôtel				hotel	111	40090	Allée Mamoura	
+way	266023658	43.9174885	-0.4489675	Première Classe				hotel				
+way	701277328	43.9401210	-0.4472765	Square Etienne Labrit				park				
+relation	117275			Saint-Cricq-Chalosse	8	40700	40253					
+way	958780110	43.6389451	-0.6749162	Hôtel Lodge La Petite Couronne				hotel	1460	40700	Route d'Amou	
+relation	116838			Saint-Étienne-d'Orthe	8	40300	40256					
+node	12677570937	43.5887560	-1.1778586	Saveurs du Pays d'Orthe				bakery				
+relation	76253			Sainte-Eulalie-en-Born	8	40200	40257					
+node	7698949989	44.2742463	-1.1828271	Boulangerie du Lavoir				bakery	124		Avenue du Born	
+way	493944781	44.2927332	-1.1791151	Les Bruyeres				hotel	719	40200	Route de Laffont	
+way	493944782	44.3077495	-1.1787813	Le Camping Municipal du Lac				hotel	1590	40200	Route du Lac	
+way	493946532	44.2854133	-1.1725437	Camping Lou PK2				hotel	190	40200	Chemin de Montgaillard	
+way	815730194	44.2524200	-1.1887733	Camping Las Chancas				hotel	631	40200	Route de Labadan	
+relation	116834			Saint-Geours-de-Maremne	8	40230	40261					
+node	5367730821	43.6873700	-1.2291681	Le fournil de Saint-Geours				bakery				
+node	5367731923	43.6874406	-1.2287569	Le Bon Geours				hotel				
+node	7364803626	43.6873895	-1.2283829	Au Pastis Landais				bakery				
+node	7931402477	43.6875294	-1.2278399	Marché de Saint-Geours de Maremne				market				
+node	9642631345	43.6844617	-1.2369993	Puyobrau Frères				wine_shop				
+node	11999654228	43.7112734	-1.2329743	B&B Hotel Saint Geours de Maremne Hossegor				hotel	69	40230	Rue du Pays d'Orthe	
+node	12401136968	43.7128165	-1.2313611	La Panetière				bakery				
+node	13599043275	43.6898418	-1.2345985	camping les platanes				hotel				
+way	745074196	43.6916880	-1.2223044	Pump Track				stadium				
+way	1413615683	43.6873901	-1.2268524	Parc public de Rigaud				park				
+relation	74504			Saint-Gor	8	40120	40262					
+node	7137633466	44.0545004	-0.2421914	Les Arènes de Saint-Gor				theatre				
+way	483961734	44.1009929	-0.2375118	Église Saint-Loup de Vialotte				hotel				
+relation	150359			Saint-Julien-en-Born	8	40170	40266					
+node	2111983808	44.0907302	-1.3228604	Hôtel de la Plage				hotel				
+node	2112025460	44.0910827	-1.3204625	Boulangerie Capanille				bakery				
+node	2390532452	44.0913874	-1.3213478	Cinéma de Contis				cinema				
+node	2393704938	44.0910793	-1.3217760	Psychédélice				ice_cream				
+node	8647523843	44.0627221	-1.2272292	Halles de Saint-Julien-En-Born				market		40170		
+node	12099011306	44.0617263	-1.2251714	Boulangerie Boisan				bakery				
+node	12141627367	44.0638986	-1.2264765	Le Pain d'Ici				bakery				
+node	13728197769	44.0900972	-1.3188033	Hôtel Côté Phare				hotel				
+way	201240571	44.0908103	-1.3217656	Marché de Contis				market		40170	Avenue de l'Océan	
+way	201273503	44.0881092	-1.3152939	Lous Seurrots				hotel				
+way	268848543	44.0615419	-1.2259749	Ronde des Pains				bakery				
+way	494362166	44.0831979	-1.2621719	Les Dunes de Contis				hotel		40170	Route de Contis	
+way	494422635	44.0726063	-1.2394254	La Téouleyre				hotel				
+way	494424978	44.0728846	-1.2329602	Camping Le vieux Moulin				hotel				
+way	494425506	44.0672527	-1.2313870	Camping de la Passerelle				hotel				
+way	494427494	44.1129092	-1.2247222	Les Cigales				hotel				
+way	494431853	44.0720020	-1.2452464	Camping Piou de Pelle				hotel				
+way	842188131	44.0716582	-1.2423667	Le Pont Noir				hotel				
+way	1487730617	44.0819718	-1.2621523	Scène extérieure				theatre				
+relation	1379934			Saint-Justin	8	40240	40267					
+node	3451035284	43.9798226	-0.2318714	Le Petit Landais				bakery	5	40240	Allée Gaston Phoebus	
+node	6657039832	43.9806272	-0.2315358	Boulangerie Labat				bakery	4	40240	Place du Chêne Rond	
+node	6845038308	43.9852266	-0.2258796	Arènes de Saint-Justin				theatre				
+way	330389429	43.9847623	-0.1999715	Château de Fondat				museum	1638		Route de Créon	
+way	622112660	44.0014056	-0.2346492	Camping des Landes d'Armagnac				hotel	1529	40240	Route de Roquefort	
+relation	76035			Saint-Laurent-de-Gosse	8	40390	40268					
+way	249406785	43.5030360	-1.2996475	Château de Montpellier-sur-Adour				museum				
+relation	116831			Saint-Lon-les-Mines	8	40300	40269					
+node	5825921905	43.6141972	-1.1269201	Musée de la mine				museum				
+node	8524640235	43.6139792	-1.1261008	Le fournil de Saint Lon				bakery	14	40300	Route de la Palhole	
+way	384744187	43.6116251	-1.1269588	Logis Gnàc é Pause Hôtel et Bistro				hotel	284	40300	Route de Peyrehorade	
+relation	1379820			Saint-Loubouer	8	40320	40270					
+way	394645295	43.6780094	-0.4156737	Arènes de Saint-Loubouer				stadium	10	40320	Chemin Jean-Pierre Rachou	
+relation	76037			Sainte-Marie-de-Gosse	8	40390	40271					
+node	8294058470	43.5722297	-1.2187386	Le Relais de l'Adour				hotel	1972	40390	Route de Bayonne	
+node	9838068585	43.5564805	-1.2392828	La mie mariotte				bakery				
+relation	116809			Saint-Martin-de-Hinx	8	40390	40272					
+node	7931401865	43.5817118	-1.2663929	Maison Minvielle				bakery	26	40390	Place de l'Église	
+node	9749030997	43.5824618	-1.2691460	Marché de Saint-Martin-de-Hinx				market		40390	Allée du Trinquet	
+node	9838252331	43.5735962	-1.2709512	La fabrick à gâteaux				bakery				
+relation	76021			Saint-Martin-de-Seignanx	8	40390	40273					
+node	1396114615	43.5475780	-1.3891113	Château de Saint-Martin				museum				
+node	4937163729	43.5320851	-1.3864004	Maison Bourgeais				bakery	2601	40390	Avenue du Quartier-Neuf	
+node	4937163730	43.5416773	-1.3869611	Passion Gourmande				bakery	2	40390	Place Jean Rameau	
+node	5391078732	43.5550681	-1.3934559	Ducasse - Aire naturelle				hotel				
+node	5391078733	43.5478716	-1.4041364	L'Arrayade - Aire naturelle				hotel				
+node	6443037763	43.5295277	-1.3888805	Boulangerie Firmin				bakery	2231	40390	Avenue du Quartier-Neuf	
+node	7393458164	43.5414910	-1.3868864	Marché de Saint-Martin-de-Seignanx				market		40390	Place Jean Rameau	
+node	8367883975	43.5302576	-1.3876895	La pâtisserie de Manue				bakery	2381	40390	Avenue du Quartier-Neuf	
+node	11373342163	43.5289557	-1.3900866	La cave à Nico				wine_shop	2145	40390	Avenue du Quartier-Neuf	
+node	13042785508	43.5521047	-1.4132581	Les Chemins du Pain				bakery		40390	Rue de Souspesse	
+way	125636634	43.5226811	-1.4105057	Camping Lou P'tit Poun				hotel	110	40390	Avenue du Quartier-Neuf	
+way	556775853	43.5194535	-1.3690698	Jardin buissonnier				park				
+way	880680241	43.5415331	-1.3841271	Parc maisonnave				park				
+relation	123655			Saint-Martin-d'Oney	8	40090	40274					
+node	2404885117	43.9286607	-0.6411607	Le Fournil de Saint Martin d'Oney				bakery				
+relation	75956			Saint-Maurice-sur-Adour	8	40270	40275					
+way	247051330	43.7925438	-0.4621785	Château de Lobit				museum				
+relation	75868			Saint-Michel-Escalus	8	40550	40276					
+way	370621811	43.8852966	-1.2518058	Landes Oceanes				hotel				
+way	495428384	43.8790549	-1.2367666	Huttopia				hotel	450	40550	Route Léon	
+way	495450978	43.8987220	-1.2701668	Aire naturelle du Cayre				hotel				
+way	495451360	43.8795508	-1.2489223	Camping de Coudas				hotel				
+relation	75890			Saint-Pandelon	8	40180	40277					
+node	11989815027	43.6637914	-1.0407392	Nature d'Epic				bakery	12		Impasse de la Forge	
+way	250542651	43.6741725	-1.0373028	Ancien château des Evêques				museum				
+relation	76256			Saint-Paul-en-Born	8	40200	40278					
+way	494220248	44.2344724	-1.1531415	La Clairière				hotel				
+relation	75876			Saint-Paul-lès-Dax	8	40990	40279					
+node	3296980861	43.7264631	-1.1228240	Camping L'étang d'Ardy				hotel	2564		Allée d'Ardy	
+node	5020811181	43.7293283	-1.0651931	Brit Hôtel du lac				hotel	266		Allée de Christus	
+node	5204418626	43.7229626	-1.0516196	Aux délices de Saint-Paul				bakery	16	40990	Avenue de la Liberté	
+node	5717355049	43.7322329	-1.0411397	Marie Blachère				bakery	441	40990	Route de la Bernadère	
+node	5741683285	43.7219100	-1.0542790	Refuge de Pèlerins				hotel				
+node	9310359092	43.7269538	-1.0772540	Ibis Budget				hotel	2128	40990	Avenue de la Résistance	
+node	10945071440	43.7271965	-1.0639505	L'Hôtel by Joa				hotel				
+node	11544708024	43.7307802	-1.0372169	La Mie de Pain				bakery				
+node	11894157457	43.7278860	-1.0866836	Le Relais des Plages				hotel	158	40990	Avenue de l'Océan	
+node	11894276332	43.7271386	-1.0690102	Studios-hôtel Les Acacias				hotel	155		Allée du Plumet	
+node	11972063995	43.7261724	-1.0771286	Boulangerie Ange				bakery	2123		Avenue de la Résistance	
+node	14142753350	43.7261518	-1.0499091	Hôtel Kyriad				hotel				
+way	65144412	43.7246457	-1.0670421	Hôtel Campanile Dax				hotel	1255	40990	Avenue de la Résistance	
+way	115941599	43.7283733	-1.0630740	Sourcéo				hotel	355	40990	Rue Jean-Pierre Pénicaut	
+way	322720633	43.7428580	-1.1006521	Camping des Abesses				hotel	782		Allée du Château	
+way	461231846	43.7234575	-1.0524582	Jardins des eaux				park				
+way	541495160	43.7241691	-1.0508591	Square de la Libération (Parc de la Fontaine des 4 Chemins)				park				
+way	541572843	43.7232600	-1.0555636	Salle de spectacle Félix Arnaudin				theatre		40990	Rue Abbé Bordes	
+way	548140660	43.7249700	-1.0557280	Square du Fronton				park		40990	Rue Gellibert	
+way	561052315	43.7296353	-1.0677063	Arènes Théâtre de Verdure				stadium				
+way	630620950	43.7237599	-1.0599835	Petit parc arboré				park				
+way	630625370	43.7299405	-1.0690025	Domaine naturel de Christus				park				
+way	630625374	43.7424729	-1.0529709	Domaine La Pelouse				park				
+relation	11292905	43.7223322	-1.0547165	Parc de l'Église				park				
+way	637469788	43.7243000	-1.0517120	Parc Camille Dussarthou				park			Avenue du Maréchal Foch	
+way	653113747	43.7218428	-1.0944217	Les Pins du Soleil				hotel			Route des Minières	
+way	786508235	43.7274468	-1.0826966	L'atelier du pain				bakery	2576	40990	Avenue de la Résistance	
+way	786508236	43.7359098	-1.0509688	Maison Philippe Pelé				bakery	24	40990	Avenue Gaston Phoebus	
+way	786508237	43.7252984	-1.0713255	Marie Blachère				bakery			Chemin de Talence	
+way	786508238	43.7247888	-1.0586765	Le fournil de Saint-Paul				bakery	612	40990	Avenue de la Résistance	
+way	913546602	43.7430033	-1.0551257	Le village de Lucas				bakery	733	40990	Avenue Pierre Benoît	
+way	1000526590	43.7270173	-1.0729609	Côté Snack				bakery				
+relation	123665			Saint-Perdon	8	40090	40280					
+node	3596878169	43.8746213	-0.5780385	Le Relais de la Lande				hotel	407	40090	Route des Augustins	
+node	11806677780	43.8646030	-0.5898542	Marché de Saint-Perdon				market				
+relation	150332			Saint-Pierre-du-Mont	8	40280	40281					
+node	2845915147	43.8644261	-0.4808310	La Mie Câline				bakery	200		Boulevard Oscar Niemer	
+node	2845951596	43.8647530	-0.4796122	La Tourtière du Grand Moun				bakery				
+node	3421450738	43.8682203	-0.4871122	Abor				hotel				
+node	3462927583	43.8867459	-0.5179287	Pause Gourmande				bakery	140	40280	Avenue du Corps Franc Pommiès	
+node	5007290746	43.8803725	-0.4964041	Ardoneo				wine_shop				
+node	5584618449	43.8748046	-0.4916064	Marie Blachère				bakery	87		Chemin de Lubet	
+node	7313077157	43.8676338	-0.4879794	Marie Blachère				bakery		40280	Chemin de Lubet	
+node	7496729946	43.8761833	-0.5067405	Au Gré du vent				bakery	768	40280	Avenue de Saint-Sever	
+node	9557483273	43.8678920	-0.4892393	Boulangerie Ange				bakery	2210		Avenue du Président John F. Kennedy	
+node	11014066933	43.8681641	-0.4860171	Eco Chic				hotel				
+way	122840195	43.8805145	-0.5239040	Le Pôle				theatre	190	40280	Avenue Camille Claudel	
+way	180825215	43.8797230	-0.5242276	Théatre de verdure				theatre				
+way	262212379	43.8820381	-0.5213000	Square du 19 Mars 1962				park		40280	Avenue du 21 Août	
+way	334458178	43.8810608	-0.5136373	Bois de Pinsolle				park				
+way	334458182	43.8806530	-0.5155874	Bois de Pinsolle				park				
+way	334684329	43.8830112	-0.5199643	Avenue Camille Brettes				park				
+way	335015105	43.8775157	-0.4939509	Square André Maisonnave et Michel Petithomme				park				
+way	350096370	43.8856938	-0.5204199	Les Toiles du Moun				cinema	447	40280	Avenue du Corps Franc Pommiès	
+way	578879557	43.8782590	-0.5038261	Bois de Lascoumes				park		40280		
+relation	75951			Saint-Sever	8	40500	40282					
+node	4898115011	43.7476408	-0.5625263	La Rose des Sables				bakery		40500		ZAC Escales
+node	5825880177	43.7592526	-0.5739820	Cloître de l'abbaye et Salle du trésor				museum				
+node	5825880178	43.7585204	-0.5718845	Musée d'art et d'histoire du Cap de Gascogne				museum				
+node	6839773087	43.7595114	-0.5743531	Boulangerie Bouchères La Ronde Des Pains				bakery	6		Place du Tour du Sol	
+node	8907428490	43.7590250	-0.5739806	Média 7				cinema	7		Rue de l'Hôtel de Ville	
+node	9340980856	43.7602292	-0.5732155	Marché de Saint-Sever				market		40500	Place du Tribunal	
+node	10991704142	43.7606846	-0.5742055	In Vino Veritas				wine_shop	20		Rue Lafayette	
+node	11169246923	43.7504111	-0.5687288	La Tourtière Landaise				bakery			Avenue du Tursan	
+way	116152653	43.7587391	-0.5706434	Boulangerie Christophe RISSOAN				bakery	1bis	40500	Rue du Bellocq	
+way	116154413	43.7625450	-0.5726825	Arènes de Morlanne				stadium				
+way	116155027	43.7605145	-0.5730005	Les Halles				market		40500	Rue du Tribunal	
+way	132997251	43.7660920	-0.5611533	Camping Les Rives de l'Adour				hotel		40500	Avenue René Crabos	
+relation	75897			Saint-Vincent-de-Paul	8	40990	40283					
+node	883510831	43.7458624	-1.0099483	Lou Bielh Cassou				museum				
+node	6808105957	43.7674881	-0.9873470	Théatre de Verdure				theatre				
+node	8412087815	43.7452794	-1.0028620	Boulangerie Lacoste				bakery				
+node	8632432745	43.7420314	-0.9992079	Marché de Saint-Vincent-de-Paul				market		40990	Rue Rectoure	
+way	337430839	43.8019633	-1.0014436	Ancien camp de prisonniers de Buglose				museum				
+way	671512596	43.7463135	-0.9942237	Les Jardins de l'Adour				hotel				
+relation	116829			Saint-Vincent-de-Tyrosse	8	40230	40284					
+node	5792856454	43.6608710	-1.3055599	Boulangerie Pécheux				bakery	8		Rue du Centre	
+node	5795457894	43.6578901	-1.3119380	Aux Gourmandises de Semisens				bakery	114	40230	Route de Bayonne	
+node	5795724053	43.6607894	-1.3046106	Boulangerie Graciet				bakery	26		Avenue Nationale	
+node	7931323889	43.6610666	-1.3066465	Marché de Saint-Vincent de Tyrosse				market		40230	Place Clavery	
+node	8290043661	43.6610412	-1.3044450	Cinéma Grand Écran				cinema		40230	Mairie	
+node	8446392489	43.6612792	-1.3000382	Aux Délices des Pains				bakery	119	40230	Route de Bordeaux	
+node	9840921488	43.6640379	-1.2802054	Des idées gourmandes				bakery				
+node	9841385521	43.6684829	-1.2822949	La mie de pain				bakery	65	40230	Rue des Lauriers	
+way	797389644	43.6586836	-1.3090145	Arènes Marcel Dangou				stadium		40230		
+way	797389646	43.6600540	-1.2962537	Stade de la Fougère				stadium				
+relation	75921			Saint-Yaguen	8	40400	40285					
+way	920263678	43.8946504	-0.7400144	Arènes de Saint Yaguen				stadium				
+way	943371325	43.9289560	-0.7311071	Scène de la Fontaine				theatre				
+way	1135281044	43.8865878	-0.7518902	Le Marais du Los				nature_reserve				
+relation	117251			Samadet	8	40320	40286					
+node	5681725229	43.6412514	-0.5106808	Musée de la Faïence et des Arts de la table				museum	2378	40320	Route d'Hagetmau	
+node	5708875681	43.6343933	-0.4874861	Au fournil de Matthieu				bakery	110		Route d'Arzacq	
+way	797382227	43.6359600	-0.4890522	Arènes de Samadet				stadium				
+relation	76224			Sanguinet	8	40460	40287					
+node	26858361	44.4991670	-1.0791670	Lou Broustaricq				hotel				
+node	285980321	44.4831413	-1.0893191	Camping Sanguinet Plage				hotel	1039	40460	Avenue de Losa	
+node	1771861977	44.5027902	-1.0816054	Camping le Langeot				hotel	229	40460	Route de Langeot	
+node	1774460412	44.4819695	-1.0923678	Camping le Lac de Sanguinet				hotel	526	40460	Rue du Pinton	
+node	1817654480	44.4820825	-1.0764419	Marché de Sanguinet				market		40460	Place du Marché	
+node	1817654506	44.4817916	-1.0779815	Le Fournil de Losa				bakery	196		Avenue des Grands Lacs	
+node	8338998132	44.4827541	-1.0766222	Boulangerie Pascal Lescout				bakery	64		Avenue des Grands Lacs	
+node	8632710032	44.4700655	-1.1216223	ACELB				park				
+node	9669789778	44.4683034	-1.0696934	Concervatoire des Landes de Gascogne				museum	728		Avenue de Parentis	
+node	9817283809	44.4820792	-1.0765343	Marché de Sanguinet				market		40460	Place du Marché	
+node	11530458486	44.4836920	-1.0771351	Chez Guillaume				bakery	400	40460	Place de la Mairie	
+way	231604670	44.4827529	-1.0752228	Musée municipal de Sanguinet - Musée de France				museum		40460	Allée du Musée	
+way	438207925	44.4977378	-1.0734826	GCU Sanguinet				hotel	182	44460	Rue de Caton	
+way	538451392	44.4665121	-1.0560509	Aire naturelle Baptiste				hotel				
+way	540274766	44.4842656	-1.0956268	Plage des Bardets				beach				
+way	687473970	44.4988714	-1.0920822	Camping La Plage des Aigrettes				hotel	520	40460	Chemin des Aynes	
+way	1197469903	44.4966833	-1.0760418	Domaine les Oréades				hotel	602	40460	Chemin de Sabas	
+relation	123667			Sarbazan	8	40120	40288					
+way	760840907	44.0209668	-0.3095672	Camping Municipal Sarbazan				hotel	122	40120	Allée de Ranspach le Bas	
+relation	75971			Saubion	8	40230	40291					
+node	4362212697	43.6709109	-1.3491983	Le Fournil Saubionnais				bakery	2		Place des Marronniers	
+node	12696940502	43.6790532	-1.3493062	Les Echasses				hotel	701	40230	Route de la Bruyère	
+way	488713928	43.6701378	-1.3482605	Église Notre-Dame				museum				
+way	495485972	43.6752128	-1.3567673	La Pomme de Pin				hotel	825	40230	Route de Seignosse	
+relation	116815			Saubrigues	8	40230	40292					
+node	9838347568	43.6101601	-1.3142867	Boulangerie Y.L. Barthouil				bakery				
+way	408310209	43.6104927	-1.3134753	La Mamisèle				theatre		40230	Place de la Mairie	
+way	836113042	43.5945576	-1.3279979	Aire naturelle Soutey				hotel		40230	Route d'Ugne	
+relation	116816			Saubusse	8	40180	40293					
+node	5692495082	43.6588974	-1.1881513	Le Fournil de Saubusse				bakery	65		Rue de la Battere	
+node	8294008608	43.6844984	-1.1868021	Hôtel des Thermes				hotel				
+relation	123669			Saugnac-et-Muret	8	40410	40295					
+node	9956912277	44.4070630	-0.8258813	Aux pains du Muret				bakery				
+node	12899872501	44.4088139	-0.8256527	Auberge municipale de pèlerin.es				hotel				
+relation	75972			Seignosse	8	40510	40296					
+node	1667659107	43.6874004	-1.3741118	Hildelbert Aux Délices du Marensin				bakery				
+node	1723311764	43.7224593	-1.4315703	Plage des casernes				beach				
+node	2459281275	43.7085561	-1.4327240	L'Escargot				nightclub				
+node	3053079146	43.6873113	-1.4406969	Plage des Estagnots				beach				
+node	4443359533	43.6912684	-1.4364493	Le Pain de la Grande Boulangerie				bakery				
+node	4443359534	43.7084475	-1.4309632	Pâtisserie Pains & Gourmandises				bakery				
+node	5825940192	43.6870656	-1.3505975	Fonds Labégorre				museum				
+node	7395766213	43.6930985	-1.4365590	Belambra Club				hotel				
+node	8289286030	43.7016746	-1.3617966	La Villa de l'Étang Blanc				hotel				
+node	8345647492	43.6900510	-1.3728516	Casa Morgon				bakery				
+node	8375664731	43.6893477	-1.3746220	La Côte d'Argent				hotel				
+node	8838973282	43.6818686	-1.3773873	Boulangerie Bruno Casano				bakery				
+node	9602877266	43.7353987	-1.4141518	Ocean Shelter				hotel				
+node	10940297089	43.7093841	-1.4366357	Plage du Penon				beach				
+node	12047467598	43.6900194	-1.3729403	Café Graines				bakery				
+way	65714259	43.6965137	-1.3686806	Réserve naturelle de l'Étang Noir				nature_reserve				
+way	162397160	43.6857140	-1.4300480	Secret Wave Surfcamp				hotel				
+way	162398091	43.6906977	-1.4082702	70 hectares... et l'océan				hotel				
+way	162400634	43.6894968	-1.3738342	Halle de Seignosse				market				
+way	396000296	43.7232609	-1.4214854	Les Oyats - Camping Siblu				hotel				
+way	437531989	43.7233758	-1.4114802	Les Maritimes - Collection Rivages				hotel				
+way	495479303	43.7010765	-1.3722841	Les 2 Étangs				hotel				
+way	495479582	43.6926368	-1.4291963	Naturéo Resort				hotel				
+way	495480297	43.7055076	-1.3726114	L'Étang Blanc				hotel				
+way	925199014	43.7090025	-1.4308108	Marché saisonnier -Seignosse Plage				market				
+way	1302322523	43.6867448	-1.3660638	Verger communal				park				
+way	1309279637	43.7297406	-1.4117724	Le Traouc				nightclub				
+relation	75888			Seyresse	8	40180	40300					
+way	680526163	43.6794723	-1.0642187	Camping Gascon Le Luy				hotel				
+relation	19990331	43.6898908	-1.0602510	Parc de l'Arieulère				park		40180	Route de l'Arieulère	
+relation	116836			Siest	8	40180	40301					
+way	411969524	43.6487052	-1.1280577	Château de Lasalle, ancienne caverie				museum				
+relation	75973			Soorts-Hossegor	8	40150	40304					
+node	2363317052	43.6589854	-1.4275659	Cinéma Le Rex				cinema	97	40150	Avenue de Paris	
+node	3027870502	43.6644513	-1.3938528	La Grange aux Pains				bakery	63	40150	Route de Seignosse	
+node	3053079144	43.6712915	-1.4419602	Plage de la Gravière				beach				
+node	3053079147	43.6798552	-1.4408212	Plage des Culs Nus				beach				
+node	3058624680	43.6691232	-1.4273096	Relais du Lac				hotel				
+node	4325114284	43.6625335	-1.4428235	Bakoua				nightclub	93	40150	Place des Landais	
+node	4325114286	43.6628303	-1.4421100	Le Mémo				nightclub	19	40150	Avenue des Hippocampes	
+node	4878565523	43.6590433	-1.4284324	Lucas				bakery	529		Avenue du Touring Club de France	
+node	7753574988	43.6808013	-1.4326555	Villa Weekend				hotel	2354	40150	Avenue du Tour du Lac	
+node	8100841642	43.6599907	-1.4305793	Lucas				bakery	204	40150	Avenue Paul Lahary	
+node	8100924651	43.6587322	-1.4285744	Pâtisserie du Golf				bakery	495	40150	Avenue du Touring Club de France	
+node	8100946084	43.6587291	-1.4265029	Made with Love				bakery		40150	Halles municipales	
+node	8100991368	43.6592105	-1.4285133	Glaces Romane Hossegor				ice_cream	31	40150	Avenue Paul Lahary	
+node	8182621112	43.6588272	-1.4271026	Marché de Hossegor				market		40150	Place du Marché	
+node	8205709331	43.6641023	-1.4270592	La Villa Seren				hotel	1111	40150	Avenue du Touring Club de France	
+node	8293597340	43.6614934	-1.4329357	Hôtel Mercedes				hotel	63	40150	Avenue du Tour du Lac	
+node	8293615943	43.6748100	-1.4322140	Hôtel Les Hortensias du Lac				hotel	1578	40150	Avenue du Tour du Lac	
+node	8293666776	43.6636680	-1.4271172	Le Pavillon Bleu				hotel	1053	40150	Avenue du Touring Club de France	
+node	8293700788	43.6631970	-1.4427632	Hôtel de la plage				hotel	94	40150	Place des Landais	
+node	8500331682	43.6584436	-1.4268596	Les Halles				market	50	40150	Avenue Jean Roger Sourgen	
+node	8506179487	43.6583707	-1.4269995	Studio 40				theatre		40150	Place de la Mairie	
+node	8718562024	43.6631700	-1.4339848	La paloma				hotel	156	40150	Avenue de la Côte d'Argent	
+node	8718606817	43.6612521	-1.4266014	Azureva Résidence du Parc				hotel	72	40150	Avenue Vamireh	
+node	8730896600	43.6652750	-1.3922624	Les ateliers d'Armando				theatre	36	40150	Rue de Capéranie	
+node	8845903864	43.6738820	-1.3877345	Boulangeries Lucas				bakery	39	40150	Avenue des Rémouleurs	
+node	9391578474	43.6765705	-1.4414184	Plage du Boîteux				beach				
+node	11218447704	43.6640813	-1.3947943	Marché de producteurs				market		40150	Place de la Poste	
+node	12101981390	43.6716178	-1.3863178	Phil's				ice_cream				
+node	12252808177	43.6804181	-1.4410585	Plage Nord				beach				
+node	12867045725	43.6748125	-1.4326371	Les Hortensias du Lac				hotel	1578	40150	Avenue du Tour du Lac	
+node	12880924062	43.6582989	-1.4268580	La Cave du Marché				wine_shop		40150	Halles Municipales	
+node	12881037327	43.6628004	-1.4423588	Glaces Romane				ice_cream	36	40150	Rue des Landais	
+node	13729921938	43.6593718	-1.4300146	Pépite Cookie				bakery				
+way	113939718	43.6611652	-1.4280777	Parc Rosny				park				
+way	147717865	43.6816335	-1.4268625	Lacotel				hotel	3058	40150	Avenue du Touring Club de France	
+way	147719075	43.6642670	-1.3968955	Le Louisiane				hotel	72	40150	Avenue du Centre	
+way	147719139	43.6619064	-1.4269147	L'auberge du Diu Biban				hotel	866	40150	Avenue du Touring Club de France	
+way	147719743	43.6591115	-1.4364835	Les Fougères				hotel	91	40150	Avenue de Gaujacq	
+way	147719757	43.6575680	-1.4263260	Hôtel 202				hotel	202	40150	Avenue du Golf	
+way	147719863	43.6625875	-1.4273990	Hôtel du Parc				hotel	911	40150	Avenue du Touring Club de France	
+way	147721308	43.6629590	-1.4422085	Koala Surf House				hotel	43	40150	Avenue des Hippocampes	
+way	147724985	43.6569950	-1.4400720	Jo & Joe				hotel	458	40150	Avenue de Gaujacq	
+way	234235953	43.6596761	-1.4350258	Sporting Casino d'Hossegor				museum	119	40150	Avenue Maurice Martin	
+way	301746556	43.6622044	-1.4283249	Plage du Parc				beach				
+way	301746561	43.6791041	-1.4277796	Plage du Rey				beach				
+way	301878862	43.6723444	-1.4295278	Lac d'Hossegor				museum				
+way	916176499	43.6600695	-1.4448329	Plage Sud (Point d'Or)				beach				
+way	916176500	43.6644451	-1.4431855	Plage Centrale				beach				
+way	916301931	43.6646165	-1.4311201	Plage des Chènes Lièges				beach				
+way	916301932	43.6674869	-1.4311461	La plage Blanche				beach				
+way	917456455	43.6584012	-1.4280590	Square de la Concorde				park				
+way	1060074077	43.6700262	-1.3808861	Hejmo Hostel				hotel	619	40150	Avenue de Pascouaou	
+relation	76053			Sorde-l'Abbaye	8	40300	40306					
+node	4498506895	43.5276323	-1.0499277	Théâtre du Sentier				theatre				
+way	427720805	43.5308664	-1.0639122	Camping municipal la Galupe				hotel				
+relation	2169364			Sore	8	40430	40307					
+node	1882965940	44.3231964	-0.5822623	Ô Petit Creux				bakery				
+way	177896106	44.3306444	-0.5880872	La porte des Anglais				museum				
+way	314463783	44.3206271	-0.5821989	Aire naturelle de camping Sore				hotel		40430	Route de la Piscine	
+relation	75940			Souprosse	8	40250	40309					
+node	8440954272	43.7870943	-0.7059263	Boulangerie Villet				bakery	250	40250	Avenue du 8 Mai 1945	
+node	10246894744	43.7882612	-0.7094484	Au bon Pastis Landais				bakery	106	40250	Avenue du 11 Novembre 1918	
+way	1018874902	43.7882564	-0.7056155	Arènes de Souprosse				stadium		40250		
+relation	75862			Soustons	8	40140	40310					
+node	4872009294	43.7622069	-1.2847003	Camping rural Bireben				hotel	142	40140	Impasse de Miou	
+node	7823540086	43.7786246	-1.4010640	Club Framissima Landes 3				hotel				
+node	8294055646	43.7536594	-1.3278907	HBC Hôtel				hotel	2	40140	Place Robert Lassalle	
+node	8294060922	43.7668865	-1.2785081	Dehiou				hotel	90	40140	Chemin de Dehiou	
+node	8344941334	43.7387328	-1.3124696	Aire Naturelle Au Breut				hotel	50	40140	Route du Mora	
+node	8345397409	43.7540130	-1.3277500	L'Atlantic				cinema		40140	Place Robert Lassalle	
+node	8890407085	43.7528507	-1.3283369	LC Pâtisserie Boulangerie Chocolaterie				bakery	11	40140	Rue Daste	
+node	9505900548	43.7471883	-1.3331947	Au P'tit Bonheur				bakery				
+node	9600037080	43.7522323	-1.3288571	Le Fournil de Jean-René				bakery	24	40140	Rue Daste	
+node	9600046935	43.7540508	-1.3286472	La Cave de Pierre				wine_shop		40140	Avenue de Labouyrie	
+node	9642785456	43.7549222	-1.3273906	LadyVins				wine_shop	17	40140	Rue Émile Nougaro	
+node	9822023703	43.7554751	-1.3271639	Sam patisserie				bakery	1	40140	rue Emile Nogaro	
+way	39237273	43.7752639	-1.4183223	Plage de Soustons				beach				
+way	39273693	43.7762077	-1.4099568	Plage du Lac Marin				beach				
+way	39273694	43.7773503	-1.4018854	La Plage Nord				beach				
+way	46679861	43.7601015	-1.3375858	Parc de la Pointe des Vergnes				park				
+way	62830370	43.7311853	-1.3126665	Salle Rouchéou				theatre				
+way	62858187	43.7549875	-1.3272913	Chez Piloutch				bakery				
+way	62865779	43.7582845	-1.3372415	L'Auberge de la Pointe				hotel	63	40140	Avenue de Galleben	
+way	62959863	43.7523661	-1.3270851	Arènes Henri Canélas				stadium				
+way	62960776	43.7492472	-1.3316539	Au bon pain				bakery	34	40140	Avenue Maréchal de Lattre de Tassigny	
+way	62960807	43.7515842	-1.3267152	Espace Culturel Roger Hanin				theatre				
+way	62961426	43.7536294	-1.3279130	HBC Hôtel Bar du Centre				hotel	2	40140	Place Robert Lassalle	
+way	63223100	43.7535914	-1.3525632	Aquaclub				hotel				
+way	235159332	43.7539017	-1.3569742	Camping Sandaya Soustons Village				hotel	63	40140	Avenue du Port d'Albret	
+way	495456981	43.7533153	-1.3536526	Camping Nature Airial				hotel	61	40140	Avenue de Port d'Albret	
+way	897932041	43.7532723	-1.3270332	Marché de Soustons				market		40140	Passage des Arènes	
+way	1037384509	43.7140894	-1.3530193	Aire naturelle De Bathurt				hotel	551	40140	Route de l'Etang Blanc	
+way	1061066828	43.7547798	-1.3275643	Marché nocturne d'été				market		40140	Rue Émile Nougaro	
+way	1061069066	43.7750595	-1.4080700	Marché d'été de Soustons Plage				market		40140	Avenue de la Pêtre	
+way	1560808094	43.7743068	-1.4017903	Villages Clubs du Soleil Soustons				hotel		40140	Avenue de la Pêtre	
+relation	75873			Taller	8	40260	40311					
+node	8907658037	43.8713964	-1.0724788	Marché de Taller				market	71	40260	Chemin du Lavoir	
+relation	75979			Tarnos	8	40220	40312					
+node	3803766757	43.5285261	-1.4629485	B&B Hôtel				hotel	50	40220	Boulevard Jacques Duclos	
+node	4937163723	43.5340544	-1.4525475	Lou Pan Perdut				bakery	80	40220	Avenue Salvador Allende	
+node	4937163724	43.5409208	-1.4839611	Boulangerie du Square				bakery	3	40220	Square Albert Mora	
+node	4937163725	43.5377462	-1.4607597	PaneHestia				bakery	28	40220	Boulevard Jacques Duclos	
+node	4937163727	43.5474931	-1.4889476	Croissant de Lune				bakery	36	40220	Avenue Julian Grimau	
+node	5396554794	43.5591675	-1.5007225	Plage du Métro				beach		40220		
+node	7393458165	43.5408795	-1.4611174	Marché de Tarnos				market		40220	Place Alexandre Viro	
+node	10086697289	43.5279815	-1.4632885	Boulangerie Ange				bakery	52	40220	Boulevard Jacques Duclos	
+node	10965358523	43.5341279	-1.4605542	Bons vivants				wine_shop	40	40220	Boulevard Jacques Duclos	
+node	12492696210	43.5256695	-1.4568501	Féérie sucrée				bakery				
+node	12696333470	43.5583279	-1.4983067	La Cabane du Métro				ice_cream	100C	40220	Avenue Julian Grimau	
+node	14028588380	43.5252895	-1.4630603	Paul				bakery	56	40220	Boulevard Jacques Duclos	
+way	158721993	43.5419342	-1.4612145	La vitrine de JB				bakery	3	40220	Rue de Bertranon	
+way	158722438	43.5225706	-1.4635653	Cinéma Méga CGR Tarnos				cinema	60	40220	Boulevard Jacques Duclos	
+way	158738376	43.5162585	-1.4297970	A l'Ombre des Palmiers				bakery	18	40220	Chemin des Saubis	
+way	303968639	43.5387185	-1.5161218	Plage de la Digue				beach		40220		
+way	303968640	43.5534334	-1.5050575	Plage du Métro				beach		40220		
+way	424289159	43.5285389	-1.4629661	B&B Hotel				hotel				
+way	503453306	43.5503425	-1.4891855	Parc de la Nature				park	69	40220	Avenue Julian Grimau	
+way	512630064	43.5641016	-1.4974492	Plage du Métro				beach		40220		
+way	702094694	43.5485288	-1.4722130	Camping Jobel				hotel	83	40220	Rue de Conseillé	
+way	818075347	43.5290015	-1.4533121	Parc de Castillon				park				
+relation	75905			Tartas	8	40400	40313					
+node	4315474993	43.8327573	-0.8105039	Barthélémy				bakery				
+node	4315501091	43.8297612	-0.8061969	Didier Bourdil				bakery				
+node	4319958094	43.8361974	-0.8087576	Hôtel Restaurant Le Marensin				hotel				
+node	8643659136	43.8315545	-0.8096507	Marché de Tartas				market		40400	Allées Marines	
+node	11445060225	43.8305019	-0.8073190	Fun Cake's				bakery				
+way	109598157	43.8308263	-0.8131662	Arènes de Tartas				stadium				
+way	109688858	43.8324214	-0.8089108	Maison dite de Jeanne d'Albret				museum				
+relation	116837			Tercis-les-Bains	8	40180	40314					
+way	512006970	43.6777297	-1.1175329	Réserve naturelle du site des carrières de Tercis-les-Bains				nature_reserve				
+way	836118855	43.6749693	-1.1118876	Camping Sausset				hotel				
+relation	75898			Téthieu	8	40990	40315					
+way	146703510	43.7518639	-0.9714290	Arènes				stadium				
+relation	75970			Tosse	8	40230	40317					
+node	7806987583	43.6853985	-1.3315657	Le comptoir des Pains				bakery		40230	Route de Saint-Vincent	
+node	7806994100	43.6910138	-1.3322157	Boulangerie de la Mairie				bakery				
+node	8294058472	43.6906253	-1.3317538	Le p'tit écureuil				hotel				
+node	8479389488	43.6924383	-1.3303222	Marché de Tosse				market		40230	Avenue du Général de Gaulle	
+way	249350317	43.6922254	-1.3313681	Église Saint-Sever				museum				
+way	250862830	43.7027288	-1.3313338	Camping Clown Océan				hotel	40	40230	Avenue de Sparben	
+relation	75944			Toulouzette	8	40250	40318					
+way	329635193	43.7553275	-0.6847155	Arènes de Toulouzette				stadium				
+relation	117265			Urgons	8	40320	40321					
+way	406228198	43.6469930	-0.4415953	Arènes				stadium				
+relation	76231			Uza	8	40170	40322					
+way	363943227	44.0358616	-1.2018706	Château d'Uza				museum				
+way	815730193	44.0436458	-1.2047169	Camping Les Chalets d'Uza				hotel				
+relation	1376190			Vicq-d'Auribat	8	40380	40324					
+node	8669564601	43.7825879	-0.8590161	Au Pain Chaud				bakery				
+way	152327898	43.7847102	-0.8582869	Église Saint-Vincent				museum				
+way	731899932	43.7847305	-0.8584850	Tour fortifiée du XIe				museum				
+relation	1379821			Vielle-Tursan	8	40320	40325					
+way	1436363065	43.6761427	-0.4505719	Arènes de Vielle-Tursan				stadium	48	40320	Impasse du Presbytère	
+relation	111430			Vielle-Saint-Girons	8	40560	40326					
+node	848387183	43.9042630	-1.2923471	Le Gaoucher				hotel				
+node	1810066910	43.9524116	-1.3608775	Le Palais Gourmand-Eis				ice_cream		40560	Route de la Plage	
+node	3090666670	43.9507703	-1.3015405	Le Fournil du Marensin				bakery	3092	40560	Route des Lacs	
+node	12144486184	43.9154931	-1.3046207	Sam				bakery		40560		
+way	37374719	43.9498222	-1.3503380	Camping Eurosol				hotel				
+way	61638787	43.9095514	-1.3666875	Arnaoutchot Camping Naturiste				hotel	5006	40560	Route de Pichelèbe	
+way	96717845	43.9144665	-1.3189529	Parc du Bel Air				hotel				
+way	96717846	43.9210230	-1.3071339	L'Océane				hotel				
+way	124365426	43.9553765	-1.3561891	Les Tourterelles				hotel				
+way	124715474	43.9080950	-1.3632455	Théâtre de Verdure				theatre				
+way	184550761	43.9304905	-1.3091185	Camping La Jaougotte				hotel				
+way	222347863	43.9516587	-1.3646418	Saint-Girons Plage				beach				
+way	222348088	43.9119998	-1.3755035	Plage naturiste du centre de vacances d'Arnaoutchot				beach				
+way	222348411	43.9011626	-1.3786281	La Lette Blanche - Vielle				beach				
+way	283140287	43.9036392	-1.3178930	Le Col Vert				hotel	1548	40560	Route de l'Étang	
+way	459821742	43.9491535	-1.3009044	Boulodrome				park				
+way	836140868	43.9570531	-1.2687143	Camping à la ferme Bernadon				hotel				
+relation	74508			Vielle-Soubiran	8	40240	40327					
+way	1546510564	44.0428993	-0.1848524	Arènes de Vielle-Soubiran				stadium				
+relation	75853			Vieux-Boucau-les-Bains	8	40480	40328					
+node	470069525	43.7860128	-1.3998137	Lumaa  Hôtel				hotel	15	40480	Grand'Rue	
+node	470108087	43.7862229	-1.4009041	Lucas				bakery	3	40480	Rue du Capitaine Saint-Jours	
+node	8293867230	43.7855717	-1.4019153	Cinéma d'Albret				cinema	2	40480	Avenue des Pêcheurs	
+node	8337764407	43.7863776	-1.4012966	L'instant glacé				ice_cream				
+node	8338456916	43.7861923	-1.4012248	Le cocotier				ice_cream				
+node	8344700353	43.7929826	-1.4135831	Plage des Sablères				beach				
+node	8344775844	43.7855445	-1.4019039	Scène d'Albret				theatre				
+node	8349264547	43.7911113	-1.3942068	Le Pain de la Grange				bakery				
+node	8349507470	43.7848258	-1.4045175	Makao				ice_cream				
+node	8349592030	43.7852708	-1.4039898	La gourmandise				ice_cream				
+node	8370817934	43.7857810	-1.3992205	O'Barricot				wine_shop	14	40480	Grand'Rue	
+node	8370918712	43.7861443	-1.4021285	Le salon du Coconuts				ice_cream				
+node	8370926928	43.7860620	-1.4020546	Le coconuts				ice_cream				
+node	9748610475	43.7860630	-1.4007516	Marché de Vieux-Boucau				market		40480	Place de la Mairie	
+node	9749037599	43.7844906	-1.4059066	Marché des métiers d'art de Vieux-Boucau				market		40480	Promenade du Lac	
+node	13268617223	43.7888578	-1.4039168	Le relais de Port d'Albret				hotel				
+node	13980058273	43.7917457	-1.4082764	Lucas				bakery		40480	Avenue des Dunes	
+node	14020178779	43.7865207	-1.4118330	Sam le patissier				ice_cream				
+way	39273695	43.7825388	-1.4035493	Plage du Lac				beach				
+way	122112466	43.7941692	-1.4074587	Camping municipal Les Sablères				hotel		40480	Boulevard du Marensin	
+way	122113061	43.7878558	-1.4131263	Grand'Plage				beach				
+way	148550637	43.7911090	-1.3942090	Le Pain de la Grange				bakery				
+way	466751980	43.7826301	-1.3932153	Camping les Chênes				hotel	13	40480	Rue des Chênes	
+way	675624362	43.7891041	-1.4021346	Square Jeanne d'Albret				park				
+way	675635254	43.7850250	-1.4109411	Abri de la Pinasse				museum				
+way	797755640	43.7882498	-1.4023139	Arènes Joseph Laudouat				stadium				
+way	893008927	43.7879284	-1.4012743	Marché de Vieux Boucau				market		40480	Avenue de la Liberté	
+way	923690705	43.7950070	-1.4128197	Plage du Nord				beach				
+way	1553397992	43.7960755	-1.4043958	Aire privée des saisonniers				hotel				
+relation	75963			Villenave	8	40110	40330					
+node	9801362681	43.9625173	-0.7823601	Labastide Fondousse				wine_shop	133		Chemin de la Houn	
+node	12621410031	43.9569679	-0.8080266	Le pain de Zeph'				bakery	1096	40110	Route de Houssa	
+relation	1379911			Villeneuve-de-Marsan	8	40190	40331					
+node	10608454636	43.8923566	-0.3052796	Cave de l'Armagnac				wine_shop	52	40190	Grand Rue	
+node	12702392367	43.8931317	-0.3065714	Marché de Villeneuve-de-Marsan				market				
+node	12703215327	43.8923567	-0.3060825	Le Moulin à Pains				bakery	16	40190	Rue du 8 Mai 1945	
+node	14064012685	43.8919710	-0.3043383	Pâtisserie Giannelli				bakery				
+way	401209971	43.8942847	-0.3078667	Arènes Camille Couralet				stadium	240		Allée d'Haussez	
+way	671858847	43.8927637	-0.3048498	Théâtre de verdure				theatre				
+way	672029941	43.8927216	-0.3073708	Parc Jean Rostand				park				
+relation	1782750			Ychoux	8	40160	40332					
+node	8437456114	44.3280834	-0.9610621	J. Leroy Artisan Boulanger Pâtissier				bakery			8 Rue Félix Arnaudin	
+node	8437836393	44.3273456	-0.9417112	Hôtel Au P’tit Creux des Landes				hotel				
+node	8437852773	44.3276696	-0.9533037	Le Fournil d’Ychoux				bakery	40		Rue Félix Arnaudin	
+node	8454226352	44.3284397	-0.9564358	Marché d'Ychoux				market			Place Maurice Boyau	
+way	595896088	44.3313513	-0.9789030	Camping des Forges				hotel	1236	40160	Route de Parentis-en-Born	
+relation	123657			Ygos-Saint-Saturnin	8	40110	40333					
+node	1915284292	43.9753304	-0.7371108	Marché de Ygos St Saturnin				market		40110	Place du Marché	
+node	1915285302	43.9752104	-0.7363650	Boulangerie De Freitas				bakery				
+relation	75895			Yzosse	8	40180	40334					
+node	11002780005	43.7071822	-1.0250836	Marie Blachère				bakery				
+way	307501004	43.7113734	-1.0103821	Camping Lacrouzade				hotel				
+way	307501006	43.7089584	-1.0204342	Aire naturelle Lanotte				hotel				
+way	307501026	43.7165926	-1.0137059	Aire naturelle de camping La Grange				hotel				

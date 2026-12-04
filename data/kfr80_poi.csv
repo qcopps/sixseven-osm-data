@@ -1,0 +1,895 @@
+@type	@id	@lat	@lon	name	admin_level	postal_code	ref:INSEE	amenity	addr:housenumber	addr:postcode	addr:street	addr:place
+relation	114349			Abbeville	8	80100	80001					
+node	304480128	50.1080080	1.8357250	Hôtel Mercure				hotel	19	80100	Place du Pilori	
+node	638296084	50.1071737	1.8333893	Boucher de Perthes				museum				
+node	1313833196	50.1093176	1.8328615	Couvent des Carmelles				museum				
+node	2425250190	50.0975468	1.8605510	Ibis Hôtel				hotel				
+node	2600040491	50.1051753	1.8348278	La Craquante				bakery	19		Rue du Maréchal Foch	
+node	2600040575	50.1053306	1.8314441	Watterlot				bakery				
+node	5041849805	50.1083821	1.8374459	Boulangerie Dauvergne				bakery				
+node	5041849810	50.1055356	1.8335608	La Mie Câline				bakery	26		Place Max Lejeune	
+node	5083900485	50.0949657	1.8429512	Château de Bagatelle				museum				
+node	5404337125	50.1069586	1.8402067	Théâtre Municipal				theatre		80100	Boulevard Vauban	
+node	6064966886	50.1047948	1.8324529	La Fournée Picarde				bakery				
+node	6522722472	50.0993683	1.8628010	Sophie Lebreuilly				bakery				
+node	7644807261	50.1078588	1.8340355	Le Rex				cinema				
+node	9008558864	50.1048419	1.8302742	Le Suprême				bakery	30-32		Rue Saint-Vulfran	
+node	9008558866	50.1048049	1.8301457	Une Histoire de Goût				bakery				
+node	9038271476	50.1044430	1.8276185	Boulangerie Pâtisserie Galhaut				bakery	13		Chaussée d'Hocquet	
+node	10748034012	50.1087645	1.8251071	Au Pain Doré				bakery				
+node	12298829501	50.1026718	1.8252984	Le grand hôtel de la gare				hotel	21	80100	Avenue de la Gare	
+node	12621257526	50.1067518	1.8325483	Boulangerie Victor Florent				bakery	17		Rue Jean de Ponthieu	
+way	42273809	50.1200860	1.8479817	Parc de la Bouvaque				park				
+way	139352086	50.1039805	1.8337095	Halle Jean-Pierre Pernault				market		80100		
+way	254202689	50.1002201	1.8347113	Place du pont des pres				park				
+way	450025667	50.1084954	1.8283280	Square Saint-Jacques				park				
+way	578922093	50.1097281	1.8408172	Jardins d'Argos				park				
+way	688731894	50.1096585	1.8338922	Parc d'Émonville				park				
+way	694496637	50.1149506	1.8249154	CGR Abbeville				cinema				
+way	709223339	50.1010088	1.8295542	parc de la femme nue				park				
+way	709297487	50.1088806	1.8236617	Ruine St Paul				park				
+way	733504804	50.1194236	1.8217288	Parc du Stade Municipal Jean Barsol				park				
+way	1155737583	50.1040297	1.8380348	Square André Guaquère				park				
+way	1228793101	50.1111642	1.8381655	Marie Blachère				bakery				
+relation	1261745			Aigneville	8	80210	80008					
+way	249156698	50.0356676	1.6160162	École				park				
+relation	2718801			Ailly-le-Haut-Clocher	8	80690	80009					
+node	12509826335	50.0789432	1.9955248	Boulangerie Victor Florent				bakery	13		Route Nationale	
+relation	2958956			Ailly-sur-Noye	8	80250	80010					
+node	1242819635	49.7434147	2.3525615	Souffle de la Terre				theatre				
+node	6862338620	49.7566369	2.3639034	Van de Moortele				bakery	33	80250	Rue Saint-Martin	
+node	10024693221	49.7563895	2.3621242	Poucet Eric				bakery	3	80250	Rue du Docteur Binant	
+relation	1319715			Ailly-sur-Somme	8	80470	80011					
+node	1786400519	49.9289036	2.1965101	Boulangerie Pâtisserie Marcourt				bakery	31		Rue Pierre Brossolette	
+node	1786400522	49.9281401	2.1992827	Au Fournil d’Ailly				bakery	7		Rue Pierre Brossolette	
+relation	1283620			Airaines	8	80270	80013					
+node	6210324130	49.9654190	1.9425372	Boulangerie Fricque				bakery	1		Place du 53e R.I.C.M.S.	
+node	6210324132	49.9646971	1.9432836	Le fournil de la vallée				bakery				
+node	12480715896	49.9623110	1.9401297	Prieuré d'Airaines				museum				
+way	249599327	49.9642247	1.9430216	Place de la 2e DB				park				
+relation	1284875			Albert	8	80300	80016					
+node	966027167	50.0100037	2.6724715	Ibis Hotel				hotel				
+node	3759281164	50.0038467	2.6483816	Musée des Abris Somme 1916				museum		80300	Rue Anicet Godin	
+node	4192529345	50.0025473	2.6496253	Le Casino				cinema				
+node	6782308162	50.0087140	2.6682919	Marie Blachère				bakery	186	80300	Avenue du Général Faidherbe	
+node	8379327980	50.0028811	2.6520875	Watteau				bakery	2		Avenue de la République	
+node	9174110636	50.0083988	2.6687375	Qg Complexe Discothèque				nightclub	198	80300	Avenue du Général Faidherbe	
+node	10596203739	50.0041294	2.6462181	Marchal				bakery	2	80300	Rue Anatole France	
+node	10596203740	50.0049988	2.6469082	Aux 3 Epis du Coquelicot				bakery	16	80300	Rue Carnot	
+node	10819042293	50.0051835	2.6597102	Le Fournil d'Albert				bakery	56	80300	Avenue du Général Faidherbe	
+node	12198508955	50.0018299	2.6497817	Les Délices de Marie				bakery				
+way	89583997	50.0034658	2.6530762	Jardin Public				park				
+way	195093919	50.0029685	2.6492215	Marché couvert				market				
+way	195112048	50.0118066	2.6549688	Camping d'Albert le vélodrome				hotel				
+way	720090180	50.0004027	2.6371828	Musée de l'Épopée de l'Industrie et de l'Aéronautique				museum				
+way	749722366	50.0010366	2.6506765	Théâtre du Jeu de Paume				theatre	9	80300	Place Émile Leturcq	
+relation	114347			Amiens	8	80000;80080;80090	80021					
+node	262862783	49.9249370	2.3044555	Kyriad				hotel				
+node	268619927	49.8906478	2.2940261	Puvis de Chavannes				hotel				
+node	298011532	49.8956239	2.2681286	Zénith				theatre				
+node	298634120	49.8917253	2.3076272	Holiday Inn Express Amiens				hotel				
+node	449300268	49.8812815	2.2843075	Nature de Pain				bakery				
+node	853160590	49.8887758	2.3110577	La Tradition de Barni				bakery	52		Rue Jules Barni	
+node	853160591	49.8855565	2.3123441	La Gourmandise du Blamont				bakery	99		Rue du Blamont	
+node	1363617161	49.8932581	2.3045571	Hôtel Victor Hugo				hotel				
+node	1808933781	49.8910834	2.3041886	Best Western Grand Hôtel de l'Univers				hotel	2	80000	Rue de Noyon	
+node	1808933786	49.8970186	2.2972365	Ibis Styles Amiens Cathédrale				hotel				
+node	1808933806	49.8920245	2.2918827	Hôtel B&B Amiens Centre Cathédrale				hotel	4	80000	Rue du Maréchal de Lattre de Tassigny	
+node	1808933811	49.8936491	2.2930578	Hôtel Crystal				hotel				
+node	1808933816	49.8897966	2.3025367	Le Saint-Louis				hotel				
+node	1825511533	49.8978049	2.2867448	Patachoux Boulangerie Pâtisserie				bakery	28		Rue Jean Jaurès	
+node	1825591329	49.9035050	2.2743436	Secrets de Pains				bakery	247		Rue du Faubourg de Hem	
+node	1826586755	49.9059415	2.2715135	Boulangerie Girard				bakery	8		Rue d'Abbeville	
+node	2396212692	49.8973226	2.3013196	Maison du Théâtre				theatre				
+node	2523420047	49.8784002	2.2984145	Amphithéâtre				theatre				
+node	2587111353	49.8826346	2.2940959	Le Fournil d'Henriville				bakery	111		Rue Delpech	
+node	2669006507	49.8917125	2.2912663	Auditorium Henri Dutilleux				theatre				
+node	2927141263	49.8968956	2.2993527	L'Omnia Club				nightclub	9			
+node	2927141939	49.8958066	2.2978276	Cœur Samba				nightclub				
+node	2980129467	49.9031709	2.3148884	Chez Kenza				bakery	170		Rue Valentin Haüy	
+node	2984685697	49.8965667	2.3018236	Ciné Saint-Leu				cinema	33	80000	Rue Vanmarcke	
+node	3057397279	49.8927739	2.3029603	Musée de l'hôtel de Berny				museum				
+node	3097016342	49.8963249	2.3047179	La Lune des Pirates - Le Club				music_venue	17	80000	Quai Bélu	
+node	3100404838	49.8930639	2.2945356	Maison Bocquillon				bakery	8		Rue de Beauvais	
+node	3100450909	49.8936429	2.2940101	Les gâteaux de Margot				bakery				
+node	3105429730	49.8865331	2.3033389	Clémence				bakery	10		Rue Saint-Fuscien	
+node	3105429734	49.8862654	2.3037678	Les Épicuriens				bakery	23		Rue Saint-Fuscien	
+node	3105452268	49.8918471	2.3061901	Central Anzac				hotel				
+node	3105452278	49.8918971	2.3060291	Hôtel Spatial				hotel	15		Rue Alexandre Fatton	
+node	3105452288	49.8915566	2.3043632	Hôtel Normandie				hotel				
+node	3105921660	49.8914112	2.3073812	La Rose Blanche				bakery	2 bis		Boulevard d'Alsace-Lorraine	
+node	3106173438	49.8956300	2.2994907	Maison Guillot				bakery	17		Rue Flatters	
+node	3106849283	49.8968555	2.3016269	Chés Cabotans d'Amiens				theatre				
+node	3106868837	49.8970768	2.2983136	Happy days				nightclub				
+node	3145390576	49.9124819	2.3164862	L'Albatros				theatre				
+node	3218843542	49.8904708	2.3011991	La Comédie de Picardie				theatre				
+node	3242620442	49.9038160	2.3070454	Aux Délice de Saint-Pierre				bakery	161		Chaussée Saint-Pierre	
+node	3288326061	49.8867741	2.3161110	La Pétrie / Barni				bakery	102		Rue Jules Barni	
+node	3314401032	49.9110803	2.3007774	Patachoux				bakery	18		Rue Georges Guynemer	
+node	3314401053	49.9113861	2.3007506	Les Délices de Carthage				bakery			Avenue de la Paix	
+node	3314423950	49.8955199	2.2953472	La Halle au Frais				market				
+node	3319501655	49.8748797	2.3128285	Les Artisans du Pain				bakery			Rue Pierre Rollin	
+node	3331825961	49.8985572	2.3025726	La Pharmacy				nightclub				
+node	3332827745	49.9067464	2.3031234	Le Chaudron				theatre				
+node	3334396331	49.8914925	2.2787282	La Briqueterie				theatre				
+node	3334396333	49.8884409	2.2803425	Pain et Traditions				bakery	210		Avenue du Général Foy	
+node	3337818889	49.8946102	2.2652873	Auditorium Jules Verne				theatre				
+node	3347824674	49.8808945	2.3307845	La Maison Des Pains				bakery	236		Chaussée Jules Ferry	
+node	3490947696	49.8933033	2.3098448	Alsace Lorraine				hotel				
+node	3547102381	49.8837537	2.3244433	Boulangerie Pâtisserie Fathi				bakery	63		Chaussée Jules Ferry	
+node	3701936368	49.8940969	2.3094329	Apart'City Amiens Gare				hotel				
+node	3786018913	49.8956787	2.3029620	Le Cube				nightclub				
+node	3794925050	49.9042819	2.2884049	Au Pain Qui Fume				bakery	72		Rue Saint-Maurice	
+node	3803848255	49.8999462	2.2680325	La Boul Ange				bakery	204		Rue Robert le Coq	
+node	3891654128	49.9044497	2.3067615	La Chocolatine				bakery	31		Rue de Doullens	
+node	3894616645	49.8887542	2.2871439	Boulangerie Pain Doré				bakery	22		Route de Rouen	
+node	3902535180	49.8920358	2.2923999	Les Saveurs du Pain				bakery	9		Rue du Maréchal de Lattre de Tassigny	
+node	3910230289	49.8910690	2.3011930	Hôtel Marotte				hotel				
+node	3912170107	49.8943222	2.3008305	Le Prieuré				hotel				
+node	4210410066	49.8943363	2.2918451	Cinéma Orson Welles				cinema				
+node	4253305014	49.8961032	2.3057243	Ô Sorbet d'Amour				ice_cream	61	80000	Quai Bélu	
+node	4544637428	49.8944370	2.2763826	La chambre d'amiens				hotel				
+node	4700977450	49.8901769	2.2809175	Auberge de Jeunesse Amiens - Edith Arnoult-Brill				hotel	30		Square Friant Les Quatre Chênes	
+node	4857316848	49.8936100	2.2964088	Sorbet d'amour				ice_cream				
+node	4857531131	49.8930165	2.2970381	La Mie Câline				bakery	1 bis	80000	Place Gambetta	
+node	4857851880	49.8909453	2.3054551	Mamatte Boulangerie Café				bakery	15	80000	Rue de Noyon	
+node	5014229542	49.8946862	2.2922189	La Pétrie				bakery				
+node	5101827652	49.8952386	2.2957550	Marché Hebdomadaire				market				
+node	5128166000	49.8850206	2.2665324	Cerise				bakery				
+node	5274960917	49.9066066	2.2738612	Accueil Froid Nuke				nightclub	21		Rue de Sully	
+node	5295739577	49.9233847	2.3091413	Boulangerie Louise				bakery				
+node	5538303588	49.8918319	2.3130963	Ibis Budget Amiens Centre Gare				hotel				
+node	5560679741	49.8961121	2.3024526	Amphithéâtre Montesquieu				theatre				
+node	5573631803	49.8963959	2.2925510	Tradition du Pain				bakery	3		Rue de la Hotoie	
+node	5871257308	49.8937062	2.2946813	Tropez'In				bakery				
+node	5871789457	49.9105469	2.2576111	Patachoux Boulangerie Pâtisserie Amiens Ouest Étouvie Montière				bakery	11		Place de la Barre	
+node	6041617330	49.8754995	2.2784774	Le Fournil de mon Enfance				bakery				
+node	6578331368	49.8856948	2.3305191	Théâtre Charnière				theatre				
+node	6774866987	49.9198520	2.2921295	Premiere Classe				hotel				
+node	7054369369	49.8932571	2.2950769	La Brioche Chaude				bakery	12 bis		Place de l'Hôtel de Ville	
+node	7163339588	49.8958190	2.3048612	Marché Hebdomadaire				market				
+node	7163339589	49.8951231	2.2946488	Marché Hebdomadaire				market				
+node	7230726957	49.8882679	2.3120963	La Parenthèse Envoutée				hotel				
+node	7350871985	49.8923451	2.3204145	l'île aux fruits				market				
+node	7371333085	49.8927164	2.2905636	Marché de producteurs				market				
+node	7499332463	49.8754764	2.2782252	Martigny & Fils				wine_shop				
+node	9270340891	49.8915172	2.3051253	Ibis Styles				hotel				
+node	9972391017	49.8961791	2.2962531	So'gateaux				bakery				
+node	9979908451	49.9274650	2.2841161	Sophie Lebreuilly				bakery	19	80080	Rue André Durouchez	
+node	10675615415	49.8795739	2.2664709	The Originals				hotel				
+node	11917606769	49.8929385	2.2973176	Mamatte Boulangerie Café				bakery	2	80000	Place Gambetta	
+node	12157931401	49.8775453	2.3260948	Pain Du Jour				bakery	188	80090	Rue de Mercey,	
+node	12645701100	49.8878061	2.2938746	La Baguette d'Amiens				bakery	18		Rue Gaulthier de Rumilly	
+node	12645748046	49.8868948	2.2859024	La Roue Gourmande				bakery				
+node	12805893961	49.8756222	2.3293084	Patachoux Boulangerie Pâtisserie				bakery	515		Rue de Cagny	
+node	12805919580	49.9068903	2.2898177	Boulangerie Patisserie				bakery	115		Rue de Vignacourt	
+node	12806321121	49.8907380	2.2909958	Maison du Pain				bakery	152		Rue du Maréchal de Lattre de Tassigny	
+node	12806351248	49.8875732	2.2939726	La Croustillante				bakery	13		Rue Gaulthier de Rumilly	
+node	12806377311	49.8956306	2.2829412	Boulangerie le Blé d'Or				bakery	35		Boulevard des Fédérés	
+node	12811679167	49.9115133	2.3068507	Crousti Pain				bakery	60		Avenue de la Paix	
+node	12811777650	49.9116753	2.2439576	Fournil de Steph				bakery	681		Rue d'Abbeville	
+node	12811815347	49.8906698	2.3056250	La Mie Bio d'Ici				bakery	40		Rue de Noyon	
+node	12958948438	49.8955830	2.3030345	Le Repère				nightclub				
+node	12958948439	49.8955211	2.3028976	Canal Pain				bakery	30	80000	Rue du Hocquet	
+node	13015862686	49.8910157	2.3009500	Crémence Pâtisserie				bakery				
+node	13140922436	49.8759191	2.3287781	La Miette				bakery	505		Rue de Cagny	
+node	13196407258	49.8888561	2.2919479	The Gem				hotel	46		rue le nôtre	
+node	13658839771	49.9082477	2.2695786	La comedie d'Amiens				theatre				
+node	13706143209	49.8923551	2.2892177	Appart'Hotel - Résidence Coliseum Amiens Centre				hotel				
+node	13754131301	49.8955045	2.3031646	L'Arhum				wine_shop	38	80000	Rue du Hocquet	
+way	24732323	49.8911279	2.3032460	Square Saint-Denis				park				
+way	24732330	49.8836580	2.3061613	Parc Jean Rostand				park		80000	Rue Vulfran Warmé	
+way	25392693	49.8947609	2.3034048	Parc de l'Evêché				park				
+way	26940832	49.9008297	2.2908477	Bois Bonvallet				park				
+way	27310067	49.8881006	2.2949557	Square Arlette Gruss				park				
+way	27310068	49.8880496	2.2965422	Square Annie Fratellini				park				
+way	27310564	49.8883010	2.3000860	Square Lemerchier				park				
+way	139392086	49.8880971	2.2957538	Cirque Jules Verne				theatre				
+way	139420813	49.8897600	2.3065115	Pathé				cinema				
+way	139420815	49.8897613	2.3065115	Pathé Amiens				cinema				
+way	140166446	49.8942160	2.2633653	Stade de la Licorne				stadium				
+way	140245638	49.8940875	2.2916755	Maison de la Culture				theatre				
+way	140247228	49.8905885	2.2951345	Musée de Picardie				museum				
+way	140252380	49.8960615	2.2994990	Mercure				hotel				
+way	140370514	49.8877315	2.3017730	Maison Jules Verne				museum	2	80000	Rue Charles Dubois	
+way	140454822	49.8748310	2.3124455	Centre Culturel Jacques Tati				theatre				
+way	141321114	49.9213027	2.2570523	Parc des Cygnes				hotel				
+way	203865499	49.9189492	2.2627065	Parc du Grand Marais				park				
+way	203866335	49.9005704	2.2967863	Jardin des Plantes				park				
+way	203873787	49.9212728	2.2953495	plaine Abderahmane Rabah				park				
+way	203889976	49.8953924	2.3021771	Jardin Médiéval				park				
+way	203932280	49.8844411	2.2612447	Parc du Château Blanc				park				
+way	203933178	49.8740070	2.3389697	Marais des Trois Vaches				park				
+way	214279048	49.8910820	2.3095608	Moxy Amiens				hotel	29-33	80000	Rue Paul Tellier	
+way	238611366	49.8885683	2.3047967	Square Aimé Césaire				park				
+way	249574799	49.8910441	2.3062411	Tour Perret				museum				
+way	251672569	49.8716380	2.3193786	Place Gorlitz				market				
+way	264164937	49.8792283	2.3388292	Barques des Hortillonnages - Le Jardin des Vertueux				park				
+way	287131985	49.8682238	2.3364106	Square Marcel Follet				park				
+way	287132409	49.8709664	2.3357785	Parc de la Salamandre				park				
+way	289041919	49.8965530	2.3112160	Maison des Hortillonages				museum				
+way	305267823	49.8930414	2.3005465	Square Jules Bocquet				park				
+way	308745506	49.8750116	2.3108142	Square Germaine Dulac				park				
+way	309089736	49.8946227	2.3020775	Cathédrale Notre-Dame				museum				
+way	309211268	49.9153591	2.3125606	Plaine Brossolette				park				
+relation	4195095	49.8761620	2.2890335	Parc Delpech				park				
+way	326776659	49.8898278	2.2804186	Square Friant les Quatre Chênes				park				
+way	376095315	49.9157773	2.2589770	Parc de Montières				park				
+way	376097637	49.9201244	2.2565091	Parc du Petit Marais				park				
+way	530324366	49.8825579	2.2753924	Square des Quatre-Lemaire				park				
+way	554270381	49.8839303	2.3047168	Salle Robida				theatre				
+way	577806768	49.8985171	2.3073762	Parc Saint-Pierre				park				
+way	577818658	49.8807283	2.3030728	Square Beauregard				park				
+way	605321679	49.9059674	2.2986631	Le Jardin de Jeanne				park				
+way	605321680	49.9048746	2.2964696	Le Jardin d'Anna				park				
+way	605321682	49.9032559	2.2972998	Le jardin de Louise				park				
+way	688747554	49.8882440	2.3113554	Parc Dejean				park				
+way	688747562	49.8877782	2.3111485	Appart'hôtel Odalys Blamont				hotel				
+way	780469604	49.9133800	2.3168153	Square de la Rose des Sables				park				
+way	819389570	49.8880417	2.3224487	Résidence Orfea Amiens				hotel	39	80000	Rue Riolan	
+relation	2736685	49.8985816	2.2785765	Parc de la Hotoie				park				
+way	1096437942	49.9046121	2.2982914	Citadelle d'Amiens				museum				
+way	1497348937	49.9149254	2.3036370	Théâtre de verdure				theatre				
+way	1497348939	49.9149924	2.3060624	Plaine Debussy				park				
+way	1533925010	49.9186849	2.2965076	Plaine Saint-Ladre				park				
+relation	1318214			Argœuves	8	80470	80024					
+way	291273852	49.9297870	2.2251605	Château d'Argoeuves				museum				
+relation	1378690			Argoules	8	80120	80025					
+node	1580102544	50.3469521	1.8229234	Les Jardins de Valloires				park		80120		
+node	5820674255	50.3414290	1.8353129	Auberge du Gros Tilleul				hotel			Place du Château	
+way	250571446	50.3480565	1.8186570	Abbaye de Valloires				museum				
+way	250571447	50.3415865	1.8360970	Château d'Argoules				museum				
+relation	3358920			Arvillers	8	80910	80031					
+node	1363379613	49.7445511	2.6471178	Boulangerie Hemery				bakery	15		Place de l'Église	
+relation	3349910			Assevillers	8	80200	80033					
+node	2145472875	49.8876370	2.8376233	Paul				bakery				
+node	2425765431	49.8875628	2.8373433	Ibis Styles				hotel				
+node	11816991076	49.8868966	2.8401152	Paul				bakery				
+relation	396664			Ault	8	80460	80039					
+node	2497090312	50.0878240	1.4241939	Placette Victor Hugo				park				
+node	5101510487	50.1014778	1.4463339	Apart'Hotel Victor Hugo				hotel				
+node	5101510490	50.1011918	1.4468797	Le Gerbe de Ble				bakery				
+node	5128675909	50.1043825	1.4509288	Villa Aultia				hotel	25		Rue de la Pêche	
+node	6746979196	50.0881665	1.4248079	Hôtel Le Cise (Annexe « Les Hirondelles »)				hotel				
+node	6746979197	50.0899479	1.4245528	Hôtel Le Cise (Annexe « La Villa Lumen »)				hotel				
+node	6747018591	50.0890685	1.4235809	Hôtel Le Cise (Annexe)				hotel				
+node	6747019691	50.0890009	1.4231064	Hôtel Le Cise (Annexe)				hotel				
+node	6747019692	50.0891166	1.4231178	Hôtel Le Cise (Jacuzzi)				hotel				
+node	6747033385	50.0895894	1.4269067	Hôtel Le Cise (Annexe « La Villa Emilie »)				hotel				
+node	13759795855	50.1007410	1.4493008	La Falaise gourmande				bakery				
+node	14430435662	50.1052245	1.4498148	Villa Verveine				museum				
+way	265998387	50.0893676	1.4481922	Camping Municipal La Cavée verte				hotel			Rue d'Eu	
+way	266894794	50.1059509	1.4571109	Camping Municipal de la Chapelle				hotel				
+way	918762052	50.0889107	1.4247568	Square Pommeranz				park				
+relation	1348650			Authieule	8	80600	80044					
+way	837957014	50.1368034	2.3691679	Camping Au Bord de l'Authie				hotel				
+relation	1631530			Authuille	8	80300	80045					
+way	117442666	50.0514685	2.6862085	Parc Mémorial de Thiepval				park				
+way	142400043	50.0505600	2.6856694	Mémorial Franco-Britannique de Thiepval				museum				
+way	207161429	50.0419203	2.6699946	Camping Bellevue				hotel				
+relation	1878201			Bacouel-sur-Selle	8	80480	80050					
+way	1582983082	49.8290411	2.2257916	Les jardins de la tour				park				
+relation	1401303			Bazentin	8	80300	80059					
+way	208005475	50.0308810	2.7605518	Parc du Monument Lamarck				park				
+relation	1792372			Beaucamps-le-Jeune	8	80430	80061					
+node	3401315908	49.8177286	1.7718476	Château de Beaucamps-le-Jeune				museum				
+relation	3000952			Beaucourt-sur-l'Hallue	8	80260	80066					
+node	13443137669	49.9862834	2.4432350	Boulangerie Hervé Delpierre				bakery				
+relation	1550584			Beaumont-Hamel	8	80300	80069					
+way	148542133	50.0738225	2.6483013	Caribou Monument aux Terre-Neuviens				museum				
+way	356718621	50.0721960	2.6485333	Newfoundland Memorial Visitor's Centre				museum				
+relation	2992521			Beauquesne	8	80600	80070					
+node	2903188444	50.0823515	2.3913944	Ferry				bakery				
+relation	1804856			Belloy-Saint-Léonard	8	80270	80081					
+node	2564782882	49.9060750	1.9048568	Château de Belloy-Saint-Léonard				museum				
+relation	1320176			Belloy-sur-Somme	8	80310	80082					
+node	1037301440	49.9619740	2.1316296	Château d'En-Bas				museum				
+relation	3247678			Bernaville	8	80370	80086					
+node	9002005438	50.1311936	2.1613461	Marché de l’Abreuvoir				market				
+node	13921991387	50.1313435	2.1659441	Boulangerie Kim Bernaville				bakery				
+relation	114352			Bertangles	8	80260	80092					
+way	282305546	49.9725621	2.3015193	Château de Bertangles				museum				
+way	402170594	49.9710698	2.3016891	Camping du château				hotel	11	80260	Rue du Château	
+relation	1248466			Boismont	8	80230	80110					
+way	297575516	50.1669426	1.6551749	Le Picardy				hotel				
+relation	1264630			Bouttencourt	8	80220	80126					
+way	574875830	49.9422895	1.6144880	Domaine de Séry				hotel	4	80220	Rue de Séry	
+relation	1251403			Bouvaincourt-sur-Bresle	8	80220	80127					
+way	182885728	50.0231534	1.4925966	Les Grands Près				hotel			rue de la forêt	
+relation	114370			Boves	8	80440	80131					
+node	3791332441	49.8458579	2.3908851	Au fournil de Boves				bakery	44		Rue Victor Hugo	
+way	65710452	49.8557015	2.3777927	Réserve naturelle de l'étang Saint-Ladre				nature_reserve				
+relation	3246441			Brailly-Cornehotte	8	80150	80133					
+node	5083315547	50.2155145	1.9564086	Château de Brailly-Cornehotte				museum				
+relation	1530586			Bray-sur-Somme	8	80340	80136					
+node	5085739720	49.9391023	2.7162709	Boulangerie Fournier				bakery	3		Rue de la République	
+relation	11149850	49.9367117	2.7127352	Camping Municipal Le Port				hotel				
+way	1159214878	49.9428402	2.7152473	Terrain de camping Le Verger				hotel				
+way	1159214881	49.9361141	2.7268210	Les Étangs du Levant				hotel				
+relation	1269513			Buigny-Saint-Maclou	8	80132	80149					
+node	4675020684	50.1392822	1.8256813	Le Relais de l'Europe				hotel				
+way	314284778	50.1559045	1.8109715	Château de Buigny-Saint-Maclou				museum				
+relation	114358			Cagny	8	80330	80160					
+node	9268164946	49.8618288	2.3420417	Les Artisans du Pain				bakery	5	80330	Place Jean Jaurès	
+way	1197274529	49.8619805	2.3417699	Place Jean Jaurès				park				
+relation	114361			Camon	8	80450	80164					
+node	1362597058	49.8868715	2.3440029	Le Fournil de Camon				bakery	25	80450	Rue Marius Petit	
+node	5863458460	49.8859829	2.3465115	Artisan Boulanger Fricque				bakery	29	80450	Rue Jean Jaurès	
+way	345589825	49.8838040	2.3530234	Espace Gaston Gambier				park				
+relation	1351952			Canaples	8	80670	80166					
+node	1075888645	50.0517433	2.2149710	Château de Canaples				museum				
+relation	1401439			Cappy	8	80340	80172					
+way	837966105	49.9324141	2.7591301	La Buissonnière				hotel				
+relation	1246640			Cayeux-sur-Mer	8	80410	80182					
+node	3328924985	50.1833111	1.4974180	Chez Hélène				bakery	52		Rue Léon Parmentier	
+node	5085676938	50.1822385	1.4947373	Boulangerie Maison Fréville				bakery				
+node	8765997086	50.1839704	1.4942077	Les Galets Bleus				hotel				
+node	9450143765	50.1813601	1.4979876	Le Marché couvert				market		80410		
+node	9574680390	50.1813476	1.4979629	Halle Marchande				market				
+way	176867319	50.1985341	1.5168048	Camping Le Bois de Pins				hotel		80410	Rue Guillaume le Conquérant	
+way	265983981	50.1695632	1.4978203	Camping La Vieille Eglise				hotel				
+way	294512011	50.1829365	1.4946495	Le Neptune				hotel	204		Rue du Maréchal Foch	
+way	821121713	50.2017718	1.5265655	Les Galets de la Mollière				hotel	647		Rue Faidherbe	
+way	941711868	50.1809321	1.4968081	Square René Ouin				park				
+way	1186741491	50.2003628	1.5294537	Camping Aérospatiale				hotel				
+way	1391389321	50.2023279	1.5322384	Arrêté de Protection de Biotope « Cordon de galets de la Mollière »				nature_reserve				
+way	1415198926	50.1570831	1.4853770	Réserve de chasse et de faune sauvage du Hable d'Ault				nature_reserve				
+relation	1734893			Cerisy	8	80800	80184					
+way	194331117	49.9069327	2.6358203	Camping Les Hirondelles				hotel				
+relation	3354238			Chaulnes	8	80320	80186					
+node	12805889060	49.8112127	2.8036087	Boulangerie Pâtisserie Sené-Levasseur				bakery	38		Avenue Aristide Briand	
+relation	1734911			Chipilly	8	80800	80192					
+relation	15756741	49.9086827	2.6537762	Le Pont Rouge et les Vignes				hotel				
+relation	1290654			Citerne	8	80490	80196					
+way	313924601	49.9826365	1.8081013	Château d'Yonville				hotel				
+relation	3350111			Combles	8	80360	80204					
+way	1059386479	50.0114981	2.8694133	Camping les Sumacs				hotel				
+relation	2369444			Conty	8	80160	80211					
+node	2021931052	49.7409433	2.1515358	Odile et Marcel				bakery				
+node	2021950441	49.7407681	2.1521407	Hôtel Saint-Joseph				hotel				
+way	177570817	49.7667295	2.1563535	Château de Wailly				museum				
+relation	114379			Corbie	8	80800	80212					
+node	1899164189	49.9084640	2.5122565	Boulangerie Langlet				bakery	3		Rue Jean et Marcellin Truquin	
+node	5085773225	49.9088808	2.5095185	Boulangerie Patisserie Leclercq				bakery	41		Rue Charles de Gaulle	
+node	5085773227	49.9086512	2.5116186	Pain du Jour				bakery	3		Rue Charles de Gaulle	
+node	7180922208	49.9088706	2.5136958	Théâtre Les Docks				theatre	30	80800	Place de la République	
+node	8849145536	49.9090176	2.5094614	L'Abbatiale				hotel				
+way	272546893	49.9068248	2.5169321	Camping Municipal Les Poissonniers				hotel				
+way	947023532	49.9104888	2.5075401	Parc des troubadours				park				
+relation	1999133			Courcelles-sous-Moyencourt	8	80290	80218					
+node	4335279856	49.8136185	2.0435141	Les Lamas du Parc				park				
+node	4508219228	49.8135681	2.0420837	Château de Courcelles sous Moyencourt				museum				
+relation	1370746			Crécy-en-Ponthieu	8	80150	80222					
+node	9169841982	50.2516121	1.8903827	Centre Historique Crécy la Bataille				museum				
+node	13364087144	50.2521869	1.8815180	Boulangerie Emmanuel Cochin				bakery				
+way	220338860	50.2523835	1.8823329	Marché				market				
+way	250428110	50.2527360	1.8842790	Le Cyrano				cinema				
+way	551143277	50.2394743	1.8211633	Site d'intérêt communautaire - Forêt de Crécy				nature_reserve				
+relation	114335			Creuse	8	80480	80225					
+way	254767931	49.8393510	2.1641710	Château de Creuse				museum				
+relation	403501			Le Crotoy	8	80550	80228					
+node	1310079278	50.2151469	1.6270771	Au Bon Pain d'Autrefois				bakery	8		Rue de la Porte du Pont	
+node	1310146710	50.2155924	1.6256699	Pâtisserie Thillard				bakery				
+node	1310146716	50.2158239	1.6249650	Au Pain Doré				bakery	48	80550	Rue de la Porte du Pont	
+node	1310546392	50.2170042	1.6234340	Boulangerie Amienoise				bakery	16	80550	Rue Pasteur	
+node	5037548806	50.2662314	1.6227713	Auberge de la Dune				hotel				
+node	5041749814	50.2151231	1.6256366	Boulangerie de la Mairie				bakery				
+node	5041749815	50.2155076	1.6255179	Le Vent Sucré				ice_cream				
+node	5041782454	50.2180100	1.6193642	Aux Trois Jean				hotel				
+node	10056030865	50.2162166	1.6231055	Boulangerie Victor Florent				bakery	59		Rue de la Porte du Pont	
+node	13081699467	50.2154093	1.6226761	Pierre et Vacances - La Plage Le Crotoy				hotel				
+way	116080484	50.2179996	1.6270620	Camping Marie-Céline Lemaitre				hotel	2	80550	Rue Victor Pelletier	
+way	116169343	50.2193264	1.6285562	Square Émile Vasseur				park				
+way	116169349	50.2358201	1.6286443	La Ferme de Mayocq				hotel		80550		
+way	116169354	50.2224629	1.6344196	La Côte Picarde				hotel				
+way	240643806	50.2151484	1.6288214	La Baie de Somme				hotel				
+way	240653809	50.2308334	1.6399999	Le Tarteron				hotel	13	80550	Route de Rue	
+way	240657609	50.2222707	1.6197587	Camping de la Prairie				hotel				
+way	406223784	50.2383208	1.6317915	Camping Le Ridin				hotel				
+way	453850128	50.2495718	1.6132310	Les Aubépines				hotel	800	80550	Rue de la Maye	
+way	729366944	50.2223424	1.6168577	GCU Le Crotoy				hotel	12	80550	Rue Jean Vadicocq	
+way	838630200	50.2488575	1.5987106	Les Trois Sablières				hotel		80550		
+way	1225436022	50.2199866	1.6233334	Boulodrome				park		80550		
+relation	2610683			Curlu	8	80360	80231					
+way	837963734	49.9657200	2.8139927	Camping des Rosiers				hotel				
+relation	1332064			Daours	8	80800	80234					
+node	13093876204	49.9018711	2.4501101	Boulangerie Basset				bakery	1		Rue Ulysse Mallet	
+node	13093876205	49.9012765	2.4482560	La Mie de L'hallue				bakery				
+relation	3359752			Davenescourt	8	80500	80236					
+way	356703690	49.7113400	2.5977235	Château de Davenescourt				museum				
+relation	2022530			Domart-en-Ponthieu	8	80620	80241					
+node	2578087976	50.0736642	2.1243470	Boulangerie de Domart				bakery	29		Rue Gaston Morin	
+relation	1378841			Dominois	8	80120	80244					
+node	1106278353	50.3310859	1.8605078	Camping Municipal Le Marais				hotel				
+relation	1805044			Dompierre-sur-Authie	8	80150	80248					
+way	555549356	50.3104541	1.8974403	Camping des Etangs de Dompierre				hotel				
+way	1289565602	50.3087472	1.8972780	Camping municipal du Hamel				hotel				
+relation	1346218			Doullens	8	80600	80253					
+node	7415900001	50.1561714	2.3422647	Au Blé D'or				bakery				
+node	12571664755	50.1593717	2.3364030	Maison Bourgeois				bakery				
+node	12571887776	50.1579394	2.3395352	Boulangerie Sené				bakery				
+way	92122963	50.1568287	2.3395070	Place du Marché aux Bêtes				park				
+way	281775645	50.1515715	2.3349277	Citadelle de Doullens				museum				
+way	303515689	50.1543170	2.3437940	Musée Lombart				museum				
+way	303515812	50.1546500	2.3439390	Chapelle de Louvencourt				museum				
+way	977074505	50.1554431	2.3410420	Beffroi				museum				
+relation	114362			Dreuil-lès-Amiens	8	80470	80256					
+node	9906920764	49.9152025	2.2303515	Boulangerie Pâtisserie Demarcy				bakery	1		Avenue Louis Pasteur	
+way	1265540589	49.9132354	2.2328404	Square Saint-Exupéry				park				
+relation	1999150			Dromesnil	8	80640	80259					
+node	5083315545	49.8779991	1.8648005	Château de Dromesnil				museum				
+relation	114371			Dury	8	80480	80261					
+node	3107315932	49.8608130	2.2766572	Hôtel Inn				hotel				
+node	3107315933	49.8605277	2.2763622	Boulangerie Bio				bakery	84		Route d'Amiens	
+node	10736669005	49.8308089	2.2705223	Pop Corn Labyrinthe				park				
+node	12811861371	49.8666768	2.2790045	Marie Blachère				bakery	116		Route d'Amiens	
+way	383595955	49.8643480	2.2778330	Marie Blachère				bakery	100 bis		Route d'Amiens	
+way	945480576	49.8471970	2.2741462	Parc du Petit Château				park				
+relation	1269568			Épagne-Épagnette	8	80580	80268					
+node	2321216740	50.0796650	1.8564200	mémorial de la guerre de 14-18				museum				
+relation	2465173			Essertaux	8	80160	80285					
+node	2670392778	49.7408253	2.2396793	Château d'Essertaux				museum				
+relation	1248154			Estrébœuf	8	80230	80287					
+way	33724062	50.1509836	1.6340216	Domaine de Drancourt				hotel				
+way	176867948	50.1538976	1.6176814	Camping du plein air				hotel				
+relation	6838521			Étinehem-Méricourt	8	80340	80295					
+way	194136487	49.9133650	2.6757364	Camping de l'Espérance				hotel				
+relation	1307324			L'Étoile	8	80830	80296					
+way	87776798	50.0252192	2.0297132	Place des Déportés Internés Résistants				park				
+relation	1269336			Favières	8	80120	80303					
+node	5892567285	50.2379290	1.6682956	Les Saules				hotel	1075	80120	Rue des Forges	
+node	10658015481	50.2196171	1.6818483	Camping La Randonnière				hotel				
+way	268088322	50.2414867	1.6773307	Parc Résidentiel de Loisirs Les Prairies de la Mer				hotel				
+relation	2610738			Feuillères	8	80200	80307					
+way	469721811	49.9487751	2.8439501	Camping du Château et de l'Oseraie				hotel				
+relation	1259088			Feuquières-en-Vimeu	8	80210	80308					
+way	235931433	50.0594584	1.5945116	Place Holleville				park				
+way	319116695	50.0601435	1.5897650	Garage à velo				park				
+way	1531438098	50.0588451	1.6108711	Pumpark				park				
+relation	3349616			Flers	8	80360	80314					
+way	120665950	50.0497946	2.8215943	41st Division Memorial Park				park				
+relation	2032227			Flesselles	8	80260	80316					
+node	2225661066	50.0030461	2.2625636	Le Petit Boulanger d’Antan				bakery	262		Rue de la Vigne	
+relation	1303516			Flixecourt	8	80420	80318					
+node	1018810689	50.0177289	2.0723134	Château de Flixecourt				museum				
+node	9568596419	50.0136249	2.0821000	Boulangerie Hébert				bakery	67		Rue Roger Godard	
+relation	1295577			Fontaine-sur-Somme	8	80510	80328					
+way	294481830	50.0241787	1.9602402	Château de Vieulaines				museum				
+relation	1269468			Forest-Montiers	8	80120	80332					
+way	838626527	50.2444157	1.7316690	Camping La Verte Prairie				hotel				
+way	838628737	50.2475042	1.7448199	Château Gaillard				hotel				
+way	1164834304	50.2520747	1.7137227	Ferme de la Mottelette				hotel				
+relation	903988			Fort-Mahon-Plage	8	80120	80333					
+node	815717758	50.3394300	1.5602313	L'Atelier de Pierre				bakery	751		Avenue de la Plage	
+node	815717768	50.3394561	1.5559835	Boulangerie Pâtisserie Fusillier				bakery				
+node	815717778	50.3395741	1.5628712	La Bécassine				bakery	567		Avenue de la Plage	
+node	815717825	50.3389529	1.5516662	L'Ice Cream				ice_cream				
+node	815717831	50.3392048	1.5516381	Bella Delice				ice_cream				
+node	815717836	50.3388484	1.5503163	Hôtel de la Terrasse				hotel				
+way	239584525	50.3398270	1.5691068	Le Vox				cinema				
+way	249388726	50.3346880	1.5815998	Camping Le Royon				hotel	1271	80120	Rue de Quend	
+way	437309519	50.3412431	1.5732470	Le Soleil				hotel				
+way	437352952	50.3441890	1.5814906	Camping Ech Bosqué				hotel				
+way	437352953	50.3448724	1.5794338	Camping de L'Eden				hotel				
+way	437352954	50.3466695	1.5722238	Le Robinson				hotel				
+way	437423564	50.3346899	1.5754321	Le Vert Gazon				hotel				
+way	437669484	50.3315410	1.5656589	Pierre et Vacances Village Belle Dune				hotel				
+relation	1281095			Foucaucourt-Hors-Nesle	8	80140	80336					
+node	5083315539	49.9144040	1.7230430	Domaine du Château de Foucaucourt				museum				
+relation	1331288			Fouilloy	8	80800	80338					
+node	13092569102	49.9002881	2.5031342	Boulangerie Leclerc				bakery	4		Rue Jules Lardière	
+way	27806002	49.8869574	2.5113194	Cimetière militaire de Villers-Bretonneux				museum				
+way	581046894	49.8870476	2.5133535	Centre Sir John Monash				museum				
+relation	2638181			Fransu	8	80620	80348					
+way	295953146	50.1093410	2.0920175	Château de Fransu				museum				
+relation	1249704			Fressenneville	8	80390	80360					
+node	12084511939	50.0672264	1.5750207	La Huche picarde				bakery				
+way	83475696	50.0715091	1.5787228	Square Stalingrad				park				
+way	236132790	50.0677906	1.5776001	Square du Château brûlé				park				
+relation	1242338			Friaucourt	8	80460	80364					
+way	1293476078	50.0901028	1.4774841	Camping Municipal aux Champs des Oiseaux				hotel				
+relation	1402561			Fricourt	8	80300	80366					
+node	8441189091	49.9983746	2.7151358	Boulangerie Miette				bakery	6		Rue du Major Râper	
+relation	1735127			Frise	8	80340	80367					
+node	13059617472	49.9432204	2.8186349	Domaine des Ptits Bouchons				hotel				
+way	338585165	49.9482540	2.8116336	Comping de La Pointe				hotel				
+way	837960156	49.9479743	2.8204725	Camping La Grenouillère				hotel				
+way	1152788774	49.9421698	2.8208620	Camping Le Pré Vert				hotel				
+relation	1244085			Friville-Escarbotin	8	80130	80368					
+node	11021686843	50.0910557	1.5522053	Boulangerie Boutrouille				bakery				
+node	12944955827	50.0816316	1.5404005	Musée du Vimeu				museum				
+node	14443425837	50.0809753	1.5429414	Les Petits Gâteaux de Gaspard & Charly				bakery				
+way	82908391	50.0900537	1.5528425	Square Jean Charles Pesson				park		80130		
+way	325183922	50.0743119	1.5382784	B&B Hôtel				hotel	19		Avenue du Parc	
+relation	1316098			Frucourt	8	80490	80372					
+way	296214080	49.9967020	1.8090890	Château				museum				
+relation	1252520			Gamaches	8	80220	80373					
+node	5166435168	49.9838239	1.5608709	l'Artisanale				bakery				
+relation	12078921	49.9950032	1.5419677	Les Marguerites				hotel			Rue Antonin Gombert	
+relation	3350102			Ginchy	8	80360	80378					
+way	120735869	50.0317170	2.8424988	Guards Division Memorial				park				
+relation	114378			Glisy	8	80440	80379					
+node	413540300	49.8670930	2.3717889	Première Classe				hotel	36	80440	Avenue de la Ville Idéale	
+node	461741235	49.8659662	2.3725738	Hôtel F1 Amiens Est				hotel				
+node	1810445108	49.8659991	2.3712835	Novotel Amiens Pôle Jules Verne				hotel				
+node	2517266308	49.8671709	2.3727671	Hôtel Campanile Amiens - Glisy				hotel	38	80440	Avenue de la Ville Idéale	
+node	5337435894	49.8663884	2.3763265	Paul				bakery		80440	Centre commercial	
+node	10058835903	49.8657001	2.3724315	Glisy hotel				hotel	10	80440	Rue des Indes Noires	
+relation	1268506			Grand-Laviers	8	80132	80385					
+way	577734446	50.1325823	1.7697118	Réserve ornithologique de Grand-Laviers Baie de Somme				nature_reserve				
+way	1582340580	50.1330138	1.7913948	Le Val aux Lépreux				nature_reserve				
+relation	1289010			Hallencourt	8	80490	80406					
+node	12528771945	49.9922911	1.8742038	Boulangerie Pâtisserie L'Amandine				bakery			Rue de la République	
+relation	114363			Ham	8	80400	80410					
+node	4087162836	49.7472485	3.0744773	Ciném'Ham				cinema				
+node	13526612950	49.7473408	3.0720126	BOULANGERIE LES FRERES BRICOUT Les Hamoisines				bakery				
+way	628888986	49.7501436	3.0740609	Parc Délicourt				park				
+relation	1828594			Le Hamel	8	80800	80411					
+way	367478202	49.8984166	2.5810616	Australian Corps Memorial Park				park				
+relation	15756923	49.9169624	2.5725212	Camping la Ferme de Bouzencourt				hotel				
+relation	1745232			Harbonnières	8	80131	80417					
+way	426143870	49.8465488	2.6688023	Place du Jeu de Paume				park				
+relation	1352398			Havernas	8	80670	80423					
+way	291322799	50.0356380	2.2326270	Château d'Havernas				museum				
+relation	3248249			Hem-Hardinval	8	80600	80427					
+way	575085776	50.1675388	2.2829065	Camping les Prés Marcotte				hotel				
+relation	3347910			Hem-Monacu	8	80360	80428					
+way	1059399287	49.9538522	2.8442172	Camping Le Focanard				hotel				
+way	1468012598	49.9542034	2.8370007	Sam Suffy				hotel				
+way	1468012632	49.9529472	2.8456608	Camping Le Courmanvaux				hotel				
+relation	2145734			Hornoy-le-Bourg	8	80640	80443					
+node	1532632106	49.8756724	1.8977007	Château de Selincourt				museum				
+node	2974686420	49.8450010	1.9055147	Château de Selincourt				museum				
+node	10792137325	49.8467194	1.9016549	O'fournil d'Hornoy				bakery				
+relation	1745243			Lamotte-Warfusée	8	80800	80463					
+node	14085870428	49.8715660	2.5912637	La Miche				bakery				
+relation	1246635			Lanchères	8	80230	80464					
+node	13938609201	50.1519367	1.5476587	Camping Les Alizés				hotel				
+way	265997076	50.1617451	1.5523315	Camping municipal Les Prairies				hotel				
+relation	3914231	50.1979688	1.5524309	Maison de la Baie de Somme et de l'Oiseau				museum		80230	Carrefour du Hourdel	
+way	838631011	50.1525447	1.5472497	La Ferme de Laleu				hotel				
+relation	9090023			Ô-de-Selle	8	80160	80485					
+node	13062221723	49.7765100	2.1775383	Boulangerie Epistar				bakery				
+way	332055040	49.7714072	2.1676728	Camping Municipal de Lœuilly				hotel				
+relation	1300359			Long	8	80510	80486					
+node	13078237652	50.0389045	1.9808721	Le petiit musée				museum				
+way	206378953	50.0340963	1.9850259	Camping Municipal de Long "La Peupleraie"				hotel				
+way	294466120	50.0386173	1.9810450	Château de Long				museum				
+way	509700016	50.0361483	1.9768413	Le grand Pré				hotel				
+way	1423246995	50.0359366	1.9866181	Parc du Château de Long				park				
+relation	1298955			Longpré-les-Corps-Saints	8	80510	80488					
+node	5917810306	50.0113306	1.9930774	Boulangerie Bertrand				bakery	16	80510	Grande Rue	
+node	6342177995	50.0124401	1.9900736	Bourgeois Frédéric				bakery	1	80510	Rue des Cloîtres	
+way	622308475	50.0131219	1.9863909	Le Village				hotel		80510	Cavée Vincent	
+relation	114373			Longueau	8	80330	80489					
+node	262852117	49.8714894	2.3707334	B&B Hôtel				hotel	18	80330	Avenue de l'Arc	
+node	1810445097	49.8705881	2.3714244	Balladin Hotel				hotel	14	80330	Avenue de l'Arc	
+node	1810445127	49.8710199	2.3711369	Tabl'Hôtel				hotel	16	80330	Avenue de l'Arc	
+node	6088401070	49.8683155	2.3707748	Mamatte				bakery	1	80330	Avenue de l'Arc	
+node	7172267016	49.8689688	2.3617248	Boulangerie Louise				bakery			Avenue Henri Barbusse	
+node	10058909031	49.8688754	2.3707549	CAVE DE L'ARC				wine_shop	3	80330	Avenue de l'Arc	
+node	12862182145	49.8704223	2.3580788	Au Délice des Pains				bakery				
+way	300519767	49.8671571	2.3553239	Place de la Victoire				park				
+way	300519769	49.8669012	2.3555644	Place de la Victoire				park				
+relation	3349077			Longueval	8	80360	80490					
+way	117865647	50.0395296	2.8015061	New Zealand Memorial Park				park				
+way	151298819	50.0247665	2.8112240	South African War Memorial Visitor's Centre				museum				
+relation	2064444	50.0274316	2.8125422	South African Delville Wood Commemorative Museum				museum				
+relation	1348560			Lucheux	8	80600	80495					
+way	363555597	50.1980349	2.4097019	Château de Lucheux				museum				
+way	401645034	50.1970920	2.4111970	Beffroi				museum				
+relation	1550559			Mailly-Maillet	8	80560	80498					
+node	13577519862	50.0806345	2.6036189	Boulangerie Pâtisserie Monard				bakery				
+relation	3256329			Maizicourt	8	80370	80503					
+way	607486828	50.1929758	2.1248955	Jardins de Maizicourt				park				
+relation	9089989			Carnoy-Mametz	8	80300	80505					
+way	245929698	50.0138152	2.7563787	Gallois Dragon Rouge Mémorial au Bois de Mametz				museum				
+relation	1259176			Mareuil-Caubert	8	80132	80512					
+way	513698005	50.0802979	1.8226981	Les Portes de la Baie de Somme				hotel			Rue du Marais Talsac	
+relation	1671133			Marieux	8	80560	80514					
+relation	3958698	50.1072611	2.4417080	Château				museum				
+relation	1402912			Méaulte	8	80300	80523					
+node	2684144841	49.9812667	2.6579008	La Méaultoise				bakery	39		Grande Rue	
+way	119128827	49.9706872	2.6932651	Aéroport International Amiens Henry Potez				airport				
+relation	397157			Mers-les-Bains	8	80350	80533					
+node	917998883	50.0684123	1.3855267	L'Itinérance				hotel	24	80350	Esplanade du Général Leclerc	
+node	1374219612	50.0732874	1.3914253	Notre-Dame de la Falaise				museum				
+node	2036947274	50.0601389	1.4078173	Ibis budget Le Tréport Mers les Bains				hotel			Avenue Marie et Pierre Curie	
+node	2239206898	50.0659306	1.3876830	Boulangerie du Littoral				bakery		80350		
+node	6093127437	50.0593822	1.4066060	Marie Blachère				bakery			Avenue Marie et Pierre Curie	
+node	6095014486	50.0665501	1.3832838	O'Délices				ice_cream				
+node	6095014500	50.0672160	1.3864234	Le Pré Vert				hotel				
+node	9664275017	50.0672423	1.3864556	Place des Délices				bakery	37	80350	Rue Marcel Holleville	
+node	9878535023	50.0602693	1.4080283	Ibis Style				hotel				
+node	9930059821	50.0671758	1.3841406	Maison "Antolin"				ice_cream				
+way	49023115	50.0664021	1.3868339	Square Henri Barbusse				park				
+way	176869011	50.0776286	1.4153791	Camping Le Rompval				hotel				
+way	215271216	50.0697134	1.3890465	La Falaise				hotel				
+way	331507129	50.0660640	1.3842235	Goélia				hotel	1	80350	Avenue du 18 Juin 1940	
+way	331509100	50.0666975	1.3841360	Cinéma Gérard Philipe				cinema		80350		
+way	918358912	50.0658928	1.3895412	Square Simone Veil				park				
+relation	2667257			Moislains	8	80200	80552					
+node	6937588397	49.9882775	2.9644673	Aux Petits Diablo'Pains				bakery				
+relation	2434277			Monsures	8	80160	80558					
+way	290582462	49.7120530	2.1619410	Château de Monsures				museum				
+relation	444854			Montdidier	8	80500	80561					
+node	5512321338	49.6467873	2.5672131	Boulangerie Pâtisserie Josse				bakery	3	80500	Place du Général de Gaulle	
+node	10083745456	49.6447834	2.5654101	Montdidier Hotel				hotel	1	80500	Place du 10 Août 1918	
+node	10951374382	49.6475674	2.5696858	Artisan Boulanger Pâtissier				bakery	21		Rue Albert 1er	
+node	10951375615	49.6486146	2.5702386	La Maison du Pain				bakery	6	80500	Rue Anatole France	
+node	11159489456	49.6476823	2.5705987	Cinéma Hollywood Avenue				cinema	2 bis	80500	Rue Paul Doumer	
+node	12528812986	49.6472671	2.5670753	Boulangerie Pâtisserie Peltier				bakery	13		Place du Général de Gaulle	
+way	1164805545	49.6479426	2.5516236	Le Pré Fleuri				hotel				
+relation	1351548			Fieffes-Montrelet	8	80670	80566					
+way	1579786332	50.0836906	2.2310695	Parc de Jeux				park		80670		
+way	1579786333	50.0834810	2.2318427	City stade				park				
+relation	1896049			Moreuil	8	80110	80570					
+node	3704502266	49.7929280	2.4548525	Camping de la Vallée de l'Avre				hotel	8	80110	Rue de Hailles	
+way	139973110	49.7724580	2.4836191	Square de la Seine-Maritime				park				
+relation	2178684			Morvillers-Saint-Saturnin	8	80290	80573					
+way	290940297	49.7642200	1.7944610	Château de Digeon				museum				
+relation	418765			Moyenneville	8	80870	80578					
+way	345557538	50.0868773	1.7124807	Clos Cacheleux				hotel	12		Route de Bouillancourt	
+way	1164875511	50.0841114	1.7140335	Val de Trie				hotel				
+relation	1378626			Nampont	8	80120	80580					
+way	250551722	50.3522880	1.7396115	La Peupleraie				hotel				
+way	411448313	50.3361144	1.7115220	La Ferme des Aulnes				hotel				
+way	1392896971	50.3474665	1.7407960	Château de Nampont				museum				
+relation	1879617			Namps-Maisnil	8	80290	80582					
+node	1530998263	49.8142312	2.1143017	Château de Namps-au-Mont				museum				
+relation	1352295			Naours	8	80260	80584					
+node	9328267133	50.0344621	2.2813890	Cité souterraine de Naours				museum				
+relation	3357676			Nesle	8	80190	80585					
+node	9664891281	49.7573040	2.9097055	Lengaigne				bakery	7		Place du Général Leclerc	
+node	9664979392	49.7568147	2.9110435	Boulangerie Wattellier Patrick				bakery	11		Rue Gambetta	
+node	9738185328	49.7585464	2.9114375	In Vino Veritas				wine_shop	10	80190	Rue du Docteur Braillon	
+relation	1735131			La Neuville-lès-Bray	8	80340	80593					
+node	413504867	49.9230630	2.7292403	Petit Train de la Haute Somme				museum		80340	Hameau de Froissy	
+relation	405908			Nouvion	8	80860	80598					
+node	12927555870	50.2114359	1.7810709	Boulangerie Victor Florent				bakery	74		Route Nationale	
+relation	1268492			Noyelles-sur-Mer	8	80860	80600					
+node	10657819492	50.1896612	1.7248295	Camping Aux Haies de Nolette				hotel				
+way	268078958	50.1841477	1.7060468	Camping Le Riot				hotel				
+way	314395056	50.1861755	1.7069860	Château de Noyelles				hotel	28-30		Rue du Maréchal Foch	
+relation	1268207			Oisemont	8	80140	80606					
+node	2979417242	49.9558037	1.7713660	L'Artisanale				bakery	4 Bis		Rue Jean Jaurès	
+way	294289039	49.9546113	1.7691545	Musée d'art local d'Oisemont				museum	18		Rue Sadi Carnot	
+relation	1631531			Ovillers-la-Boisselle	8	80300	80615					
+way	117446413	50.0154876	2.6973585	Trou de mine de La Boisselle (Lochnagar Crater)				museum				
+way	119109489	50.0290039	2.6915680	Cimetière Militaire d'Ovilers				museum				
+relation	3780201	50.0340815	2.7151693	Mémorial de Pozières aux Disparus Britanniques				museum				
+relation	1247339			Pendé	8	80230	80618					
+node	12893760001	50.1575017	1.6027343	Le France				nightclub		80230	Rue du Petit Pendé	
+way	344439122	50.1615566	1.5909321	Le Marais				hotel				
+way	584393527	50.1754330	1.5905798	Camping de la Baie				hotel				
+relation	114338			Péronne	8	80200	80620					
+node	2425926792	49.9070376	2.9298346	Campanile				hotel				
+node	3750489840	49.9297224	2.9357371	Emma Boulangerie Patisserie				bakery	5		Place du Commandant Louis Daudré	
+node	3750489861	49.9282675	2.9335555	Boulangerie Patisserie Obry				bakery	17		Rue Saint-Fursy	
+node	4901534333	49.9256444	2.9274491	Fort Caraby				museum				
+node	6528850088	49.9275932	2.9319069	Noir Lion				hotel	16		Rue du Noir Lion	
+node	8388131040	49.9405384	2.9301216	Caves Du Pays D'Oc				wine_shop				
+node	8711679576	49.9383624	2.9262257	Marie Blachère				bakery	9		Avenue de l'Europe	
+node	9067441399	49.9313359	2.9353344	Grauet Franck				bakery				
+node	9848051395	49.9299287	2.9355007	Musée Alfred Danicourt				museum		80201	Place du Commandant Louis Daudré	
+node	10858554749	49.9293539	2.9340452	Boulangerie Léo Adam				bakery	30		Place du Commandant Louis Daudré	
+node	12810849754	49.9308248	2.9368137	Le Picardy				cinema				
+node	13381368765	49.9291293	2.9336326	Best Western Hôtel Saint-Claude				hotel				
+node	13501026985	49.9306783	2.9387593	Auberge des Remparts				hotel				
+way	37585830	49.9343781	2.9408588	Camping Le Brochet				hotel	88	80200	Rue Georges Clemenceau	
+way	193012404	49.9291915	2.9306895	Historial de la Grande Guerre				museum				
+way	193013628	49.9300645	2.9314150	Espace Mac Orlan				theatre				
+relation	2599224	49.9291705	2.9316310	Historial de la Grande Guerre				museum		80200	Place André Audinot	
+way	271699930	49.9185425	2.9317266	Port de Plaisance				hotel		80200	Route de Paris	
+way	315742637	49.9276062	2.9281463	Parc de l'Étang du Cam				park				
+way	464828236	49.9474240	2.9325235	Mémorial à la 2e Division australienne				park	123	80200	Avenue des Australiens	
+way	1470045013	49.9312740	2.9387275	Porte de Bretagne				museum				
+relation	1320062			Picquigny	8	80310	80622					
+node	1037085997	49.9431073	2.1414413	Ruines du château				museum				
+node	11179604740	49.9442933	2.1425692	La Picquignoise				bakery				
+way	1299712585	49.9445419	2.1461050	Camping de l'Abîme				hotel	66	80310	Rue du Marais	
+relation	114345			Pissy	8	80540	80626					
+way	265957106	49.8594915	2.1266826	Château de Pissy				museum				
+relation	1889154			Plachy-Buyon	8	80160	80627					
+node	9554254125	49.8184617	2.2317995	Ferme des Collines				bakery				
+node	13093043196	49.8113306	2.2143747	Boulangerie Patisserie Lecomte				bakery	45		Rue des Clabaudois	
+relation	1877580			Poix-de-Picardie	8	80290	80630					
+node	7962123598	49.7763334	1.9804625	Cinéma Trianon				cinema				
+node	8145365520	49.7748671	1.9823990	Aux délices de Lempereur				bakery	10		Place de la République	
+node	10114550353	49.7751223	1.9820337	Aux Saveurs Oubliées				bakery	20		Place de la République	
+way	139430271	49.7757373	1.9805467	Square du Docteur Lourdel				park				
+way	875087414	49.7765553	1.9749768	Camping Municipal Le Bois Des Pêcheurs				hotel		80290		
+relation	404713			Ponthoile	8	80860	80633					
+way	673695188	50.2101650	1.6932018	La Safrière				hotel				
+relation	1334017			Pont-Noyelles	8	80115	80634					
+way	313030478	49.9299461	2.4374899	Au Paradis des Pêcheurs				hotel				
+relation	1288755			Pont-Remy	8	80580	80635					
+way	294501641	50.0528830	1.9049735	Château de Pont-Remy				museum				
+relation	1268570			Port-le-Grand	8	80132	80637					
+way	815442259	50.1415146	1.7650074	Camping Château des Tilleuls				hotel				
+relation	114355			Poulainville	8	80260	80639					
+node	2535061654	49.9465502	2.3124873	Hôtel du Commerce				hotel				
+node	12628394291	49.9456212	2.3102135	Le Marché au Pain				bakery	179		Rue de Longpré	
+way	1391851628	49.9450954	2.3148431	Square Pasteur				park				
+relation	1631541			Pozières	8	80300	80640					
+way	117446420	50.0378301	2.7217215	Australian 1st Division Memorial Park				park				
+way	118523739	50.0378329	2.7223960	Parc de la position australienne «Gibraltar»				park				
+way	118524696	50.0449706	2.7360146	2nd Australian Division Memorial				park				
+relation	3005972			Proyart	8	80340	80644					
+way	533851005	49.9051807	2.7031278	Camping Municipal La Violette				hotel				
+relation	900583			Quend	8	80120	80649					
+node	10013047743	50.3229878	1.5493740	La Gourmanderie				bakery	47	80120	Avenue Adéodat Vasseur	
+node	10013053144	50.3237755	1.5487303	Le Pax				cinema		80120	Place Charles de Gaulle	
+node	10013206846	50.3232586	1.5478676	Glaces				ice_cream				
+node	12514058079	50.3164377	1.6345597	L'atelier By Choc' Haut de France				bakery				
+node	13609006301	50.3298141	1.5952007	Le Fiacre Dune				hotel	6	80120	Rue des Pommiers	
+way	239716194	50.3220167	1.5638966	Camping Le Bois Dormant				hotel				
+way	239717588	50.3185554	1.6067075	Les Vertes Feuilles				hotel				
+way	239718924	50.3092554	1.6043795	Camping de la Motte				hotel	46		Route de Froise	
+way	239718927	50.3277767	1.5908456	Clos des Genêts				hotel	21	80120	Rue des Pommiers	
+way	418115857	50.3227779	1.6229563	Les 2 Plages				hotel	13		Rue des Maisonnettes	
+way	924446298	50.3170865	1.5865300	Dune Fleurie				hotel	11		Avenue des Pins	
+relation	1333690			Querrieu	8	80115	80650					
+way	295324897	49.9397085	2.4351585	Château de Querrieu				museum	3		Rue du Bois Galhaut	
+way	585450035	49.9405368	2.4343041	Parc du Château				park				
+relation	3355610			Le Quesnel	8	80118	80652					
+way	117422155	49.7750899	2.6096379	Parc commémoratif du Canada du Quesnel (bataille d'Amiens)				park				
+relation	114346			Quevauvillers	8	80710	80656					
+node	5083864346	49.8257151	2.0800198	Château de Quevauvillers				museum				
+relation	1550553			Raincheval	8	80600	80659					
+node	2739512675	50.0741504	2.4358200	Château de Raincheval				museum				
+relation	2995856			Rainneville	8	80260	80661					
+node	12253780592	49.9740627	2.3557292	Le Fournil de l'Écolier				bakery	3		Rue de Pierregot	
+relation	1265638			Rambures	8	80140	80663					
+way	294950598	49.9444488	1.7074429	Château de Rambures				museum				
+relation	1376831			Regnière-Écluse	8	80120	80665					
+node	5594767663	50.2805809	1.7727191	Domaine de Régnière-Ecluse				park				
+relation	114336			Remiencourt	8	80250	80668					
+node	2660224787	49.7864414	2.3834396	Château de Boufflers				museum				
+relation	2787575			Ribeaucourt	8	80620	80671					
+node	2997165932	50.1198744	2.1163580	Château de Ribeaucourt				museum				
+relation	114365			Rivery	8	80136	80674					
+node	2517561072	49.9118370	2.3378492	Sophie Lebreuilly				bakery	222	80136	Avenue de la Défense Passive	
+node	6989933867	49.8981021	2.3196932	Marché Bio				market	4bis	80136	Impasse Marcel	
+node	12725109882	49.9023189	2.3219989	La Bonne Baguette - La Pétrie / Rivery				bakery	44	80136	Avenue du Général Leclerc	
+way	36971085	49.9082216	2.3278178	Parc Boris Vian				park				
+way	375698703	49.9016160	2.3219514	Parc Municipal				park				
+way	607926212	49.8978046	2.3209295	Musée des Hortillonnages				museum				
+way	650713023	49.9049565	2.3312257	Parc Laënnec				park				
+relation	3349674			Roisel	8	80240	80677					
+node	12896290986	49.9467448	3.1008267	Boulangerie Sophie et Eric Peta				bakery	10		Rue Jean Jaurès	
+relation	3356894			Rosières-en-Santerre	8	80170	80680					
+node	12805755296	49.8139871	2.7004001	Fournil de Léonce				bakery	25		Rue du Niger	
+node	12805792636	49.8144964	2.7007263	Aux délices du Santerre				bakery	1 bis		Place Théodosie Falize	
+node	12805807390	49.8137296	2.7012426	La Douceur des Délices				bakery	14		Rue du Niger	
+relation	114374			Roye	8	80700	80685					
+node	2394135761	49.7077563	2.7726935	Ibis Budget				hotel	8	80700	Rue du Colonel Sorlin	
+node	2425636641	49.7093067	2.7748041	Royhotel				hotel				
+node	7690717443	49.6989817	2.7912059	Théâtre de l'Avre				cinema			Boulevard du Général Leclerc	
+node	13460225301	49.6982118	2.7903113	Le fournil de Roye				bakery	5	80700	Rue Saint-Pierre	
+way	43070480	49.6974526	2.7980051	Parc André Coël				park				
+way	43160366	49.6941902	2.7919394	Parc Demouy				park				
+way	43161517	49.6979695	2.7881458	Square Emile Coet				park				
+way	43766786	49.6990645	2.7912511	Théâtre de l'Avre				theatre			Boulevard du Général Leclerc	
+relation	906453			Rue	8	80120	80688					
+node	4189521659	50.2874188	1.6853047	La Garenne de Moncourt				hotel				
+node	4534542515	50.2733876	1.6678447	Musée des Frères Caudron				museum				
+node	5083864345	50.2650758	1.6774937	Château du Broutel				museum				
+node	5085590914	50.2716537	1.6741993	Thillard				bakery				
+node	5085624916	50.2716855	1.6700040	Boulangerie Pâtisserie Lherbier				bakery				
+node	5085625121	50.2713504	1.6708449	Aux Délices de Rue				bakery				
+node	5085635172	50.2732208	1.6680502	Boulangerie Pâtisserie du Beffroi				bakery				
+way	158785488	50.2532195	1.6668831	Camping des Oiseaux				hotel				
+way	268161516	50.2751367	1.6628293	Camping de la Maye				hotel				
+way	1073917963	50.2934053	1.6756454	Réserve naturelle du bois des Agneux				nature_reserve				
+relation	1828597			Sailly-Laurette	8	80800	80693					
+way	662080167	49.9050304	2.6060334	La Renardière				hotel				
+relation	1820891			Sailly-le-Sec	8	80800	80694					
+way	1164863372	49.9181833	2.5783290	Les Puits Tournants				hotel				
+relation	3354254			Sailly-Saillisel	8	80360	80695					
+way	480030228	50.0261384	2.9222930	Square Étienne Devos				park				
+relation	114351			Sains-en-Amiénois	8	80680	80696					
+node	2217285582	49.8171467	2.3198106	Au P'tit Blé				bakery	50		Rue de la Chaussée	
+relation	1244825			Saint-Blimont	8	80960	80700					
+way	838632862	50.1175977	1.5716485	Camping Les Aillots				hotel				
+relation	2995610			Saint-Gratien	8	80260	80704					
+node	3512547558	49.9634557	2.4094006	Château de Saint-Gratien				museum				
+relation	1307390			Saint-Maxent	8	80140	80710					
+way	319104767	50.0112488	1.7342731	Moulin à Vent de Saint-Maxent				museum				
+relation	2024888			Saint-Ouen	8	80610	80711					
+node	6335181874	50.0381152	2.1220649	Le Vox				cinema	13	80610	Rue Ambroise Croizat	
+relation	906558			Saint-Quentin-en-Tourmont	8	80120	80713					
+node	1723311770	50.2715921	1.5390840	Plage du Domaine de Marquenterre				beach				
+node	13744527101	50.2746716	1.5885433	L'Hôtel Du Marquenterre				hotel	32	80120	Chemin des Garennes	
+way	217477454	50.2699955	1.6088813	L'Espace Vert des Trémières				hotel				
+way	221240440	50.2667913	1.6023672	Le Champ Neuf				hotel				
+way	418686740	50.2741335	1.6202338	La Haie Penée				hotel				
+way	897174718	50.2599016	1.5713698	Parc du Marquenterre				nature_reserve	25 bis	80120	Chemin des Garennes	
+relation	1362320			Saint-Riquier	8	80135	80716					
+node	1088985353	50.1350747	1.9472826	Le Préô				theatre				
+node	1089303031	50.1298339	1.9350085	La Ferme de Drugy				museum				
+node	6428931597	50.1346823	1.9491787	Lhermite				bakery				
+node	11243188737	50.1336397	1.9472184	Boulangerie de l’abbaye				bakery				
+node	14219834693	50.1335669	1.9481563	Musée départemental de la vie rurale				museum				
+relation	114337			Saint-Sauflieu	8	80160	80717					
+way	290547599	49.7880130	2.2568795	La maison du pain				bakery				
+relation	400118			Saint-Valery-sur-Somme	8	80230	80721					
+node	1839103477	50.1866461	1.6371370	Musée Picarvie				museum	5	80230	Quai du Romerel	
+node	2088673835	50.1861485	1.6399366	Boulangerie Pâtisserie Watterlot				bakery				
+node	5041804881	50.1850310	1.6429486	4 Saisons en Baie				ice_cream				
+node	5041824021	50.1884086	1.6325849	Le Relais Guillaume de Normandy				hotel	46	80230	Quai du Romerel	
+node	5085708986	50.1866530	1.6288224	Au Fournil de Paul				bakery	27	80230	Rue du Docteur Fernand Léger	
+node	6440387971	50.1604586	1.6174186	Camping Les Etangs				hotel				
+node	13827767870	50.1882486	1.6310332	Porte de Nevers				museum				
+node	14014349201	50.1856402	1.6254604	Les vergers du Mont Roti				park				
+node	14017194401	50.1875647	1.6358909	Kiosque de la baie				ice_cream				
+node	14322780901	50.1856080	1.6419709	La baie gourmande				bakery				
+way	136593432	50.1820720	1.6160719	Le Walric				hotel				
+way	291690045	50.1879708	1.6318538	La Colonne de Bronze				hotel	43		Quai du Romerel	
+way	291690176	50.1847775	1.6436963	Hôtel du Port et des Bains				hotel				
+way	291690196	50.1878889	1.6320643	Hôtel Picardia				hotel	41	80230	Quai du Romerel	
+way	291690893	50.1859177	1.6414511	Hôtel Les Pilotes				hotel	62	80230	Rue de la Ferté	
+way	291694914	50.1867002	1.6342394	Château du Romerel				hotel				
+way	360530170	50.1830231	1.6209125	Camping Paradis la Croix l'Abbé				hotel				
+way	1093100659	50.1899532	1.6122933	Hôtel Restaurant du Cap Hornu				hotel				
+relation	114380			Saleux	8	80480	80724					
+node	12817102658	49.8610265	2.2403593	Boulangerie Saveurs et Traditions				bakery	50		Rue Jean Catelas	
+relation	114377			Salouël	8	80480	80725					
+node	12816541373	49.8651723	2.2400743	Le Coq Boulanger				bakery	78		Avenue Jean Jaurès	
+relation	1279682			Senarpont	8	80140	80732					
+node	2950739961	49.8879429	1.7204305	La Source aux pains				bakery				
+relation	2612945			Suzanne	8	80340	80743					
+way	261575876	49.9484455	2.7658440	Château de Suzanne				museum				
+relation	2247473			Tailly	8	80270	80744					
+node	2403887597	49.9309922	1.9395110	Château de Tailly				museum				
+relation	2993601			Talmas	8	80260	80746					
+node	13033459855	50.0365328	2.3215562	Sophie Lebreuilly				bakery	48		Route Nationale	
+relation	3347893			Thennes	8	80110	80751					
+node	12805793002	49.8088598	2.4639165	Boulangerie Patisserie Gaudefroy Rémi				bakery	2 c		Rue d'Amiens	
+relation	1631524			Thiepval	8	80300	80753					
+way	261936526	50.0522863	2.6881533	Centre d’accueil et d’interprétation du mémorial de Thiepval				museum				
+relation	1266166			Le Translay	8	80140	80767					
+way	251063129	49.9714000	1.6526990	Château de Busménard				museum				
+relation	1243882			Tully	8	80130	80770					
+way	320561854	50.0823585	1.5120985	Château Buiret				museum				
+relation	1402690			Vadencourt	8	80560	80773					
+node	5083864344	50.0056635	2.4885106	Château de Vadencourt				museum				
+relation	2718490			Vauchelles-lès-Domart	8	80620	80778					
+node	5083864343	50.0528645	2.0550764	Château de Vauchelles				museum				
+relation	2815653			Vauchelles-les-Quesnoy	8	80132	80779					
+node	6970000537	50.1034293	1.8687298	Ibis Budget Abbeville				hotel	67		Rue René Dingeon	
+way	251241493	50.0963533	1.8698149	Monsieur Fauquembergue				bakery				
+relation	1244176			Vaudricourt	8	80230	80780					
+way	294874413	50.1221001	1.5458108	Château de Poireauville				museum				
+relation	114372			Vers-sur-Selle	8	80480	80791					
+way	162142195	49.8420483	2.2303089	Place du 8 Mai 1945				park				
+relation	1355581			Vignacourt	8	80650	80793					
+node	9453556825	50.0146424	2.1947329	Musée Vignacourt 14-18				museum	196	80650	Rue d'Amour	
+node	9453630736	50.0094006	2.1955403	Zest de Gourmandise				bakery	123		Rue d'Amiens	
+way	243105626	50.0131856	2.1990747	Parc de Vignacourt				park				
+relation	2030821			Villers-Bocage	8	80260	80798					
+node	13275769409	49.9989193	2.3177157	Boulangerie Les Délices				bakery	1		Rue du Château d'Eau	
+relation	1746535			Villers-Bretonneux	8	80800	80799					
+node	348993735	49.8661349	2.5171707	Franco Australian Museum				museum	9	80800	Rue Victoria	
+node	12805770317	49.8676878	2.5173690	La Miche				bakery	6		Rue de Melbourne	
+way	152654705	49.8704853	2.5191915	La Boul'Ange				bakery				
+way	152664507	49.8660746	2.5126449	Aux délices du Santerre				bakery	34		Rue des Déportés	
+relation	1269374			Villers-sur-Authie	8	80120	80806					
+way	268367392	50.3228746	1.6605899	Camping La Pierre d'Orge				hotel				
+relation	1379056			Vironchaux	8	80150	80808					
+way	942224025	50.2932785	1.8185310	Les Peupliers				hotel				
+relation	3359770			Voyennes	8	80400	80811					
+way	757718974	49.7739357	2.9792556	Camping de la Source				hotel				
+relation	3348892			Vraignes-en-Vermandois	8	80240	80812					
+way	373611875	49.8852998	3.0646020	Camping des Hortensias				hotel				
+relation	1377054			Vron	8	80120	80815					
+node	9096899317	50.3156557	1.7504233	Boulangerie Pâtisserie Wanquetin				bakery	56	80120	Route Nationale	
+relation	1550546			Warloy-Baillon	8	80300	80820					
+node	13398118093	50.0109995	2.5176274	Boulangerie Delonnelle				bakery				
+relation	1243590			Woignarue	8	80460	80826					
+way	576402920	50.1117095	1.4580272	Camping Municipal d'Onival				hotel				
+relation	1251275			Woincourt	8	80520	80827					
+node	13093077977	50.0654291	1.5369607	Place des Délices				bakery				
+way	320989789	50.0655660	1.5391205	Vim'Arts				theatre				
+relation	1251168			Yzengremer	8	80520	80834					
+way	323784230	50.0595815	1.5206195	Château d'Yzengremer				museum				

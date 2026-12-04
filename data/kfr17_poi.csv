@@ -1,0 +1,1943 @@
+@type	@id	@lat	@lon	name	admin_level	postal_code	ref:INSEE	amenity	addr:housenumber	addr:postcode	addr:street	addr:place
+relation	117884			Aigrefeuille-d'Aunis	8	17290	17003					
+node	6396162738	46.1157389	-0.9348047	Le Bonheur est dans le Pain				bakery	5	17290	Rue de l'Aunis	
+node	9549146435	46.1171176	-0.9351438	Nini Vanille				bakery		17290	Passage des Halles	
+node	9612666927	46.1171142	-0.9351224	La Ferme du Mont d'Or				bakery		17290	Passage des Halles	
+way	170743187	46.1150529	-0.9272210	Camping la Taillée				hotel	3	17290	Rue du Bois Gaillard	
+way	276293484	46.1170686	-0.9350783	La Halle				market				
+way	683048093	46.1165522	-0.9334879	Aux milles délices				bakery	18	17290	Place de la République	
+relation	3520576	46.1162194	-0.9362705	Square du Bicentenaire de la Révolution Française				park				
+relation	113454			Île-d'Aix	8	17123	17004					
+node	1218707172	46.0089545	-1.1770464	Camping du Fort de la Rade				hotel				
+node	4010964674	45.9996469	-1.2139363	Le Fort Boyard				museum				
+node	4774923657	46.0126046	-1.1735872	Musée de la Nacre				museum				
+way	64989973	46.0125861	-1.1768574	Cinéma Rex				cinema				
+way	64990000	46.0125549	-1.1743203	Musée Africain				museum				
+way	64990665	46.0112081	-1.1744248	Hôtel Napoléon				hotel				
+way	64991060	46.0130182	-1.1746560	Musée Napoléon				museum				
+relation	5942718	45.9996546	-1.2139204	Fort Boyard				museum				
+relation	296936			Andilly	8	17230	17008					
+node	5825692896	46.2529990	-1.0288120	Croustillant et Gourmandises				bakery	22	17230	Rue de la Paix	
+way	1203580977	46.2664257	-1.0396473	Camping des écluses d'Andilly				park		17230	Mairie	
+relation	339103			Angliers	8	17540	17009					
+node	10313378503	46.2138622	-0.9540639	Au Vieux Pétrin				bakery				
+way	1300755443	46.2036145	-0.9321289	Arrêté de protection d'habitat naturel de la Vallée du Curé				nature_reserve				
+relation	117868			Angoulins	8	17690	17010					
+node	3024933078	46.1044387	-1.1095744	Gourmand Sablé				bakery				
+node	10913370112	46.1115702	-1.1044766	Columbus				bakery				
+way	72347933	46.1079054	-1.1009072	Banette				bakery				
+way	72348336	46.1082452	-1.0998857	Hôtel F1				hotel				
+way	72348570	46.1035704	-1.0941486	Première Classe				hotel				
+way	72349128	46.1059438	-1.0980304	B&B Hotel				hotel	12	17690	Avenue des Fourneaux	
+way	295728419	46.1040800	-1.1309354	Camping À la Corniche				hotel			Route de la Platère	
+way	1100622468	46.0959004	-1.0973078	Côté Océan				hotel			Avenue de Châtelaillon	
+way	1341821026	46.1055324	-1.1172584	Jardins partagés				park				
+way	1474753313	46.1052959	-1.1177982	Jardin fruitier				park				
+relation	155492			Antezant-la-Chapelle	8	17400	17013					
+way	983601016	46.0086886	-0.4871064	Square Robert Grousset				park				
+relation	126523			Arces	8	17120	17015					
+way	91653793	45.5717595	-0.8949972	La Ferme de Chez Filleux				hotel				
+way	91679706	45.5466006	-0.8890402	Camping Fleurs des Champs				hotel		17120	Le Coudinier	
+way	237567794	45.5490898	-0.8289293	La clef des Champs				hotel				
+relation	154220			Archiac	8	17520	17016					
+node	8078719390	45.5265076	-0.3033525	Fournil des deux Charentes				bakery				
+way	194263117	45.5287224	-0.3060238	Maison de la Vigne et des Saveurs				museum				
+way	300180029	45.5207020	-0.3039310	Square de Verdun				park				
+way	903035284	45.5223065	-0.3043412	Camping Margot				hotel		17520	Rue des voituriers	
+relation	155898			Archingeay	8	17380	17017					
+node	13094814622	45.9304422	-0.7057923	Les Trésors de Lisette				museum	11	17380	Rue Raymond Joubert	
+relation	112859			Ars-en-Ré	8	17590	17019					
+node	1224482031	46.2046335	-1.5277172	Côté Thalasso				hotel				
+node	4195379189	46.2083549	-1.5160053	Le Clocher				hotel				
+node	4197209005	46.2075079	-1.5164257	Hôtel Le Sénéchal				hotel	6		Rue Gambetta	
+node	11053466606	46.2104317	-1.5123508	Les givrés				ice_cream	9		Quai de la Pré	
+node	13026809233	46.2090773	-1.5101256	VVF				hotel	1	17590	Route de la Prée	
+way	102185977	46.2125219	-1.5291579	Le Cormoran				hotel		17590	Route de Radia	
+way	102199991	46.2197332	-1.5288693	Campiotel des Dunes				hotel	15		Route de Saint-Clément	
+way	103307415	46.2029054	-1.5201423	Camp du Soleil				hotel				
+way	111121224	46.2006965	-1.4875890	Le Martray				hotel				
+way	111121362	46.2073340	-1.5166865	Ancien manoir				museum				
+way	111121475	46.2081375	-1.5152830	Le Fournil d’Ars en Ré - Maison Marin				bakery				
+way	260673575	46.2093632	-1.5367916	Huttopia Ars en Ré				hotel				
+way	260673580	46.2026439	-1.5269245	Camping Essi				hotel	15	17590	Route de la Pointe de Grignon	
+way	483648062	46.2159077	-1.5262963	Logis Hôtel Le Parasol				hotel	6026	17590	Le Chemin des Sables	
+way	633248944	46.2138104	-1.5405797	Plage de Radia				beach				
+relation	121744			Arvert	8	17530	17021					
+node	3237252317	45.7418848	-1.1221900	Marché d'Arvert				market				
+node	3432196469	45.7429931	-1.1251362	Au Bon Pain				bakery				
+way	336141929	45.7584363	-1.1413228	Camping du Petit Pont				hotel				
+way	1008662580	45.7422149	-1.1258805	Parc de loisirs				park				
+way	1011093677	45.7434284	-1.1131270	Parc de Bellevue				hotel				
+way	1164099726	45.7454595	-1.1276575	Camping le Presqu'Ile				hotel				
+relation	154668			Asnières-la-Giraud	8	17400	17022					
+way	293435512	45.8893981	-0.5205980	Square des Tilleuls				park				
+relation	154554			Aulnay	8	17470	17024					
+node	6518498771	46.0208953	-0.3466184	O'Donjon des Gourmets				bakery		17470		
+node	8989799676	46.0204950	-0.3467412	Boulangerie du Centre				bakery				
+node	8999408672	46.0204512	-0.3480428	Hôtel du Donjon				hotel				
+way	749003819	46.0209787	-0.3454249	Jardin Charles Paul Emmanuel Gallard-Lépinay				park				
+way	888215666	46.0205850	-0.3471499	Place Aristide Briand				market		17470	Place Aristide Briand	
+relation	154576			Authon-Ébéon	8	17770	17026					
+node	5511921008	45.8355304	-0.4041013	Manoir				museum				
+relation	117887			Aytré	8	17440	17028					
+node	4625530955	46.1396007	-1.1313614	La Mie Aytrésienne				bakery	59	17440	Avenue Roger Salengro	
+node	5286031538	46.1351932	-1.1201026	Au Pain Doré				bakery				
+node	6518368924	46.1326371	-1.1204237	La pétrie				bakery				
+node	8718629378	46.1325103	-1.0997446	Première Classe				hotel	15		Rue Gutenberg	
+node	10776565229	46.1332620	-1.0999667	Kyriad Direct				hotel				
+node	11025833515	46.1350685	-1.1284076	Cours d'informatique adaptés aux seniors				park		17440	Rue de la Frégate	
+node	11081331468	46.1340569	-1.1130447	Ben & Antoine				bakery				
+node	12273458831	46.1307319	-1.0945595	Boulangerie de Belle Aire				bakery	1	17440	Rue Newton	
+node	13204963982	46.1340171	-1.1130558	Rosé Rouge Blanc				wine_shop				
+way	71918927	46.1312800	-1.0910347	Le Boucanier				nightclub				
+way	72093037	46.1326194	-1.1094963	Parc des Tilleuls				park				
+way	72093044	46.1338903	-1.1104654	Parc Jean Macé				park				
+way	332649951	46.1179803	-1.1208311	Les Sables				hotel				
+way	399121822	46.1311605	-1.1163274	Parc des Cèdres				park				
+way	457932936	46.1324578	-1.0907431	Le Boucanier Discotheque				nightclub	1	17400	Rue Marco Polo	
+way	1158821332	46.1322569	-1.0954237	Le Pain Beurre				bakery				
+way	1167706985	46.1350312	-1.1126377	Square du 19 Mars 1962				park				
+relation	125220			Balanzac	8	17600	17030					
+node	3883308180	45.7395833	-0.8373789	Château de Balanzac				museum				
+node	6906008333	45.7421247	-0.8369073	Boulangerie Balanzac				bakery	72	17600	Route de l'Océan	
+relation	117894			Ballon	8	17290	17032					
+way	760587005	46.0571626	-0.9514717	Square du 19 mars 1962				park				
+relation	126519			Barzan	8	17120	17034					
+way	101525525	45.5297635	-0.8809738	La Baie de Chant Dorat				hotel	298 B	17120	Route Verte	
+way	104033671	45.5264559	-0.8732932	Camping Bellevue				hotel	220	17120	Route Verte	
+relation	152904			Bazauges	8	17490	17035					
+node	11901071951	45.9223283	-0.1723780	Musée des Vieux Outils				museum	2	17490	Rue des Pruniers	
+way	768654356	45.9219290	-0.1765655	Espace de la Chapelle Saint-Martin				park				
+relation	1004427			Beaugeay	8	17620	17036					
+node	13861192401	45.8713719	-0.9969362	Camping de la cigogne				hotel		17620	Rue de Gratte Chat	
+way	1338592193	45.8715780	-0.9995163	Stade municipal				stadium				
+relation	152889			Beauvais-sur-Matha	8	17490	17037					
+way	1551354585	45.8858538	-0.1901972	Stade Jean-Paul Imbert				stadium				
+relation	124652			Bedenac	8	17210	17038					
+way	1491324607	45.1677921	-0.3019877	Depot de Pain				bakery				
+relation	152686			Belluire	8	17800	17039					
+node	10543733273	45.5246961	-0.5532660	Château de Saint-Seurin-de-Clerbise				museum				
+relation	339079			Benon	8	17170	17041					
+node	5511921005	46.2037138	-0.8422029	Ancienne abbaye de la Grâce-Dieu				museum				
+node	9166651653	46.2037352	-0.8164471	Boulangerie Pâtisserie du parc				bakery		17170	Rue Château Musset	
+relation	156415			Bernay-Saint-Martin	8	17330	17043					
+way	673993526	46.0630610	-0.6049191	Place du Docteur Jean-Claude Reveillaud				park				
+relation	138512			Berneuil	8	17460	17044					
+node	5825475636	45.6638703	-0.6136908	Maison Schuler				hotel				
+relation	125640			Beurlay	8	17250	17045					
+node	6631196967	45.8571920	-0.8310596	Pellon Eric				bakery	39 B	17250	Rue Maréchal Leclerc	
+relation	154548			Blanzac-lès-Matha	8	17160	17048					
+way	768668019	45.8741251	-0.3504586	Place du 19 Mars 1962				park				
+way	1431664463	45.8741522	-0.3504489	City Stade				stadium				
+relation	154090			Bois	8	17240	17050					
+node	13869087245	45.4888014	-0.5986433	Square Jean-Pierre Masson				park				
+relation	112862			Le Bois-Plage-en-Ré	8	17580	17051					
+node	2425737476	46.1843640	-1.3938481	Le Pain Marin				bakery				
+node	7734565056	46.1788592	-1.3972514	Bidons V				beach				
+way	101789230	46.1830056	-1.3693206	La Bonne Étoile				hotel				
+way	102317409	46.1696711	-1.3656217	GCU Le Bois-Plage-en-Ré				hotel		17580	Chemin des Clumasses	
+way	102317410	46.1678874	-1.3644662	Antioche				hotel				
+way	103497668	46.1872709	-1.4072810	Les Tamarins				hotel				
+way	103913823	46.1727659	-1.3570632	Village océanique				hotel		17580	Chemin des Peux Blancs	
+way	103948624	46.1810631	-1.3833291	Le Suroît				hotel				
+way	103949034	46.1772129	-1.3884673	Les Amis de la Plage				hotel	68	17580	Avenue du Pas des Bœufs	
+way	110592302	46.1853263	-1.3927162	La Halle				market				
+way	110597021	46.1865156	-1.3920343	Boulangerie Marin				bakery				
+way	129221793	46.1737600	-1.3781361	Interlude				hotel	8	17580	Route de Gros Jonc	
+way	176939468	46.1856307	-1.3921368	Marché Ouvert de Bois Plage				market				
+way	222064716	46.1790225	-1.3823855	Les Varennes				hotel				
+way	459142423	46.1700563	-1.3550225	Camping Île-de-Ré au Val de Loire en Ré				hotel		17580	Chemin du Château d'Eau	
+way	922084930	46.1846936	-1.3892434	Les Pins				hotel				
+way	922095985	46.1861411	-1.4062939	Camping Les Dunes				hotel		17580	Route de La Couarde	
+way	1489041615	46.1849737	-1.3936529	La Martinière				ice_cream	16		Rue du Colombier	
+relation	155902			Bords	8	17430	17053					
+node	6239221429	45.8965921	-0.7944113	Au Four et au Moulin				bakery				
+way	121919682	45.8851680	-0.7677025	Logis situé au lieudit l'Hôpiteau				museum				
+relation	117896			Bouhet	8	17540	17057					
+node	7416671897	46.1653262	-0.8595162	Le Pain de Bouhet				bakery				
+node	10082170676	46.1603807	-0.8595020	Parcours de santé				park				
+way	116437280	46.1653139	-0.8595285	Le P'tit Talmeunier				bakery			1 Place de la Poste , Bouhet, France	
+relation	125216			Bourcefranc-le-Chapus	8	17560	17058					
+node	6702450187	45.8314037	-1.1508937	Camping La Giroflée				hotel		17560	Route touristique	
+node	11204533637	45.8552623	-1.1685306	Le Terminus				hotel	2	17560	Avenue du Général de Gaulle	
+node	12046533144	45.8391678	-1.1393910	Pain d'3				bakery				
+node	12146495700	45.8502785	-1.1429552	Le fournil d'Étienne				bakery				
+way	121027519	45.8463600	-1.1480210	Marché				market				
+way	709687341	45.8263845	-1.1379432	Camping L'étoile du repos				hotel	4	17560	Rue du Fief de la Touche	
+way	723184162	45.8455130	-1.1455958	Parc Jean Ranson				park				
+way	727704995	45.8304842	-1.1319579	Ferme de la touche				hotel				
+relation	117898			Bourgneuf	8	17220	17059					
+way	1347786369	46.1674355	-1.0239469	Place de l'Église				park				
+way	1492784599	46.1689845	-1.0203208	Stade Alice Bonnefons				stadium				
+relation	152894			Bresdon	8	17490	17062					
+way	882289965	45.8765317	-0.1509431	Place de Chez Sureau				park				
+way	984762533	45.8525996	-0.1569260	Place des Mûriers				park				
+relation	121734			Breuillet	8	17920	17064					
+node	3434464055	45.6979702	-1.0518622	Maison Lanoue				bakery				
+node	6765204167	45.6913926	-1.0538922	l'Épi d'Or				bakery				
+way	122564920	45.6982289	-1.0513974	Le Relais Fleuri				hotel				
+way	260134904	45.6768172	-1.0507218	Capfun Céleste				hotel				
+way	307381943	45.6724878	-1.0592903	Le Relax				hotel				
+way	1444695230	45.6990756	-1.0674861	La Belle Étoile				hotel	27	17920	Route des Renouleaux	
+relation	126513			Brie-sous-Mortagne	8	17120	17068					
+node	2706828905	45.4921701	-0.7388615	Clairat				bakery				
+relation	138495			Brives-sur-Charente	8	17800	17069					
+way	893811070	45.6754502	-0.4615091	Square du Pont Neuf				park				
+relation	138524			Brizambourg	8	17770	17070					
+way	764602994	45.8258470	-0.4831616	Le Fournil des Vignes				bakery				
+way	1540268810	45.8137917	-0.4757354	Stade municipal Hubert Elie				stadium				
+relation	138513			Burie	8	17770	17072					
+node	11193579193	45.7731579	-0.4216395	Poiré Eddy				bakery		17770		
+relation	138515			Bussac-sur-Charente	8	17100	17073					
+node	7389686125	45.7905705	-0.6362869	Vival				bakery	151	17100	Route du Val de Charente	
+way	1206713477	45.7876769	-0.6351983	Jardin des Eperches				park				
+relation	1074262			Cabariot	8	17430	17075					
+way	383058269	45.9266735	-0.8623760	Base de Loisirs du Moulin de Girouin				park				
+relation	124641			Cercoux	8	17270	17077					
+node	9407475593	45.1299959	-0.2036874	Boulangerie Charlène et Rémi				bakery				
+relation	121748			Chaillevette	8	17890	17079					
+node	14060968661	45.7326331	-1.0685608	Maison Gaillardon				bakery				
+way	1008863801	45.7317609	-1.0674330	Stade communal				stadium				
+relation	113422			Chamouillac	8	17130	17081					
+node	10108481854	45.3047362	-0.4496480	Pain à la Ferme				bakery				
+relation	1004421			Champagne	8	17620	17083					
+node	9844176871	45.8319951	-0.9100614	Boulangerie Pâtisserie Au Pain Doré				bakery				
+relation	138504			Chaniers	8	17610	17086					
+node	3794439620	45.7182149	-0.5580336	Les gourmandises de Timeo				bakery				
+node	4240847981	45.7126321	-0.5500556	Musée de la Pêche aux Engins et aux Filets				museum				
+node	5063965263	45.7453549	-0.5627443	Le Fournil du Maine Allain				bakery				
+way	1174827596	45.7193451	-0.5585027	Square des Groies				park				
+way	1177104857	45.7146776	-0.5586924	Belle Rivière				hotel	65	17610	Rue Aliénor d'Aquitaine	
+way	1384804335	45.7170009	-0.5587495	Square André Letourneur				park				
+relation	138522			La Chapelle-des-Pots	8	17100	17089					
+way	122634394	45.7593025	-0.5419225	Ancien musée municipal de la Céramique				museum		17100	Rue de la République	
+relation	339211			Charron	8	17230	17091					
+node	6752784529	46.3011629	-1.0961702	SARL Fleur de Blé				bakery	13	17230	Rue des Moulins	
+node	10543608002	46.3001572	-1.0932818	Château de Charron				museum				
+relation	113761			Le Château-d'Oléron	8	17480	17093					
+node	26858352	45.9041670	-1.2152780	La Brande				hotel				
+node	3018117547	45.8782125	-1.2187248	L'ilot Gourmandise				bakery	1	17480	Rue de la Beaucoursière	
+node	3427047661	45.8834737	-1.1922275	Les Flots Bleus				hotel				
+node	5274335219	45.8858111	-1.1960015	Les Jardins d'Aliénor				hotel	7-11		Rue du Maréchal Foch	
+node	6031975085	45.8868402	-1.1948204	Maies Pains				bakery				
+node	8941013431	45.8869702	-1.1963643	Grégory Thomas				bakery				
+node	8949407633	45.8870645	-1.1962220	Maxime Pinard				wine_shop				
+node	9578124106	45.8642350	-1.1977259	Boulangerie Pâtisserie Thomas				bakery	4	17480	Avenue de la Beaucoursière	
+way	37426368	45.8860322	-1.1935782	Square Jean Moulin				park				
+way	37426369	45.8848403	-1.1954905	Square du Colonel De Lacarre				park				
+way	121089571	45.8859020	-1.1954910	L'Estran				hotel	4			Place de la République
+way	121096669	45.8865785	-1.1962910	Marché couvert				market				
+way	359618204	45.8815611	-1.2059056	Les Embruns d'Oléron				hotel	19		Rue de la Libération	
+way	367088644	45.8905405	-1.1961675	Plage de la Phibie				beach				
+way	907108560	45.8871283	-1.2142145	Le Pigeonnier				hotel				
+way	1056466299	45.8892497	-1.1988969	Les Remparts				hotel				
+relation	117869			Châtelaillon-Plage	8	17340	17094					
+node	1818504695	46.0745170	-1.0908663	Le Majestic				hotel				
+node	1818511550	46.0725136	-1.0911404	L'instant gourmand				bakery				
+node	2363132599	46.0773233	-1.0932362	Théâtre de Verdure				theatre				
+node	3517649473	46.0782098	-1.0940861	Le Rivage				hotel				
+node	3517649474	46.0786806	-1.0943302	L'Acadie				hotel				
+node	6745928281	46.0715971	-1.0899399	Au pain doré				bakery				
+node	10925353070	46.0531810	-1.0844565	Glacier du Port				ice_cream				
+node	10925354592	46.0732817	-1.0931166	Le glacier des dunes				ice_cream				
+node	10940720967	46.0802140	-1.0936844	Hôtel d'Orbigny				hotel				
+node	10940723967	46.0762047	-1.0913959	Festival				bakery				
+node	10940724296	46.0753784	-1.0912555	Pimonki				ice_cream				
+node	10960624883	46.0768860	-1.0871320	Rivage				bakery				
+node	11851236289	46.0784578	-1.0942258	Le rivage				hotel				
+node	11851275323	46.0762295	-1.0928359	Odélyss				ice_cream				
+node	11851284401	46.0750080	-1.0934175	Les flots				hotel				
+node	12055950874	46.0784039	-1.0916320	Hôtel Victoria				hotel				
+way	83378680	46.0720120	-1.0902651	Marché				market				
+way	83378686	46.0721442	-1.0903737	Les frères gourmands				bakery				
+way	86338530	46.0576572	-1.0878821	La Terrasse MGallery				hotel				
+way	131602195	46.0775960	-1.0931716	Parc de la Plage				park				
+way	192085211	46.0855435	-1.0951466	Village Corsaire des Deux Plages				hotel				
+way	192085212	46.0877125	-1.0928695	Camping de l'Océan				hotel				
+relation	2904118	46.0622836	-1.0875733	Les Étangs de la Rosière				park				
+way	219891756	46.0800816	-1.0795647	Le Moulin Gourmet				bakery				
+way	232553659	46.0882601	-1.0958577	Camping de l'Abbaye				hotel	79		Rue d'Angoulins	
+way	233535098	46.0556698	-1.0822483	Camping Port-Punay				hotel				
+way	1164883369	46.0762856	-1.0901420	Square Jean Monnet				park				
+way	1421545030	46.0785778	-1.0861354	Stade municipal				stadium				
+way	1499101025	46.0596149	-1.0883495	La Grande Terrasse Ibis Styles				hotel				
+relation	126505			Le Chay	8	17600	17097					
+way	545030651	45.6384880	-0.8953778	Place de l'Église				park				
+relation	126525			Chenac-Saint-Seurin-d'Uzet	8	17120	17098					
+node	4883143192	45.4993913	-0.8344808	Château de Saint-Seurin-d'Uzet				museum				
+node	6711545011	45.5144138	-0.8066442	Camping Maison Cochain				hotel	110	17120	Route du Pineau	
+way	103004581	45.5018126	-0.8362289	Camping Municipal Le Port				hotel				
+relation	138510			Chérac	8	17610	17100					
+node	4331303455	45.6871913	-0.4339631	Hôtel				hotel	3	17610	Routes des Fontaines	
+way	84318561	45.6916855	-0.4619838	Château de Dion				museum				
+relation	124650			Chevanceaux	8	17210	17104					
+node	4883143191	45.2815130	-0.2126670	Château de Chaux				museum				
+node	8804447511	45.3046085	-0.2323696	Boulangerie Meunier				bakery	7	17210	Route de Libourne	
+node	12177359033	45.3038708	-0.2328238	Les Petites Miches				bakery	39	17210	Avenue de Paris	
+way	236847197	45.3012705	-0.2318950	Camping municipal Bellevue				hotel		17210		
+relation	117893			Ciré-d'Aunis	8	17290	17107					
+way	116473774	46.0477550	-0.9337628	Musée automobie de Ciré-d'Aunis				museum				
+way	116475499	46.0546185	-0.9315610	Le Lion Gourmand				bakery				
+relation	154487			Clam	8	17500	17108					
+node	12031702019	45.4923597	-0.4488891	Le Vieux Logis				hotel				
+relation	117885			Clavette	8	17220	17109					
+way	243752208	46.1377478	-1.0227718	L'épi gourmet				bakery		17220	Rue du Grand Chemin	
+way	1418721133	46.1430655	-1.0185221	Plaine de la Chênaie				park				
+relation	124666			Clérac	8	17270	17110					
+node	1833145192	45.1800473	-0.2275547	Le fournil de Clérac				bakery				
+node	4883143190	45.1788625	-0.2195442	Château de Caillères				museum				
+node	8051717125	45.1819166	-0.2267679	Musée des métiers et traditions populaires				museum	1	17270	Route des Châteaux	
+relation	154477			Clion	8	17240	17111					
+node	3721444774	45.4799802	-0.5006015	Musée Artisanal et Rural				museum	28	17240	Avenue Saint-André	
+way	1149117015	45.4548366	-0.4887805	Camping des Acacias				hotel				
+relation	124638			La Clotte	8	17360	17113					
+node	12124408073	45.1088012	-0.1637855	Ferme Bodard				ice_cream				
+relation	126524			Corme-Écluse	8	17600	17119					
+way	167491363	45.6312877	-0.8602658	Square du 19 Mars 1962				park				
+way	170668724	45.6456090	-0.8730891	Square de Briagne				park				
+relation	125638			Corme-Royal	8	17600	17120					
+node	8426396537	45.7148461	-0.8108197	Les Gourmandises de Mingrid				bakery				
+relation	112861			La Couarde-sur-Mer	8	17670	17121					
+node	492117459	46.1919264	-1.4263945	Le Mail Plage				hotel				
+node	929913061	46.1917439	-1.4267597	La Maline				cinema	19		Avenue du Mail	
+node	929913064	46.1917364	-1.4269206	La Maline				theatre				
+node	7777364972	46.1940600	-1.4248754	Maison marin				bakery				
+node	12394767972	46.1983852	-1.4366563	Vignerons Pelletier				wine_shop	26	17670	Route d'Ars	
+node	12394767973	46.1983509	-1.4365653	Pain & Pâtisserie				bakery	26	17670	Route d'Ars	
+node	13289349806	46.1919519	-1.4273670	Le Pain Laurent L'Hénaff				bakery	21	17670	Avenue du Mail	
+way	89358803	46.1937779	-1.4364461	Le Remondeau				hotel				
+way	99826225	46.2051745	-1.4678435	Camping de l'Océan				hotel	50	17670	Route d'Ars	
+way	102187355	46.2034660	-1.4510513	Le Puma				hotel	17670			
+way	102187356	46.2038021	-1.4540105	Bois Henry IV				hotel				
+way	102199861	46.2042984	-1.4448041	La Tour des Prises				hotel				
+way	1156610364	46.1979046	-1.4430431	jardin				park	60	17670	Chemin des Brardes	
+way	1473327500	46.1924927	-1.4278512	Marché du Mail				market				
+relation	155871			Courant	8	17330	17124					
+way	983574011	46.0387623	-0.6041779	Place du Souvenir				park				
+relation	154547			Courcerac	8	17160	17126					
+way	1433583317	45.8410089	-0.3588757	Aire naturelle de Courcerac				park				
+relation	116765			Courçon	8	17170	17127					
+node	6726803790	46.2407749	-0.8063896	La Mouette Rieuse				hotel	14	17170	Rue du Collège	
+node	12738444201	46.2437902	-0.8138635	Boulangerie La Pigouille Couçon				bakery				
+relation	126508			Cozes	8	17120	17131					
+node	700481768	45.5832917	-0.8331637	La Fournaise				bakery				
+node	4920952822	45.5781995	-0.8247364	Torsades et Chocolats				bakery				
+node	4921030100	45.5625954	-0.8211288	Domaine Gardrat				wine_shop				
+node	9649524817	45.5847409	-0.8315575	Chez la Mie Micka				bakery				
+way	42465364	45.5838356	-0.8306217	Jardin public				park				
+way	71073076	45.5834288	-0.8322425	Vieilles halles				market				
+way	78627380	45.5871755	-0.8361854	Le Sorlut				hotel				
+relation	126511			Cravans	8	17260	17133					
+node	6617008541	45.5973733	-0.7086678	SARL La Boulangerie Cravanaise				bakery	37	17260	Rue du Jardin Public	
+relation	125624			Crazannes	8	17350	17134					
+way	122721117	45.8447465	-0.6939700	Château de Crazannes				museum				
+way	618996092	45.8529243	-0.7052561	Le petit bonheur				hotel	14		Rue du Port	
+relation	117860			Croix-Chapeau	8	17220	17136					
+node	11059005385	46.1094299	-1.0059316	Maison Arduin				bakery				
+node	11094568689	46.1091321	-1.0040226	Chai Carlos				wine_shop				
+relation	152912			Dampierre-sur-Boutonne	8	17470	17138					
+node	6839982608	46.0677308	-0.4156746	Musée du cheval et de l'art équestre				museum				
+node	9969832117	46.0665407	-0.4154104	Camping Municipal de Dampierre-sur-Boutonne				hotel	3	17470	Place du Château	
+way	121989689	46.0676200	-0.4165910	Château de Dampierre-sur-Boutonne				museum				
+relation	113765			Dolus-d'Oléron	8	17550	17140					
+node	862885453	45.9086973	-1.2633095	Le Pain de l’Île				bakery				
+node	3018149472	45.9071524	-1.2607228	Le Fournil de Dolus				bakery				
+node	4514304765	45.9377384	-1.2447597	Théâtre d'ardoises				theatre				
+node	4994498241	45.8824789	-1.2557039	Le vert bois				hotel	104			
+node	9483080148	45.9110908	-1.2627993	Petit Mitron				bakery				
+way	121135187	45.8945535	-1.2857025	Le Grand Large				hotel				
+way	371155275	45.9174711	-1.2523823	Camping la Cailletière				hotel				
+way	482438966	45.9140998	-1.2789390	Les Floralies				hotel				
+way	482438971	45.9050645	-1.2682209	Le Montet d'Oléron				hotel	671	17550	Route du Treuil	
+way	516761520	45.8863611	-1.2740273	Oléron Les Chênes Verts				hotel	9	17550	Passe de l'Ecuissière	
+way	1125164552	45.9023993	-1.2938394	Camping L'Océan				hotel	50	17550	Avenue de la Grande Baie	
+way	1156112314	45.9122069	-1.2776479	Le Héron				hotel				
+way	1284862022	45.9231403	-1.2706302	Camping Les Grissotières				hotel				
+way	1284862031	45.9128499	-1.2246900	Ostrea				hotel				
+way	1394558096	45.9105185	-1.2796763	Centre EEDF Bussac				hotel		17750		
+way	1494402917	45.8849300	-1.2755227	Plage de l'Écuissière				beach				
+way	1494402919	45.8955370	-1.2886649	Plage de la Rémigeasse				beach				
+relation	138500			Dompierre-sur-Charente	8	17610	17141					
+node	5064390052	45.7126364	-0.4920566	Domaine de Flaville				wine_shop	302	17610	Route du Pineau	
+node	11832240569	45.6991783	-0.4862528	Gite d'étape la Girafe				hotel	28		Rue des Gabariers	
+way	385079474	45.6998339	-0.4950537	Camping municipal La Fontaine du Pré Saint-Jean				hotel				
+relation	117892			Dompierre-sur-Mer	8	17139	17142					
+node	3326644326	46.1884336	-1.0647234	Le pain boulanger				bakery				
+way	117208961	46.1884230	-1.0670180	Le Fournil de Mélusine				bakery				
+way	756053166	46.1774279	-1.0539284	Le Verger				hotel	27	17139	Rue Jean-Pierre Pigot	
+relation	138517			Le Douhet	8	17100	17143					
+node	4883143189	45.8214238	-0.5665308	Château du Douhet				museum				
+way	479512747	45.8226817	-0.5698990	Parc de la salle des fêtes				park				
+way	1102381343	45.8112039	-0.5536596	Camping La Roulerie				hotel	19	17100		La Roulerie
+relation	1074638			Échillais	8	17620	17146					
+node	5105596041	45.9027466	-0.9599894	La Transbordine				bakery				
+node	10576327124	45.9043399	-0.9612205	La Partante - Cave et bar à bière				wine_shop				
+way	377582128	45.8975524	-0.9549108	Aire de pique-nique de la place de l'Europe				park				
+way	1081281308	45.9160846	-0.9607284	Pont transbordeur du Martrou				museum				
+relation	138501			Écoyeux	8	17770	17147					
+way	122790899	45.8235665	-0.5093412	Château de Polignac				museum				
+relation	125619			Écurat	8	17810	17148					
+way	122801915	45.7865766	-0.6832739	Château de la Morinerie				museum				
+relation	121751			L'Éguille	8	17600	17151					
+node	12749916646	45.7085038	-0.9769006	Le Beunėze				hotel	2		Rue de l'Écluse	
+relation	126515			Épargnes	8	17120	17152					
+node	2311673273	45.5422825	-0.8029443	La Grange aux Pains				bakery				
+relation	117874			Esnandes	8	17137	17153					
+node	12726671533	46.2483661	-1.1164015	Boulangerie d'Esnandes				bakery	3	17137	Place de Thorens-Glières	
+way	81374622	46.2490879	-1.1092933	Église Saint-Martin				museum				
+way	81375628	46.2492206	-1.1099237	Maison de la Baie du Marais Poitevin				museum				
+way	1040506966	46.2538292	-1.1180774	Camping Animal King				hotel	44	17137	Rue de l'Océan	
+relation	121738			Étaules	8	17750	17155					
+node	7977388375	45.7329393	-1.0997017	Maison Jérôme Gaillardon				bakery				
+way	172922929	45.7324373	-1.1030363	Camping du Parc				hotel				
+way	1451037561	45.7307973	-1.0986532	Square de Kembs				park				
+relation	154720			Fenioux	8	17350	17157					
+node	7563018685	45.8945315	-0.6037691	Brioche Dorée				bakery				
+relation	116766			Ferrières	8	17170	17158					
+node	6483377004	46.2282076	-0.8743778	Le Talmeunier				bakery				
+relation	112860			La Flotte	8	17630	17161					
+node	1036558564	46.1877864	-1.3265045	Marché médiéval				market				
+node	1867268359	46.1880422	-1.3245919	Le Français,				hotel				
+node	1882218242	46.1884950	-1.3247417	Musée du Platin				museum	4	17630	Cours Félix Faure	
+node	4838577333	46.1858390	-1.2972838	Ancienne abbaye Notre-Dame de Ré, dite des Châteliers				museum				
+node	10970332644	46.1872700	-1.3253740	Feuillette				bakery	20	17630	Rue du Général de Gaulle	
+node	11086816108	46.1872273	-1.3254863	Cave Arrivé				wine_shop	22	17630	Rue du Général de Gaulle	
+node	11090423020	46.1875560	-1.3264932	Ô pain du pécheur				bakery				
+node	12095587626	46.1879239	-1.3243877	La Martinière				ice_cream	1		Quai de Senac	
+way	102247673	46.1830185	-1.3073138	Les Peupliers				hotel				
+way	102394911	46.1656957	-1.3349107	Camping Les Chardons Bleus				hotel				
+way	111171359	46.1883780	-1.3245650	Le Môle				hotel	2	17630	Cours Félix Faure	
+way	111173279	46.1885630	-1.3279765	L'Hippocampe				hotel	16	17630	Rue du Château des Mauléons	
+way	238694212	46.1789897	-1.2924269	GCU La Flotte				hotel		17630		La Prée
+way	410536656	46.1889251	-1.3493389	Île Blanche				hotel				
+way	515922586	46.1809543	-1.3303214	Bel Air				hotel				
+way	767487409	46.1883411	-1.3454715	La Grainetière				hotel			Route de Saint-Martin	
+way	1167958541	46.1856849	-1.3143727	Bellevue Bon Accueil				hotel	13		Route de Rivedoux	
+relation	154153			Fontaines-d'Ozillac	8	17500	17163					
+node	6120069010	45.3864165	-0.3798092	Halles				market				
+relation	138508			Fontcouverte	8	17100	17164					
+way	122767626	45.7719345	-0.5923704	Place de l'Église				park				
+relation	117889			Forges	8	17290	17166					
+way	75444675	46.1056110	-0.8929153	Terrain des Allées				park				
+relation	124653			Le Fouilloux	8	17270	17167					
+node	9660496310	45.2121141	-0.1365325	camping la Motte				hotel				
+relation	116767			Fouras	8	17450	17168					
+node	3639846025	45.9880944	-1.0935008	Loulou				bakery				
+node	3667271921	45.9863212	-1.0959778	L'Épi Sucré				bakery	16	17450	Rue du Général Bruncher	
+node	4771728350	45.9868945	-1.0961562	Grand Hôtel des Bains				hotel				
+node	10184480788	45.9881640	-1.0975922	Glacier des 3 Phares				ice_cream				
+node	11646619547	45.9921985	-1.0995466	Cinéma du Casino de Fouras				cinema				
+node	14303483205	45.9860213	-1.0974682	Musee Régional de Fouras				museum				
+way	89679886	45.9916509	-1.1023534	La Vierge				beach				
+way	92517735	45.9867700	-1.0948802	Marché Couvert				market				
+way	92522010	45.9876675	-1.0943175	La Farinerie				bakery				
+way	92525152	45.9871870	-1.0953920	Maison Dunne				ice_cream				
+way	92528189	45.9871455	-1.0948860	Halle aux Poissons				market				
+way	200936833	45.9940836	-1.0855805	Le Cadoret				hotel				
+way	299481455	45.9828155	-1.0911045	Square Raymond Corbin				park				
+way	307706501	45.9890436	-1.0957916	Square Carnot				park				
+way	307708126	45.9868132	-1.0968906	Square du Docteur Ferdinand Burôt				park				
+way	362314533	45.9870203	-1.0953133	Le fournil du Marché				bakery				
+way	515125609	45.9864270	-1.0961926	Le Galet Bleu				hotel	20		Rue du Général Bruncher	
+way	1179634925	45.9797639	-1.0787578	Azureva camping				hotel	9		Route de Soumard	
+way	1462108443	45.9820632	-1.0895537	Square Jacques Arnoux				park				
+relation	125639			Geay	8	17250	17171					
+node	4883143188	45.8706953	-0.7484087	Château de Geay				museum				
+node	11116013590	45.8585366	-0.7523565	Fournil de Frichebois				bakery				
+node	14130578906	45.8587307	-0.7493114	Biscuiterie Les Saveurs de Jeanne				bakery				
+relation	126518			Gémozac	8	17260	17172					
+node	4883143186	45.5884349	-0.6704262	Château de la Salle				museum				
+node	4883143187	45.5666403	-0.7052144	Château de Bernessard				museum				
+node	6616993686	45.5692746	-0.6786880	SARL La Frangipane				bakery	19	17260	Rue du Général Leclerc	
+node	10105944817	45.5698723	-0.6723146	Le Fournil de Stéphane				bakery				
+way	502110195	45.5730726	-0.6759092	Square Jean Cocq				park				
+way	1524571132	45.5679067	-0.6808365	Stade Repère Nicolle				stadium				
+relation	155921			Genouillé	8	17430	17174					
+way	1304245661	46.0172838	-0.7895640	Blue Lagon by L'Île Verte				hotel	1	17430	Route des Rosées	
+relation	152702			Germignac	8	17520	17175					
+node	4883599077	45.5831508	-0.3280288	Domaine de Beaulieu				museum				
+relation	154550			Gibourne	8	17160	17176					
+way	689172802	45.9337489	-0.3114419	Place du 19 Mars				park				
+relation	138505			Les Gonds	8	17100	17179					
+node	4883599076	45.7079325	-0.6045967	Métairie des Pères				museum				
+node	7655642086	45.7057311	-0.6259395	3+1 Boulangerie				bakery				
+way	123057318	45.7088099	-0.5974664	Château de Thérac				museum				
+relation	338990			La Grève-sur-Mignon	8	17170	17182					
+node	3705791019	46.2533849	-0.7559225	Le village des toiles				hotel				
+relation	1004412			La Gripperie-Saint-Symphorien	8	17620	17184					
+relation	8378042	45.7701705	-0.9497119	Réserve naturelle de la Massonne				nature_reserve				
+relation	125218			Le Gua	8	17600	17185					
+node	2687361058	45.7310078	-0.9554555	Maison mary				bakery	2	17600	Rue de la Croix de Châlons,	
+node	3006928467	45.7243531	-0.9639303	Logis Hôtel Le Moulin de Châlons				hotel				
+node	13241711389	45.7317366	-0.9573254	Boulangerie Ange				bakery				
+relation	117854			L'Houmeau	8	17137	17190					
+node	11051510703	46.1931552	-1.1875653	Le Fournil de MarYann				bakery				
+way	23005596	46.1924344	-1.1885704	Parc de la Mairie				park				
+way	392279865	46.1973839	-1.1865796	Au Petit Port				hotel		17137	Rue des Sartières	
+relation	153405			La Jard	8	17460	17191					
+node	13098022791	45.6538829	-0.5876572	Le Fournil de la Chouquette				bakery	1	17460	Place de la Mairie	
+relation	152682			Jarnac-Champagne	8	17520	17192					
+way	902059781	45.5571099	-0.3995513	Parc Barabeau				park				
+way	1520539194	45.5561065	-0.4026444	Stade Louis Girard				stadium				
+relation	117897			La Jarne	8	17220	17193					
+node	10702069457	46.1288583	-1.0671833	Le Pain Laurent L'Hénaff				bakery	1	17220	Rue de la Croix Perrine	
+way	74905165	46.1263932	-1.0819756	Château de Buzay				museum				
+way	74985796	46.1298439	-1.0788944	M & L Aubineau				bakery				
+way	305537411	46.1275184	-1.0710719	Place de la Liberté				park				
+relation	153419			La Jarrie	8	17220	17194					
+node	9065705960	46.1282981	-1.0100301	Le Fournil de la Jarrie				bakery				
+way	961320224	46.1265810	-1.0043642	Arboretum				park				
+relation	154471			Jonzac	8	17500	17197					
+node	1898915919	45.4327782	-0.4283090	La Maison de l'Énergie				museum				
+node	5599040621	45.4468037	-0.4387477	Maison Mierger				bakery	17		Avenue Victor Hugo	
+node	9469157820	45.4452209	-0.4373045	Les Thermes				hotel	8		Place de l'Église	
+node	9653417717	45.4432670	-0.4394916	Point Accueil Jeunes				hotel				
+node	10031924102	45.4457261	-0.4321720	Le Coq d'Or				hotel				
+node	10031924103	45.4456162	-0.4323624	Les Gourmandises du Château				bakery	15		Place du Château	
+node	10311595009	45.4465815	-0.4318398	Hôtel de l'Écu				hotel	3		Place Fillaudeau	
+node	11773863272	45.4457960	-0.4313980	Théâtre du Château				theatre				
+node	11872640674	45.4369382	-0.4269035	Moulin de chez Bret				museum				
+node	12227866648	45.4425001	-0.4347292	Micro-Folie				museum	37		Rue des Carmes	
+node	12252499620	45.4452711	-0.4348965	Le Familia				cinema	1		Rue Saint-Gervais	
+node	13666306998	45.4422171	-0.4358758	Boulangerie des Familles				bakery	66		Rue des Carmes	
+node	14063271196	45.4379361	-0.4498510	Marie Blachère				bakery	34		Avenue du 19 Mars 1962	
+way	264787722	45.4429584	-0.4312900	Parc des Expositions				park				
+way	264789116	45.4352722	-0.4278864	Base de Loisirs				park				
+way	378675701	45.4437776	-0.4327197	Camping Municipal				hotel				
+way	379323141	45.4414991	-0.4363867	Square Leclerc				park				
+way	986612629	45.4348531	-0.4308678	Thermes de Jonzac - Parc Thermal - Domaine d'Heurtebise				park		17500	Rue des Thermes	
+way	1460091771	45.4456419	-0.4310770	Château de Jonzac				museum				
+relation	117890			Lagord	8	17140	17200					
+node	4430471091	46.1852027	-1.1740195	Hôtel & Résidence Club mmv Le Domaine du Château				hotel				
+node	6458099752	46.1841831	-1.1557841	Maison Maryann				bakery				
+node	7809967449	46.1747125	-1.1659563	Banette				bakery				
+node	11101438961	46.1748184	-1.1664448	Vin sur Table				wine_shop		17140	Avenue du Fief Rose	
+way	91692369	46.1898894	-1.1463379	Le Pain Botty				bakery	2	17140	Rue des Greffières	
+way	398706651	46.1957108	-1.1547341	Stade du Moulin Benoist				stadium				
+way	840255813	46.1912440	-1.1578180	Parc André Charier				park				
+way	950098055	46.1783881	-1.1551243	Compagnie La Kanopé				theatre	4	17140	Rue du Moulin de Vendôme	
+way	1050399071	46.1903482	-1.1513710	Parc Gabriel Coll				park				
+way	1050475121	46.1831821	-1.1602611	Place des Guigniers				park				
+way	1050477859	46.1818804	-1.1636379	Place des Merisiers				park				
+way	1329688012	46.1912093	-1.1548367	Square Amiral Bérenger				park				
+relation	117863			La Laigne	8	17170	17201					
+node	4883599075	46.2221980	-0.7539770	Logis de Beaulieu				museum				
+relation	155887			Landes	8	17380	17202					
+node	8277491903	45.9925579	-0.5963168	Le Pain Boulanger				bakery				
+relation	117855			Landrais	8	17290	17203					
+way	993311638	46.0690862	-0.8660716	Aire Naturelle de Loisirs				park				
+relation	112856			Loix	8	17111	17207					
+node	2327845446	46.2205706	-1.4583536	Écomusée du Marais Salant				museum		17111	Route de la passe	
+node	4200722337	46.2211112	-1.4395539	Fleur de ré				hotel	13	17111	Rue du Pertuis	
+node	12883973582	46.2239625	-1.4372114	Place des délices				bakery				
+way	103248947	46.2278573	-1.4268589	Les Ilates				hotel				
+relation	339147			Longèves	8	17230	17208					
+way	978233639	46.2258874	-0.9934248	Jardin de la Cure				park				
+relation	152690			Lonzac	8	17520	17209					
+way	1521218962	45.5959163	-0.3866246	Stade Daniel Barron				stadium				
+relation	153910			Lorignac	8	17240	17210					
+node	2714888805	45.4578044	-0.6913719	Les Vents d'Anges				hotel				
+relation	155568			Loulay	8	17330	17211					
+node	11846595106	46.0459868	-0.5112118	La Diablotine				bakery	5	17330	Rue des Meuniers	
+node	11846595107	46.0458395	-0.5101991	Boulangerie Marand				bakery	14	17330	Rue de l'Abreuvoir	
+relation	155715			Lozay	8	17330	17213					
+node	4075042781	46.0252754	-0.5419796	Jardin de sculpture romane de Lozay				museum		17330	Aire de Lozay	
+way	770888531	46.0412013	-0.5476200	Place du 19 Mars 1962				park				
+relation	125629			Luchat	8	17600	17214					
+node	3012020183	45.7228113	-0.7637383	Château de Luchat				museum				
+relation	155927			Lussant	8	17430	17216					
+node	12227790270	45.9613635	-0.8272920	Chez David				bakery				
+relation	339198			Marans	8	17230	17218					
+node	2990974928	46.3059251	-0.9909273	Le Fournil du Moulin				bakery	2	17230	Rue des Moulins	
+node	3340723398	46.3170360	-0.9911061	Le Bois Dinot				hotel		17230	Route de Nantes	
+node	3754044600	46.3080615	-0.9943102	Cinémarans				cinema	1	17230	Rue de Bordeaux	
+node	4321667388	46.3220972	-0.9953308	Parrain Peggy				hotel				
+node	5812768670	46.2996080	-0.9901983	La Pause Marandaise				bakery	130	17230	Route de la Rochelle	
+node	9724911726	46.3102237	-0.9914535	Depot de pain				bakery				
+way	117249645	46.3109655	-0.9938250	La Halle du Marché				market				
+way	125140381	46.3025825	-0.9931781	Stade municipal Jean-Marie Savinaud				stadium				
+way	1288790828	46.3079376	-0.9875528	Stade Michel Dufour				stadium				
+relation	9095004			Marennes-Hiers-Brouage	8	17320	17219					
+node	2556989134	45.8216158	-1.1085338	L'Estran				cinema		17320	Place Carnot	
+node	2578405646	45.8226218	-1.1073695	La talmière				bakery				
+node	2578405664	45.8222975	-1.1072813	Marché				market				
+node	2751053707	45.8241270	-1.0897730	Hôtel Ibis Styles				hotel				
+node	9666367368	45.8095553	-1.1144753	La cabane des Claires				museum				
+node	10201946820	45.8671472	-1.0699852	Musée du Vélo				museum	15	17320	Rue de Québec	
+way	121151834	45.8673710	-1.0714100	Maison du Québec				museum				
+way	121151859	45.8672769	-1.0679883	La Halle aux Vivres				museum				
+way	121274437	45.8200325	-1.0984150	Boulangerie				bakery				
+way	121275180	45.7938815	-1.1218975	La Cité de l'Huître - Fermeture définitive				museum				
+way	121275223	45.8348156	-1.1141195	Château de la Gataudière				museum				
+way	121275285	45.8215370	-1.1021785	L'amandine				bakery	14	17320	Rue de la République	
+way	158219025	45.8292919	-1.1048712	Place Beaulieu				park				
+relation	7388117	45.8174085	-1.1369157	Plage de Marennes				beach				
+way	251647298	45.8204547	-1.1105225	Jardin public de Marennes				park				
+way	435065586	45.8200107	-1.1346120	Slow Village Marennes Oléron				hotel	9	17320	Avenue Pierre Voyer	
+way	709685361	45.8264865	-1.1324838	Camping Ferme de la Prée				hotel	19	17320	Rue du Fief de la Touche	
+way	1436431625	45.8231107	-1.0926471	Complexe sportif du Bassin de Marennes				stadium				
+way	1436647652	45.8193384	-1.1105713	Square du 19 Mars 1962				park				
+way	1441593920	45.8178769	-1.1098130	Stade André Métreau				stadium				
+way	1441593924	45.8293590	-1.1023629	Stade Chasseloup Laubat				stadium				
+relation	154486			Marignac	8	17800	17220					
+node	7658156786	45.5216977	-0.4725037	Pain et Gourmandise				bakery				
+relation	117861			Marsais	8	17700	17221					
+way	117265253	46.1250960	-0.6348585	SARL les 4 B - Boulangerie les Délices				bakery	2	17700	Route du Stade	
+way	1567684102	46.1263802	-0.6350745	parc pour enfant				park		17700	Route de Mauzé	
+relation	117878			Marsilly	8	17137	17222					
+node	12875966255	46.2307014	-1.1338299	Le Fournil de Marsilly				bakery	26	17137	Avenue de l'Île d'Oléron	
+way	727674811	46.2305493	-1.1392250	Parc Simenon				park				
+relation	74300			Matha	8	17160	17224					
+node	5425615048	45.8688144	-0.3226590	Cinéma Le Forum				cinema	27	17160	Rue de Saint Jean d'Angely	
+node	6518497300	45.8673683	-0.3205435	Le Fournil du Château				bakery	9	17160	Place Sanson	
+node	6524278073	45.8675392	-0.3210896	Relais des Gourmandises				bakery	12	17160	Rue de Saint-Jean d'Angély	
+node	13565029270	45.8665095	-0.3030684	Le Fournil par Mabillot				bakery	2	17160	Allée Jean Descartes	
+way	122162127	45.8652250	-0.3221545	Château de Matha				museum				
+way	122166444	45.8686475	-0.3198595	Marché couvert				market				
+way	242655232	45.8645406	-0.3190871	Parc des Charmilles				park				
+relation	121750			Les Mathes	8	17570	17225					
+node	934903262	45.7168354	-1.1462934	Les Halles				market				
+node	934903853	45.7170184	-1.1461149	Maison Bonnaillie				bakery				
+node	1282190709	45.6898046	-1.1789365	Hôtel La Côte d'Argent				hotel				
+node	2327252642	45.6913795	-1.1803747	Le Fournil de Pierrot				bakery				
+node	3822117018	45.7164103	-1.1504144	Hötel Océan & Forêt				hotel	23		Rue du Clapet	
+node	4308659726	45.6876515	-1.1772569	Villa Le Sextant				museum	17	17570	Avenue de l'Océan	Villa Le Sextant
+node	4335691695	45.6902946	-1.1792539	Les Ecureils				bakery	2		Avenue de l'Océan	
+node	4975472458	45.6905668	-1.1793311	Pistache				ice_cream				
+node	4975472464	45.6903082	-1.1798662	Fiorelli				ice_cream				
+node	7887231370	45.6899888	-1.1799733	La petite boulangère				bakery				
+node	13811638902	45.7266305	-1.1795454	La Pinède				hotel	2103	17570	Route de la Fouasse	
+way	77448400	45.6851913	-1.1731883	Jardins des Cygnes				park				
+way	80143015	45.7180353	-1.1463046	Jardin du Temple				park				
+way	80367822	45.7155769	-1.1447712	Parc de la Mairie				park				
+way	80513158	45.7026561	-1.1569483	Palmyre Loisir				hotel				
+way	82107478	45.7191438	-1.1625737	Salle de spectacle Equinoxe				theatre				
+way	87883782	45.6934094	-1.1843696	Capfun				hotel				
+way	87883788	45.6936883	-1.1824071	Camping Beausoleil				hotel				
+way	87887081	45.6967802	-1.1993295	Bonne Anse Plage				hotel	7	17570	Route du Phare de la Coubre	
+way	87891799	45.6957290	-1.2261637	Parc de la Côte Sauvage				hotel				
+way	110379788	45.7007174	-1.1676974	Atlantic Parc				hotel				
+way	110535391	45.7067645	-1.1704187	Domaine de Montcalm				hotel	1 bis	17570	Avenue de la Résinerie	
+way	111051471	45.7177582	-1.1769240	Les Pins de la Coubre				hotel				
+way	121813356	45.7111486	-1.1476675	Les Trois Coups				hotel				
+way	122420571	45.7197188	-1.1636525	Les Charmettes				hotel				
+way	122433187	45.7161659	-1.1555833	Monplaisir				hotel				
+way	122789622	45.7233543	-1.1775838	La Palombière				hotel				
+way	122994936	45.7269830	-1.1798917	Aquatique Club la Pinède 4*				hotel	2103	17570	Route de la Fouasse	
+way	122995247	45.7291652	-1.1795304	Sandaya - l'Orée du Bois				hotel	225	17570	Route de la Bouverie	
+way	122995252	45.7314621	-1.1784769	Côté Ô La Palmyre -L'Estanquet				hotel	2596	17570	Route de la Fouasse	
+relation	2953870	45.6869351	-1.1885216	Plage de Bonne Anse				beach				
+way	236942037	45.6785308	-1.1636353	Club Med				hotel				
+way	237036901	45.7256631	-1.1778343	La Pinède				hotel				
+way	237036902	45.7351776	-1.1757550	Camping Yukadi Villages Les Couleurs De La Coubre				hotel		17570	Route de la fouasse	
+way	237036904	45.7250476	-1.1726677	Le Petit Dauphin				hotel	1696	17570	Route de la Fouasse	
+way	237036905	45.7295477	-1.1746344	Côté Ô La Palmyre Quartier privilège - Les Sables de Cordouan				hotel	2344	17570	Route de la Fouasse	
+way	845641782	45.6904451	-1.1877968	Village Club La Grande Baie				hotel				
+way	1095133720	45.7124511	-1.1548087	Au Jardin Près de l'Océan				hotel	14	17570	Rue Chalarol	
+way	1095133721	45.7131073	-1.1575449	Au Joyeux Faune				hotel				
+relation	17632611	45.7223027	-1.1685589	Les Charmettes				hotel				
+way	1544048622	45.6976094	-1.1999385	Scène extérieure				theatre				
+relation	154715			Mazeray	8	17400	17226					
+way	1270336329	45.9285728	-0.5473772	Parc de Beaufief				park				
+relation	121743			Médis	8	17600	17228					
+node	2282625667	45.6422543	-0.9669017	Chez Hugo				bakery	1		Avenue du 4e Zouave	
+node	2282625668	45.6448783	-0.9634078	Les Atlantes				hotel				
+node	2282625671	45.6434353	-0.9645995	Les Touristes				hotel				
+node	11069300805	45.6446739	-0.9960059	Camping Natural Area Du Grand Pre				hotel				
+way	42019197	45.6317313	-0.9734081	Aérodrome de Royan-Médis				airport				
+way	100677593	45.6491400	-0.9520043	Les Chênes				hotel				
+way	100755939	45.6548188	-0.9662220	Château de la Rigaudière				museum				
+way	100786400	45.6308978	-0.9441497	Clos Fleuri				hotel				
+way	219055792	45.6487379	-0.9589619	Camping Aloé				hotel				
+way	421816002	45.6439745	-0.9862909	Moulin de Pousseau				hotel				
+relation	121737			Meschers-sur-Gironde	8	17132	17230					
+node	1352697692	45.5589451	-0.9529044	La P'tite Michelaise				bakery			Rue Paul Massy	
+node	1968684784	45.5643784	-0.9534569	Le Fournil de Grand-mère				bakery				
+node	2268694673	45.5550119	-0.9567897	Grottes de Matata				hotel				
+node	2631863615	45.5601318	-0.9545601	Le Comptoir du Pain				bakery				
+node	6465539385	45.5579268	-0.9525147	Cave Arrivé				wine_shop				
+node	8942199975	45.5538541	-0.9449422	Mango Ice				ice_cream				
+node	8950847200	45.5581205	-0.9522188	Marché couvert				market			Rue Paul Massy	
+node	10226653575	45.5605575	-0.9559666	La Cave des Anges				wine_shop				
+node	12215758688	45.5581687	-0.9530517	Cave Arrivé				wine_shop	7		Rue de l'Église	
+way	52154535	45.5654219	-0.9722327	Plage des Vergnes				beach				
+way	91712615	45.5629510	-0.9364496	Camping La Grange				hotel				
+way	91735239	45.5582552	-0.9460056	Camping Le Soleil levant				hotel	33	17132	Allée de la Longée	
+way	91736980	45.5658986	-0.9489070	L'Escale				hotel				
+way	91752701	45.5720389	-0.9700020	Les Loges				hotel				
+way	104072283	45.5722702	-0.9605874	Le Birat				hotel				
+way	104072285	45.5611958	-0.9469262	Camping Les Ribes				hotel	74	17132	Route de Talmont	
+way	104072289	45.5660024	-0.9581673	Camping les Chênes Verts				hotel				
+way	217696844	45.5667390	-0.9699819	GCU Meschers				hotel	30	17132	Boulevard des Plages	
+way	217696845	45.5770782	-0.9806716	Le Pin Franc				hotel	116	17132	Boulevard de Suzac	
+way	218249939	45.5524867	-0.9443906	Square Jacques Coudray				park			Boulevard de la Falaise	
+way	336561061	45.5605331	-0.9633624	Camping de la Plage				hotel				
+way	336561063	45.5599337	-0.9610309	Les Nonnes				hotel				
+way	336561065	45.5610036	-0.9625348	Les Sables				hotel				
+way	373782517	45.5710482	-0.9572029	La Plénitude				hotel				
+way	966539828	45.5560555	-0.9479584	Les Jardins du Port				park				
+way	1097469466	45.5614634	-0.9633448	Camping de la Plage				hotel				
+relation	126529			Meursac	8	17120	17232					
+node	6617018498	45.6510225	-0.8117071	FLAUSSE Pierre Jean				bakery	23	17120	Grande Rue	
+way	123116356	45.6303005	-0.8139355	Château de Chatelars				museum				
+way	263548923	45.6492571	-0.8027722	Stade Jean-Marie Durandet				stadium				
+relation	154240			Meux	8	17500	17233					
+node	4883143185	45.4440092	-0.3482017	Château de Meux				museum				
+relation	154538			Migron	8	17770	17235					
+node	1594821457	45.8034082	-0.3987503	Eddy Poirié				bakery				
+relation	153675			Mirambeau	8	17150	17236					
+node	2721838426	45.3754402	-0.5702104	Le Cheval Gris				hotel				
+node	2721838438	45.3761996	-0.5701409	Le Pain du Taillon				bakery				
+way	64390714	45.3727171	-0.5711971	Hôtel de l'Union				hotel	31	17150	Avenue de la République	
+relation	1016028	45.3750881	-0.5662093	Château de Mirambeau				museum				
+way	1312965022	45.3532503	-0.6016698	La Rose Blanche				hotel	2			Chez Mars
+way	1317573733	45.3765843	-0.5686965	Stade Maurice Belloteau				stadium				
+relation	1013461			Moëze	8	17780	17237					
+node	11054192555	45.9043753	-1.0369451	Le blédici				bakery				
+relation	124639			Montendre	8	17130	17240					
+node	5691595660	45.2849275	-0.4108132	Les Delices Du Chateau				bakery				
+node	6908962243	45.2853205	-0.4084535	Le Montandronis				hotel				
+node	13023335758	45.2853436	-0.4097962	Le Jardin des Douceurs				bakery				
+node	13270636633	45.2836445	-0.4090358	Micro-Folie				museum				
+node	13440662453	45.2835623	-0.4018954	Boulangerie Tessier				bakery	37 bis		Avenue de la République	
+way	31192624	45.2845891	-0.4121279	Château de Montendre				museum				
+way	565872905	45.2836613	-0.4088714	Cinéma Andronis				cinema	1		Rue Jacques Baumont	
+relation	124640			Montguyon	8	17270	17241					
+node	441120344	45.2173747	-0.1858012	Le ciné de Montguyon				cinema				
+node	5559553644	45.2161180	-0.1857854	Château de Montguyon				museum				
+node	8794615823	45.2165561	-0.1880777	Boulangerie Tardiveau				bakery	13	17270	Place de la Mairie	
+node	8993030327	45.2191135	-0.1896090	Boulangerie De Montguyon L'escale				bakery	28	17270	Rue Nationale	
+node	9476264498	45.2168496	-0.1880725	Place de la mairie				market				
+relation	138511			Montils	8	17800	17242					
+node	7409944520	45.6487607	-0.5029926	Aux déliices de Manoa				bakery	4	17800	Petit Chemin des Écoles	
+way	1421112943	45.6520265	-0.5075470	City Stade				stadium				
+relation	124662			Montlieu-la-Garde	8	17210	17243					
+node	9896043032	45.2413538	-0.2699375	Fournil des 2 Monts				bakery				
+way	64903574	45.2439695	-0.2727620	Maison de la Forêt				museum				
+relation	117866			Montroy	8	17220	17245					
+way	1493056025	46.1564870	-1.0161855	Espace Georges Orgeron				park				
+relation	121742			Mornac-sur-Seudre	8	17113	17247					
+node	3208479548	45.7079105	-1.0282575	Les Délices de Mornac				bakery	8		Rue du Grimeau	
+node	3687986774	45.7070654	-1.0294014	Musée Ferroviaire				museum				
+way	1217493481	45.7097225	-1.0276333	Jardin Émile Jeanneau				park				
+relation	126514			Mortagne-sur-Gironde	8	17120	17248					
+node	6711526409	45.4688783	-0.7781562	Camping à la ferme de la Gravelle				hotel		17120	La Gravelle	
+node	9929351839	45.4765421	-0.7960568	Domaine du Meunier				hotel				
+node	13409075896	45.4825708	-0.7857091	Le Pain marin				bakery	59		Grande Rue	
+way	713867438	45.4791511	-0.7908100	Camping municipal Bel Air				hotel	3	17120	Rue Bel Air	
+relation	154179			Mortiers	8	17500	17249					
+way	1212764285	45.4018904	-0.3212677	Espace détente Georges Yonnet				park				
+relation	154468			Mosnac	8	17240	17250					
+way	1102377896	45.5059787	-0.5223331	Camping municipal Les bords de Seugne				hotel				
+relation	125631			Le Mung	8	17350	17252					
+way	376255150	45.8781445	-0.6835674	L'île aux Loisirs				hotel				
+relation	1086607			Muron	8	17430	17253					
+way	121578898	46.0360170	-0.8282305	Le Plaisir Du Pain				bakery	6	17430	place de l'Église	
+way	478934092	46.0364670	-0.8268290	Champ de Foire				park				
+way	1303927079	46.0309069	-0.8286168	City Stade				stadium				
+way	1303927084	46.0306086	-0.8271618	Stade municipal Jean Forestier				stadium				
+relation	125214			Nancras	8	17600	17255					
+node	9033085378	45.7450138	-0.8808657	Le fournil de Nancras				bakery				
+relation	154580			Nantillé	8	17770	17256					
+node	2335104647	45.8509760	-0.4702878	Jardin de Gabriel				museum				
+node	10053218204	45.8550575	-0.4657420	La Castafiore				theatre		17770		Chez Audebert
+relation	152911			Néré	8	17510	17257					
+node	11841675284	45.9746697	-0.2360784	C'Délices				bakery	10	17510	Avenue du Poitou	
+node	11849754686	45.9750465	-0.2396655	Le Fournil de Néré				bakery	31	17510	Rue d'Aunis	
+way	1275322625	45.9755948	-0.2383308	Stade municipal				stadium				
+relation	152913			Neuvicq-le-Château	8	17490	17261					
+node	9120861113	45.8022810	-0.1651747	Le Fournil de Yoann et Julie				bakery	18	17490	Grand'Rue	
+way	122243728	45.8025815	-0.1637295	Château de Neuvicq				museum				
+way	881950193	45.8030821	-0.1664643	Jardin de la Mémoire				park				
+way	881950196	45.8029817	-0.1660486	Place de l'Église				park				
+way	985099336	45.8035211	-0.1663282	Jardin Public				park				
+relation	125637			Nieul-lès-Saintes	8	17810	17262					
+node	4883143184	45.7559176	-0.7487628	Château de Nieul-lès-Saintes				museum				
+relation	117880			Nieul-sur-Mer	8	17137	17264					
+node	2703798396	46.2033808	-1.1601258	Artisan de Pain				bakery				
+way	309331979	46.2085303	-1.1639672	Parc municipal Gabriel Chobelet				park				
+way	712668599	46.2093555	-1.1617236	Cours des Droits de l'Homme				park				
+relation	125222			Nieulle-sur-Seudre	8	17600	17265					
+node	2687361048	45.7512861	-1.0006056	Le Fournil de la Seudre				bakery				
+way	1014424945	45.7504648	-1.0021189	Square Marthe Dufour				park				
+relation	155897			Les Nouillers	8	17380	17266					
+node	5380032991	45.9316020	-0.6641310	Le Fournil provençal				bakery	64	17380	Grande Rue	
+relation	373860			Nuaillé-d'Aunis	8	17540	17267					
+way	1287067847	46.2201657	-0.9315932	Stade Dany Braynas				stadium				
+way	1393925419	46.2238770	-0.9412713	Plan d'eau du Nuaillé d'Aunis				park				
+relation	117870			Périgny	8	17180	17274					
+node	9065749197	46.1551149	-1.0965650	La pommeraie				bakery				
+node	11045905092	46.1532334	-1.1104074	Brit Hotel - La Brasserie du Cap				hotel	2	17180	Rond-Point de la République	
+node	11097163465	46.1529075	-1.1008527	Festival des pains				bakery				
+node	12510439054	46.1677484	-1.1113054	Le Pain Laurent L'Hénaff				bakery	1	17180	Rue de Chagnolet	
+way	128510014	46.1569127	-1.0905135	Mail des Coureilles				park				
+way	130519599	46.1568186	-1.1023178	P'Arc en Ciel				park				
+way	954594086	46.1590173	-1.0893061	Mail des Artistes				park				
+relation	125623			Pisany	8	17600	17278					
+node	6120847656	45.7006210	-0.7803105	Boulanherie Mercier				bakery				
+way	123253023	45.7017910	-0.7818953	Halles				market				
+relation	154115			Plassac	8	17240	17279					
+node	4883143183	45.4710469	-0.5634356	Château de Plassac				museum				
+way	120325429	45.4709485	-0.5636990	Château de Plassac				museum				
+relation	125630			Plassay	8	17250	17280					
+way	204665243	45.8192580	-0.7263645	Parc de Plassay				park				
+relation	15422176	45.8411543	-0.7107568	Musée de la Pierre				museum				
+relation	152683			Pons	8	17800	17283					
+node	10214775254	45.5810317	-0.5422559	Jardins de la Seugne				park				
+node	12097011118	45.5819785	-0.5520060	Colibri Boutique				bakery				
+node	12109888353	45.5697330	-0.5517805	Musée Archéologique de Pons				museum				
+node	12699208415	45.5793446	-0.5478097	Boulangerie-Pâtisserie Foissy				bakery	23		Rue Émile Combes	
+node	12699218837	45.5798639	-0.5470713	Le Fournil du Marché				bakery	2		Rue Pasteur	
+node	13821624964	45.5786926	-0.5458698	Micro-Folie				museum			Passage Glemet	
+node	14021744387	45.5724274	-0.5480272	Espace George Sand				park				
+way	35283754	45.5942170	-0.5386983	Moulin de la Vergne				hotel				
+way	123356182	45.5803125	-0.5472015	Halles				market				
+way	123356688	45.5804945	-0.5464565	Le Vauban				cinema	16	17800	Avenue Gambetta	
+way	123357630	45.5800420	-0.5417755	La Tour de la Seugne				bakery	20	17800	Rue Charles de Gaulle	
+way	123363078	45.5781700	-0.5476750	Donjon de Pons				museum				
+way	123363518	45.5687435	-0.5369380	Château des Egreteaux				museum		17800	Route de Fléac	
+way	378663851	45.5771696	-0.5539018	Le Paradis				hotel	1		Avenue du Poitou	
+way	427712767	45.5696272	-0.5516789	Hôpital des pèlerins				museum				
+relation	125622			Pont-l'Abbé-d'Arnoult	8	17250	17284					
+node	1867172411	45.8287371	-0.8748000	Boulangerie Faucon Michel				bakery	13	17250	Avenue André Malraux	
+node	6216794343	45.8287828	-0.8755437	Vin sur Vin				wine_shop	2		Rue Claire Pertus	
+node	6631621300	45.8295108	-0.8673192	Chez Pellon				bakery	68	17250	Avenue André Malraux	
+node	9389442655	45.8311264	-0.8528896	La Galette Goulebenèze				bakery				
+node	13456549601	45.8282535	-0.8698994	Théâtre de verdure				theatre				
+way	204108322	45.8264781	-0.8714659	Camping Parc de la Garenne				hotel				
+relation	125635			Port-d'Envaux	8	17350	17285					
+node	631628034	45.8353121	-0.6783881	Boulangerie Barodon				bakery	3	17350	Rue du Port	
+node	3846889778	45.8422751	-0.6866305	Château de Panloy				museum				
+way	48447984	45.8351931	-0.6809274	Place Jacques de Grailly				park				
+way	48447986	45.8348632	-0.6766433	Pré Valade				park				
+relation	112863			Les Portes-en-Ré	8	17880	17286					
+way	99670119	46.2458599	-1.4854707	Le Phare - Collection Rivages				hotel		17880	Route du Fier	
+way	102868670	46.2479704	-1.4908869	Camping Île de Ré				hotel				
+way	102945589	46.2405576	-1.5036721	Maison du Fier				museum			Route du Vieux Port	
+way	197358476	46.2566367	-1.5150176	Plage du Lizay				beach				
+way	1497408062	46.2563903	-1.4959223	Plage du Grand Marchais				beach				
+relation	117883			Puilboreau	8	17138	17291					
+node	3483480506	46.1782812	-1.1027390	B&B Hôtel				hotel	84	17138	Rue du 18 Juin	
+node	5577855405	46.1776162	-1.1154462	Ô beau-lieu des pains				bakery				
+node	6121746779	46.1733215	-1.1199170	Boulangerie Ange				bakery	10	17138	Rue du 11 Novembre	
+node	7562873385	46.1766851	-1.1029091	Brioche Dorée				bakery				
+node	11065822572	46.1753433	-1.1167387	Sicard				bakery		17138	Rue du 14 Juillet	
+node	11073187602	46.1776801	-1.1184750	L'ambassade du vin				wine_shop				
+node	11073189639	46.1781813	-1.1066408	Plaisirs du vin				wine_shop				
+node	11081997161	46.1875994	-1.1179157	Maison Guicheteau				bakery				
+node	11082019816	46.1876667	-1.1175436	Rousselot Jonathan				bakery	1	17138	Rue Alsace Lorraine	
+node	11455514528	46.1756723	-1.1159764	La moisson des pains				bakery				
+node	13472717761	46.1765003	-1.1083392	Ibis Budget				hotel	62	17138	Rue du 18 Juin	
+way	84989397	46.1804051	-1.0940235	Première Classe La Rochelle Nord				hotel				
+way	84993286	46.1801999	-1.0949210	Campanile La Rochelle Nord				hotel				
+way	274564702	46.1788151	-1.1145045	Camping Le Beaulieu				hotel	3	17138	Rue du Treuil Gras	
+relation	153416			Puyravault	8	17700	17293					
+way	977438019	46.1365792	-0.8142912	Stade A. & B. Lagedamon - R. Boinot				stadium				
+relation	5811951			Réaux-sur-Trèfle	8	17500	17295					
+way	1521621634	45.4796483	-0.3770180	Arboretum				park				
+relation	126522			Rétaud	8	17460	17296					
+node	7150934187	45.6784162	-0.7280833	Boulangerie, Pâtisserie				bakery	26	17460	Rue Saint-Trojan	
+relation	13259581	45.6644704	-0.7523150	Château de Châtenet				museum				
+relation	112864			Rivedoux-Plage	8	17940	17297					
+node	275197855	46.1587833	-1.2715698	Feuillette				bakery	126	17940	Avenue Gustave Perreau	
+node	427538477	46.1589957	-1.2738577	Maison des Pains				bakery				
+node	9857581625	46.1616848	-1.2773956	Musée de la sardine				museum				
+node	11091193241	46.1625737	-1.2785759	Hôtel de La Marée - Ile de Ré				hotel				
+node	12255155001	46.1598919	-1.2752336	Chez Nina				bakery	190	17940	Rue Jules Ferry	
+way	193632750	46.1576553	-1.2638126	Plage sud de Rivedoux-plage				beach				
+way	260566939	46.1581727	-1.2662723	La Redoute				hotel				
+way	260566940	46.1593334	-1.2690352	Le Platin				hotel				
+way	767486658	46.1634660	-1.2929555	Camping des Fougères				hotel				
+way	921790846	46.1581464	-1.2771078	Camping Les Acacias				hotel			Rue du Phare	
+way	1415835024	46.1568693	-1.2787880	Résidence Odalys Rêve d'île				hotel				
+relation	126530			Rioux	8	17460	17298					
+way	123470044	45.6491569	-0.7079479	Château de Rioux				museum				
+relation	117888			Rochefort	8	17300	17299					
+node	2644863046	45.9356928	-0.9668856	Théâtre du Petit Marseille				theatre				
+node	3809961454	45.9373289	-0.9638523	Toublanc				bakery				
+node	3809962214	45.9377017	-0.9638799	La Mie Câline				bakery	54		Rue du Docteur Paul Peltier	
+node	3860700776	45.9392821	-0.9693884	Aux 3 Délices				bakery				
+node	3878167314	45.9506055	-0.9440028	Boulangerie Baghera				bakery				
+node	3893129016	45.9298686	-0.9596249	Les Sandwichs du Grill				bakery				
+node	3893129017	45.9347433	-0.9616242	Caramel Doré				bakery				
+node	3893129018	45.9353007	-0.9590245	L''Arsenal				bakery				
+node	3999884485	45.9576291	-0.9778414	Hôtel Inn Design				hotel				
+node	4321024058	45.9482174	-0.9883905	Les 3 Co'pains				bakery				
+node	4580240407	45.9354250	-0.9565733	L'Hermione, La Frégate de la liberté				museum				
+node	4659389382	45.9374189	-0.9634763	Moustache				ice_cream				
+node	6279392889	45.9364600	-0.9601305	Musée des Commerces d'autrefois				museum	12	17300	Rue Lesson	
+node	6485796583	45.9440572	-0.9752971	Les Tartines de Bécassine				bakery	35	17300	Avenue du Docteur Dieras	
+node	7721937025	45.9396347	-0.9601942	Roca Fortis				hotel	14	17300	Rue de la République	
+node	7721963495	45.9345404	-0.9598697	Lafayette				hotel				
+node	7721969531	45.9361208	-0.9591801	Caravelle				hotel				
+node	7837409586	45.9464155	-0.9628876	Griottine				bakery				
+node	8007177335	45.9370421	-0.9731048	Boulangerie Manscourt				bakery				
+node	9801273418	45.9410519	-0.9581752	La Corderie Royale				bakery				
+node	9942908664	45.9578313	-0.9776611	Boulangerie Ange				bakery				
+node	9950244733	45.9536158	-0.9781925	Crousti'Crock				bakery				
+node	10628505636	45.9435220	-0.9545114	Le Labo				theatre	1	17300	chemin de la vieille forme	
+node	10909833417	45.9362184	-0.9610594	Pistache Chocolat				bakery				
+node	10909833430	45.9374034	-0.9633279	Bun's Garden				bakery				
+node	10962589634	45.9400461	-0.9707167	O pains				bakery				
+node	10977903173	45.9352347	-0.9583889	Le glacier du Marquis				ice_cream				
+node	10977959397	45.9357711	-0.9628240	La Cave des Demoiselles				wine_shop				
+node	10977968632	45.9349073	-0.9607600	O pains				bakery				
+node	10977987379	45.9353850	-0.9614687	La Mie Câline				bakery	24		Rue de la République	
+node	11000834481	45.9379873	-0.9559733	Corderie Royale				museum				
+node	11015241329	45.9643940	-0.9585891	L'atelier des saveurs				bakery				
+node	11048966037	45.9420340	-0.9616469	Hôtel des Remparts				hotel			Avenue Camille Pelletan	
+node	11421622698	45.9416455	-0.9624021	Lingot d'Art 1876				museum				
+node	11665979418	45.9423732	-0.9598763	Ibis				hotel				
+node	11860353272	45.9244038	-0.9551765	Le conservatoire du bégonia				museum	1	17300	Rue Charles Plumier	
+node	11922918151	45.9358259	-0.9579006	Salle Les Amarres				theatre				
+node	12000635906	45.9435651	-0.9676232	Drôlement Bon				bakery				
+node	12122873801	45.9356161	-0.9577646	Ernest				ice_cream				
+node	13727664577	45.9347273	-0.9578424	Musée National de la Marine				museum	1	17300	Place de la Galissoniere	
+way	90801924	45.9346275	-0.9906635	Musée de l'Aéronautique Navale				museum				
+way	90803029	45.9353725	-0.9670830	Musée d'Archéologie Vieille Paroisse				museum				
+way	90808269	45.9422945	-0.9649530	École de médecine navale - Musée				museum				
+way	90810267	45.9265415	-0.9499580	Auberge de Jeunesse				hotel				
+way	90816483	45.9358300	-0.9626450	Musée d'art et d'histoire - Hôtel Hèbre de Saint-Clément				museum	63-65	17300	Avenue Charles de Gaulle	
+way	90821776	45.9378840	-0.9613880	Théâtre de La Coupe d'Or				theatre				
+way	90829420	45.9416290	-0.9549025	Hôtel - Restaurant de la Corderie Royale				hotel		17300	Quai Joseph Bellot	
+way	183831497	45.9366032	-0.9647420	Square Trivier				park				
+way	183831499	45.9375905	-0.9667611	Square Parat				park				
+way	183852054	45.9300923	-0.9573683	Camping municipal Le Rayonnement				hotel	3	17300	Avenue de la Fosse aux Mâts	
+way	309181880	45.9596572	-0.9776461	Ibis Budget				hotel				
+way	351203423	45.9355975	-0.9659020	Apollo Ciné 8				cinema				
+way	376963021	45.9400149	-0.9651459	Cours d'Ablois				park				
+way	376963022	45.9386298	-0.9646051	Square Herriot				park				
+way	377507628	45.9476194	-0.9959513	Camping Le Bateau				hotel	106	17300	Rue des Pêcheurs d'Islande	
+way	377613073	45.9322120	-0.9651026	Stade Rouge				park		17300	Rue Émile Zola	
+way	946857189	45.9491331	-0.9656163	Square Guérineau				park				
+way	1087603938	45.9535751	-0.9794642	La Ferme des Quatre Ânes				market				
+way	1087603939	45.9535477	-0.9797412	Marie Blachère				bakery				
+relation	14610749	45.9341480	-0.9629315	Maison de Pierre Loti				museum	141	17300	Rue Pierre Loti	
+way	1343412578	45.9582595	-0.9713917	Le P'tit Terrain				park				
+relation	117858			La Rochelle	8	17000	17300					
+node	403636708	46.1531596	-1.1741316	Hôtel Les Brises				hotel				
+node	1355650229	46.1506021	-1.1506946	Musée Maritime				museum	85		Quai de l'Encan	
+node	1428612765	46.1406995	-1.1696396	Les Blés d'Or				bakery	47	17000	Avenue du Lazaret	
+node	1445028123	46.1619813	-1.1511170	Hôtel de Paris				hotel				
+node	1445028127	46.1619694	-1.1509054	Hôtel de la Paix				hotel				
+node	1445028137	46.1621097	-1.1515809	Musée des Beaux-Arts				museum				
+node	1812628112	46.1577750	-1.1536141	Le Dragon				cinema				
+node	1814583456	46.1410448	-1.1694088	Aux Délices d'Antan				bakery				
+node	1853998074	46.1480316	-1.1528481	Le Blackout				nightclub	41		Rue de la Scierie	
+node	1864070475	46.1690690	-1.1289239	Le Fournil				bakery	90		Boulevard André Sautel	
+node	2403784183	46.1594892	-1.1499958	Musée Rochelais d'Histoire Protestante				museum				
+node	2403814639	46.1551159	-1.1572045	Le Chantier des Francofolies				theatre				
+node	2445858408	46.1468719	-1.1531339	Hôtel Première Classe				hotel	32	17033	Rue de la Scierie	
+node	2968814918	46.1604408	-1.1697578	Levain & Ganache				bakery	104	17000	Avenue Jean Guiton	
+node	3057550781	46.1557720	-1.1513132	L'entre 2				ice_cream	33	17000	Quai du Gabut	
+node	3057552445	46.1561740	-1.1578138	La Monnaie				hotel	3	17000	Rue de la Monnaie	
+node	3057552446	46.1563357	-1.1583742	Trianon				hotel	6	17000	Rue de la Monnaie	
+node	3057603856	46.1580248	-1.1567563	La marine				hotel				
+node	3057603860	46.1581559	-1.1537628	O'Délices de Véro				bakery	8	17000	Rue de la Grosse Horloge	
+node	3057603864	46.1584569	-1.1539548	La Mie Câline				bakery	44	17000	Rue du Palais	
+node	3057603865	46.1589978	-1.1529918	White Rabbit				nightclub				
+node	3057604550	46.1570938	-1.1542351	Hôtel de l'Océan				hotel				
+node	3057604557	46.1581126	-1.1502980	Hôtel de la Tour de Nesle				hotel				
+node	3057604566	46.1590093	-1.1515622	Henri IV				hotel				
+node	3059223543	46.1573405	-1.1551363	Hôtel Atlantic				hotel				
+node	3059312944	46.1571103	-1.1549520	Triolet Club				nightclub		17000		
+node	3059312945	46.1567879	-1.1568017	Cohiba Son Latinos				nightclub	21	17000	Place du Maréchal Foch	
+node	3071901696	46.1579682	-1.1497642	Cave de la Guignette				wine_shop				
+node	3093961772	46.1619543	-1.1496833	Marché				market				
+node	3094016785	46.1549189	-1.1449583	Masq Hôtel				hotel				
+node	3094016786	46.1545380	-1.1444836	B&B Hôtel				hotel	140	17000	Boulevard Joffre	
+node	3094016788	46.1581312	-1.1487617	Hôtel Saint-Nicolas				hotel				
+node	3166777861	46.1546413	-1.1845881	Résidence-Club La Fayette				hotel			Avenue de Bourgogne	
+node	3337725499	46.1610044	-1.1490899	Le Bunker de La Rochelle				museum	8		Rue des Dames	
+node	3487550293	46.1572167	-1.1563272	Un Hôtel en Ville				hotel	20		Place du Maréchal Foch	
+node	3489179894	46.1563674	-1.1546013	Maisons du Monde				hotel			Rue de la Chaîne	
+node	3489180293	46.1616395	-1.1498003	Floirat				wine_shop				
+node	3642819437	46.1555071	-1.1601256	L'Oxford				nightclub		17000	Plage de la Concurrence	
+node	4109950289	46.1507351	-1.1549467	L'Escale Marine, Appart-hotel Lagrange				hotel	36	17000	Avenue Amerigo Vespucci	
+node	4112104389	46.1410026	-1.1599148	La boulangerie				bakery		17000	Rue Jean Perrin	
+node	4451587091	46.1618691	-1.1525613	Au Croissant Doré				bakery	34	17000	Rue Chaudrier	
+node	4481630147	46.1562084	-1.1493694	Pâton				bakery	57		Quai Valin	
+node	4710678324	46.1466963	-1.1524612	L'Atelier de Valérie				bakery				
+node	5069097426	46.1641698	-1.1490164	L'Ami du Pain				bakery				
+node	5113886983	46.1617828	-1.2048436	Marché de La Pallice				market		17000		
+node	5306062479	46.1584969	-1.1661080	Le Chai des Farines				bakery	37		Avenue Coligny	
+node	5535655391	46.1573589	-1.1500021	Roméo Créateur Givré				ice_cream	21		Quai Valin	
+node	5602667966	46.1597240	-1.1666912	L'atelier des pains				bakery				
+node	5823845362	46.1562772	-1.1552345	Olivier Glacier				ice_cream				
+node	5823845365	46.1565075	-1.1550705	Cloé L'Épicurienne				bakery	14		Rue Saint-Jean du Pérot	
+node	5823850652	46.1586419	-1.1546864	Retour de vignes				wine_shop				
+node	5823850800	46.1579015	-1.1551388	Autour de Minuit				nightclub				
+node	5857079521	46.1628599	-1.1605637	Hôtel Le Manoir				hotel			Avenue du Général Leclerc	
+node	6028304051	46.1678098	-1.1979373	Boulangerie Richard Miguel / Laleu				bakery		17000	Rue Amiral Duperré	
+node	6147721312	46.1692565	-1.1704875	La Petite Boulange				bakery		17000	Avenue des Corsaires	
+node	6151624769	46.1578253	-1.1495058	Boulangerie Saint-Nicolas				bakery				
+node	6593096785	46.1622404	-1.1488346	LABoulangerie				bakery				
+node	6738768352	46.1676556	-1.1333175	La Toque Cuivrée				bakery	60	17000	Boulevard André Sautel	
+node	6738768353	46.1675447	-1.1336965	Les Rosiers				hotel	56	17000	Boulevard André Sautel	
+node	7228434213	46.1614339	-1.1497037	Amaury Lafonta				bakery				
+node	7272083670	46.1561968	-1.1484200	La Fabrique				hotel				
+node	7402230803	46.1610684	-1.1789988	Le Fournil de Port Neuf				bakery	13		Avenue du Maréchal Juin	
+node	7548958153	46.1612714	-1.1508082	Hôtel Ibis				hotel				
+node	7635283693	46.1589006	-1.1512865	Pépite Cookie				bakery	28	17000	Rue Bletterie	
+node	7680306386	46.1584570	-1.1517197	Ernest Le Glacier				ice_cream	16	17000	Rue du Port	
+node	8000670101	46.1541566	-1.1827111	Le Rochelois				hotel	66		bouleverard Winston Churchill	
+node	8000677269	46.1584306	-1.1807174	Loiseau				bakery				
+node	8235151425	46.1594390	-1.1551360	Central				hotel	16			
+node	8537082317	46.1584054	-1.1516154	Ernest Le Glacier				ice_cream	11	17000	Rue du Port	
+node	8537082320	46.1595980	-1.1507586	Martha				bakery				
+node	8825626581	46.1694369	-1.1211998	Inn Design Resto Novo				hotel				
+node	8929448769	46.1575186	-1.1538063	Amorino				ice_cream				
+node	8936290018	46.1596219	-1.1504297	My sweet donuts				bakery				
+node	9063556553	46.1607969	-1.1518096	Hôtel François 1er				hotel				
+node	9344872063	46.1362307	-1.1516771	Théâtre de Verdure				theatre				
+node	9505094009	46.1565726	-1.1545328	Ernest Le Glacier				ice_cream	48	17000	Cours des Dames	
+node	9505094010	46.1568254	-1.1551671	La Coursive				theatre	4	17000	Rue St Jean du Pérot	
+node	9505099517	46.1646466	-1.1782289	Chez Paillat - Nina Métayer				bakery	170		Avenue Carnot	
+node	9597908451	46.1640061	-1.1754208	Raisin et bulles				wine_shop	137	17000	Avenue Edmond Grasset	
+node	9597908452	46.1624654	-1.1606424	La Fabrique				bakery	19	17000	Avenue du Général Leclerc	
+node	9633569351	46.1556222	-1.1500951	Chez Auguste La Nuit				nightclub	10	17000	Rue du Drakkar	
+node	9737411535	46.1586387	-1.1531814	Bagelstein				bakery				
+node	9737810959	46.1612147	-1.1529324	Le Delice du Palais				bakery	16 bis	17000	Rue Chaudrier	
+node	9737819318	46.1610568	-1.1529874	D'Jolly				bakery	16	17000	Rue Chaudrier	
+node	9782576317	46.1642563	-1.2038008	À Deux Mains				bakery	186		Avenue Denfert-Rochereau	
+node	9992697303	46.1592857	-1.1659811	Brix				bakery		17000	Avenue Coligny	
+node	10287334781	46.1657004	-1.1884763	Boulangerie - Pâtisserie Marcastel Mathieu				bakery		17000		
+node	10581950070	46.1713628	-1.1591573	Boulangerie M				bakery	127	17000	Avenue du Lieutenant Colonel Bernier	
+node	10637195393	46.1594015	-1.1360658	L'Azile café- théâtre				theatre				
+node	10679273749	46.1747895	-1.1327663	Cloé - La Boulangerie Épicurienne				bakery				
+node	10998231797	46.1579474	-1.1503921	Tonton Maboule				ice_cream	3	17000	Quai Valin	
+node	11001100254	46.1611161	-1.1529487	D'Jolly				ice_cream	16	17000	Rue Chaudrier	
+node	11001120829	46.1619352	-1.1505382	Le Bar à flan				bakery				
+node	11001120831	46.1617924	-1.1482631	Quignon				bakery				
+node	11001125826	46.1613512	-1.1528581	Le Pain Beurre...				bakery	18	17000	Rue Chaudrier	
+node	11011581568	46.1627857	-1.1510470	Maison des Ambassadeurs				hotel	43		Rue du Minage	
+node	11011583747	46.1588268	-1.1524620	Yogurt Factory				ice_cream				
+node	11011591387	46.1625171	-1.1497278	Théo Chereau				bakery	7		Rue du Minage	
+node	11011595022	46.1622471	-1.1496592	Aux Tours des Vins				wine_shop				
+node	11011601513	46.1591428	-1.1515875	Sucre & Glace				ice_cream				
+node	11041260778	46.1489109	-1.1440541	La main à la pâte				bakery				
+node	11063054156	46.1580688	-1.1419548	P. Le Corre				bakery				
+node	11063123906	46.1575413	-1.1403915	Ibis Budget				hotel				
+node	11063300444	46.1577857	-1.1387775	Kyriad				hotel				
+node	11063316988	46.1580239	-1.1539982	Ibis Styles				hotel	4		Rue Léonce Vieljeux	
+node	11063329403	46.1583004	-1.1528623	La marine				hotel	30	17000	Quai Duperré	
+node	11070205701	46.1579580	-1.1706009	Savary hôtel				hotel				
+node	11070243455	46.1593241	-1.1642951	Au grand caraque				bakery				
+node	11071489582	46.1611664	-1.1757700	Alizéa				hotel				
+node	11071502575	46.1599994	-1.1514162	Pâton				bakery	3		Rue Saint-Yon	
+node	11076190693	46.1590536	-1.1607860	Central park				hotel				
+node	11076246305	46.1604627	-1.1699707	Cave Marli				wine_shop				
+node	11078867452	46.1635437	-1.1541805	Le Champlain				hotel	30		Rue Rambaud	
+node	11084431444	46.1411518	-1.1687151	Tonton Maboule				ice_cream				
+node	11084436747	46.1416640	-1.1676200	Fever				nightclub				
+node	11086799779	46.1582496	-1.1543949	D'jolly				bakery	13	17000	Rue Chef de Ville	
+node	11099692219	46.1685490	-1.1315395	La cave				wine_shop				
+node	11111723216	46.1590616	-1.1625454	Intercaves				wine_shop				
+node	11331072669	46.1594430	-1.1485177	Cacao et macarons				bakery				
+node	11331092091	46.1589890	-1.1525506	Philippe Faur				ice_cream				
+node	11396232442	46.1660754	-1.1419597	Maison Marin				bakery				
+node	11443741819	46.1565962	-1.1661129	Accostage hôtel				hotel				
+node	11630377738	46.1644340	-1.1515847	La Manufacture CDCN				theatre	20 quater		Rue Albert 1er	
+node	11681670323	46.1576017	-1.1404272	Ibis Styles				hotel				
+node	11822140149	46.1687405	-1.1494680	Rêveurs de pain				bakery				
+node	11891381706	46.1621019	-1.1489568	Binome				bakery				
+node	12239514095	46.1664072	-1.1787901	La Fontaine d'Or				bakery	11	17000	Avenue Robert Schuman	
+node	12299874985	46.1581260	-1.1479185	Cosy Hôtels				hotel				
+node	12324705134	46.1701871	-1.1838922	Boulangerie Pâtisserie				bakery		17000	Avenue Louis Guillet	
+node	12324705146	46.1593402	-1.1968239	Les Délices de la Pallice				bakery	6	17000	Rue des Trois Frères	
+node	12547399589	46.1517000	-1.1231661	La Pétrie				bakery	20	17000	Avenue Billaud Varenne	
+node	12873325547	46.1565051	-1.1544497	L'Angélys Les Ateliers				ice_cream				
+node	13073858236	46.1530506	-1.1542088	Ben & Antoine				bakery	7		Avenue des Amériques	
+way	23005497	46.1685050	-1.1832707	Parc Kennedy				park				
+way	23005546	46.1558589	-1.1723512	Parc Franck Delmas				park				
+way	39097827	46.1720669	-1.1619219	Parc Franck Espoir				park				
+way	39502643	46.1611079	-1.1412743	Parc de la Porte Royale				park				
+way	39603040	46.1528775	-1.1478322	Parc Renée Michaud dite "Marcelle"				park				
+way	41778393	46.1408572	-1.1711432	Plage des Minimes				beach				
+way	119807575	46.1471745	-1.1526660	B&B Hotel				hotel	49	17000	Rue de la Scierie	
+way	119808589	46.1573115	-1.1498840	Le Yachtman Hotel				hotel				
+way	119811232	46.1654250	-1.1593200	Au Fournil du Parc				bakery	52	17000	Avenue de Metz	
+way	119812945	46.1645345	-1.1518745	Pension chemin				hotel				
+way	119814128	46.1648430	-1.1512640	Muséum d'Histoire Naturelle				museum				
+way	119814502	46.1620900	-1.1241470	Loulou Boulangerie				bakery			Rue Maurice Ravel	
+way	119814788	46.1559760	-1.1482450	Ibis				hotel				
+way	119814852	46.1634677	-1.1502455	Chapelle Fromentin				theatre				
+way	119814992	46.1534315	-1.1494985	Hôtel Mercure				hotel				
+way	119815157	46.1617496	-1.1491878	Marché Central				market				
+way	119815374	46.1606690	-1.1586430	Novotel La Rochelle Centre				hotel				
+way	119815407	46.1615845	-1.1511290	Musée du Nouveau Monde				museum	10	17000	Rue Fleuriau	
+way	119815428	46.1494628	-1.1562204	Odalys archipel				hotel	27		Rue de la Huguenotte	
+way	119815480	46.1444735	-1.1616515	Auberge de Jeunesse				hotel				
+way	119824730	46.1607923	-1.2075706	L'Horizon				theatre	2	17000	Rue Jeanne Moreau	
+way	119832532	46.1557720	-1.1531686	Tour Saint-Nicolas				museum				
+way	119832581	46.1587160	-1.2092177	Base de Sous-Marins de la Pallice				museum		17000		
+way	119838634	46.1570065	-1.1491215	Bord'O				hotel				
+way	119839935	46.1602558	-1.2155636	La Sirène				music_venue	111	17000	Boulevard Émile Delmas	
+way	119847442	46.1561240	-1.1490185	Un Hôtel sur le Port				hotel				
+way	119853105	46.1467796	-1.1538017	Méga CGR Les Minimes				cinema			Avenue Henri Becquerel	
+way	119854867	46.1634215	-1.1534305	Comédie La Rochelle				theatre	18	17000	Rue Rambaud	
+relation	1645806	46.1572510	-1.1572315	Préfecture de la Charente-Maritime				museum				
+way	119868751	46.1557832	-1.1571174	Tour de la Lanterne				museum				
+way	119868758	46.1558074	-1.1541903	Tour de la Chaîne				museum				
+way	126550326	46.1649246	-1.1501173	Jardin des Plantes				park				
+way	128933365	46.1548466	-1.1703832	Parc d'Orbigny				park				
+way	128933366	46.1550891	-1.1680290	Parc du Casino				park				
+way	181022501	46.1676054	-1.2022723	Parc de Laleu				park				
+way	181307722	46.1775921	-1.1967158	Aéroport de La Rochelle - Île de Ré				airport				
+way	236725572	46.1465141	-1.1531980	Kyriad				hotel	2,34			
+way	257691091	46.1604459	-1.1797420	Square Alain Leloup				park				
+way	304057778	46.1546048	-1.1482043	Square Jacques Bobinec				park				
+way	332652604	46.1541397	-1.1477617	Les Gens de Mer				hotel				
+way	377944255	46.1416452	-1.1445056	Square Louis Rambaud				park				
+way	394372836	46.1618788	-1.1577783	Parc Adèle Charruyer				park				
+way	512573646	46.1652560	-1.1290353	Place Olof Palme				park				
+way	525241285	46.1765137	-1.1518998	Maison Marin				bakery				
+way	525727717	46.1618809	-1.2155245	Place New Rochelle				park				
+way	538944961	46.1697967	-1.1931564	Square Maurice Mantran				park				
+way	538970203	46.1472821	-1.1489383	square				park				
+way	538971718	46.1380299	-1.1626533	Parc des Pères				park				
+way	538971722	46.1390794	-1.1718372	Parc des Pères				park				
+way	538972216	46.1574194	-1.1507619	Square Valin				park				
+way	538972571	46.1568057	-1.1460883	Parc du Bassin des Chasses				park				
+way	538980417	46.1451900	-1.1537252	Parc du Lac de la Sole				park				
+way	540446793	46.1499672	-1.1210834	Parc du plan d'eau de la Moulinette2				park				
+relation	7876268	46.1508838	-1.1292869	Parc du plan d'eau de la Moulinette				park				
+way	700025986	46.1555944	-1.1651916	Square Henri Gayot				park				
+way	739595642	46.1666958	-1.1505390	Square Pierre Ruibet et Claude Gâtineau				park				
+way	765163565	46.1749179	-1.1424151	Bois des Protestants				park				
+way	766676165	46.1571097	-1.1505138	Snack Rochelais				ice_cream				
+way	779665763	46.1424238	-1.1467053	Square Marie-Claude Memon				park				
+way	781034981	46.1401062	-1.1586052	Square Gabriel Lippmann				park				
+way	1049990682	46.1519808	-1.1593509	Parc littoral Jean Duvignaud				park				
+way	1138608368	46.1660459	-1.2053204	Parc du Bois Fleuri				park				
+way	1147419672	46.1700675	-1.1786980	Place du Château d'Eau				park				
+way	1149700971	46.1783610	-1.1448824	Parc des Sources				park				
+way	1151220224	46.1419066	-1.1617689	Parc de Coureilles				park				
+way	1151249496	46.1582392	-1.1779004	Stade Marcel-Deflandre				stadium				
+way	1151541004	46.1431682	-1.1364248	Parc Louise Magnan				park				
+way	1229474414	46.1506270	-1.1575991	Camping municipal Le Soleil				hotel			Avenue Michel Crépeau	
+way	1310897643	46.1640460	-1.1516722	La Panetière - La Pétrie				bakery	18	17000	Rue Albert 1er	
+relation	116768			La Ronde	8	17170	17303					
+way	1087915077	46.3014806	-0.8060799	Camping naturiste du port				hotel		17170		
+relation	153404			Rouffiac	8	17800	17304					
+node	11888405269	45.6798090	-0.4818767	Camping chez l'habitant				hotel				
+relation	121736			Royan	8	17200	17306					
+node	701618390	45.6271890	-1.0524801	Le Xobam				nightclub				
+node	721612085	45.6213321	-1.0193126	Family Golf Hotel				hotel				
+node	721612219	45.6204079	-1.0349901	Les Bleuets				hotel				
+node	721612303	45.6230973	-1.0220183	Rêve de Sable				hotel				
+node	721612311	45.6223356	-1.0303384	Hôtel Hermitage				hotel	56		Front de Mer	
+node	721612637	45.6191878	-1.0164842	Le Trident Thyrsé				hotel				
+node	721612702	45.6232276	-1.0221203	Sea Kub				hotel				
+node	725563637	45.6242255	-1.0265266	Vittoria				ice_cream				
+node	725563648	45.6234094	-1.0289942	Sorbet d'amour				ice_cream				
+node	725563767	45.6211261	-1.0297758	Confiserie Dupuy				ice_cream	32		Quai Amiral Meyer	
+node	725563783	45.6237301	-1.0239079	Délice de la plage				ice_cream				
+node	725563786	45.6231772	-1.0294968	Hôtel de la Plage				hotel				
+node	725563813	45.6226836	-1.0301317	Lina délice				ice_cream				
+node	736355590	45.6251463	-1.0177132	La Croisette				hotel				
+node	741696165	45.6283948	-1.0529658	Lopez Pontaillac				ice_cream				
+node	741696227	45.6271572	-1.0514856	Cave de Pontaillac				wine_shop				
+node	741696258	45.6260134	-1.0500547	Hôtel Miramar				hotel				
+node	741696286	45.6267550	-1.0509855	Chocolat'in				bakery				
+node	741696352	45.6272609	-1.0516116	Desgris				bakery		17200		
+node	772996358	45.6245875	-1.0283143	NousNous				wine_shop				
+node	772996389	45.6235814	-1.0293670	Hôtel Aunis-Saintonge				hotel	14		Rue Gambetta	
+node	772996396	45.6229843	-1.0304566	Beurlay				bakery	68		Rue Gambetta	
+node	772996406	45.6248569	-1.0279847	Apparthôtel N°3				hotel				
+node	772996448	45.6249924	-1.0268831	La Trinitaine				bakery				
+node	772996486	45.6245643	-1.0283659	Le Caviste Contemporain				wine_shop				
+node	829361176	45.6241177	-1.0281954	Dolce & Gelato				ice_cream				
+node	829361208	45.6250624	-1.0288437	Crystal Hotel				hotel				
+node	908927818	45.6284204	-1.0313880	Sacré Petrin				bakery				
+node	908929051	45.6271955	-1.0319625	La Nouvelle Boulangerie				bakery				
+node	1204793440	45.6374329	-1.0284214	Boulangerie Guignard				bakery				
+node	1253267562	45.6221999	-1.0308867	Salle de Spectacle Jean Gabin				theatre	112		Rue Gambetta	
+node	1253267585	45.6214962	-1.0318582	La Renaissance				bakery				
+node	1254721134	45.6255082	-1.0293024	Hôtel Abacus				hotel				
+node	1254721148	45.6251764	-1.0290392	l'Angélique				bakery				
+node	1266044708	45.6274379	-1.0516647	Milot				ice_cream				
+node	1957095618	45.6280072	-1.0379895	Saveur Gourmande				bakery				
+node	2238187613	45.6268734	-1.0510749	Grand Hôtel de la Plage				hotel				
+node	2438866028	45.6238072	-1.0290907	La Mie des Pins				bakery	4		Rue Gambetta	
+node	2438866031	45.6313922	-1.0002141	Fournil de la Mie Goffrette				bakery				
+node	2458745124	45.6303987	-1.0415872	Maison Guignard				bakery				
+node	2679582446	45.6333822	-0.9948484	L’Apogée				nightclub				
+node	3159361351	45.6487294	-1.0247542	Maison Grard				bakery				
+node	3325111911	45.6244005	-1.0028817	Boulangerie des Pins				bakery				
+node	3702634842	45.6264603	-1.0307119	Au Pain Doré				bakery	64		Boulevard Aristide Briand	
+node	4645757315	45.6251497	-1.0253844	Lopez				ice_cream				
+node	4646156183	45.6229906	-1.0309712	Laurent				bakery	41		Rue Gambetta	
+node	4687109518	45.6202146	-1.0344121	Hôtel Beau Rivage				hotel				
+node	6347058638	45.6251386	-1.0245971	Le Grenier à Pain				bakery				
+node	6394075227	45.6193486	-1.0166296	Farandole				hotel				
+node	6395016996	45.6236951	-1.0246038	Auditorium Maurice Dupont				theatre				
+node	6409497982	45.6182268	-1.0122094	Boulangerie du Parc				bakery				
+node	7357375264	45.6245551	-1.0267316	Bertrand				wine_shop				
+node	7365551653	45.6329854	-0.9950218	Atelier Cuisine et Patisserie d'ici & d'aillleurs				bakery				
+node	7814825150	45.6228716	-1.0283643	Maison Teyssier				ice_cream				
+node	8838157305	45.6278312	-1.0522547	Les Ateliers de l'Angelys				ice_cream				
+node	9973574313	45.6487415	-1.0251108	Chagnoleau				wine_shop				
+node	10292247010	45.6247614	-1.0219823	Le Pain Maritime				bakery				
+node	11093044525	45.6243173	-1.0257510	Glaces Moustache				ice_cream				
+node	11818293640	45.6236145	-1.0201309	Cit'Hôtel Atlantis				hotel				
+node	12189248768	45.6267700	-1.0509710	Chocolat'in				bakery	193		Avenue de Pontaillac	
+node	13357677000	45.6273198	-1.0508529	Hôtel Émilie				hotel	23		Avenue Emilie	
+way	29401090	45.6277021	-1.0524198	Square Mado Maurin				park				
+way	44446995	45.6205196	-1.0323047	Square John Kennedy				park				
+way	48371522	45.6256313	-1.0233229	Square Gaston Caudron				park				
+way	72955132	45.6248255	-1.0200536	Le Fournier de Ben				bakery				
+way	72962762	45.6367415	-1.0281106	Boulangerie de l'Océan				bakery				
+way	72966966	45.6252219	-1.0492321	Hôtel Bellevue				hotel				
+way	72967154	45.6235808	-1.0229989	Villa Hélianthe				museum				
+way	72969737	45.6269174	-1.0485646	Musée de Royan				museum				
+way	72973418	45.6327615	-1.0179832	La Royannette				bakery	1	17200	Rue de Montréal	
+way	72975303	45.6183188	-1.0411108	Hôtel Cordouan - Thalazur				hotel	6	17200	Allée des Rochers	
+way	72978284	45.6183130	-1.0125369	Marché du Parc				market				
+way	72978334	45.6271679	-1.0291774	Le Pasteur				hotel				
+way	72980486	45.6276603	-1.0312807	Marché central				market		17200		
+way	95687577	45.6530753	-1.0198965	Les Chèvrefeuilles				hotel				
+way	96829233	45.6466104	-1.0339182	Camping Les Coquelicots				hotel				
+way	97142025	45.6471824	-1.0289860	Camping Chant des Oiseaux				hotel	19	17200	Rue des Sansonnets	
+way	97152911	45.6457806	-1.0262438	Camping L'orée des Bois				hotel	9	17200	Rue des Sansonnets	
+way	97686037	45.6311757	-1.0501708	Camping Campéole Pontaillac plage				hotel				
+way	97730684	45.6453896	-1.0422592	Le Royan				hotel	10	17200	Rue des Bleuets	
+way	325339411	45.6271554	-1.0090317	Square Maréchal Joffre				park				
+way	334441873	45.6263445	-1.0062901	Square René Charron				park				
+way	362946158	45.6160743	-1.0069561	Théâtre de Verdure				theatre			Jardins du Parc	
+way	580378205	45.6265991	-1.0179031	Le Lido				cinema				
+way	678623226	45.6200931	-1.0338136	Hôtel Foncillon				hotel				
+way	1009358277	45.6251846	-1.0349982	Jardin Guillaume Gillet				park				
+way	1395720287	45.6229391	-1.0194842	Square des Juifs victimes du nazisme				park		17200	Avenue du Maréchal Leclerc	
+way	1456908060	45.6502968	-1.0250255	Aire de jeux du Clos Pasteur				park		17200	rue du Coeur de Pigeon	
+relation	125219			Sablonceaux	8	17600	17307					
+node	12513292596	45.7104273	-0.8891013	La Boul'Ange de Léna				bakery				
+relation	1075055			Saint-Agnant	8	17620	17308					
+node	5462192438	45.8738420	-0.9622023	Le Pain d'Antan				bakery				
+way	42019192	45.8898566	-0.9822941	Aéroport de Rochefort - Charente-Maritime				airport		17620	La Sauzaie	
+way	239171091	45.8761499	-0.9505573	Pigeonnier de Montierneuf				museum				
+way	1495887089	45.8968845	-0.9251744	Camping du Moulin				hotel		17620	Le Moulin de l'Angle	
+relation	124660			Saint-Aigulin	8	17360	17309					
+node	8393878296	45.1589090	-0.0116778	Théâtre Tony Poncet				theatre				
+node	11254822415	45.1592732	-0.0114932	Théâtre de verdure				theatre				
+way	903792107	45.1586399	-0.0118451	Square Daniel Daviaud				park				
+relation	126521			Saint-André-de-Lidon	8	17260	17310					
+node	6618422223	45.6001718	-0.7485576	Boulangerie - Pâtisserie				bakery	1	17260	Rue de la Seudre	
+way	305889255	45.5861833	-0.7750921	Chez Ménard				hotel				
+relation	121740			Saint-Augustin	8	17570	17311					
+way	210790389	45.6736068	-1.0987714	Le Logis du Breuil				hotel				
+way	258928276	45.6861253	-1.1166355	L’Écureuil				hotel				
+way	379396880	45.6814508	-1.1033225	Les Pins de sel				hotel	11		Rue des Sables	
+relation	15627522	45.6885727	-1.1092741	Les Vignes				hotel				
+relation	15627521	45.6870116	-1.1134986	La Ferme				hotel				
+relation	138518			Saint-Bris-des-Bois	8	17770	17313					
+node	2703862468	45.7698175	-0.4581750	Abbaye de Fontdouce				museum				
+way	123520826	45.7665910	-0.4905175	Hôtel du Grand Chêne				hotel				
+relation	138519			Saint-Césaire	8	17770	17314					
+node	8637626795	45.7668006	-0.4927519	Pétrin de Seb & San				bakery	23	17770	Rue des Bujoliers	
+way	123605180	45.7496660	-0.5050300	Paléosite Saint Césaire				museum		17770	Route de la montée verte	
+way	123605499	45.7658935	-0.4955200	Musée des Bujoliers				museum		17770	rue de mérine	
+way	1435375127	45.7617287	-0.4989788	Piscine de Saint-Césaire				stadium				
+relation	154186			Saint-Ciers-Champagne	8	17520	17316					
+node	7819467264	45.4435252	-0.3001623	La Boulangerie de Lilie				bakery	28	17520	Route de Port-Maubert	
+relation	154087			Saint-Ciers-du-Taillon	8	17240	17317					
+node	2714888781	45.4230776	-0.6404975	Boulangerie du Taillon				bakery				
+way	891565402	45.4220739	-0.6391792	Espace du Souvenir				park				
+relation	112855			Saint-Clément-des-Baleines	8	17590	17318					
+node	2109399844	46.2283777	-1.5419772	Le Chat Botté				hotel	23			
+node	4767386322	46.2433076	-1.5590940	JF Duport artisan glacier				ice_cream				
+node	5776572089	46.2282766	-1.5426881	Maison Marin				bakery				
+node	5788126325	46.2431960	-1.5593630	La Martinière				ice_cream	9	17590	Allée du Phare	
+node	12315716487	46.2303352	-1.5416566	La Java des Baleines				theatre				
+way	99502783	46.2253286	-1.5457310	Camping La Côte Sauvage				hotel				
+way	99569326	46.2400588	-1.5605068	Camping Les Baleines				hotel				
+way	101996718	46.2386573	-1.5549438	Camping Les Pérouses du Phare				hotel				
+way	102202460	46.2412204	-1.5521914	Airotel La Plage				hotel	408		Rue du Chaume	
+relation	14455660	46.2236092	-1.5466154	Plage de la Côte Sauvage				beach				
+way	611318589	46.2441910	-1.5611211	Phare des Baleines				museum				
+way	633248946	46.2387186	-1.5601007	Plage du Canot de Sauvetage				beach				
+way	832883279	46.2445230	-1.5619515	Musée du Phare des Baleines				museum				
+relation	113759			Saint-Denis-d'Oléron	8	17650	17323					
+node	2394425994	46.0104223	-1.3887383	Camping Barataud				hotel	680	17650	Rue des Seulières	
+node	6696827782	46.0329478	-1.3775863	L'Escale				cinema				
+node	7993227994	46.0332999	-1.3797090	Valois				bakery		17650		
+node	8852587396	46.0329143	-1.3777421	Halle				market				
+node	11931393496	46.0466881	-1.4101941	Musée du Phare de Chassiron				museum				
+node	14046246502	46.0334076	-1.3795733	Ambrosia				ice_cream				
+way	77810428	46.0466883	-1.4102766	Phare de Chassiron				museum		17650		
+way	121312203	46.0465612	-1.4072318	Les Dauphins				hotel				
+relation	3294004	46.0466927	-1.4102714	Jardin pédagogique				park				
+way	473725097	46.0330990	-1.3742228	Les Lauriers				hotel	2	17650	Impasse des Passeroses	
+way	699611282	46.0392730	-1.3765512	Camping municipal Saint-Denis-d'Oléron				hotel				
+way	721173239	46.0404528	-1.3796331	Plage de Soubregeon				beach				
+way	962926874	46.0230107	-1.3607313	Cap Soleil				hotel				
+way	1055300361	46.0416100	-1.4057972	Camping Le Chassiron				hotel				
+way	1057950006	46.0331979	-1.3714973	Plage de la Boirie				beach				
+way	1276233567	46.0132028	-1.3909822	Terres de France - Les hameaux des Marines				hotel	251	17650	Rue des Seulières	
+way	1276396494	46.0387360	-1.3868724	Village Vacances Les Beaupins				hotel				
+way	1276396497	46.0402401	-1.3887593	Phare Ouest				hotel	7	17650	Impasse des Beaupins	
+way	1276396498	46.0405350	-1.3903284	Le Sabia				hotel				
+way	1494402921	46.0069679	-1.3921529	Plage des Huttes				beach				
+relation	153653			Saint-Dizant-du-Gua	8	17240	17325					
+way	120351682	45.4338980	-0.7046574	Château de Beaulon				museum				
+relation	14108962	45.4348187	-0.7077996	Parc du Château de Beaulon				park				
+relation	126517			Saint-Fort-sur-Gironde	8	17240	17328					
+way	691035907	45.4316799	-0.7521826	Camping Port Maubert				hotel	8	17240	Rue de Chassillac	
+relation	125221			Sainte-Gemme	8	17250	17330					
+node	6906001141	45.7717413	-0.8887438	Geffre Sébastien				bakery	2	17250	Rue du Prieuré	
+node	11918697975	45.7392211	-0.9490822	l'Instant Cave				wine_shop				
+relation	154109			Saint-Genis-de-Saintonge	8	17240	17331					
+node	9796784818	45.4835310	-0.5670857	Jeanne d'Arc				cinema				
+node	12098413863	45.4829253	-0.5678423	L'Éclair gourmand				bakery				
+node	12103789039	45.4818782	-0.5685096	Marché Jeudi Matin				market				
+node	13069566211	45.4792976	-0.5698893	Frère et Sœurs				bakery	65		Avenue de Bordeaux	
+node	13869049292	45.4795559	-0.5685751	Champ de Foire				park				
+relation	121749			Saint-Georges-de-Didonne	8	17110	17333					
+node	702417889	45.6115489	-1.0072198	Colinette				hotel				
+node	963534785	45.6022447	-0.9978651	Les P'tis Choux				bakery				
+node	963534986	45.5994156	-0.9933461	Relais de la Côte de Beauté				cinema				
+node	1202333423	45.5996072	-0.9943065	Sprint Food				ice_cream				
+node	1719211757	45.6028594	-0.9957436	Maison Boulestier				bakery				
+node	2283038301	45.6040711	-0.9980332	Halle				market				
+node	2361390056	45.6018181	-0.9993900	Les Bégonias				hotel	11	17110	Place Michelet	
+node	3185447791	45.6042073	-0.9867649	Auberge le Chata				hotel				
+node	3642251295	45.6021370	-0.9982225	L'Atelier de la Glace				ice_cream	1	17110	Rue Henri Collignon	
+node	6409497942	45.6023949	-0.9973365	Au Fournil de Saint-Georges				bakery				
+node	6412980893	45.5992662	-0.9939596	Cornets d'Amour				ice_cream				
+node	6690703585	45.6051782	-0.9725304	L'Atelier du Pain				bakery				
+node	12779153500	45.6011782	-1.0023705	Le Printemps				hotel				
+node	14017239701	45.5789843	-0.9886795	Igesa				hotel				
+way	73569843	45.6041051	-0.9976270	Marché couvert				market				
+way	73573681	45.6021028	-1.0017649	Boulangerie du Phare				bakery				
+way	91760458	45.5849412	-0.9830361	Idéal Camping				hotel				
+way	92702216	45.5902608	-0.9883074	GCU Saint-Geoges-de-Didonne				hotel	57	17110	Avenue de Suzac	
+way	92704819	45.6003019	-0.9882477	Camping Le Blayais - Alicat				hotel	32	17110	Avenue Joseph Béteille	
+way	92722624	45.6071912	-0.9688155	Camping Les Brandes				hotel	49	17110	Avenue du Général Andrieux	
+way	93541537	45.5824212	-0.9847273	Camping du Bois Soleil				hotel	2	17110	Avenue de Suzac	
+way	93541543	45.5837420	-0.9805988	Camping Paradis le Dauphin				hotel				
+way	93544446	45.6006378	-0.9895116	Camping Le Blayais - Alicat				hotel				
+way	93673892	45.6151738	-0.9959986	Camping Les Catalpas				hotel				
+way	93673893	45.6103161	-0.9827069	Camping Bleu Mer				hotel	80	17110	Chemin de Margite	
+way	114423014	45.5990993	-0.9829217	Place des Cagouilles				park				
+way	164251879	45.5832441	-0.9770748	Camping Paradis Océan Vacances				hotel				
+way	219897294	45.5802300	-0.9879220	Parc de l'Estuaire				nature_reserve				
+way	503961667	45.6143587	-0.9916128	Parc d'Enlias				park				
+way	672915982	45.6146287	-0.9982448	Les Bains salés				hotel				
+relation	125632			Saint-Georges-des-Coteaux	8	17810	17336					
+node	8009495565	45.7664713	-0.7080537	Fournil Saint-Georges				bakery				
+way	122696089	45.7637924	-0.7107305	Miot				bakery				
+way	122717727	45.7630305	-0.7131620	Église Saint-Georges				museum				
+relation	3897400	45.7767080	-0.6825805	Château de Romefort				museum				
+way	252723087	45.7650365	-0.7117860	Parc de loisirs Georges Ducept				park				
+relation	113766			Saint-Georges-d'Oléron	8	17190	17337					
+node	471858941	46.0006728	-1.3243769	Le Moulin				nightclub				
+node	829382594	45.9809905	-1.2937292	Hôtel Fleur des Pins				hotel				
+node	831789946	45.9983878	-1.3237392	Le Saint-Georges				hotel				
+node	835823361	45.9755624	-1.3404030	Le Célier Oléronais				wine_shop				
+node	864679408	45.9731779	-1.3510164	Le Fournil de Cheray				bakery				
+node	2797914775	45.9706952	-1.3489197	L'Échappée				hotel	292	17190	Route Nationale (D 734)	
+node	3661276593	45.9846541	-1.3741046	Aux Gourmandises d'Isa et Nico				bakery				
+node	3676237671	45.9718515	-1.3790775	Aux Gourmandises d'Isa et Nico				bakery	58	17190	Rue Pierre Semard	
+node	4519093635	45.9668425	-1.2431361	Le Fourn'île de Boyard				bakery				
+node	4963717637	45.9729736	-1.3894755	Hôtel de la Petite Plage				hotel				
+node	4988485291	45.9866461	-1.3695283	acrocheval				theatre				
+node	5013657721	45.9905718	-1.3726166	Les Payolles				hotel			Chemin de la Sablière	
+node	6721792569	45.9768978	-1.3304770	Motel Saint Georges D'Oléron				hotel	186	17190	Rue de Saint-Pierre	
+node	7823824304	45.9612023	-1.3771197	La Baguette d’Autrefois				bakery				
+node	8761624676	45.9670966	-1.2427560	Marché de Boyard				market				
+node	8852598784	45.9745789	-1.3468161	La Mie du Pain				bakery	15	17190	Rue de la Couture	
+node	11085182505	45.9673873	-1.3171020	Le Transat				hotel				
+node	11892041579	45.9665396	-1.2426928	À l'emporter				ice_cream	50		Rue des Hippocampes	
+node	11892041597	45.9660760	-1.2422114	Glaces Jules et Julie				ice_cream				
+node	11896349543	45.9663608	-1.2424701	Rémy fish and chips				ice_cream				
+node	13029276536	45.9604800	-1.3749213	Hôtel L'Hermitage				hotel				
+node	14038938701	45.9780434	-1.3322507	Métive				bakery	48	17190	Rue des Quatre Moulins	
+way	58811619	45.9792986	-1.3328103	Place de Verdun				park				
+way	71532281	45.9865498	-1.2918220	Camping de la Gautrelle				hotel		17190		
+way	111328469	45.9720705	-1.3480955	Marché Couvert				market				
+way	111334593	45.9814495	-1.3900940	Du pain sur la planche				bakery				
+way	111337481	45.9791191	-1.3319930	Marché Couvert				market				
+way	111339512	45.9701895	-1.2949835	Épicerie Chez Patoche				bakery	96		Grand Rue	
+way	125862244	45.9743984	-1.3350829	Parc de loisir des Prés Valet				park				
+way	125884227	45.9701867	-1.3186704	Verébleu				hotel				
+way	125884228	45.9688324	-1.3212413	Les 4 vents d'Oléron				hotel				
+way	125884232	45.9717143	-1.3137425	Camping Oléron Loisirs				hotel				
+way	204260192	45.9787661	-1.2400616	Camping Les Saumonards				hotel				
+way	298557962	45.9606462	-1.3653872	Les Cabanes d'Oléron				hotel				
+way	298557963	45.9617037	-1.3711068	Camping Les Grosses Pierres				hotel			Route de l'Hermitage	
+way	298811213	45.9676999	-1.3888609	Plage de Domino				beach				
+way	298811214	45.9641778	-1.3870683	Plage des Bonnes				beach				
+way	298811215	45.9584615	-1.3873235	Plage des Sables Vignier				beach				
+way	298811217	45.9579847	-1.3823136	Les Sables Vignier Plage				hotel				
+way	299125940	45.9540188	-1.3807329	Camping Les Gros Joncs				hotel	850	17190	Rue de Ponthezière	
+way	299125954	45.9578757	-1.3786868	Les Coquettes				hotel				
+way	299475763	45.9472136	-1.3743747	Camping-Park Le Suroit				hotel	1705	17190	Rue de Ponthezière	
+way	299679212	45.9576702	-1.3634450	La Boulinière				hotel				
+way	299679213	45.9572537	-1.3675754	Mer et Soleil d'Oléron				hotel				
+way	300037537	45.9831131	-1.3923402	Plage de Chaucre				beach				
+way	304711359	45.9694516	-1.2470295	Camping Signol				hotel			Avenue des Albatros	
+way	700164856	45.9681339	-1.3196491	Le Domaine d'Oléron				hotel				
+way	731247253	45.9895722	-1.3135388	GCU Saint-Georges-d'Oléron				hotel	350	17190	Rue de la Malentreprise	
+way	857327700	45.9923876	-1.3805503	La Campiere				hotel	464	17190	Chemin de l'Acheneau Chaucre	
+way	1275419729	45.9696901	-1.3863335	Anse des Pins				hotel	397	17190	Chemin du Rateau	
+relation	117864			Saint-Georges-du-Bois	8	17700	17338					
+node	9961098724	46.1422520	-0.7346797	Boulangerie Le Quignon				bakery	72	17700	Rue des Distilleries	
+way	1025555071	46.1430320	-0.7341248	Square Émile Bouchet				park				
+relation	9165091			Saint-Hilaire-de-Villefranche	8	17770	17344					
+node	8172396463	45.8508369	-0.5283655	Boulangerie Cornillier Vincent				bakery				
+way	772229110	45.8490094	-0.5308901	Square des Combattants et de la Paix				park				
+way	798779895	45.8528917	-0.5326743	Square de la Liberté				park				
+relation	1074568			Saint-Hippolyte	8	17430	17346					
+node	2140047672	45.9182846	-0.8924725	Aux Gourmandises d'Emma				bakery				
+way	897504039	45.9187072	-0.8914211	Jardin public Ferdinand Jegou				park				
+relation	155637			Saint-Jean-d'Angély	8	17400	17347					
+node	2527818307	45.9408527	-0.5194170	La Cave Angerienne				wine_shop	25			
+node	2527963225	45.9443757	-0.5185903	Hôtel de la Place				hotel				
+node	4792049103	45.9466090	-0.5381500	Plan d'eau de Bernouet				park				
+node	7319410217	45.9455198	-0.5239665	Délices des anges				bakery				
+node	8421558628	45.9554295	-0.5304553	Le p'tit fournil de Saint Jean				bakery				
+node	10603979141	45.9411485	-0.5149727	Le Fournil des Vignes				bakery				
+node	11074891627	45.9393977	-0.5245507	Chez Corinne et Marc				bakery		17400		
+node	11074891628	45.9377082	-0.5256013	Maison Ballon				bakery				
+node	11575963841	45.9372228	-0.5172494	Cirque du Gamin				theatre				
+node	11584006756	45.9440500	-0.5226984	Micro-Folie				museum				
+node	11660933396	45.9439436	-0.5214385	Maison Houri				bakery				
+node	13734601394	45.9545265	-0.5307713	Boulangerie Pâtisserie Boissonnot				bakery	134	17400	Rue Alex Dumas	
+way	40291419	45.9417268	-0.5185494	Square de la Libération				park				
+way	41145541	45.9423340	-0.5176702	Jardin public				park				
+way	41523165	45.9453206	-0.5305669	Square Henriette Favier				park				
+way	89439345	45.9439534	-0.5201125	Marché				market		17400	Place du Marché	
+way	89446288	45.9436435	-0.5201223	Délices des Anges				bakery		17400		
+way	89446465	45.9449758	-0.5233248	Au four et au moulin				bakery				
+way	89447700	45.9426355	-0.5240299	Musée des Cordeliers				museum	9		Rue Régnaud	
+way	229047857	45.9495182	-0.5364762	Camping Val de Boutonne				hotel				
+way	231198954	45.9401220	-0.5205687	Square Agrippa d'Aubigné				park				
+way	439104611	45.9436208	-0.5235395	Square Eugène Reveillaud				park				
+way	583053640	45.9420618	-0.5243084	Parc de l'éperon				park				
+way	587437395	45.9375490	-0.5261456	Cour des Miracles				park				
+way	675225713	45.9469239	-0.5197223	Parc Clément Villeneau				park				
+way	687216863	45.9489145	-0.5352080	Arboretum de Saint Jean d'Angély				park				
+way	810829945	45.9444785	-0.5166860	Square La Fayette				park				
+way	1053557763	45.9447227	-0.5153628	Cinévals				cinema				
+way	1242051545	45.9412600	-0.5193210	Square Jacques Carissan				park				
+way	1245643088	45.9440078	-0.5198784	Délices des Anges				bakery				
+relation	1004418			Saint-Jean-d'Angle	8	17620	17348					
+way	239210392	45.8206259	-0.9508246	Château fort de Saint-Jean-d'Angle				museum				
+relation	339187			Saint-Jean-de-Liversay	8	17170	17349					
+node	6819168590	46.2691435	-0.8736008	Jaulin				bakery				
+relation	155489			Saint-Julien-de-l'Escap	8	17400	17350					
+node	8118239215	45.9337842	-0.4878055	Aux délices de l'Escap				bakery				
+way	89462369	45.9369593	-0.4817507	La Maison de la Boulange				bakery	62	17400	Route de Poitiers	
+relation	125224			Saint-Just-Luzac	8	17320	17351					
+node	2751053712	45.7999317	-1.0484741	La Délicieuse Luzacaise				bakery				
+node	4881156920	45.8088593	-1.0510504	Château de Feusse				museum				
+way	121428392	45.8064390	-1.0925549	Moulin à marée des loges				museum		17320	Route de Mauzac	
+way	207330032	45.8111171	-1.0636885	Séquoia Parc				hotel				
+way	895950647	45.7971640	-1.0550917	Square Pierre Portier				park				
+way	1366638279	45.8021460	-1.0505805	Complexe sportif				stadium				
+relation	1112950			Saint-Laurent-de-la-Prée	8	17450	17353					
+node	10294268010	45.9814682	-1.0403476	Les Coups de Cœur de Vins-Cent				wine_shop				
+way	110736371	45.9806105	-1.0411315	Le Moulin de la Prée				bakery				
+way	289878707	45.9899270	-1.0176583	Le Lagon de la Prée				hotel	305		Rue du Petit Loire	
+way	384006941	45.9882799	-1.0527651	Camping Le Domaine Les Charmilles				hotel	1541		Route de l'Océan	
+way	696625823	45.9825716	-1.0358461	Halle de la Bouillerie				market				
+way	1070105177	45.9799225	-1.0388272	Aire multi-générationnelle				park				
+relation	152701			Saint-Léger	8	17800	17354					
+node	5365833966	45.6097193	-0.5998537	Paul				bakery				
+relation	152888			Saint-Mandé-sur-Brédoire	8	17470	17358					
+way	666212254	46.0447268	-0.2735277	Camping Le Lizot				hotel		17470		
+relation	117862			Saint-Mard	8	17700	17359					
+way	874146535	46.0989146	-0.6733518	Le Parc des Petits Galopins				park				
+relation	112858			Sainte-Marie-de-Ré	8	17740	17360					
+node	1188200530	46.1453411	-1.2961786	Relais Thalasso Atalante				hotel			Rue du Port Notre-Dame	
+node	2421453994	46.1556140	-1.3322389	Au Pain Marin				bakery	1	17740	Cours des Écoles	
+node	2434062194	46.1552407	-1.3321339	Vin sur table				wine_shop				
+node	2434065014	46.1527388	-1.3157976	Maison marin				bakery				
+node	4964212021	46.1594376	-1.3321025	La Douce Mie				bakery				
+node	7775198855	46.1499297	-1.3040771	Hôtel de Ré - The Originals				hotel	12			
+node	9924344586	46.1550876	-1.3326701	L'Escale				hotel		17740	Place des Tilleuls	
+node	11079607442	46.1549415	-1.3289828	Le peu breton				hotel				
+node	13401450801	46.1605467	-1.3526334	Hôtel Les Grenettes Île de Ré				hotel				
+way	103673946	46.1446398	-1.3142707	Cote Sauvage				hotel				
+way	193633153	46.1443918	-1.3144062	Plage de la Basse Benaie				beach				
+way	196970429	46.1605437	-1.3532854	Les Grenettes				hotel				
+relation	112857			Saint-Martin-de-Ré	8	17410	17369					
+node	1789671141	46.2045929	-1.3682299	La Martinière				ice_cream				
+node	4200451910	46.2054085	-1.3650215	Musée Ernest Cognacq				museum				
+node	5661217114	46.2053056	-1.3662618	Hôtel de Toiras				hotel	33	17410	Avenue Victor Bouthillier	
+node	6168592545	46.2048761	-1.3670391	Hôtel Les Colonnes				hotel	19	17410	Quai Job Foran	
+node	6537137185	46.2046792	-1.3674669	Do Ré mie				bakery	1	17410	Quai de la Poithevinière	
+node	9923084474	46.2064958	-1.3659692	La Maison du Port				hotel				
+node	9924532049	46.2043300	-1.3685157	L'Atelier La Martinière				ice_cream	12	17410	Rue de Sully	
+node	9929708828	46.2046195	-1.3687768	Hôtel du Port				hotel	29	17410	Quai de la Poithevinière	
+node	9930987710	46.2041198	-1.3673060	La Baronnie				hotel	17	17410	Rue Baron de Chantal	
+node	9938045454	46.2055583	-1.3636741	Le Goût du Blanc				wine_shop	1	17410	Avenue Victor Bouthillier	
+node	9938783798	46.2026979	-1.3703172	La Maison Douce				hotel	27 Bis	17410	Rue Suzanne Cothonneau	
+node	12532184570	46.1971787	-1.3545116	20 de Rêve				wine_shop	19	17410	Avenue de Philippsburg	
+node	12532184584	46.1970160	-1.3534788	Christophe Roquet				bakery	6	17410	Venelle de la Cristallerie	
+way	103692062	46.1913115	-1.3573761	Les Salières				hotel				
+way	104225101	46.1996922	-1.3691206	Camping Les Remparts				hotel		17410	Rue du Rempart	
+way	111257459	46.2041550	-1.3725625	Le Clos Saint-Martin				hotel	8	17410	Cours Pasteur	
+way	111258124	46.2065566	-1.3656042	Hôtel le Galion				hotel		17410	Allée de la Guyane	
+way	111258598	46.2038095	-1.3668425	Logis de la Baronnie				hotel	21	17410	Rue Baron de Chantal	
+way	111259154	46.2047330	-1.3694025	Marché Couvert				market				
+way	111259946	46.2028975	-1.3671685	Villa Clarisse				hotel	5	17410	Rue du Général Lapasset	
+way	111260306	46.1968640	-1.3555330	Do Ré Mie				bakery	44	17410	Avenue du Général de Gaulle	
+relation	15970432	46.2057535	-1.3660477	Hôtel La Jetée				hotel		17410	Avenue Victor Bouthillier	
+way	121681979	46.2048067	-1.3544935	La Cible				beach				
+way	239624715	46.2012359	-1.3561618	Place du Onze Novembre				park				
+way	516259344	46.1911291	-1.3548944	Slow Village Saint-Martin-de-Ré				hotel			Avenue de Philippsburg	
+way	1167955423	46.1904049	-1.3517838	Le Bois Saint-Martin				hotel				
+way	1167955424	46.1904841	-1.3499999	Les Maraises				hotel	7		Chemin des Salières	
+relation	1013476			Saint-Nazaire-sur-Charente	8	17780	17375					
+node	11050467442	45.9360481	-1.0518779	Au grain de folie				bakery				
+way	177344328	45.9522370	-1.0515000	Résidence de la Fontaine				hotel				
+way	555833418	45.9574296	-1.0326692	Fort Lupin				museum				
+way	962683694	45.9346227	-1.0592010	L'Abri Côtier				hotel	26		La Bernardière	
+relation	339150			Saint-Ouen-d'Aunis	8	17230	17376					
+node	6517960034	46.2248050	-1.0356688	La Baguette Scintillante				bakery	5	17230	Place de la Libération	
+relation	152900			Saint-Ouen-la-Thène	8	17490	17377					
+way	879832088	45.8709435	-0.1637636	Place du 19 Mars 1962				park				
+relation	121741			Saint-Palais-sur-Mer	8	17420	17380					
+node	708282469	45.6510866	-1.0878231	Le Rancho				nightclub	56		Avenue de la Ganipote	
+node	1298535904	45.6423288	-1.0883838	Judici				ice_cream				
+node	2272920896	45.6435879	-1.0899850	Sébastien Donda				bakery				
+node	2337658510	45.6516902	-1.1071568	Le Domaine de Saint-Palais				hotel				
+node	2359310394	45.6480968	-1.1142937	Le Pain de Vincent				bakery				
+node	2449584407	45.6486259	-1.1155818	Villa Cordouan				hotel				
+node	3443799549	45.6552933	-1.0864187	Chez Auguste				bakery	1	17420	Avenue Charles de Gaulle	
+node	5548744354	45.6450945	-1.0899130	Vignoble Grateaud				wine_shop				
+node	5548744357	45.6449914	-1.0898432	Arrivé Producteur				wine_shop				
+node	7358889674	45.6433526	-1.0875369	Cinéma Michel Legrand				cinema	13		Rue du Logis Vert	
+node	7362812925	45.6562532	-1.0778752	Boulangerie Fouillé				bakery				
+node	7691550303	45.6445207	-1.0888521	Le Surf				cinema	31		Rue du Logis Vert	
+node	11687718953	45.6462641	-1.1088426	Primavera				hotel				
+way	74103185	45.6428273	-1.0870789	Hôtel de la Plage				hotel				
+way	74106551	45.6422345	-1.0871624	Hôtel Régina				hotel				
+way	74107018	45.6452008	-1.0894202	marché couvert				market				
+way	74108089	45.6403445	-1.0915428	Maison des Douanes				museum				
+way	98130975	45.6417072	-1.0774545	Camping de Bernezac				hotel				
+way	98426510	45.6471723	-1.0738096	Camping Les Ormeaux				hotel				
+way	98638239	45.6577838	-1.0717539	Camping Les Pins				hotel	4	17420	Rue des Fougères	
+way	99004817	45.6556472	-1.0846321	La Borderie				hotel				
+way	99275694	45.6523553	-1.1088232	Le Logis				hotel				
+way	99277320	45.6506882	-1.1156437	Puits de l'Auture				hotel				
+way	114690941	45.6422517	-1.0884626	Square Hayton				park				
+way	171763806	45.6410134	-1.0969295	Square Geneviève Nappée				park				
+way	226876957	45.6514623	-1.1195249	Tahiti Village				hotel				
+way	226877851	45.6509784	-1.1180193	Cote de Beauté				hotel				
+way	300403142	45.6451122	-1.0792304	Camping des Deux Plages				hotel				
+way	578677754	45.6518576	-1.1182659	Tahiti Village				hotel				
+way	578677755	45.6516327	-1.1185335	Le Repos				hotel				
+way	692593386	45.6671515	-1.1456184	Plage naturiste officielle - FKK zone				beach				
+way	1174828136	45.6486374	-1.0900368	Parc de Loisir Raymond Vignes				park				
+relation	155496			Saint-Pierre-de-l'Isle	8	17330	17384					
+node	4881157622	46.0237106	-0.4361486	Château de Mornay				museum				
+relation	113764			Saint-Pierre-d'Oléron	8	17310	17385					
+node	26858973	45.9469440	-1.3125000	Pierrire				hotel				
+node	844713677	45.9432176	-1.3085941	Eldorado				cinema	5	17310	Rue de la République	
+node	1568039378	45.9133688	-1.3211397	L'Océane				hotel				
+node	1569124626	45.9167901	-1.3296847	Les Saveurs de la Côti				bakery				
+node	1569124665	45.9194596	-1.3377478	Hôtel de la Plage				hotel				
+node	1569124818	45.9170799	-1.3303714	Maison Planchot				bakery				
+node	1569124940	45.9179386	-1.3355198	Face aux Flots				hotel				
+node	1569469440	45.9156816	-1.3295898	Marché de Victorine				market				
+node	1569469715	45.9242962	-1.3437776	La Fauche Prère				hotel				
+node	1846520665	45.9428107	-1.3066515	Musée de l'Île d'Oléron				museum				
+node	1867680108	45.9158950	-1.3269161	Clémentine				ice_cream				
+node	1867680123	45.9157395	-1.3279197	Les Tamarins				ice_cream				
+node	2790417710	45.9374311	-1.3083177	Boulangerie des Sables				bakery				
+node	5079366864	45.9059456	-1.3100553	Camping La Perroche Plage				hotel				
+node	5079397768	45.9370178	-1.3593382	Atlantic Hôtel				hotel				
+node	7724135385	45.9508477	-1.2502802	CAES				hotel				
+node	7815244141	45.9430161	-1.3075537	L’Atelier des Pains				bakery				
+node	11283910757	45.9452981	-1.3170145	Gourmand'Ile				bakery		17310	Route des Mirouelles	
+node	11896349544	45.9162478	-1.3288886	L'Angélys				ice_cream				
+node	12068664137	45.9421692	-1.3080984	Marée Haute				wine_shop	16 ter	17310	Rue Raymond Grandsart	
+node	12149517061	45.9436653	-1.3060495	Au Puits d'Amour				bakery				
+node	12648457009	45.9427113	-1.3061188	Les Délices du Chai				bakery	8	17310	Rue de la Bouline	
+node	12648457011	45.9431940	-1.3057822	Glaces Clément				ice_cream	9	17310	Rue du Général de Gaulle	
+node	12648457021	45.9440131	-1.3058553	Glacerie Boudon				ice_cream	49	17310	Rue de la République	
+node	14022842632	45.9438748	-1.3174278	Cave à 20				wine_shop	2	17310	Avenue de Bonnemie	
+way	111355274	45.9459280	-1.3064605	Marché couvert				market				
+way	111358227	45.9460685	-1.3047460	Square				hotel				
+way	111362175	45.9440294	-1.3164239	Château de Bonnemie				museum				
+way	111368140	45.9366900	-1.3062950	Les Jardins d'Oléron				hotel				
+way	299475786	45.9484215	-1.3655457	Le Prélong				hotel				
+way	522228485	45.9360480	-1.3630767	Plage de la Biroire				beach				
+way	680044344	45.9182537	-1.2878117	L'Orée des Bois				hotel				
+way	715064498	45.9258181	-1.3454309	Les Cupressus				hotel				
+way	751147165	45.9617993	-1.2457603	Camping Le Dauphin				hotel				
+way	967632413	45.9439919	-1.3154915	Parc de Bonnemie				park				
+way	968743645	45.9482873	-1.3121049	Les Jardins de Saint-Pierre				hotel				
+way	1238614510	45.9215225	-1.3372141	Les Tamaris				hotel	72	17310	Avenue des Pins	La Cotinière
+way	1275851452	45.9225306	-1.3424536	Les Pins				hotel				
+way	1275851453	45.9237136	-1.3405949	Le Sous Bois				hotel				
+relation	15052938	45.9028307	-1.3020569	Les Flots Atlantiques				hotel				
+way	1279470378	45.9187242	-1.2968420	Fleur d'Oléron				hotel				
+way	1279470379	45.9172257	-1.2911289	Aqua Trois Masses				hotel				
+way	1279470380	45.9209539	-1.2909727	La Doucelière				hotel				
+way	1279470381	45.9196367	-1.2888162	Les Cercelles				hotel				
+relation	125634			Saint-Porchaire	8	17250	17387					
+node	3278349268	45.8211943	-0.7839690	Boulangerie - Repain Nicolas				bakery	9	17250	Rue Pierre Loti	
+node	3508155128	45.8209490	-0.7844466	Des Gâteaux et du Pain				bakery				
+relation	2706777	45.8363303	-0.7811221	Château de la Roche-Courbon				museum				
+way	294940638	45.8209547	-0.7857745	Les Halles				market				
+relation	125627			Sainte-Radegonde	8	17250	17389					
+node	6216760754	45.8319543	-0.8785677	La Cabane des Délices				bakery				
+relation	117891			Saint-Rogatien	8	17220	17391					
+node	9064361732	46.1502659	-1.0715693	Chez la Mie				bakery				
+node	11045901831	46.1509334	-1.0753380	L'ami du pain				bakery				
+way	129203493	46.1509908	-1.0734433	Place de la Mairie				park				
+relation	138516			Saint-Sauvant	8	17610	17395					
+node	8150785171	45.7395089	-0.5046623	Design Hotel				hotel				
+relation	339080			Saint-Sauveur-d'Aunis	8	17540	17396					
+node	6518133176	46.2177853	-0.8864841	Le P'tit Talmeunier				bakery	26	17540	Rue de Ligoure	
+node	7410516627	46.2185723	-0.8822716	Gato Mariem				bakery	27b	17540	Rue de la Roulerie	
+node	12371903736	46.2267941	-0.8715062	Hangar C				wine_shop	6	17540	Rue du Mémorial	
+way	118130006	46.2259210	-0.8795295	Le Prestige Club				nightclub				
+relation	154613			Saint-Savinien	8	17350	17397					
+node	2586873662	45.8798999	-0.6813681	Le fournil				bakery	7	17350		
+node	4881157623	45.9045888	-0.6968299	Château de Bernere				museum				
+node	12211161599	45.8785953	-0.6798488	Musée de la miniature				museum				
+way	122308781	45.8756780	-0.6808120	Florida				cinema	65	17350	Quai des Fleurs	
+way	122310839	45.8782950	-0.6803092	Marché de Saint-Savinien				market		17350		
+way	122313205	45.8804055	-0.6829345	Maison du Patrimoine				museum				
+way	1551718503	45.8848938	-0.6932187	Stade Municipal				stadium				
+relation	154253			Saint-Simon-de-Bordes	8	17500	17403					
+way	54698903	45.3975040	-0.4483276	Château de Saint-Simon-de-Bordes				museum				
+way	176309908	45.4294150	-0.4489956	Les Castors				hotel	8	17500	Rue Clavelaud	
+relation	153662			Saint-Sorlin-de-Conac	8	17150	17405					
+way	120717200	45.3286685	-0.7143155	Le Vitrezay				hotel				
+relation	125217			Saint-Sornin	8	17600	17406					
+way	262517887	45.7623469	-0.9424647	Les Étangs Mina				hotel				
+way	262518168	45.7874258	-0.9758191	Tour de Broue				museum				
+way	367289816	45.7751952	-0.9661152	Camping Le Valérick				hotel				
+relation	117875			Sainte-Soulle	8	17220	17407					
+node	7473124041	46.1882065	-1.0150006	Boulangerie Burylo				bakery	1	17220	Rue de la Roche Bertin	
+node	8277486951	46.2079711	-1.0263792	Le Fournil d'Usseau				bakery	24	17220	Route de Nantes	
+node	13695062755	46.1867636	-1.0115368	Chez Bibiche				bakery	23	17220	Rue de l'Aunis	
+way	612763095	46.1887854	-1.0118466	Parc de loisirs Michel Crépeau				park				
+way	1347813919	46.1903706	-1.0251966	Parc de Longueil				park				
+relation	125641			Saint-Sulpice-d'Arnoult	8	17250	17408					
+way	121669355	45.7856845	-0.8357420	Tour de l'Isleau				museum				
+way	1586995709	45.8037967	-0.8483148	Parc de jeu et de sport				park		17250	Route de l'École	
+relation	121735			Saint-Sulpice-de-Royan	8	17200	17409					
+node	3497165607	45.6728912	-1.0110255	Maison Noreli				bakery				
+node	10023843777	45.6719297	-1.0118513	Blandineau				bakery				
+node	12100271442	45.6665280	-1.0118158	La Sulpicienne				bakery				
+way	100025021	45.6605356	-1.0202598	Royal Océan				hotel				
+relation	153660			Saint-Thomas-de-Conac	8	17150	17410					
+way	540739472	45.3818735	-0.7228074	Camping l'Estuaire				hotel	3	17150	Route de l'Estuaire	
+relation	113762			Saint-Trojan-les-Bains	8	17370	17411					
+node	862885425	45.8420686	-1.2083084	Le Moussaillon				ice_cream				
+node	862885506	45.8418796	-1.2080243	Aux Pains Dorés				bakery				
+node	5748904990	45.8283367	-1.1982346	L'Albatros				hotel				
+node	5751405504	45.8366826	-1.2034099	Mer & forêt				hotel				
+node	5751405796	45.8437378	-1.2097702	Saint Tro'				hotel				
+node	5751406016	45.8394520	-1.2059104	Les pins				hotel				
+node	6491605749	45.8291028	-1.2023542	Hôtel*** Le Nautile				hotel	21	17370	Allée des Mimosas	
+node	8059992443	45.8422653	-1.2074978	Marché couvert				market				
+node	8060011932	45.8404510	-1.2064684	Hôtel de la Paix				hotel				
+node	8060012893	45.8411852	-1.2070011	Chez Papi Roger				bakery			Rue de la République	
+node	14074454186	45.8415488	-1.2073496	La Goulue				ice_cream				
+node	14074454187	45.8415741	-1.2073927	Aupit				wine_shop				
+way	121441333	45.8387281	-1.2030602	Hôtel Les Cleunes				hotel				
+way	316981030	45.8254379	-1.2380882	La Grande Plage				beach				
+way	510512431	45.8300464	-1.2181936	Saint-Tro'Park				hotel				
+way	510512433	45.8231995	-1.2149387	Village vacances Les Bris				hotel				
+way	679587577	45.8312105	-1.2132740	Huttopia Les Pins				hotel				
+way	1238639059	45.8124866	-1.2198765	Plage de Gatseau				beach				
+way	1271407568	45.8329494	-1.2143012	Flowers Camping Monplaisir				hotel				
+relation	117859			Saint-Vivien	8	17220	17413					
+node	10937053507	46.0802454	-1.0546558	La Maison des Saveurs				bakery				
+way	334514892	46.0762434	-1.0348725	Camping Le Moulin de la Pierre				hotel				
+relation	117865			Saint-Xandre	8	17138	17414					
+node	9035070071	46.2053403	-1.1017089	L'instant gourmand				bakery				
+node	12489361258	46.2019060	-1.1019429	Le Binôme				bakery	7	17138	Rue de Dompierre	
+way	85911880	46.2138697	-1.0743130	Château de la Sauzaie				museum				
+way	359180049	46.2049857	-1.0972760	Parc de l'Aunis				park				
+way	750941462	46.1998460	-1.1031856	L'Agora				theatre				
+way	1134324712	46.2063766	-1.0966401	Stade municipal				stadium				
+way	1134324714	46.2066301	-1.0985768	Tennis municipal				stadium				
+way	1330457061	46.2053367	-1.0965117	Boulodrome municipal				stadium				
+relation	138502			Saintes	8	17100	17415					
+node	2092163918	45.7451102	-0.6718736	Hyper Santon				nightclub				
+node	2316863053	45.7485452	-0.6690532	Kyriad direct				hotel				
+node	2334903139	45.7430583	-0.6359691	Le Petit Chat Gourmand				bakery	5	17100	Place Blair	
+node	2337079241	45.7455585	-0.6237567	Boulangerie Saint-Pallais				bakery	31	17100	Rue Saint-Pallais	
+node	2337079249	45.7451975	-0.6205137	Boulangerie La Gourmandise				bakery	95	17100	Rue Saint-Pallais	
+node	2337079264	45.7455594	-0.6248207	boulangerie La Ronde des Pains				bakery	3	17100	Rue Saint-Pallais	
+node	2400379556	45.7459257	-0.6333715	Musée de l'Echevinage				museum			Rue Alsace Lorraine	
+node	2696131014	45.7471553	-0.6734768	Sésame				bakery				
+node	2696579230	45.7445591	-0.6362571	Logis du gouverneur de Saintes				museum				
+node	2701221341	45.7437708	-0.6415204	Boulestier				bakery	42	17100	Rue Saint-Eutrope	
+node	2701221343	45.7436165	-0.6428227	Boulanger Laurent Pomet				bakery	76	17100	Rue Saint-Eutrope	
+node	3783436333	45.7329264	-0.6436131	Boulangerie de Bellevue				bakery	6	17100	Avenue de Bellevue	
+node	3787183645	45.7466114	-0.6147883	La Cour du pain				bakery	42	17100	Avenue Jules Dufaure	
+node	3787747967	45.7464247	-0.6216520	La Flûte Enchantée				bakery	122	17100	Avenue Gambetta	
+node	3787767071	45.7468651	-0.6259338	Boulangerie Renaud				bakery	53	17100	Avenue Gambetta	
+node	3789059226	45.7472050	-0.6318862	La Chocolataise				bakery				
+node	3792672242	45.7541132	-0.6564778	La Boul’ange de Gaëtan				bakery	6	17100	Boulevard de Recouvrance	
+node	3792723793	45.7454386	-0.6387298	Boulangerie Au 38				bakery	38	17100	Cours Reverseaux	
+node	3794020709	45.7465002	-0.6334321	Laurent Renard				bakery	43	17100	Rue Alsace Lorraine	
+node	3797935332	45.7454746	-0.6249909	Saveurs de l'abbaye				hotel				
+node	3798079146	45.7476830	-0.6368965	La Boulangerie Pasteur				bakery				
+node	3907127511	45.7475875	-0.6371795	Brit'Hôtel				hotel				
+node	5016864642	45.7469664	-0.6337269	Boulangerie du Palais				bakery	57	17100	Rue Alsace Lorraine	
+node	6524594677	45.7446804	-0.6308749	Boulangerie - l'Authentique				bakery	23	17100	Rue Saint-Pierre	
+node	6524636044	45.7445775	-0.6307220	Aux Macarons d'Antan				bakery	23	17100	Rue Saint-Pierre	
+node	6524671419	45.7496520	-0.6458168	Boulangerie l'Authentique				bakery	30	17100	Cours du Maréchal Leclerc	
+node	6565895571	45.7505829	-0.6483395	Vino Santonum				wine_shop				
+node	7160009432	45.7471892	-0.6688491	La Ferme Santone				market	8	17100	Rue de la Côte de Beauté	
+node	7194787340	45.7428274	-0.6362656	Rêves & Gourmandises				bakery				
+node	7236278313	45.7480917	-0.6184745	Hôtel de France				hotel				
+node	7435776398	45.7354662	-0.6509552	La Boul'ange des Boiffiers				bakery	2	17100	Rue Gustave Courbet	
+node	7435778111	45.7465433	-0.6201259	Au pâton d'or				bakery	151	17100	Avenue Gambetta	
+node	7437713399	45.7470485	-0.6323728	La Mie Câline				bakery	37	17100	Cours National Michel Baron	
+node	7438155880	45.7460687	-0.6336146	Labo10				ice_cream	10	17100	Place de l'Échevinage	
+node	8199992450	45.7474105	-0.6776508	Cave à Vin				wine_shop	15	17100	Champagne Saint-Georges	
+node	10799229106	45.7502555	-0.6458390	Boulangerie Feuillette				bakery	36	17100	Cours du Maréchal Leclerc	
+node	11091296285	45.7462802	-0.6315221	Les Messageries				hotel				
+node	13974635842	45.7463863	-0.6219814	Hôtel de l'avenue				hotel				
+way	67097824	45.7434909	-0.6229566	Thêatre Geoffroy Martel				theatre		17100	Rue Geoffroy Martel	
+way	67102698	45.7452517	-0.6286619	Musée archéologique				museum		17100	Place Bassompierre	
+way	67104548	45.7516710	-0.6032061	Boulangerie Eugène Le Fournil				bakery	171	17100	Avenue de Nivelles	
+way	67105228	45.7484136	-0.6189813	Hôtel Le Parisien				hotel				
+way	67105799	45.7441642	-0.6250950	Auberge de jeunesse				hotel				
+way	136635333	45.7445531	-0.6308723	Marché Saint-Pierre				market				
+way	136635417	45.7474635	-0.6700061	hotelF1				hotel				
+way	136635431	45.7547773	-0.6572453	Logis Hôtel Auréa				hotel	109	17100	Cours du Maréchal Leclerc	
+way	136635677	45.7537935	-0.6559078	Campanile				hotel			Boulevard de Recouvrance	
+way	136636212	45.7542147	-0.6572263	Inter-hotel O'Nice				hotel	107	17100	Cours du Maréchal Leclerc	
+way	136636387	45.7486105	-0.6606425	The Originals City - Hôtel des Arènes				hotel	6	17100	Rue du Docteur René Laennec	
+way	136636544	45.7466022	-0.6321289	Musée du Présidial				museum				
+way	136636611	45.7469732	-0.6345650	Le Gallia				theatre				
+way	136636719	45.7489152	-0.6454314	Le Fournil des Arènes				bakery	11	17100	Cours du Maréchal Leclerc	
+way	136636772	45.7431572	-0.6340030	Musée Dupuy-Mestreau				museum		17100	Rue Monconseil	
+way	136637100	45.7461469	-0.6777800	Atlantic Ciné				cinema				
+way	136641915	45.7470563	-0.6698898	Ibis				hotel				
+way	136643100	45.7467274	-0.6593996	Boulangerie L'Atelier Gourmand				bakery	1	17100	Rue du Docteur Armand Trousseau	
+way	136644492	45.7504333	-0.6622210	Le Relais du Bois Saint-Georges				hotel				
+way	136646102	45.7533257	-0.6562110	Petit Dej Hotel				hotel				
+way	199296086	45.7443847	-0.6340790	Square André-Maudet				park				
+way	199296190	45.7442628	-0.6360977	Parvis du Gouverneur				park				
+way	199339620	45.7466754	-0.6477546	Parc des Arènes				park				
+way	205345902	45.7459047	-0.6290198	Arc de Germanicus				museum				
+way	207736005	45.7455437	-0.6354996	Place du Capitole				park				
+way	251590676	45.7463741	-0.6342016	Jardins suspendus				park				
+way	251590687	45.7458747	-0.6342047	Jardins de la médiathèque				park				
+way	263821424	45.7362992	-0.6441169	Boulangerie Le Moulin de Saintes				bakery	15	17100	Avenue du Président Salvador Allende	
+way	266860911	45.7503621	-0.6414707	Place Adolphe Brunaud				park				
+way	307146288	45.7494435	-0.6316408	Square du 30e Bataillon de Chasseurs Parachutistes				park				
+way	378446173	45.7446189	-0.6366219	Place Saint-Louis				park				
+way	395221852	45.7357063	-0.6463722	Place des Paquerettes				park				
+way	395221876	45.7351999	-0.6459449	Place des Soucis				park				
+way	890725885	45.7552121	-0.6265426	Au Fil de l'Eau				hotel			Rue de Courbiac	
+way	890846205	45.7434152	-0.6289558	Jardin Public Fernand Chapsal				park				
+way	1267701614	45.7554665	-0.6538535	B&B Hôtels				hotel				
+relation	138521			Salignac-sur-Charente	8	17800	17418					
+node	12100255201	45.6818215	-0.4132633	Espace bivouac Flow Vélo				hotel				
+way	123757940	45.6697245	-0.4203595	Château de la Garde				museum				
+way	1427528512	45.6689668	-0.4224252	Stade Raymond Bouyer				stadium				
+relation	117886			Salles-sur-Mer	8	17220	17420					
+node	12151927798	46.1046548	-1.0530720	La maison des saveurs				bakery				
+way	118169055	46.1091520	-1.0669495	Château de Cramahé				museum				
+way	118169092	46.0998805	-1.0564990	Château de l'Herbaudière				museum				
+way	1446966809	46.1018038	-1.0521185	Parc de la Clé des Champs				park				
+relation	121739			Saujon	8	17600	17421					
+node	2737032838	45.6756275	-0.9231117	Le Thermalia				hotel				
+node	3385381356	45.6681572	-0.9207225	Boulangerie Moulet				bakery				
+node	7367709858	45.6743446	-0.9251482	Couleurs d'ici				wine_shop				
+node	7367709864	45.6744744	-0.9252515	Jérémie Bonnaillie				bakery				
+node	7367715693	45.6755431	-0.9245776	Boris Blandineau				bakery				
+node	7367715695	45.6765528	-0.9249739	Le Richelieu				hotel				
+node	7367715716	45.6756930	-0.9223634	Le Commerce				hotel				
+node	7367715734	45.6721930	-0.9251140	L'Authentique Boulangerie				bakery	7	17600	Rue du Docteur Faneuil	
+node	7367750512	45.6731648	-0.9258416	Cave Cochain				wine_shop				
+node	7367750513	45.6732355	-0.9258188	Le Petit Fournil				bakery				
+node	7368640315	45.6671525	-0.9299131	Hôtel de la Gare				hotel				
+node	7368768878	45.6735968	-0.9334798	Le temps d'une Pause				bakery				
+node	9998384775	45.6804371	-0.9129059	Ma Boulangerie				bakery				
+way	123774408	45.6757260	-0.9246730	Marché de Saujon				market				
+way	172199093	45.6828974	-0.9396393	Camping du Lac				hotel				
+way	177980896	45.6713685	-0.9273764	Square du Souvenir				park				
+way	268361862	45.6754616	-0.9260047	Parc du Château				park				
+relation	121747			Semussac	8	17120	17425					
+node	2267824447	45.6039044	-0.9117675	Maison Soreau				bakery	2		ZAC du Pré Chardon	
+way	100125942	45.6041363	-0.9482810	Camping 2B				hotel				
+way	100125962	45.6057014	-0.9388236	Camping La Rivière				hotel				
+way	187737524	45.5973429	-0.9027969	Camping du bois de la Chasse				hotel				
+way	265459617	45.6039614	-0.9428627	Camping le Lys Blanc				hotel				
+way	682135274	45.6004468	-0.9136100	Square Paul-Émile Victor				park				
+relation	152910			Siecq	8	17490	17427					
+node	8674393447	45.8298238	-0.1937177	La Gourmandise				bakery	1	17490	Rue de la Distillerie	
+relation	152893			Sonnac	8	17160	17428					
+node	8478845821	45.8391043	-0.2709267	Boulangerie du Village				bakery	9	17160	Rue Henri Coudreau	
+relation	1013480			Soubise	8	17780	17429					
+node	2309537158	45.9258338	-1.0089508	Boulangerie				bakery				
+relation	125621			Soulignonne	8	17250	17431					
+way	123796608	45.7796679	-0.8006342	Château de Ransanne				museum				
+way	952397192	45.7760294	-0.7882593	Aire de Loisirs				park				
+relation	113418			Souméras	8	17130	17432					
+way	590232241	45.2987229	-0.4356841	Twin Lakes				hotel	3		Rue de la Borne Grise	
+relation	117877			Surgères	8	17700	17434					
+node	4282340889	46.1068994	-0.7504490	Boulangerie du Marché				bakery	100	17700	Rue Audry de Puyravault	
+node	4282341119	46.1083518	-0.7531803	H de Surgères				hotel	52	17700	Rue Audry de Puyravault	
+node	4282341120	46.1092210	-0.7555389	A la bon'heure				bakery				
+node	4959779529	46.1060129	-0.7510036	Boulangerie du Château				bakery	14	17700	Avenue de la Libération	
+node	6391113867	46.1068424	-0.7514245	Pâtisserie Alain Pidoux				bakery				
+node	6396154439	46.1035138	-0.7534493	Boulangerie saint pierre				bakery	14	17700	Avenue Saint-Pierre	
+node	9167479072	46.1073558	-0.7506639	Le Palace				cinema		17700	Rue des Trois Frères Nadeau	
+way	72803418	46.1120665	-0.7595408	Hôtel de la Gare				hotel	19	17700	Rue Julia et Maurice Marcou	
+way	72875396	46.1024264	-0.7508865	Espace Georges Pompidou				park				
+way	379505839	46.1015761	-0.7529245	Camping de la Gères				hotel				
+way	379519488	46.1098051	-0.7578703	Square Madame Maire				park				
+relation	7645601	46.1049609	-0.7498674	Parc du Chateau				park				
+way	1138057344	46.1098018	-0.7455954	Stade Jean-Baptiste Filippi				stadium				
+relation	154610			Taillebourg	8	17350	17436					
+way	199354478	45.8342083	-0.6472552	Parc du Château				park				
+way	199354482	45.8342083	-0.6472552	Château de Taillebourg				museum				
+way	485657170	45.8347322	-0.6484093	Le Fournil de Lenzo				bakery		17350	Rue Aliénor d'Aquitaine	
+relation	126520			Talmont-sur-Gironde	8	17120	17437					
+node	1693347246	45.5349065	-0.9085933	Musée de l'histoire de Talmont				museum				
+node	11162739386	45.5352810	-0.9068624	La Brise				ice_cream				
+relation	339188			Taugon	8	17170	17439					
+way	118186997	46.3095555	-0.8376915	Centre d’éducation à l’environnement du Marais Poitevin				museum	12 bis	17170	Rue des Hérons	
+relation	126506			Thaims	8	17120	17442					
+way	1064413117	45.6228073	-0.7874221	Square Jacky Allirot				park				
+relation	117852			Thairé	8	17290	17443					
+way	119510925	46.0730945	-1.0022885	Boulangerie Charrier				bakery				
+way	1240950288	46.0726198	-1.0035494	Parc municipal				park				
+relation	138507			Thénac	8	17460	17444					
+node	8381940189	45.6691171	-0.6531483	Pâtisserie Boulestier Thénac				bakery				
+node	8381941050	45.6654803	-0.6549514	Domaine des Chais				hotel				
+way	218408776	45.6980365	-0.6250356	Ancien théâtre Gallo Romain des Arènes				museum				
+way	902009977	45.6706296	-0.6539663	Parc municipal du Château Maguier				park				
+relation	154520			Thors	8	17160	17446					
+way	886913461	45.8316566	-0.3132367	Parc Municipal Robert Raby				park				
+way	1499096811	45.8255691	-0.3158639	Stade Jacky Morin				stadium				
+relation	117879			Le Thou	8	17290	17447					
+node	6513260714	46.0849435	-0.9236786	Boulangerie Pâtisserie Laurent Gaudin				bakery	1 A	17290	Allée du Foirail	
+relation	155908			Tonnay-Boutonne	8	17380	17448					
+node	12635353164	45.9665057	-0.7055527	Ciné Rex				cinema	13	17380	Rue de l'Église	
+node	13110365997	45.9691958	-0.7064735	Domaine du Prieuré				hotel	14		Rue du Champ de Foire	
+way	1364825513	45.9651223	-0.7083945	Camping municipal Les Peupliers				hotel				
+relation	1085441			Tonnay-Charente	8	17430	17449					
+node	11006455102	45.9431097	-0.8899434	Le Fournil				bakery				
+node	13098669635	45.9437199	-0.8916202	Boulangerie de la Barrière				bakery				
+way	121689111	45.9546735	-0.9370370	Best Western				hotel	2	17430	Avenue du Pont-Neuf	
+way	121689482	45.9480585	-0.9139555	Au Four et au Moulin				bakery				
+way	121690730	45.9546645	-0.9366150	Best Western				hotel				
+relation	5696999	45.9485592	-0.8987219	Parc de la Varenne				park				
+relation	152891			Les Touches-de-Périgny	8	17160	17451					
+way	1498798684	45.9017425	-0.2726690	Stade Olivier Laroche				stadium				
+relation	121745			La Tremblade	8	17390	17452					
+node	2826830096	45.7993846	-1.1622607	La Côte d'Argent				hotel				
+node	2986114982	45.8004687	-1.1602522	Hôtel de la Plage				hotel	16	17390	Avenue Gabrielle	
+node	3679174250	45.7693825	-1.1414289	Le Fournion des Halles				bakery				
+node	3679174253	45.7696872	-1.1413135	Le Tire-Bouchon				wine_shop				
+node	4118458129	45.7965000	-1.1694862	Le Grand Chalet				hotel				
+node	9532378643	45.7687354	-1.1399463	Les Embruns				bakery				
+node	9905706050	45.7686887	-1.1398322	Praline & Bergamote				bakery	17	17390	Rue Foran	
+node	12337342760	45.7734361	-1.1428473	Les Délices de la Tremblade				bakery				
+node	12343969387	45.7696477	-1.1409979	Une Affaire de Goût				bakery				
+node	12344022136	45.7688942	-1.1402987	Hôtel Phoebus				hotel				
+way	123918495	45.7963740	-1.1622245	Marché de Ronce-les-Bains				market				
+way	123920151	45.7797005	-1.1534900	Le Héron Cendré				hotel				
+way	123920714	45.7645235	-1.1422525	La Cave - Rosé, rouge & blanc				wine_shop				
+way	123924131	45.7973155	-1.1638125	Le Fourniou des Halles				bakery	50	17390	Avenue de Beaupréau	
+way	123925467	45.7690000	-1.1410040	Les Halles				market				
+way	140304686	45.7932040	-1.1777935	Plage de La Cèpe				beach				
+way	140314805	45.7898797	-1.1614640	Camping Mon Désir				hotel				
+way	140314813	45.7847829	-1.1651450	La Pignade				hotel				
+way	140501067	45.7890285	-1.1555829	Camping Les Ombrages				hotel				
+way	140501068	45.7892350	-1.1578908	Activ'loisirs				hotel				
+way	140501070	45.7920862	-1.1555751	Les Genêts				hotel				
+way	140660152	45.7962071	-1.1494663	Le Mus de Loup				hotel				
+way	154711394	45.7712740	-1.1664801	Camping La Clairière				hotel				
+way	155576848	45.7640576	-1.1531749	La Coulumière				hotel				
+way	502408611	45.7878111	-1.1607650	Sous les Pins				hotel				
+way	719642479	45.7802976	-1.2394700	Plage de la Pointe Espagnole				beach				
+relation	20352759	45.7953427	-1.2085321	Plage du Galon D'Or				beach				
+way	1507275043	45.7855566	-1.1637610	Scène de spectacle				theatre				
+relation	125626			Trizay	8	17250	17453					
+node	7559638563	45.8832492	-0.8967398	La Petite Fabrique				bakery				
+way	799205982	45.8818196	-0.9143717	Abbaye de Trizay				museum				
+relation	125633			La Vallée	8	17250	17455					
+node	12104435160	45.8905668	-0.8406070	L'épi dans la Vallée				bakery				
+way	1029042647	45.8878507	-0.8419448	Square André Catrou				park				
+relation	153406			Varzay	8	17460	17460					
+way	940397612	45.7045261	-0.7343247	Aire de Loisirs				park				
+relation	121746			Vaux-sur-Mer	8	17640	17461					
+node	1964809088	45.6373911	-1.0742276	Hôtel de Rohan				hotel				
+node	1964809097	45.6449916	-1.0600807	Lavigne				bakery				
+node	7363578523	45.6480290	-1.0532311	Cave des producteurs				wine_shop				
+node	7802991352	45.6355549	-1.0678075	Les Sens				hotel				
+node	8844601750	45.6471205	-1.0632987	L'écrin Gourmand				bakery				
+node	11935375439	45.6493388	-1.0466974	Maison Lanove				bakery				
+way	74046853	45.6451371	-1.0606937	Halles				market				
+way	74051463	45.6482444	-1.0633847	Isabelle et Nicolas Barbereau				bakery				
+way	78380431	45.6306684	-1.0647807	Plage de Saint-Sordelin				beach				
+way	78581160	45.6271827	-1.0587217	conche de gilet				beach				
+way	89885540	45.6432883	-1.0692148	Parc de Nauzan				park				
+way	97870130	45.6439163	-1.0646256	Camping Val-Vert				hotel				
+way	98600930	45.6501035	-1.0592692	Camping de Chauchamp				hotel				
+way	98638242	45.6559766	-1.0461853	Parc de La Roche				hotel				
+relation	2789736	45.6450260	-1.0656438	Parc de l'Hôtel de Ville				park				
+way	294638427	45.6486941	-1.0464096	B&B Hôtels				hotel		17640	Rue des Pâquerettes	
+way	1085639960	45.6468674	-1.0656188	Théâtre de verdure				theatre				
+relation	138494			Vénérand	8	17100	17462					
+node	13664540249	45.7942927	-0.5650215	Maison des Aqueducs				museum	3		Impasse des Lavandières	
+relation	1111844			Vergeroux	8	17300	17463					
+way	225025223	45.9711659	-0.9875570	Les Sablons				hotel				
+relation	155708			Vergné	8	17330	17464					
+node	6568505703	46.0749397	-0.5112545	Musée départemental de l'École publique				museum	10 bis	17330	Route de la Gare	
+way	982709380	46.0746940	-0.5106440	Square du 19 Mars 1962				park				
+relation	155877			La Vergne	8	17400	17465					
+way	122418656	45.9597810	-0.5453025	Halte Hotel				hotel	3	17400	Rue de la Pierre Creuse	
+relation	339146			Vérines	8	17540	17466					
+node	7347798385	46.1939254	-0.9678500	Aux Petites Douceurs				bakery	18	17540	Rue des Marchands	
+relation	155491			Vervant	8	17400	17467					
+way	90384063	45.9763872	-0.4539300	Château de Vervant				museum				
+relation	117900			Villedoux	8	17230	17472					
+node	7181006941	46.2414976	-1.0671494	Croustillant et Gourmandises				bakery	22	17230		
+relation	155640			Villeneuve-la-Comtesse	8	17330	17474					
+way	122427527	46.0892520	-0.5026140	Château de Villeneuve la Comtesse				museum				
+relation	154065			Villexavier	8	17500	17476					
+node	4881157625	45.3765591	-0.4339372	Château de la Faye				museum				
+relation	117851			Virson	8	17290	17480					
+way	76095002	46.1366636	-0.9018697	Château des Granges				museum				
+relation	117856			Vouhé	8	17700	17482					
+node	6513232222	46.1492750	-0.8003172	Dépôt de pain				bakery	1		Rue du Moulin Godard	
+relation	1119026			Yves	8	17340	17483					
+node	3999884486	46.0184468	-1.0514061	L'Air Marin				hotel				
+node	8907328471	46.0321178	-1.0228403	La Cabane des Frênes				hotel				
+relation	18374185	46.0245749	-1.0562215	Réserve naturelle de la baie et du marais d'Yves				nature_reserve				
+relation	1119088			Port-des-Barques	8	17730	17484					
+node	4004583106	45.9477334	-1.0787322	Moineau Cédric				bakery				
+node	8415038789	45.9489270	-1.0732749	Écomusée L'huître et son environnement				museum		17730	Boulevard de la Charente	
+node	8571879760	45.9489618	-1.0782788	La Renaissance				bakery				
+node	11050464917	45.9486671	-1.0909151	La chaloupe				hotel				
+way	207568223	45.9444436	-1.0998225	Plage des Anses				beach				
+way	1029632495	45.9466895	-1.0760648	Le Jardin du Pied du Coteau - contre vents et marées				park				
+way	1457187476	45.9471865	-1.0945856	La Garenne				hotel	47		Avenue de l'Île Madame	
+relation	113760			Le Grand-Village-Plage	8	17370	17485					
+node	480349266	45.8608361	-1.2399024	Maison Hervé				bakery				
+node	4994498929	45.8616280	-1.2401607	Marché du Grand Village Plage				market				
+node	4994499047	45.8606004	-1.2392756	La maison paysanne				museum	7		Boulevard de la Plage	
+node	8952260848	45.8653252	-1.2336752	L'ilôt gourmand				bakery				
+node	8992703647	45.8617068	-1.2303161	Écomusée du Port des Salines				museum		17370	Rue des Anciennes Salines	
+node	9643088890	45.8605745	-1.2386758	Les jardins de la maison paysanne				park	5	17370	Boulevard de la Plage	
+way	492760434	45.8815461	-1.2478611	Camping Le Maine				hotel				
+way	492760436	45.8626071	-1.2421316	Les pins d'Oléron				hotel	17		Allée des Pins	
+way	779608083	45.8606051	-1.2393030	Maison éco-paysanne de Grand-Village-Plage				museum	7	17370	Boulevard de la Plage	
+way	950756106	45.8552445	-1.2305063	Azureva				hotel				
+relation	113763			La Brée-les-Bains	8	17840	17486					
+node	471858937	46.0018901	-1.3247662	Les Écluses				nightclub				
+node	4958187421	46.0146064	-1.3492458	La Mie du Pain				bakery	3		Place Gaston Robert	
+node	4963589366	46.0020597	-1.3603333	Maxime Pinard				wine_shop				
+node	6443813164	46.0158136	-1.3525478	Marché Municipal de La-Brée-les-Bains				market				
+node	9788393017	46.0188800	-1.3553237	Camping Communal Le Planginot				hotel				
+node	11479097404	46.0125305	-1.3511356	Square Marie-Louise et Eugène Léonard				park				
+way	300378281	46.0203125	-1.3571766	Camping Antioche d'Oléron				hotel				

@@ -1,0 +1,642 @@
+@type	@id	@lat	@lon	name	admin_level	postal_code	ref:INSEE	amenity	addr:housenumber	addr:postcode	addr:street	addr:place
+relation	146357			Agen	8	47000	47001					
+node	2268644412	44.2048062	0.6312322	Théâtre du Jour				theatre				
+node	2268652501	44.2077471	0.6166336	Boulangerie Fabrice Nicole				bakery				
+node	2942517354	44.2045038	0.6194254	Appart City				hotel	34	47000	Rue Lafayette	
+node	3077361757	44.2037621	0.6205207	Stim'Otel				hotel	105	47000	Boulevard du Président Carnot	
+node	3115724291	44.1963379	0.6191087	Au Pain Gourmand				bakery				
+node	3130278581	44.2039914	0.6226362	Hôtel Ibis				hotel	16	47000	Rue Camille Desmoulins	
+node	3801069183	44.2046890	0.6275348	Les Montreurs d'Images				cinema	12	47000	Rue Jules Ferry	
+node	3831402370	44.1854052	0.6218254	Boulangerie Patisserie				bakery				
+node	4222256106	44.2025205	0.6206885	La Tour Du Pain				bakery	52	47000	Boulevard du Président Carnot	
+node	4222328209	44.2044588	0.6124158	Les Petits Pains d'Hugo				bakery	3		Place Jasmin	
+node	4222359330	44.2046654	0.6184325	Boulangerie Boris Portolan				bakery				
+node	4222359342	44.2050404	0.6182602	La Mie Câline				bakery				
+node	4655494021	44.2027000	0.6174728	La fabrique du pâtissier				bakery	46		Rue Montesquieu	
+node	4711514871	44.1842648	0.6292926	Théâtre Flora Tristan				theatre	33bis	47000	Rue du Docteur et Mme Delmas	
+node	4717973085	44.2047708	0.6272412	Marché du Pin				market				
+node	4792215626	44.2127618	0.6074545	Domaine de Bagatelle				museum				
+node	5623087127	44.2049716	0.6252904	La Porte du Pain				bakery	49		Cours du 14 Juillet	
+node	5827779556	44.2080499	0.6123474	Espace mémoriel de la Résistance et de la Déportation				museum				
+node	6142848279	44.2025562	0.6106141	Le Moonlight				nightclub				
+node	6145451158	44.1990858	0.6359708	La Mie Trone				bakery				
+node	9924698019	44.2039147	0.6123687	Jules et John				bakery	8		Place Jasmin	
+node	9930037210	44.1870168	0.6165763	Boulangerie Ange				bakery	916	47000	Avenue du Midi	
+node	10300408674	44.2022409	0.6112194	Marché de Jasmin				market				
+node	10311796839	44.2033437	0.6113254	Le Blue & White				nightclub	17		Avenue du Général de Gaulle	
+node	11117710771	44.2035623	0.6161869	Musée des Beaux-Arts d'Agen				museum				
+node	11200346938	44.2083560	0.6325163	Parc de pulet				park				
+node	12148405273	44.1884590	0.6194230	LABO				bakery				
+node	12190092189	44.1893235	0.6153622	Les Simonettes				bakery				
+node	12407115761	44.2048665	0.6169039	Les Tontons Papas				ice_cream	1		Rue des Cornières	
+node	12478287003	44.2064961	0.6196818	Les semeurs de pains				bakery	10	47000	Place du Maréchal Foch	
+node	12716638369	44.2054017	0.6210638	Les Simonettes				bakery				
+node	13011855421	44.2041628	0.6182633	La cave Vinissim'o				wine_shop				
+node	13314102552	44.2044294	0.6130379	Le Pulp				nightclub	7 bis	47000	Boulevard de la République	
+node	14039299191	44.2045104	0.6176625	Maison Malaterre				bakery				
+way	27436854	44.2044132	0.6177879	Marché couvert				market		47000	Place Jean-Baptiste Durand	
+way	38215183	44.2048310	0.6268164	Square du Pin				park				
+way	38376087	44.1991898	0.6142574	Place de Verdun				park				
+way	65289305	44.1852969	0.6153708	B&B Hôtel				hotel				
+way	65290733	44.2029581	0.6134086	Église Notre-Dame des Jacobins				museum				
+way	65291332	44.1965618	0.6271946	Boulangerie Patisserie				bakery				
+way	65291338	44.2042877	0.6102264	Hôtel des Iles				hotel		47000	25 Rue Baudin	
+way	65291459	44.1998754	0.6148313	Logis de France				hotel		47000	42 Rue Lamouroux	
+way	65298924	44.2035714	0.6135114	Hôtel des Jacobins				hotel				
+way	65299917	44.2035952	0.6155308	Théâtre Municipal Ducourneau				theatre				
+way	65302103	44.1789018	0.6172634	Le Sarment Brulant				hotel		47550	Allée de Riols	
+way	65304413	44.1844003	0.6147966	Campanile				hotel				
+way	65304831	44.2023612	0.6125079	Hôtel Serra ****				hotel				
+way	65307731	44.1902453	0.6144339	Mercure				hotel		47000	1350 Avenue du Midi	
+way	65308346	44.2062131	0.6133691	Église Saint-Hilaire				museum				
+way	65308912	44.1917429	0.6291573	Lou PAINAIGA				bakery				
+way	65309663	44.2060958	0.6271456	CGR Cinéma				cinema	9		Rue de la Prune	
+way	65309666	44.2067813	0.6193035	Cathédrale Saint-Caprais				museum				
+way	65309826	44.2031626	0.6178864	Chapelle Notre-Dame du Bourg				museum				
+way	186406781	44.1980349	0.6160356	Parc de la Préfecture				park				
+way	403937632	44.2078961	0.6058073	Pont-Canal d'Agen				museum				
+way	1104805667	44.1915659	0.6185179	Stade Robert Rabal				stadium				
+relation	16756940	44.1925661	0.6203446	Stade Alfred Armandie				stadium				
+way	1311756404	44.1840455	0.6152343	Hôtel Première Classe				hotel				
+way	1502209651	44.1952152	0.6408611	Parc Chabaud				park				
+relation	2773307			Agnac	8	47800	47003					
+node	4587041852	44.6435948	0.3466029	La Féria				nightclub		47800	Le Bout du Pont	
+way	825450491	44.6320835	0.3990735	Moulin Brulé				hotel	46	47800	Impasse du Chauteau	
+relation	74418			Aiguillon	8	47190	47004					
+node	5825928973	44.3033433	0.3398033	Musée Raoul Dastrac				museum				
+node	6923425224	44.3018601	0.3389060	Cinéma Confluent				cinema				
+node	12411838393	44.3017440	0.3380277	L' épi du roy				bakery	4	47190		Place Pierre Espiau
+way	65097868	44.3017496	0.3373594	Château d'Aiguillon				museum		47190	Allée Charles De Gaulle	
+way	754550855	44.3007293	0.3407583	Jardin des Droits de l'Homme				park				
+relation	2737082			Allemans-du-Dropt	8	47800	47005					
+node	922770029	44.6274407	0.2882447	Hôtel-Restaurant L'Étape Gasconne				hotel				
+node	8668014302	44.6284371	0.2918598	Camping Municipal Allemans-du-Dropt				hotel				
+relation	407803			Allez-et-Cazeneuve	8	47110	47006					
+way	65341876	44.3652156	0.6208159	Château de Tombebouc				museum				
+relation	2067319			Ambrus	8	47160	47008					
+way	422206596	44.2337850	0.2473867	Château d'Ambrus				museum	300		Allée du Château	
+relation	74426			Andiran	8	47170	47009					
+way	65346640	44.1197463	0.2782775	Château d'Hordosse				museum	2435		Route de Nérac	
+relation	2699370			Anzex	8	47700	47012					
+way	1110883035	44.2739653	0.1899923	Moulin de Campech				hotel				
+way	1117436794	44.3098109	0.1902927	Stade du Queyran				stadium				
+relation	2165527			Astaffort	8	47220	47015					
+way	1300243448	44.0657749	0.6477455	Le Pont du Gers				hotel	44		Chemin de la Bayne	
+relation	395918			Aubiac	8	47310	47016					
+way	65492862	44.1410459	0.5621776	Église Sainte-Marie				museum	4		Place de Galard	
+relation	375361			Auriac-sur-Dropt	8	47120	47018					
+way	1332635595	44.6467388	0.2487865	Aire camping-car privé Alma				hotel				
+relation	74424			Barbaste	8	47230	47021					
+node	5163446851	44.1380087	0.2904618	Cap Cauderoue				hotel				
+node	9713857296	44.1697635	0.2874932	Château de Barbaste				museum				
+node	9724956950	44.1760879	0.2686916	Moulin de Larroque				hotel				
+way	973109457	44.1702262	0.2889745	Pont Vieux				museum				
+relation	2259106			Beaugas	8	47290	47023					
+node	11773401023	44.5235909	0.6399628	Camping du lac				hotel				
+node	11978244743	44.5252874	0.6621474	Domaine les Courteaux				hotel	671	47290	Route du Lac	
+relation	2804574			Beauville	8	47470	47025					
+node	3497402277	44.2770264	0.8810602	Festival des Pains				bakery				
+way	239083492	44.2790890	0.8784163	Le Château				museum				
+way	342174049	44.2767012	0.8821639	Place du carré				park				
+way	342722867	44.2691382	0.8887437	Les 2 Lacs				hotel				
+way	342784605	44.2775642	0.8824588	L'Eperon				park		47470		
+way	342865892	44.2791567	0.8794509	Jardin des Indiens				park				
+relation	407805			Bias	8	47300	47027					
+node	5064214178	44.4040530	0.6845483	Plaisirs du vin				wine_shop				
+node	14351886401	44.4049385	0.6834948	Brit Hotel				hotel				
+way	65511738	44.4204218	0.6457786	Château de Favols				museum				
+relation	146362			Birac-sur-Trec	8	47200	47028					
+way	65614236	44.4914343	0.2758428	Château de Birac				museum				
+relation	146364			Boé	8	47550	47031					
+node	3852613342	44.1829867	0.6324482	L'Agenaise				bakery	501	47550	Avenue d'Aquitaine	
+node	4678243132	44.1792881	0.6306932	Sweet DELICES				bakery	6		Rue de Rigoulet	
+node	4711547198	44.1851599	0.6329756	Marie Blachère				bakery				
+node	4958160390	44.1753640	0.6353006	La Mie Câline				bakery	180		Rue de Fabas	
+node	8870137330	44.1771700	0.6650749	Halte nautique de Boé				hotel				
+node	12091953263	44.1752269	0.6346829	Sophie Lebreuilly				bakery	146		Rue de Fabas	
+node	13769582922	44.1756256	0.6703845	Château Saint-Marcel				hotel				
+node	14361580354	44.1790484	0.6224312	Boulangerie Feuillette				bakery				
+way	52707886	44.1832452	0.6639240	Square Jasmin				park				
+way	286717677	44.1783859	0.6168589	Hotel du Lac				hotel		47550	Allee De Riols, ZAC Agen Sud	
+way	286718256	44.1628628	0.6239674	Maison de Garonne				museum				
+way	287691318	44.1857483	0.6401522	Marché aux bestiaux				market				
+way	451068188	44.1778720	0.6312254	Jules & John				bakery				
+way	595202376	44.1703231	0.6225353	Parc naturel de Passeligne				park				
+way	595202381	44.1554273	0.6594418	Parc du Château d'Allot				hotel				
+way	1064344455	44.1676557	0.6175593	Garonne Plage				beach				
+way	1482693259	44.1797540	0.6642888	Square de la Laïcité				park				
+relation	146367			Bon-Encontre	8	47240	47032					
+node	3878134256	44.1907616	0.6579154	Ronde des Pains				bakery				
+way	286730727	44.2190607	0.7104244	Château de Castelnoubel				museum				
+way	383935974	44.1865582	0.6684799	Place du 11 Novembre				market				
+relation	2699361			Bouglon	8	47250	47034					
+node	9758084643	44.4118867	0.1335677	Camping Syl vallée western village				hotel	661	47250	Route de Birac	
+relation	3230607			Bournel	8	47210	47037					
+node	704438734	44.6398386	0.6866875	Bourgade				hotel				
+relation	395924			Brax	8	47310	47040					
+node	12685554801	44.2013123	0.5523059	Le Colombier de Touron				hotel	187	47130	Avenue des Landes	
+relation	146373			Buzet-sur-Baïse	8	47160	47043					
+way	1067667436	44.2499212	0.2944033	Château de Buzet				museum				
+relation	74428			Calignac	8	47600	47045					
+way	65764066	44.1282396	0.4294657	Château de Lassalle				museum				
+relation	74415			Calonges	8	47430	47046					
+node	14419616031	44.3772409	0.2617058	Écluse d'hôte				hotel				
+way	65772286	44.3813308	0.2165459	Château de Calonges				museum				
+relation	146379			Casseneuil	8	47440	47049					
+node	1412504225	44.4435480	0.6221901	Le Saint Jean				bakery				
+node	13827855499	44.4567099	0.6174138	Ferme de Castanhal				bakery	1	47440	Route de la Forêt	
+relation	146381			Castelculier	8	47240	47051					
+node	3129571192	44.1738987	0.6866371	Akena Hotel				hotel		47240	Grabissat La Tuque	
+node	5945447856	44.1752694	0.6977928	Villascopia				museum	22	47240	Rue de Lamarque	
+node	8130111044	44.1780582	0.6776781	La Mie de Pain				bakery	30	47240	Rue Albert Ferrasse	
+node	13730699411	44.1815217	0.6731534	Boulangerie Ange				bakery	181		Route de Toulouse	
+way	178911112	44.1788300	0.6774310	Kyriad Direct Agen-Castelculier				hotel	17	47240	Chemin des Cèdres	
+way	207736110	44.1759992	0.6981741	Villa gallo-romaine de Lamarque				museum				
+relation	2361363			Casteljaloux	8	47700	47052					
+node	5825837319	44.3122405	0.0890126	Conservatoire Rural de Gascogne				museum	36	47700	Boulevard Victor Hugo	
+node	10265582861	44.3137559	0.0858267	Les Cordeliers				hotel	1		Rue des Cordeliers	
+node	13614923602	44.3142219	0.0835076	La Boulange de Castel				bakery				
+way	176665127	44.3129601	0.0884415	L'Odyssée				cinema	3		Place José Bès	
+way	438280752	44.2942912	0.0752047	L'Hôtel du Lac				hotel	485		Allée des Cigales	
+way	440055272	44.3150756	0.0921831	Camping de la Piscine				hotel	6		Rue du Souvenir Français	
+way	440204756	44.3126094	0.0902182	Parc Municipal d'Albret				park				
+relation	1969310			Castella	8	47340	47053					
+way	558028049	44.3192839	0.7106564	Château de Fontirou				museum				
+relation	2856650			Castelmoron-sur-Lot	8	47260	47054					
+node	4383999796	44.3969232	0.4938409	Le Palais des Gourmandises				bakery		47260	Rue Gabriel Charretier	
+node	13794298323	44.3977319	0.4953066	Boulangerie Balutet James				bakery	16	47260	Rue du 11 Novembre 1918	
+way	131650377	44.3972412	0.4952870	Halle				market				
+relation	1992792			Castillonnès	8	47330	47057					
+node	1524915727	44.6519440	0.5919644	Ciné 4				cinema		47330	Place Jasmin	
+node	4665684679	44.6542313	0.5896799	Hôtel de Cours de Thomazeau				museum				
+node	5827779558	44.6538412	0.5908318	Musée d'histoire et patrimoine de Castillonnès				museum		47330	Place des Cornières	
+way	472360923	44.6196295	0.6080634	Château de Balet				museum				
+way	1159431447	44.6545673	0.5883278	Parc de la Moute				park				
+way	1384913717	44.6283087	0.5969859	Musée du Chocolat				museum				
+relation	2700373			Cauzac	8	47470	47062					
+way	403115104	44.2796580	0.8054540	Château de Cauzac				museum				
+relation	1969330			Clairac	8	47320	47065					
+way	441925027	44.3554079	0.3740391	Camping de Clairac				hotel				
+relation	2119702			Clermont-Dessous	8	47130	47066					
+way	552862328	44.2465854	0.4216381	Château de Clermont-Dessous				museum				
+relation	2015716			Courbiac	8	47370	47072					
+node	3499944723	44.3697553	1.0432290	Château de Rodié				museum				
+way	343076967	44.3788967	1.0182306	Camping le Pouchou				hotel				
+relation	113905			Couthures-sur-Garonne	8	47180	47074					
+node	5825837318	44.5146035	0.0789002	Maison des Gens de Garonne				museum				
+relation	1970112			La Croix-Blanche	8	47340	47075					
+way	182332396	44.2914894	0.7004719	Donjon de Fauguerolles				museum				
+relation	2067317			Damazan	8	47160	47078					
+node	7046061247	44.2866520	0.2694300	Inter-Hotel Confluence				hotel	62		Avenue de la Confluence	
+node	7046061249	44.2866012	0.2696401	Boulangerie de la Confluence				bakery	64		Avenue de la Confluence	
+way	206094183	44.2920103	0.2762624	Place des Promenades				park				
+way	1072288635	44.2822103	0.2657278	Vélodrome de Betbèze-Damazan				stadium				
+relation	146387			Dausse	8	47140	47079					
+way	191942776	44.3940535	0.8952040	Château de Puycalvary				museum				
+relation	3214824			Dévillac	8	47210	47080					
+way	1087538750	44.6142260	0.8180623	Fontaine du Roc				hotel	945		Route d'Estrade	
+relation	146388			Dolmayrac	8	47110	47081					
+way	187375465	44.3616799	0.5914515	Château de Dolmayrac				museum				
+relation	2743865			Duras	8	47120	47086					
+node	2661454837	44.6777380	0.1773540	Camping du château				hotel				
+way	41453783	44.6764375	0.1810807	Halle de Duras				market				
+relation	271200	44.6770083	0.1785544	Château de Duras				museum				
+way	41774725	44.6761493	0.1803061	Chai et Rasade				wine_shop	8	47120	Place du 11 Novembre	
+way	41779618	44.6770106	0.1822809	Hostellerie des Ducs				hotel				
+way	255559178	44.6761168	0.1843526	Les Co'pains				bakery	2	47120	Avenue Aristide Briand	
+way	825450488	44.6822263	0.1869943	Domaine Le Cabri				hotel				
+relation	2804629			Engayrac	8	47470	47087					
+way	403833627	44.2530130	0.8782720	Château de la Combebonnet				museum				
+relation	74427			Espiens	8	47600	47090					
+relation	7471891	44.1821752	0.3849386	Château de Mazelières				museum	91		Route des Contes	
+relation	146389			Estillac	8	47310	47091					
+way	365948650	44.1739555	0.5927088	Aérodrome d'Agen-La Garenne				airport				
+way	384108591	44.1553075	0.5626650	Château de Montluc				museum				
+way	684589762	44.1684330	0.5741791	Parc de la Halle				park				
+relation	2702191			Fargues-sur-Ourbise	8	47700	47093					
+way	427062184	44.2047859	0.1442436	La Tour d'Avance				museum	3933		Route de Houeillès	
+relation	74419			Feugarolles	8	47230	47097					
+node	12799851424	44.2220857	0.3465737	Le Fournil d'Henri				bakery				
+way	1069997969	44.2098647	0.3371080	Château de Trenquéléon				museum				
+relation	146518			Foulayronnes	8	47510	47100					
+way	1309876427	44.2459143	0.6426343	Boulangerie Ange				bakery				
+relation	74433			Francescas	8	47600	47102					
+node	7204608880	44.0636536	0.4278437	Au Bout du Monde				hotel				
+node	13512506316	44.0638363	0.4282037	Musée de la Boîte Ancienne en Fer Blanc				museum				
+relation	74432			Fréchou	8	47600	47103					
+way	183756718	44.0849204	0.3220185	Halle du Fréchou				market	44		Route de Mauriet	
+way	613314244	44.0860004	0.3193179	Château du Fréchou				museum				
+relation	2120337			Frégimont	8	47360	47104					
+node	7049034583	44.2781239	0.4580882	Terrain de Tennis				park				
+relation	146519			Frespech	8	47140	47105					
+node	4472392663	44.3323953	0.8431903	Le musée du Foie Gras				museum				
+node	8797430301	44.3207407	0.8148934	Lieu dit Vidalet				park				
+relation	146521			Fumel	8	47500	47106					
+node	1211227738	44.5019004	0.9701767	Centre culturel				theatre				
+node	1211227745	44.4982502	0.9689643	Boulangerie Danacher				bakery				
+node	3142045981	44.4971129	0.9717734	Théâtre de verdure				theatre				
+way	105856271	44.4969384	0.9706095	Jardins du château de Fumel (mairie)				park				
+way	105856292	44.4974319	0.9706225	Château de Fumel				museum	1		Place du Château	
+way	105866621	44.4882487	0.9957394	Camping Les Catalpas				hotel				
+way	169571127	44.4941635	0.9640290	Pavillon 108				theatre	108	47500	Rue Léon Jouhaux	
+relation	2699540			Gavaudun	8	47150	47109					
+node	4793710797	44.5606308	0.8884150	Château de Gavaudun				museum				
+relation	146522			Gontaud-de-Nogaret	8	47400	47110					
+relation	8758876	44.4562229	0.2958126	Château de Gontaud				museum				
+relation	146526			Grateloup-Saint-Gayrand	8	47400	47112					
+way	547948466	44.4163376	0.3903559	Château de Lagarde				museum				
+relation	2699527			Labastide-Castel-Amouroux	8	47250	47121					
+way	444865502	44.3365393	0.1093892	Château de Lacaze				museum		47250	Château de La Caze	
+relation	2016616			Lacapelle-Biron	8	47150	47123					
+node	5827811632	44.5901081	0.8818956	Musée de Céramique Bernard Palissy				museum				
+relation	148142			Lacépède	8	47360	47125					
+node	4393165486	44.3230254	0.4529795	La Maison de la Noisette				museum				
+relation	1969340			Lafitte-sur-Lot	8	47320	47127					
+node	5827616643	44.3817612	0.4504662	Ferme et Musée du Pruneau				museum				
+way	254837282	44.3514690	0.4326280	Château Saint-Sauveur				museum				
+relation	148144			Lafox	8	47240	47128					
+way	404415496	44.1679805	0.7086695	Manoir de Prades				museum				
+way	404415694	44.1702117	0.6965325	Boulangerie Pâtisserie				bakery				
+way	1006852781	44.1664660	0.6974125	Parc Mado Sage				park				
+relation	74414			Lagruère	8	47400	47130					
+node	5825928974	44.3993553	0.2861045	Musée de l'école d'autrefois de Lamarque				museum				
+node	12684942501	44.3933031	0.2516103	Camping de la Halte Nautique – Chez Marcel				hotel	80	47400	Rue de la Briquetterie	
+relation	1770739			Lamontjoie	8	47310	47133					
+way	184174129	44.0605147	0.5455349	Château d'Escalup				museum				
+relation	193480			Lannes	8	47170	47134					
+way	458082460	44.0254045	0.3007237	Château de Lassalle				museum	1183		Route de Condom	
+relation	8264316	44.0386652	0.3092453	Château de La Grangerie				museum	987		Route de Moncrabeau	
+relation	2858459			Laparade	8	47260	47135					
+way	427685622	44.3871712	0.4473660	Jardin Public				park				
+way	444199444	44.3883534	0.4486520	Halle du marché				market				
+relation	395920			Laplume	8	47310	47137					
+node	13470969662	44.1129910	0.5297866	Laplumette Boulangerie				bakery	42		Boulevard du Couchant	
+relation	1770777			Laroque-Timbaut	8	47340	47138					
+node	5827811617	44.2830859	0.7605383	Musée Gertrude Schoen				museum	9	47340	Place de la Halle	
+way	701556415	44.2839510	0.7617970	Parc de l'église				park				
+relation	148145			Lasserre	8	47600	47139					
+way	180407421	44.0638660	0.3899049	Château de Lasserre				museum	208		Chemin de l'Église	
+relation	2753240			Lauzun	8	47410	47142					
+node	5827616644	44.6372408	0.4478939	Exposition permanente de l'Histoire du Costume				museum		47410		La France
+way	255376421	44.6287765	0.4604420	Château de Lauzun				museum				
+relation	74423			Lavardac	8	47230	47143					
+node	4879839219	44.1719066	0.2952187	La Chaumière d'Albret				hotel				
+node	4879842829	44.1791859	0.2969393	Boulangerie des Alliés				bakery				
+node	4879842830	44.1794841	0.2976079	Boulangerie Blanchard				bakery				
+relation	2748359			Lévignac-de-Guyenne	8	47120	47147					
+node	3747223564	44.6308972	0.1998985	boulangerie pâtisserie				bakery				
+way	825450489	44.6291131	0.2211267	Parc Saint-Vincent				hotel				
+relation	2981212			Loubès-Bernac	8	47120	47151					
+node	4684922092	44.7395307	0.3040904	Château de Théobon				museum				
+relation	3223178			Lougratte	8	47290	47152					
+way	295110789	44.5771264	0.6208350	Camping municipal				hotel				
+relation	148156			Madaillan	8	47360	47155					
+way	182433411	44.2567491	0.5747688	Château de Madaillan				museum				
+way	837387623	44.2908748	0.5416225	Domaine du Lac de Néguenou				hotel				
+relation	113556			Marcellus	8	47200	47156					
+node	12662879501	44.4903310	0.0768064	Domaine Quiescis - Lieu dit Campot				hotel	1080	47200	Route de l'École	
+way	195715271	44.4816101	0.0785781	Église Saint-Pierre-ès-Liens				museum				
+relation	113569			Marmande	8	47200	47157					
+node	922465490	44.4913271	0.1766452	Le Capricorne				hotel				
+node	1779546043	44.4995248	0.1654433	La Mie Câline				bakery				
+node	1867610445	44.4980526	0.1695900	Fournil Hélios				bakery				
+node	5243747479	44.5048243	0.1496041	Marie Blachère				bakery	117	47200	Avenue Jean Jaurès	
+node	5825837306	44.4989156	0.1599326	Maison de la Radio et de la Télévision				museum				
+node	8536164417	44.5009488	0.1684492	Les Messageries				bakery				
+node	9406107562	44.5033628	0.1541184	Le Fournil Gascon				bakery				
+node	9887769393	44.5104949	0.1393126	Boulangerie Ange				bakery	16	47200	Avenue François Mitterrand	
+node	11838363371	44.4604551	0.1312814	La Ferme Coussoulat				hotel		47200	Coussoulat	
+node	14106992150	44.5005832	0.1574479	Fournil Helios				bakery	18	47200	Avenue Paul Gabarra	
+way	155591116	44.4977215	0.1641735	Église Notre-Dame				museum				
+way	155591550	44.4976190	0.1769330	Petit Théâtre				theatre				
+way	155682374	44.5085395	0.1453270	TNT				nightclub				
+way	155682890	44.5110790	0.1352580	Campanile				hotel				
+way	155684803	44.5106990	0.1352115	Ibis Budget				hotel				
+way	155714123	44.4988740	0.1660290	Musée Albert Marzelles				museum				
+way	155823144	44.4989255	0.1647410	Le Comœdia				theatre				
+way	157700075	44.5044908	0.1610972	Square Flandres Dunkerque				park				
+way	176214011	44.4974920	0.1680885	Esplanade de Maré				park				
+way	254334872	44.5027125	0.1676727	Place du 11 Novembre				park				
+way	534195620	44.4975132	0.1691664	Plaza Cinéma				cinema				
+way	908369974	44.4982319	0.1651968	Jardin Espiet				park				
+way	1268118102	44.4910144	0.1554417	Marmande plage				beach				
+way	1268129865	44.4933441	0.1618747	Parc de la Filhole				park				
+way	1268158595	44.4946943	0.1690593	Jardin des sources				park				
+relation	395919			Marmont-Pachas	8	47220	47158					
+way	1253308252	44.1039145	0.5843011	Domaine de Cavailla				hotel				
+relation	113550			Le Mas-d'Agenais	8	47430	47159					
+node	1737659369	44.4107483	0.2198909	Aire naturelle Les Allées				hotel		47430	Rue du Château	
+node	12662830601	44.4209012	0.1995181	Chambres d' hôtes "Au fil du canal"				hotel	627		Chemin de Bel Air	
+node	13999986484	44.4054266	0.1872944	La Croissanterie				bakery				
+way	254632659	44.4117965	0.2173706	Halle au Blé				market				
+relation	2050511			Masquières	8	47370	47160					
+way	151819184	44.4011090	1.0287485	Château du Bosc				museum				
+relation	148158			Massels	8	47140	47161					
+way	471723015	44.3251885	0.8523390	Château de Lacam				museum				
+relation	113555			Meilhan-sur-Garonne	8	47180	47165					
+node	9007887287	44.5202673	0.0325798	Phil au fournil				bakery				
+relation	112767			Mézin	8	47170	47167					
+node	2310702774	44.0560554	0.2577785	Maison Blanchard				bakery				
+node	2424611900	44.0563573	0.2580767	Boulangerie Meynet				bakery				
+node	3110116210	44.0564401	0.2560873	Musée du Liège et du Bouchon				museum				
+node	5640884796	44.0565611	0.2601484	Théâtre Côté Cour				theatre	7		Cours des Religieuses	
+node	5685715056	44.0561292	0.2584317	La Symphonie des Saveurs				bakery				
+way	690054030	44.0541285	0.2572638	Jardins Paysagers du Mézinais				park				
+relation	1761901			Miramont-de-Guyenne	8	47800	47168					
+node	3763074744	44.6026530	0.3593473	La Farinière				bakery				
+relation	395882			Moirax	8	47310	47169					
+node	5164039023	44.1410022	0.6086803	Gîte d'Étape Municipal				hotel				
+way	174664267	44.1408660	0.6096640	Église Notre-Dame				museum				
+way	1286785018	44.1410508	0.6098508	Parc du Rempart				park				
+relation	2259120			Monbahus	8	47290	47170					
+node	5827616642	44.5490280	0.5348840	Musée Institutionnel Collective Artisanale Divers Outils : M.I.C.A.D.O				museum				
+relation	1970113			Monbalen	8	47340	47171					
+node	4532555748	44.3227073	0.7423722	Ferme Equestre Crinière au Vent - Camping				hotel				
+way	877587840	44.3058439	0.7267629	Château de Monbalen				museum				
+relation	2869713			Monclar	8	47380	47173					
+node	5827779557	44.4470421	0.5258291	Musée du patrimoine				museum				
+way	508150370	44.4408881	0.5066428	Château du Rodier				museum				
+relation	74434			Moncrabeau	8	47600	47174					
+node	5337137422	44.0339965	0.3707443	Musée du Vêtement Ancien et de la Grimace				museum				
+way	179650135	44.0687817	0.3581914	Château de Lahitte				museum	759		Route de Cauberotte	
+way	179650174	44.0744574	0.3670264	Château de Pomarède				museum	4651		Route de Nérac	
+way	293215734	44.0338052	0.3669842	Camping Le Mouliat				hotel	407		Route des Menteurs	
+way	308433978	44.0348446	0.3716949	Place du Monument aux Morts				park				
+relation	1739174			Monflanquin	8	47150	47175					
+node	923060381	44.5293361	0.7531915	La Dame du lac				hotel				
+node	4538238206	44.5445070	0.7464245	Château de Roquefère				museum				
+node	5827811625	44.5328075	0.7683014	Musée des Bastides - Centre d'Interprétation				museum				
+node	6198840879	44.5326570	0.7686772	Salle des consul				theatre				
+node	13181069301	44.5314961	0.7669845	La Bastide des Oliviers				hotel				
+relation	148922			Montgaillard-en-Albret	8	47230	47176					
+way	422591145	44.2078258	0.2935083	Château de Montgaillard				museum				
+relation	395963			Monsempron-Libos	8	47500	47179					
+node	1211227720	44.4816724	0.9454896	Cinéma Le Liberty				cinema				
+node	5034802624	44.4826065	0.9451457	Marie et Bruno Lix				bakery				
+relation	148167			Montayral	8	47500	47185					
+way	191229905	44.4566614	0.9777517	Château de Perricard				museum				
+way	191239117	44.4961355	0.9738045	Château de Laduie				museum				
+relation	148168			Montesquieu	8	47130	47186					
+way	498850451	44.2142901	0.4447022	Domaine agroécologique de Barolle				nature_reserve	3124	47130	Avenue Jean de Secondat	
+relation	2753318			Monteton	8	47120	47187					
+node	4595159388	44.6227752	0.2551825	Château de Monteton				museum				
+relation	148925			Montpezat	8	47360	47190					
+way	487790100	44.3485151	0.5215779	Jardin du Château				park				
+relation	74425			Nérac	8	47600	47195					
+node	1872925059	44.1356753	0.3393824	Le Margot				cinema				
+node	1872927004	44.1351575	0.3391920	Délices De Fleurette				bakery	2		Cours Romas	
+node	1874244379	44.1347010	0.3395042	Monteil				bakery	13		Avenue Mondenard	
+node	1875064173	44.1341021	0.3455612	Boulangerie de la Garenne				bakery	33		Avenue Georges Clemenceau	
+node	1875811516	44.1342910	0.3371007	La Panetière				bakery				
+node	1876253782	44.1357449	0.3375186	L'Aurore du Pain				bakery				
+node	5013867029	44.1010404	0.3099768	Les Contes d'Albret				hotel				
+way	175732913	44.1699501	0.2896105	Moulin d'Henri IV				museum	1		Rue du Moulin des Tours	
+way	175733143	44.1543580	0.3239298	Château de Bournac				museum	1166		Route de Bordeaux	
+way	175735378	44.1358135	0.3373250	Hôtel Henry IV				hotel	4		Place du Général Leclerc	
+way	175742000	44.1352565	0.3401950	Château de Nérac				museum	2		Rue Henri IV	
+way	175742191	44.1358040	0.3403085	Église Saint-Nicolas				museum				
+way	175744181	44.1368520	0.3424675	Maison de Sully				museum	7		Rue Sully	
+way	175744285	44.1366615	0.3398490	Mairerie de Nérac				museum				
+way	175744724	44.1360340	0.3418045	La Maison de la Pêche et de l'Eau				museum	3	47600	Rue Séderie	
+way	175745157	44.1331540	0.3413029	Pavillon des Bains du Roy				museum				
+way	175745434	44.1363960	0.3397120	Maison des Conférences				museum				
+way	176789859	44.1351663	0.3335129	Parc Laubenheimer				park				
+way	176819784	44.1283065	0.3431679	Parc de la Garenne				park				
+way	176822512	44.1373131	0.3425324	Jardin du Foulon				park				
+way	177526354	44.1395701	0.3427312	Aquaresort				hotel	8		Rue de Bero Bisto	
+way	398388117	44.1344868	0.3445446	Square du Maréchal de Lattre de Tassigny				park				
+way	398388126	44.1275823	0.3480793	Place des Loriots				park				
+way	558023227	44.1580070	0.3208665	Château de Lagrange-Monrepos				museum				
+way	1476579861	44.1137152	0.3190287	Château de Douazan				museum	1142		Chemin du Château de Douazan	
+relation	3235996			Parranquet	8	47210	47200					
+way	1303698040	44.6527338	0.8103928	Moulin de Mandassagne				hotel				
+relation	148151			Le Passage	8	47520	47201					
+node	9217046722	44.1672064	0.6047227	La Panetiere				bakery		47520		
+node	11104569688	44.1937983	0.6027558	En Vie de Pain				bakery	55 bis	47520	Avenue de la Marne	
+node	11104569690	44.1937019	0.6023795	Marché du Chat d'Oc				market				
+node	11126127879	44.1943584	0.5992700	L'Epi d'Or				bakery	54		Avenue de la Marne	
+node	11128396512	44.1890512	0.6021896	Béatrice et Laurent Faux				bakery				
+node	11289542827	44.1848262	0.6032864	Leyssales - Le Passage Obligé				bakery				
+node	11920174781	44.1634095	0.6003200	Ibis Budget				hotel	116		Allée de la Ténarèze	
+way	65708950	44.1977653	0.6086021	Réserve Naturelle de la Frayère d'Alose				nature_reserve				
+way	220445157	44.1632915	0.6016724	HotelF1				hotel	119		Allée de la Ténarèze	
+way	220445225	44.1632355	0.6026675	Brit Hotel Aquitaine				hotel	1		Centre Routier de Gaussens	
+way	220445227	44.1662090	0.6052985	Best Western				hotel	4		Allée de la Gélise	
+way	220450031	44.1703955	0.6090685	La Mie de Pain				bakery	56		Allée Alice Guy	
+way	1267106566	44.1988390	0.6071549	Parc Paysager des Maisons Éclusières				park				
+relation	2699542			Paulhiac	8	47150	47202					
+way	520471496	44.6139577	0.8344495	Domaine naturiste Laborde				hotel				
+relation	189918			Penne-d'Agenais	8	47140	47203					
+node	5827811624	44.4204889	0.8457346	Musée découverte de la rivière Lot				museum				
+way	170018677	44.3847794	0.8075908	Camping Lac de Ferrié				hotel				
+way	192102519	44.3890075	0.8634710	Château de Noaillac				museum				
+relation	74422			Pompiey	8	47230	47207					
+way	1063040682	44.1844515	0.2308108	Château de Guillery				museum				
+relation	148929			Pont-du-Casse	8	47480	47209					
+node	5109026129	44.2347340	0.6953213	Petit Paradis (CABARET)				theatre				
+way	1120779567	44.2348554	0.6952257	Le Petit Paradis				theatre				
+relation	1990461			Port-Sainte-Marie	8	47130	47210					
+node	9281533120	44.2499596	0.3986225	Le fournil du Cara				bakery	20	47130	Rue Pasteur	
+relation	1721144			Poudenas	8	47170	47211					
+node	5751036224	44.0536559	0.2073643	L'Hoste				hotel				
+relation	8439127	44.0468283	0.2091787	Château de Poudenas				museum	2		Rue du Château	
+relation	148930			Prayssas	8	47360	47213					
+node	7108745685	44.2884321	0.5077764	Halle au Chasselas				theatre				
+relation	2074728			Puch-d'Agenais	8	47160	47214					
+node	5064371762	44.3450668	0.2863582	Musée de la Falotte				museum				
+relation	148934			Pujols	8	47300	47215					
+node	4525010053	44.3859533	0.6890596	Maison du jouet rustique				museum				
+node	8589482178	44.3923897	0.6918106	Maison Guilhem				bakery				
+way	130338016	44.3879740	0.7140595	Campanile				hotel				
+way	130338949	44.3857090	0.6885585	Halle du marché				market				
+way	244676074	44.3935835	0.6856560	Camping Lot et Bastides				hotel	32	47300	Rue de Malbentre	
+relation	2703179			Puymirol	8	47270	47217					
+node	4210091418	44.2045073	0.7904987	Château de Pech-Redon				museum				
+node	5827811626	44.1872067	0.7953930	Musée des Roches Cristallines et des Outils de la Vigne				museum				
+way	424185208	44.1839600	0.7876323	Camping municipal de Puymirol				hotel				
+relation	1770974			Réaup-Lisse	8	47170	47221					
+way	305914013	44.0729851	0.2074923	Camping Naturiste du Lac de Lislebonne				hotel	3224	47170	Route de Mézin	
+relation	2702373			La Réunion	8	47700	47222					
+way	427213583	44.2890708	0.1300458	Château du Sendat				museum	1839		Route du Sendat	
+way	1006494317	44.2703663	0.0844145	La Taillade				hotel	319		Chemin Vert	
+relation	3239121			Rives	8	47210	47223					
+way	439655030	44.6591040	0.7279326	Camping Château de Fonrives				hotel				
+way	837402364	44.6521655	0.7226501	Camping de Bergougne				hotel				
+way	1302211890	44.6435575	0.7443681	Village de vacances de Pesquié				hotel				
+relation	148935			Roquefort	8	47310	47225					
+way	419497480	44.1766070	0.5617034	Boulangerie Patisserie Maxime Rey				bakery	7		Route d'Agen	
+way	552864048	44.1701733	0.5563278	Château de Roquefort				museum				
+relation	2703098			Ruffiac	8	47700	47227					
+way	455040318	44.3740713	0.0464176	Château de Bachac				museum				
+relation	1751502			Saint-Aubin	8	47150	47230					
+way	604993228	44.4660923	0.8233798	Ferme de Monredon				hotel				
+relation	73939			Sainte-Bazeille	8	47180	47233					
+node	5825837307	44.5282591	0.0939985	Musée Archéologique André Larroderie				museum				
+node	12064714048	44.5293037	0.0969538	La Pétrisane				bakery				
+relation	395925			Sainte-Colombe-en-Bruilhois	8	47310	47238					
+node	10289455003	44.1984620	0.5077027	Marie Blachère				bakery				
+relation	1997821			Saint-Étienne-de-Fougères	8	47380	47239					
+node	8348948975	44.4186458	0.5568069	boulangerie				bakery				
+relation	3217593			Saint-Étienne-de-Villeréal	8	47210	47240					
+way	434580346	44.6090852	0.7608718	Camping Les Ormes				hotel				
+relation	395965			Saint-Front-sur-Lémance	8	47500	47242					
+way	1467683851	44.5382679	1.0141650	Château de Bonaguil				museum				
+relation	1292078			Saint-Hilaire-de-Lusignan	8	47450	47246					
+node	2469855178	44.2432572	0.5429842	Camping Le Moulin de Mellet				hotel		47450	Route de Prayssas - D107	
+relation	2981278			Saint-Jean-de-Duras	8	47120	47247					
+node	4513922856	44.6978625	0.3003192	Le Fournil Du Malromé				bakery				
+way	825450490	44.7136510	0.2951556	Simply Canvas Farm				hotel				
+relation	2703192			Saint-Jean-de-Thurac	8	47270	47248					
+node	12663566602	44.1574025	0.7195297	La Poule à Vélo				hotel	645	47270	Route du Canal	
+relation	148945			Saint-Laurent	8	47130	47249					
+way	495011752	44.2316365	0.3974243	Le Moulin de Saint-Laurent				hotel				
+way	1082551734	44.2444934	0.3992155	Stade de Lamothe				stadium				
+relation	407811			Sainte-Livrade-sur-Lot	8	47110	47252					
+node	4405628476	44.3975777	0.5893823	Au fournil des désirs				bakery				
+node	13995851750	44.4008439	0.5984061	Théâtre de verdure				theatre				
+way	130021210	44.3989810	0.5910570	Tour du Roy				museum				
+way	130031066	44.3990625	0.5900640	Boulangerie Patisserie Bironneau				bakery				
+way	130031117	44.3986570	0.5904945	L'Utopie - L'Écran Livradais				cinema				
+way	130032851	44.3982370	0.5900185	Boulangerie Demaneuf				bakery				
+relation	6593286	44.4023785	0.5881748	Esplanade Saint-Martin				park				
+relation	2699647			Sainte-Marthe	8	47430	47253					
+way	458833507	44.4140121	0.1542341	Château de Lanauze				museum				
+relation	2804636			Saint-Maurin	8	47270	47260					
+node	5827811627	44.2079840	0.8927538	Musée de l'Abbaye de Saint-Maurin				museum				
+way	1036282724	44.2087011	0.8926343	Jardin du Château Abbatial				park				
+way	1036294033	44.2071878	0.8915608	Place de l'Église				park				
+relation	2873467			Saint-Pastour	8	47290	47265					
+way	541747870	44.4887517	0.5990119	Château de Saint-Pastour				museum				
+relation	148947			Saint-Pierre-de-Buzet	8	47160	47267					
+way	422015921	44.2535432	0.2741976	Musée de l'École Rurale d'Autrefois				museum	343		Route de Saint-Pierre	
+way	1066957030	44.2792234	0.2762387	Camping du Lac de Damazan				hotel	260	47160	Chemin du Camping	
+relation	1771635			Saint-Pierre-de-Clairac	8	47270	47269					
+node	5745482122	44.1649670	0.7472165	Lou Cornal				hotel			Au Cornal	
+node	8835078928	44.1656408	0.7480763	Lou Cornal				hotel			Au Cornal	
+way	1290967441	44.1817779	0.7617053	Terrain de basket				park				
+relation	1999328			Saint-Quentin-du-Dropt	8	47330	47272					
+way	506797540	44.6801744	0.6052443	Château de Saint-Quentin				museum				
+relation	1970661			Saint-Robert	8	47340	47273					
+node	13231532904	44.2411380	0.7925353	Les tourtières de Nathalie				bakery				
+relation	2981248			Saint-Sernin	8	47120	47278					
+node	471226415	44.7217100	0.2360961	Moulin de Borie Neuve				hotel				
+relation	148956			Saint-Sylvestre-sur-Lot	8	47140	47280					
+way	181279128	44.3979960	0.8210955	Château de Ferrassou				museum				
+way	254540089	44.3966755	0.7868162	Le Sablon				hotel				
+way	442438533	44.3956191	0.8042250	Camping municipal Les berges du Lot				hotel				
+way	609884585	44.4031687	0.8047532	Parc Stelsia				park				
+relation	6662817	44.4033854	0.8044902	Château Le Stelsia				hotel	32	47140	Avenue Georges Robert	
+relation	2700392			Saint-Urcisse	8	47270	47281					
+way	837384269	44.1643994	0.8412736	Camping Espeye				hotel				
+relation	1770762			Saint-Vincent-de-Lamontjoie	8	47310	47282					
+way	1263891359	44.0763569	0.5166498	X’trem Village				hotel				
+relation	148957			Saint-Vite	8	47500	47283					
+way	191375238	44.4691325	0.9158035	Château de Lapoujade				museum				
+way	1110602855	44.4728226	0.9371923	Espace des Droits des Enfants				park				
+relation	2699532			Salles	8	47150	47284					
+way	648148189	44.5516975	0.8834290	Camping des Bastides				hotel			Terres Rouges, 47150 Salles, France	
+relation	113551			Samazan	8	47250	47285					
+node	11047244605	44.4349078	0.1316953	The originals				hotel	181	47250	Rue Gutemberg	
+relation	2718775			La Sauvetat-de-Savères	8	47270	47289					
+node	5827811619	44.2267649	0.7983343	Musée des fibres et textiles				museum				
+relation	148961			Sauveterre-la-Lémance	8	47500	47292					
+node	5827779554	44.5904232	1.0137357	SauveTerre Musée de Préhistoire				museum	51		Rue du Vieux Bourg	
+way	182830841	44.5910497	1.0195904	Château des Rois-ducs				museum				
+way	463317254	44.5904242	1.0137542	SauveTerre Musée de la Préhistoire				museum	51		Rue du Vieux Bourg	
+way	1037130677	44.5898655	1.0484731	Le Moulin du Périé				hotel	2932		Route de Loubejac	
+relation	2981268			Savignac-de-Duras	8	47120	47294					
+node	14040935285	44.7098850	0.1703230	Gîte de la Rastelle				hotel				
+relation	3215150			Sérignac-Péboudou	8	47410	47299					
+way	453516767	44.6155858	0.5171489	Camping de la Vallée de Gardeleau				hotel		47410	Gardeleau	
+relation	148966			Sérignac-sur-Garonne	8	47310	47300					
+node	923961535	44.2131769	0.4884110	Le Prince Noir				hotel	6	47310	Rue de Menjoulan	
+node	3918078112	44.2148105	0.4822493	Aire Naturelle Communale Serignac-sur-Garonne				hotel				
+relation	1771365			Sos	8	47170	47302					
+way	440658559	44.0417559	0.1430905	Promenade du Pitouret				park				
+way	610487948	44.0458410	0.1303313	Église Saint-Barthélemy de Gueyze				museum				
+way	611076880	44.0897455	0.1271290	Château de Saint-Pau				museum				
+relation	2981255			Soumensac	8	47120	47303					
+node	5827616658	44.6901973	0.3275947	Musée des poupées classiques, historiques et folkloriques				museum				
+node	5827616659	44.6901707	0.3276423	Musée de l'Outil Manuel				museum				
+node	5827616660	44.6901402	0.3276369	Musée du fer à repasser				museum				
+relation	2856634			Le Temple-sur-Lot	8	47110	47306					
+way	131734800	44.3953514	0.4931013	Plage de Gazaille				beach				
+way	319529303	44.3797490	0.5238920	La Commanderie				museum				
+way	440024651	44.3949838	0.4928966	Camping de Gazaille				hotel				
+way	442546427	44.3809405	0.5372578	Camping du Bosc				hotel				
+relation	2120339			Thézac	8	47370	47307					
+node	14030948958	44.4297351	1.0144836	Le Fournil				bakery				
+node	14053885933	44.4316942	1.0186085	Château du Trichot				museum				
+relation	1764976			Tombebœuf	8	47380	47309					
+node	7272376437	44.5468122	0.4344581	Chêne de Tombeboeuf				museum				
+relation	74416			Tonneins	8	47400	47310					
+node	1074080309	44.3922041	0.3074581	Théâtre de Verdure				theatre				
+node	5039422446	44.3881215	0.3094698	Hôtel Quai 36				hotel				
+way	124391105	44.3908978	0.3115886	Le Rex				cinema				
+relation	2120359			Tournon-d'Agenais	8	47370	47312					
+way	517463746	44.4059583	0.9984617	Domaine de Ullule				hotel				
+relation	148980			Trentels	8	47140	47315					
+way	558334657	44.4334095	0.8884547	Château de Lustrac				museum				
+way	558334711	44.4515133	0.8253917	Château de Laval				museum				
+way	604989535	44.4330329	0.8828946	Camping Hameau de Lustrac				hotel				
+relation	3210457			Verteuil-d'Agenais	8	47260	47317					
+way	547954276	44.4654109	0.4282322	Château de Roquepiquet				museum				
+way	558910350	44.4646453	0.4152279	Château de Verteuil				museum				
+relation	74420			Vianne	8	47230	47318					
+node	9735450460	44.1969014	0.3208418	La Tradition du Pain				bakery				
+way	180974081	44.1958991	0.3148234	Musée du Verre				museum	28		Avenue de la Verrerie	
+way	180976640	44.1962240	0.3184929	Jardin Jean Moulin				park				
+relation	2981262			Villeneuve-de-Duras	8	47120	47321					
+node	1560607883	44.7400430	0.2364628	Boulangerie Patisserie				bakery				
+node	11880959369	44.7447169	0.2237239	Domaine Grand Mayne				wine_shop		47120		
+relation	148985			Villeneuve-sur-Lot	8	47300	47323					
+node	1672123776	44.4045951	0.6983358	Maison Guilhem				bakery				
+node	1674881208	44.4052522	0.7027741	Brossier  Chez Yves et Francine				bakery				
+node	1674913435	44.4021977	0.7030585	La Résidence				hotel				
+node	2096588232	44.4044879	0.6961245	Philippe				bakery				
+node	2096588250	44.4086823	0.7071109	Le Club				nightclub				
+node	2096711102	44.4088435	0.7040023	Grand Écran Cyrano				cinema	9		Boulevard de la Marine	
+node	4412206417	44.4074970	0.7430160	Ibis				hotel				
+node	4464560175	44.4015831	0.6999384	Au Grand Panetier				bakery				
+node	4851305856	44.4062951	0.7104318	Le France **				hotel				
+node	5062658145	44.4081650	0.7360543	Marie Blachère				bakery				
+node	5827821437	44.4191810	0.7221916	Musée archéologique d'Eysses				museum				
+node	5852162212	44.3977038	0.7075654	A La Fleur de Blé				bakery				
+node	7248726608	44.4052683	0.6910459	Marie Blachère				bakery				
+node	7691901717	44.4233369	0.7001477	Moulin de Madame				hotel				
+node	7796529872	44.4029934	0.7045455	Boulangerie Audebert				bakery	12		Avenue du Maréchal Leclerc	
+node	12096764116	44.4072414	0.7082111	Les semeurs de pain				bakery	59	47300	Rue de la Fraternité	
+way	119361020	44.4058978	0.7106387	Place de l'Égalité				park				
+way	119646088	44.4229825	0.7224960	Théâtre Roger Louret				theatre				
+way	119646624	44.4197280	0.7212180	Tour romaine d'Eysses				museum				
+way	119671942	44.4093345	0.7063450	Théâtre Georges Leygues				theatre				
+way	119672087	44.4046025	0.7081385	Musée de Gajac				museum	2	47300	Rue des Jardins	
+way	119680112	44.4076135	0.7074955	La Mie Câline				bakery				
+way	119790454	44.4189910	0.6939905	Château de Lamothe				museum				
+way	119790552	44.3801400	0.7312575	Château de la Sylvestrie				museum				
+way	119797837	44.3951545	0.7352030	Château de Monrepos				museum				
+way	119804780	44.4076807	0.7101209	Parc Saint-Cyr				park				
+way	439813589	44.4043620	0.7038434	Marché de La Place d'Aquitaine				market				
+way	449204439	44.4004623	0.7035649	Parc François Mitterrand				park				
+way	559015208	44.4193959	0.7228352	Site antique d'Eysses				museum				
+way	589491844	44.3701952	0.7644595	Espace Nature et Loisirs de Lascrozes				park				
+way	605799880	44.4004245	0.7650290	Base municipale de Rogé				park				
+way	740018604	44.4078165	0.7028905	La Cale				theatre				
+way	1094897481	44.4197635	0.7215429	Site antique d'Eysses				museum				
+way	1460591224	44.4101310	0.7038475	Square du Souvenir				park				
+way	1460591226	44.4131493	0.7552088	Square Émile Félicien Sarvisse				park				
+way	1460591227	44.4088390	0.7226134	Jardin Louis Guiral				park				
+way	1572496055	44.4104152	0.6962607	Square Antonio Machado				park				
+relation	1997721			Villeréal	8	47210	47324					
+node	3676864883	44.6367479	0.7424290	Moulin de Bidou				bakery				
+node	5148367146	44.6360215	0.7402154	Banette				bakery				
+node	10914814765	44.6367356	0.7443291	La Table de l'Europe				hotel				
+way	336707417	44.6372815	0.7443979	Église Notre-Dame				museum				
+relation	148986			Villeton	8	47400	47325					
+way	65714388	44.3812969	0.2803815	Réserve naturelle de l'étang de la Mazière				nature_reserve				
+way	429797170	44.3642227	0.2722288	Musée de la mémoire paysanne				museum				
+relation	113546			Virazeil	8	47200	47326					
+way	254014657	44.5035240	0.2503200	Château				museum				
+relation	148988			Xaintrailles	8	47230	47327					
+node	5072890104	44.1973981	0.2644547	Musée de l'Abeille				museum				
+way	1062194390	44.2077141	0.2560742	Château de Xaintrailles				museum				

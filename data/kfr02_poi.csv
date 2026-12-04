@@ -1,0 +1,762 @@
+@type	@id	@lat	@lon	name	admin_level	postal_code	ref:INSEE	amenity	addr:housenumber	addr:postcode	addr:street	addr:place
+relation	1835596			Agnicourt-et-Séchelles	8	02340	02004					
+way	334171509	49.7163690	3.9543210	Église Saint-Médard				museum				
+relation	149331			Aisonville-et-Bernoville	8	02110	02006					
+way	125363715	49.9308150	3.5075750	Château de Bernoville				museum				
+relation	2952928			Aizelles	8	02820	02007					
+way	212340440	49.4911884	3.8083878	Le Moulin				hotel				
+relation	149332			Alaincourt	8	02240	02009					
+node	5794423640	49.7662633	3.3751550	La maison de Marie-Jeanne				museum	39	02240	Rue du Général de Gaulle	
+relation	406470			Ambleny	8	02290	02011					
+node	5303101248	49.3801674	3.1897339	Boulangerie Pâtisserie Dhoury				bakery	24		Rue du Pont Cheminet	
+relation	9430361	49.3806996	3.1836952	Donjon d'Ambleny				museum				
+relation	9067609			Anizy-le-Grand	8	02320	02018					
+node	2117621887	49.5052136	3.4511381	Boulangerie Dutrieux				bakery	4		Rue Jean Jaurès	
+node	8835641917	49.5049620	3.4527019	Boulangerie Les Délices d'Anizy				bakery	6		Rue Notre-Dame	
+relation	149342			Any-Martin-Rieux	8	02500	02020					
+relation	8478409	49.8880873	4.2462288	Réserve naturelle des prairies humides de la ferme du Moulin Fontaine				nature_reserve				
+relation	406830			Arcy-Sainte-Restitue	8	02130	02022					
+node	5422661530	49.2648554	3.5039279	Ancien château de Branges				museum				
+relation	2947221			Armentières-sur-Ourcq	8	02210	02023					
+relation	3925285	49.1856305	3.3826345	Château d'Armentières				museum				
+relation	406831			Arrancy	8	02860	02024					
+node	1696573057	49.4924316	3.7572956	Château d'Arrancy				museum				
+node	4494588672	49.4997727	3.7601880	Ancien château d'Arranceau				museum				
+relation	406872			Athies-sous-Laon	8	02840	02028					
+node	2053221657	49.5736609	3.6824275	Artisan Boulanger Maison Quennelle				bakery	23		Rue des Écoles	
+node	4194774373	49.5782766	3.6870095	Boulangerie Santerre A&J				bakery	59		Rue de Liesse	
+relation	149346			Aubenton	8	02500	02031					
+node	4264208117	49.8368580	4.2044923	Musée Jean Mermoz				museum				
+node	4264208148	49.8359412	4.2031781	Elodie Dumay - Artisan Boulanger				bakery	9		Rue Jean Mermoz	
+way	380808772	49.8362305	4.2051765	Manoir				museum				
+relation	149347			Audigny	8	02120	02035					
+way	473622473	49.8743353	3.6579577	Château de l'Étang				museum		02120		
+relation	149348			Aulnois-sous-Laon	8	02000	02037					
+node	2038239742	49.6126364	3.6041100	Ancien château féodal				museum				
+way	175146704	49.6141329	3.6018074	Place Publique				park				
+relation	149365			Autreville	8	02300	02041					
+way	132024003	49.5945855	3.2311825	L'autrement				theatre	31	02300	Rue de la République	
+relation	149368			Bancigny	8	02140	02044					
+way	145988835	49.8008794	4.0333029	Église Saint-Nicolas				museum				
+relation	5811915			Vallées en Champagne	8	02330	02053					
+node	9037425126	48.9864853	3.6138693	Auberge de l'Omois				hotel	1	02330	Grande Rue	
+relation	149377			Beaurevoir	8	02110	02057					
+way	373402577	49.9925980	3.3018284	Tour Jeanne d'Arc				museum				
+relation	410266			Beaurieux	8	02160	02058					
+node	2271588396	49.3886924	3.7367078	La Pétrie de Beaurieux				bakery	8 bis		Rue Marquette	
+relation	150337			Beautor	8	02800	02059					
+node	12532118598	49.6620139	3.3480297	Sophie Lebreuilly				bakery	4	02800	Rue de Liez	
+node	13834791179	49.6615686	3.3483509	Square Jean Moulin				park				
+way	1514455501	49.6586104	3.3317260	Square Henri Lefèvre				park				
+relation	74173			Belleau	8	02400	02062					
+node	4407223791	49.0854954	3.2909701	Musée de la Mémoire de Belleau				museum				
+node	6316441991	49.0855219	3.2901096	Fontaine du Bouledogue				museum				
+relation	73982			Belleu	8	02200	02064					
+node	2309688314	49.3711076	3.3302727	Boulangerie Panis				bakery	41		Avenue de Château-Thierry	
+node	4666372623	49.3585627	3.3371527	Boulangerie Pâtisserie Sarazin				bakery	19		Rue Joliot Curie	
+way	223769889	49.3562885	3.3244240	Fief des Tournelles				museum				
+relation	150374			Bellicourt	8	02420	02065					
+node	3583508794	49.9511686	3.2361645	Touage de Riqueval				museum				
+relation	150375			Benay	8	02440	02066					
+node	10579295931	49.7605836	3.3121573	BLACK TIGER AIRSOFT				park				
+relation	2951128			Berny-Rivière	8	02290	02071					
+way	549221772	49.4043458	3.1341683	La Croix de Vieux Pont				hotel	8	02290	Rue de la Fabrique	
+relation	410422			Berry-au-Bac	8	02190	02073					
+node	2772488699	49.4058215	3.8959952	Hôtel des Nations				hotel				
+node	8835617227	49.4013560	3.9003052	Boulangerie Langlet				bakery	6		Avenue du Général de Gaulle	
+relation	150416			Besny-et-Loizy	8	02870	02080					
+way	193664434	49.5988141	3.5804238	Place de la Croix Verte				park				
+relation	2950484			Blérancourt	8	02300	02093					
+node	3724947693	49.5152080	3.1517933	Ancien château de Blérancourt				museum				
+node	3724947921	49.5165522	3.1514288	Boulangerie Frein				bakery	14		Place de l'Hôtel de Ville	
+node	3724972649	49.5176668	3.1530757	Musée franco-américain du château de Blérancourt				museum				
+node	3724972705	49.5178825	3.1543843	Château de Blérancourt				museum				
+relation	150423			Bohain-en-Vermandois	8	02110	02095					
+node	7831646897	49.9839501	3.4558493	Cinéma Louis Jouvet				cinema				
+relation	410437			Bois-lès-Pargny	8	02270	02096					
+node	3006849418	49.7510141	3.6545467	Menhir dit Le Verziau de Gargantua				museum				
+relation	1530644			Bosmont-sur-Serre	8	02250	02101					
+way	237010895	49.7274776	3.8605012	Château de Chambly				museum				
+relation	2953357			Bouconville-Vauclair	8	02860	02102					
+way	206360423	49.4530172	3.7459784	Ancienne abbaye de Vauclair				park				
+way	209173886	49.4410060	3.7378913	Monument des Marie-Louise				museum				
+relation	150546			Boué	8	02450	02103					
+node	3084311537	50.0099175	3.7086425	Aire Naturelle Boué				hotel				
+node	13238559772	50.0113259	3.6963807	Aux Gourmandises d'Alex				bakery	13		Rue de la Gare	
+relation	969268			Bourg-et-Comin	8	02160	02106					
+way	713363932	49.3985113	3.6611708	Camping La Pointe				hotel				
+relation	153020			La Bouteille	8	02140	02109					
+way	403677370	49.8595937	3.9741567	Église Notre-Dame				museum				
+relation	411970			Braine	8	02220	02110					
+node	8835629620	49.3409799	3.5304455	La Valse des Pains				bakery	9		Rue Martroy	
+node	8835629621	49.3410949	3.5317867	Maison Léau				bakery	26		Place Charles de Gaulle	
+node	13247227427	49.3411809	3.5308113	Deb's Cakes				bakery	15		Rue Martroy	
+node	13698535408	49.3320596	3.5421061	Château du Bas				museum				
+relation	74164			Brécy	8	02210	02119					
+way	337372880	49.1544755	3.4250975	Château du Buisson				museum				
+relation	150579			Brissy-Hamégicourt	8	02240	02124					
+node	12208641760	49.7471959	3.3826046	La Forge de Désiré Dequin				museum				
+relation	150394			Brunehamel	8	02360	02126					
+node	11035595258	49.7682556	4.1808578	Boulangerie Ponsinet				bakery	22		Rue Principale	
+relation	2952103			Bruyères-sur-Fère	8	02130	02127					
+node	5425520729	49.2045641	3.4358159	Ancien chateau de Givray				museum				
+relation	151074			Bruyères-et-Montbérault	8	02860	02128					
+node	3084344949	49.5250044	3.6608337	Aire Naturelle Bruyères et Montbérault				hotel				
+way	190433773	49.5252481	3.6612710	Place du Jeu de Paume				park				
+way	190435296	49.5248311	3.6647170	Place Marcy				park				
+relation	73986			Bucy-le-Long	8	02880	02131					
+node	8835654619	49.3904542	3.3941939	Boulangerie Aux Délices de Camille				bakery	1		Rue du Général de Gaulle	
+way	243741003	49.3903404	3.3956731	Place du 29 Août 1944				park				
+way	353625271	49.3894035	3.4028121	Tour Flagella				museum				
+relation	151083			Burelles	8	02140	02136					
+node	1618156649	49.7817423	3.8979335	Gîte				hotel				
+way	152789839	49.7821797	3.8959389	Église Saint-Martin				museum				
+relation	153023			La Capelle	8	02260	02141					
+node	5878343025	49.9753013	3.9169891	La Capelloise				bakery	80		Avenue du Général de Gaulle	
+node	12542230115	49.9756935	3.9165611	Pâtisserie Fourrez				bakery	83		Avenue du Général de Gaulle	
+relation	150531			Caulaincourt	8	02490	02144					
+way	397674168	49.8641900	3.1084544	Château de Caulaincourt				museum				
+relation	151091			Cerny-lès-Bucy	8	02870	02151					
+way	187182247	49.5789315	3.5466280	Ancien donjon				museum				
+relation	9134694			Cessières-Suzy	8	02320	02153					
+way	129357921	49.5476648	3.4725403	Étangs du Moulin				hotel		02320		
+relation	412133			Chacrise	8	02200	02154					
+way	550111073	49.3027294	3.3813888	Château de Villeblain				museum				
+relation	151101			Chalandry	8	02270	02156					
+node	5425520725	49.6780270	3.6505857	Ancien chateau				museum				
+way	298449117	49.6797946	3.6434027	stade				park				
+relation	359949			Chambry	8	02000	02157					
+node	7245274883	49.5858992	3.6511391	Boulangerie Ange				bakery			Rue Jean Jaurès	
+node	13245424570	49.5846365	3.6529574	Marie Blachère				bakery			Rue Montesquieu	
+relation	151103			Chamouille	8	02860	02158					
+node	6519231958	49.4721400	3.6650938	Boulangerie Pâtisserie Christian Lambert				bakery				
+relation	2952988			Charly-sur-Marne	8	02310	02163					
+node	13112727806	48.9766794	3.2845197	La Cave à pains				bakery	75		Rue Émile Morlot	
+way	807625040	48.9712962	3.2875865	Espace Fitness en Bord de Marne				park				
+relation	74171			Château-Thierry	8	02400	02168					
+node	1307674842	49.0428538	3.4038028	La Fournée des Fables				bakery	22	02400	Rue Carnot	
+node	1307674847	49.0412983	3.4044582	La Fontaine des Pains				bakery		02400	Rue Carnot	
+node	1307716679	49.0554986	3.3995168	Best Western Hôtel Île de France				hotel	3	02400	Quai Amédée Couesnon	
+node	1307798275	49.0410927	3.4004851	Le Caligo				theatre				
+node	1307813757	49.0409373	3.3991688	Compagnie Théâtrale l'Atlante				theatre	53	02400	Rue Paul Doucet	
+node	1436799529	49.0619140	3.3950781	Hôtel Campanile				hotel	139	02400	Avenue de Soissons	
+node	5189619785	49.0459811	3.4037468	Le Jardin des Fables				hotel	10		Rue du Château	
+node	5425520722	49.0467530	3.4000104	Maison de Jean de la Fontaine				museum	12	02400	Rue Jean de La Fontaine	
+node	7015084916	49.0442270	3.3936841	Boulangerie Au Four à Bois				bakery	69		Rue Saint-Martin	
+node	9792926672	49.0448894	3.4027976	Boulangerie Bel Air				bakery	9		Rue du Général de Gaulle	
+node	9848701378	49.0342169	3.3910021	Marie Blachère				bakery		02400	Rue de la Plaine	
+node	11047610483	49.0617491	3.3931615	La Fournée Castelle				bakery				
+node	13041518744	49.0363229	3.3818167	Boulangerie Ange				bakery				
+node	13238602389	49.0458762	3.3987656	Boulangerie des 4 Vents				bakery	18		Avenue de Soissons	
+node	13242892388	49.0373585	3.3937267	Marie Blachère				bakery			Rue de Champunant	
+node	14054965571	49.0413722	3.3716595	Centre des visiteurs				museum		02400	Route du monument	
+way	58109869	49.0472778	3.4033101	Les remparts du Chateau				museum				
+way	115105814	49.0414205	3.3970253	Parc Saint-Joseph				park				
+way	115105819	49.0409476	3.3994834	La Biscuiterie				music_venue				
+way	159767932	49.0461138	3.4031698	Cinéma Théâtre				cinema				
+way	159768324	49.0554908	3.3995576	Best Western				hotel	60	02400	Rue Léon Lhermitte	
+way	159768855	49.0455733	3.4020779	Marché couvert				market	4		Place de l'Hôtel de Ville	
+way	159768912	49.0470442	3.4032861	Casteloscope				museum				
+way	159768959	49.0403493	3.3883434	Kyriad Direct Château-Thierry Centre				hotel	50	02400	Avenue d'Essômes	
+way	159776329	49.0460096	3.4044990	Hôtel Dieu				museum				
+way	159776407	49.0388633	3.4091919	Le Wilson				hotel				
+way	159777778	49.0419452	3.3716391	Monument américain de Château-Thierry 1914-1918				museum				
+way	159777908	49.0344458	3.3897103	La Fontaine à Bière				wine_shop	1	02400	Avenue Gustave Eiffel	
+way	164752391	49.0459525	3.4070114	Les Petits Prés				park				
+way	301808294	49.0430559	3.3959781	Square du Docteur Maurice Brunat				park				
+way	1069690105	49.0475089	3.4063502	Jardin Jean Minard				park				
+way	1069710368	49.0471503	3.4033327	Parc du château				park				
+way	1083464530	49.0406809	3.4081732	Jardin public Pierre Sémard				park				
+way	1086012590	49.0472255	3.4017515	Village de l'An Mil				park				
+relation	151112			Chauny	8	02300	02173					
+node	497684326	49.6120002	3.2196357	Boulangerie Patisserie Fournet				bakery	14		Place du Marché Couvert	
+node	6993165428	49.6072571	3.2223176	Boulangerie du Nord				bakery	134		Rue de la Chaussée	
+node	8820979598	49.6155927	3.2169593	Musée municipal				museum				
+node	12121030647	49.6156034	3.2186677	La Pétrie				bakery	11		Place de l'Hôtel de Ville	
+way	38346379	49.6174836	3.2187079	Parc des Promenades				park				
+way	38700947	49.6241455	3.2204137	Parc du Forum				park				
+way	40816518	49.6144587	3.2203056	Square Foch				park				
+way	120346294	49.6128607	3.2202658	Douveur et Tradition				bakery	61	02300	Rue de la République	
+way	120346341	49.6122518	3.2202977	Marché Couvert				market				
+way	120346393	49.6126670	3.2203513	Marché aux poissons				market				
+way	120357422	49.6168060	3.2274335	Le Picardie				hotel				
+way	120372138	49.6231590	3.2197865	Cinéma Lumières				cinema				Place Yves Brinon
+way	120566634	49.6076710	3.2217935	O'Bout'Choux				bakery	114	02300	Rue de la Chaussée	
+relation	151115			Chavignon	8	02000	02174					
+node	2155914030	49.4793711	3.5334427	Atelier de l'abeille de Chavignon				museum				
+relation	2953347			Chermizy-Ailles	8	02860	02178					
+relation	8297207	49.4567277	3.6974835	Réserve naturelle des Coteaux du Chemin des Dames				nature_reserve				
+relation	1740406			Chézy-sur-Marne	8	02570	02186					
+node	9889109018	48.9884183	3.3661718	Boulangerie La Guernouille				bakery	4		Grande Rue	
+relation	74175			Chierry	8	02400	02187					
+way	934340794	49.0400419	3.4230590	Parc Bellevue				park				
+relation	413138			Cœuvres-et-Valsery	8	02600	02201					
+node	5425520220	49.3376461	3.1544468	Château de Coeuvres				museum				
+relation	2743135			Condé-en-Brie	8	02330	02209					
+node	6019585260	49.0048672	3.5571131	Boulangerie La Pétrie				bakery	2		Rue de la Gare	
+node	7602788561	49.0055968	3.5590202	Château de Condé				park	4	02330	Rue du Château	
+way	460092881	49.0060036	3.5591085	Château de Condé				museum				
+way	460093339	49.0044163	3.5627565	Halles				market				
+relation	152234			Condren	8	02700	02212					
+node	13245219684	49.6451094	3.2678874	Marie Blachère				bakery	63		Route de Chauny	
+relation	2953076			Corbeny	8	02820	02215					
+node	2349662897	49.4624688	3.8233099	Hôtel du Chemin des Dames				hotel	4	02820	Rue Pierre Curtil	
+way	363515515	49.4644700	3.8213175	Boulangerie Picards				bakery	17		Rue de Laon	
+relation	402695			Coucy-le-Château-Auffrique	8	02380	02217					
+node	1716656744	49.5213683	3.3251471	Hôtel Belle Vue				hotel				
+node	4804131686	49.5193067	3.3150056	Boulangerie Maison Lenoir				bakery	8		Avenue d'Altenkessel	
+way	298324435	49.5282869	3.3052508	Plate-forme de la pièce allemande «Langer Max» de la 1ère guerre mondiale				museum				
+way	620991611	49.5218418	3.3186897	Château de Coucy				museum				
+relation	415675			Coucy-lès-Eppes	8	02840	02218					
+way	147351467	49.5538730	3.7738440	La Singerie				nightclub				
+relation	1775913			Coulonges-Cohan	8	02130	02220					
+way	462369363	49.2011835	3.6344573	Auberge de la roue fleurie				hotel	8	02130	Rue de la Fontaine Terrière	
+way	462387072	49.2016458	3.6387634	Château de Rognac				museum				
+relation	969479			Courcelles-sur-Vesle	8	02220	02224					
+way	490257196	49.3378630	3.5696049	Château de Courcelles				museum	8	02220	Rue du Château	
+relation	152241			Couvrelles	8	02220	02230					
+way	449574662	49.3396355	3.4906667	Château de Couvrelles				museum				
+relation	1248073			Coyolles	8	02600	02232					
+node	5426385221	49.2342067	3.0434704	Manoir de Coyolles				museum				
+relation	415676			Cramaille	8	02130	02233					
+node	5426384620	49.2290187	3.4520164	Ruines du Château de Cramaille				museum				
+relation	969359			Crécy-sur-Serre	8	02270	02237					
+node	3031047013	49.6957602	3.6259122	La Boulangerie de Crécy				bakery	35		Rue des Telliers	
+relation	152247			Crépy	8	02870	02238					
+way	183198158	49.6038417	3.5113956	Place Henri Defente				park				
+way	183198159	49.6056616	3.5108705	Place Saint-Pierre				park				
+relation	19554559	49.6228328	3.5063831	Site du « Pariser Kannonen » allemand à Crépy (Première Guerre mondiale)				museum				
+relation	74035			Crouy	8	02880	02243					
+node	8835655118	49.4027683	3.3601699	Boulangerie Coelho				bakery	18		Rue du Département de l'Ain	
+node	8835655318	49.4013819	3.3566352	Au Délice Picard				bakery	15		Avenue du Général Patton	
+way	191075704	49.3974400	3.3561530	Formule1				hotel				
+relation	152250			Cuiry-lès-Iviers	8	02360	02251					
+way	328183060	49.7611384	4.1096398	Église Saint-Martin				museum				
+relation	152297			Dohis	8	02360	02265					
+way	406636582	49.7626355	4.1403570	Église de la Nativité-de-la-Sainte-Vierge				museum				
+relation	416185			Droizy	8	02210	02272					
+way	550238457	49.2768653	3.3942357	Donjon de Droizy				museum				
+relation	152303			Englancourt	8	02260	02276					
+way	478455504	49.9241128	3.8107260	Château de la Plesnoye				museum				
+relation	74167			Épieds	8	02400	02280					
+way	160737774	49.1181056	3.4331748	Château et ferme de Moucheton				museum				
+relation	152309			Esquéhéries	8	02170	02286					
+node	13238571253	49.9865051	3.7448623	Aux gourmandizes d'Esquéhéries				bakery	16		Rue de Verdun	
+relation	152310			Essigny-le-Grand	8	02690	02287					
+way	125517382	49.7765315	3.2771840	Boulangerie Quentin et Émeline				bakery	8	02690	Rue de Flandre	
+way	183781804	49.7817931	3.2775695	Aire de Jeux				park				
+way	183782071	49.7724914	3.2799524	Stade				park				
+relation	152311			Essigny-le-Petit	8	02100	02288					
+way	206794416	49.9023463	3.3668537	Terrain de loisirs				park				
+relation	74315			Essômes-sur-Marne	8	02400	02290					
+node	7892867086	49.0300992	3.3754267	Boulangerie Pâtisserie L'Atelier des Gourmands				bakery	16		Avenue du Général de Gaulle	
+node	9431715446	49.0351916	3.3807465	Hôtel Ibis Château-Thierry				hotel	50	02400	Avenue du Général de Gaulle	
+way	718416869	49.0276650	3.3669567	Parc des Bleuets				park			Résidence des Bleuets	
+way	1022655380	49.0347973	3.3806152	Ibis Budget Château-Thierry				hotel	60	02400	Avenue du Général de Gaulle	
+relation	152314			Étréaupont	8	02580	02295					
+node	9096854155	49.8997823	3.9133416	Aux Petits Pains et Pâtisseries				bakery	23		Rue Le Monvinage	
+node	9549633507	49.9056262	3.9140523	Hôtel le clos du Montvinage				hotel	8	02580	Rue Albert Ledant	
+way	177804599	49.9076756	3.9197466	Le Val d'Oise				hotel				
+relation	152741			Fayet	8	02100	02303					
+node	12914006463	49.8679830	3.2507284	Boulangerie Patisserie Dujardin				bakery	2		Rue de Saint-Quentin	
+node	12927629727	49.8599762	3.2588094	Brit Hotel Essentiel				hotel	9		Rue de la Petite Vallée	
+relation	153024			La Fère	8	02800	02304					
+node	3932349046	49.6623837	3.3653059	Au Pain d'Antan				bakery	23		Place Paul Doumer	
+node	3933754194	49.6610424	3.3669637	La Pétrié				bakery	46		Rue de la République	
+node	4200402074	49.6618629	3.3677694	Musée Jeanne d'Aboville				museum				
+way	41290388	49.6626667	3.3705906	L'Esplanade				park				
+way	41337279	49.6589535	3.3715437	Les Promenades				park				
+way	84370616	49.6634995	3.3662411	Château de la Fère				museum				
+way	390236781	49.6661661	3.3623879	Le Marais de la Fontaine				hotel				
+relation	2956632			Fère-en-Tardenois	8	02130	02305					
+node	3058116406	49.1994855	3.5162292	Boulangerie Kasprzak				bakery	22		Rue Carnot	
+node	3526108444	49.1992610	3.5171404	Boulangerie Maison Cackowski				bakery	37		Rue Carnot	
+node	3528334646	49.2002170	3.5142368	Boulangerie Loiselle				bakery	6		Rue du Marché	
+node	4755869183	49.2217863	3.5336445	Château de Fère				hotel				
+way	255224597	49.2221573	3.5321293	Ruins du Château de Fère-en-Tardenois				museum				
+way	803745286	49.2092094	3.5169875	Les Bruyères				hotel				
+relation	2955237			La Ferté-Milon	8	02460	02307					
+node	616700355	49.1748855	3.1277272	Jean Racine				cinema				
+node	1742768360	49.1757297	3.1261874	Statue de Racine				museum				
+node	2296004925	49.1744710	3.1251229	Château				museum				
+node	3264112865	49.1803882	3.1244434	Musée régional du machinisme agricole				museum				
+node	7892867087	49.1755863	3.1260877	Aux Délices de Palomy				bakery	5		Rue du Marché au Blé	
+way	1311340826	49.1751808	3.1269276	Musée Jean Racine				museum	2	02460	Rue des Bouchers	
+relation	152744			Festieux	8	02840	02309					
+way	158030483	49.5204735	3.7535725	Square René Courtois				park				
+relation	3603398	49.5193469	3.7535378	Château de Festieux				museum				
+relation	152749			Flavigny-le-Grand-et-Beaurain	8	02120	02313					
+way	398009573	49.8884375	3.6654864	Église Saint-Médard				museum				
+relation	2952303			Flavy-le-Martel	8	02520	02315					
+node	3737977179	49.7131149	3.1957353	Boulangerie Thuillier Laurent				bakery	34		Rue André Brûlé	
+relation	152753			Fontaine-lès-Vervins	8	02140	02321					
+node	5426384613	49.8283287	3.8721228	Ancien château de Cambron				museum				
+relation	152765			Fresnoy-le-Grand	8	02230	02334					
+node	6019530409	49.9486620	3.4169520	Fournil Ophélie & Thibaut				bakery	16	02230	Place Vatin	
+node	6433601440	49.9494968	3.4111063	La maison du textile				museum				
+node	7021248673	49.9466451	3.4140853	Du pain à table				bakery	6	02230	Place du Général de Gaulle	
+way	388252371	49.9667989	3.4346015	Ensemble J. Saltiel				park				
+relation	152966			Gauchy	8	02430	02340					
+node	12914105743	49.8300913	3.2803522	Atout Pains				bakery	15		Rue Pierre Sémard	
+way	125229001	49.8193775	3.2961895	Hôtel balladins				hotel				
+way	360764454	49.8320173	3.2914631	Parc Jean Bouin				park				
+way	360764481	49.8248036	3.2924907	Parc du Millénaire				park				
+way	1314013464	49.8261619	3.2685399	Parc Jean Rigollot				park				
+way	1519724170	49.8205825	3.2737429	Parc Saint-Just				park				
+relation	152994			Gronard	8	02140	02357					
+way	447806214	49.7925362	3.8835137	Église Saint-Théodulphe				museum				
+relation	9086758			Villeneuve-sur-Aisne	8	02190	02360					
+node	2381775538	49.4340452	3.9682277	Boulangerie Le Grain de Blé				bakery	12		Rue Franklin Roosevelt	
+way	174512248	49.4315612	3.9704255	Camping Au Bord de l'Aisne				hotel				
+way	276186083	49.4377971	3.9645509	Place du marché				market				
+relation	152998			Guise	8	02120	02361					
+node	1418418104	49.9045566	3.6252747	Familistère Godin				museum				
+node	3935766686	49.8993069	3.6271145	Pâtisserie JF Saison				bakery	198		Rue Camille Desmoulins	
+node	3935766720	49.8995144	3.6271413	Boulangerie des Deux Communes				bakery	209		Rue Camille Desmoulins	
+node	3935997098	49.9004069	3.6312800	Le Fournil du Donjon				bakery	156		Rue des Docteurs de Villiers	
+node	5573358461	49.9038032	3.6257839	Théâtre de Guise				theatre				
+node	5761205895	49.9018241	3.6265374	Boulangerie Le Moulin de Guise				bakery	44		Rue André Godin	
+node	9011408524	49.9041782	3.6261454	Familistère de Guise				museum				
+node	11143069071	49.8949838	3.6267953	Axe vert de la Thiérache				museum				
+node	13247486729	49.8991615	3.6278971	L'Essentiel de Mahoudeaux				bakery	42		Rue Alfred Chollet	
+way	259031584	49.8969897	3.6239549	Donjon du château de Guise				museum				
+way	264390198	49.8957415	3.6341482	Camping de la Vallée de l'Oise				park	33	02120	Impasse du Camping	
+way	390417731	49.8995525	3.6251758	Square des Minimes				park				
+way	1210304004	49.8996992	3.6256231	Square des Minimes				park				
+relation	969552			Haramont	8	02600	02368					
+node	2600971687	49.2716438	3.0357230	Ancien prieuré de Longpré				museum				
+node	5429208915	49.2745067	3.0475862	Manoir des Fossés				museum				
+relation	153005			Harcigny	8	02140	02369					
+way	336725651	49.7964431	3.9815593	Église Saint-Martin				museum				
+relation	153007			Hary	8	02140	02373					
+way	407869015	49.7852412	3.9245179	Église Saint-Corneille-et-Saint-Cyprien				museum				
+relation	150399			Hirson	8	02500	02381					
+node	4238047108	49.9259452	4.0764613	Boulangerie Fleury				bakery	46		Rue du 8 Mai 1945	
+node	4239502332	49.9246971	4.0796489	Le Four à Bois				bakery	11		Place Pasteur	
+node	4239502337	49.9260179	4.0792224	Musée Alfred Desmasure				museum				
+node	4243101871	49.9233760	4.0848294	Boulangerie Lou				bakery	2		Place Rousseau	
+node	4243513481	49.9203542	4.0842547	Boulangerie Fleury				bakery	73		Rue Charles de Gaulle	
+node	4243513800	49.9200399	4.0841313	Sonhir				cinema				
+node	10756759289	49.9099015	4.0915397	Marie Blachère				bakery			Avenue de Verdun	
+way	332614098	49.9269862	4.0817578	Square Saint-Nazaire				park				
+way	424540463	49.9230041	4.0787087	Parc Konigsee				park				
+way	424540486	49.9235055	4.0781170	Parc Konigsee				park				
+way	751566310	49.9185288	4.0828000	Square Goerges Salaun				park		02500	Ruelle de la Haie	
+way	981930403	49.9430638	4.0898832	Domaine de Blangy				hotel				
+relation	2947054			Holnon	8	02760	02382					
+node	5614980553	49.8625668	3.2205025	Pot d'Etain				hotel	5		Route Nationale	
+relation	153011			Homblières	8	02720	02383					
+way	102214252	49.8465890	3.3495203	Le Colvert				hotel				
+relation	153013			Houry	8	02140	02384					
+way	301517639	49.7820805	3.8499815	Église Saint-Médard				museum				
+relation	2955687			Jaulgonne	8	02850	02389					
+node	6070358485	49.0895969	3.5351982	Boulangerie Olivier Rimlinger				bakery	1		Place de la Mairie	
+relation	153018			Jeantes	8	02140	02391					
+way	145992501	49.8042213	4.0550648	Église Saint-Martin				museum				
+relation	418039			Jouaignes	8	02220	02393					
+way	457214077	49.3006522	3.5379549	Château de Jouaignes				museum				
+relation	153038			Landouzy-la-Ville	8	02140	02405					
+node	10814871527	49.8429660	4.0719232	Atelier de la Charité				hotel				
+relation	74127			Laon	8	02000	02408					
+node	1639620331	49.5692023	3.6239188	Ciné Laon				cinema				
+node	1690358963	49.5631059	3.6266382	Musée d'art et d'archéologie du Pays de Laon. Musée de Laon.				museum	32			
+node	1753956483	49.5680663	3.6554452	Campanile				hotel				
+node	2420525743	49.5684030	3.6552017	Hôtel Première Classe				hotel				
+node	2420525753	49.5683132	3.6531476	Hôtel Saint-Vincent				hotel				
+node	2679469570	49.5646945	3.6213372	Hôtel Les Chevaliers				hotel	3		Rue Sérurier	
+node	4347207091	49.5647836	3.6247198	Maison des Arts et Loisirs				theatre				
+node	4347381390	49.5701785	3.6251436	Boulangerie La Mie Dorée				bakery	8		Place des Droits de l'Homme	
+node	4347384190	49.5701247	3.6237393	Hôtel du tramway				hotel	11	02000	Place des Droits de l'Homme	
+node	5310155801	49.5691604	3.6121325	Boulangerie Pâtisserie Mercier				bakery	46		Rue Jean-Baptiste Lebas	
+node	6521877098	49.5689031	3.6318856	Boulangerie Lafolie				bakery	31		Rue Eugène Leduc	
+node	6635020859	49.5693950	3.6232151	Boulangerie Chez Annie et Carlos				bakery	13		Boulevard Pierre Brossolette	
+node	7124443440	49.5651117	3.6198276	L'hôtel de la bannière				hotel				
+node	7248235599	49.5696740	3.6331209	Boulangerie Laon Vie Gourmande				bakery	58		Rue Eugène Leduc	
+node	7252820273	49.5490340	3.6293421	Artisan Boulanger Délices de la Moisson				bakery	160		Rue Arsène Houssaye	
+node	7255613562	49.5569865	3.6280586	L'Atelier du Pain				bakery	24		Rue Arsène Houssaye	
+node	7255687773	49.5699792	3.6389813	Boulangerie La Pétrie				bakery	25		Avenue Charles de Gaulle	
+node	7781516832	49.5800433	3.6422280	Marie Blachère				bakery			Avenue Pierre Mendés-France	
+node	10984672109	49.5644754	3.6193477	Café-théâtre de la Gargouille				theatre				
+node	13770597701	49.5643466	3.6204652	VF				bakery				
+way	131930469	49.5627070	3.5959790	Camping La Chênaie				hotel				
+way	146670643	49.5643746	3.6250048	Cathédrale Notre-Dame				museum				
+way	146671403	49.5503160	3.6199271	Hôtel Inn				hotel				
+way	146673444	49.5500998	3.6193066	Ibis				hotel				
+way	153507786	49.5627588	3.6422108	Place Gay-Lussac				park				
+way	153684511	49.5607124	3.6104372	Square de la Tour Penchée				park				
+way	172009202	49.5687841	3.6251808	Square des Docteurs Émile et Marcel Macon				park				
+way	172034939	49.5725301	3.6285502	Place des Fêtes				park				
+way	176447503	49.5629576	3.6270941	Jardin Jean Simon Berthel				park				
+way	184471127	49.5535512	3.6034137	Parc de Semilly				park				
+way	187924751	49.5684810	3.6506310	Espace Georges Gilbert				park				
+way	188809133	49.5654094	3.6199045	Square du Père Marquette				park				
+way	189227869	49.5665846	3.6307634	Square Rhin et Danube				park				
+way	279081898	49.5484565	3.6508639	Hippodrome de Laon				stadium				
+way	912324491	49.5494487	3.6175511	Boulangerie Victor Florent				bakery	3		Rue Charles Péguy	
+relation	73943			Largny-sur-Automne	8	02600	02410					
+node	2600971689	49.2822716	3.0766830	Menhir dit La Pierre-Clouise				museum				
+node	3464939611	49.2605870	3.0363820	Château de la Muette				museum				
+node	5429208912	49.2592137	3.0351339	Domaine des Charmettes, dit propriété Castellant				museum				
+way	159259292	49.2581480	3.0410724	Fief Goret				museum				
+relation	153107			Leschelle	8	02170	02419					
+way	191705874	49.9577393	3.7681305	Château de Leschelle				museum				
+way	191705878	49.9427757	3.7628062	Le Lord Godet				hotel				
+relation	74155			Lesges	8	02220	02421					
+node	5429208909	49.3057231	3.5035577	Ancienne maison prévôtale, puis ferme				museum				
+relation	74045			Leuilly-sous-Coucy	8	02380	02423					
+way	83642738	49.4787671	3.3575581	Boulangerie Eloi Laurent				bakery	11		Grande Rue	
+relation	2954021			Liesse-Notre-Dame	8	02350	02430					
+node	2843965800	49.6098391	3.8036112	A la Brioche Feuilletée				bakery	1		Place du Parvis	
+node	10300345604	49.6114382	3.8044882	Abri du Pèlerin				hotel				
+relation	153118			Limé	8	02220	02432					
+node	5429208908	49.3229070	3.5497776	Ferme d'Applincourt				museum				
+relation	73962			Longpont	8	02600	02438					
+node	13020167797	49.2735223	3.2194068	Hôtel de l’Abbaye de Longpont				hotel	8	02600	Rue des Tourelles	
+relation	5811914			Les Septvallons	8	02160	02439					
+node	5446407080	49.3658632	3.6999776	Ancien manoir				museum				
+relation	73970			Louâtre	8	02600	02441					
+way	69339550	49.2565257	3.2455056	Ancien manoir				museum				
+relation	153122			Lugny	8	02140	02444					
+way	281568160	49.7812680	3.8094065	Église Saint-Quentin				museum				
+relation	153127			Macquigny	8	02120	02450					
+node	6815684626	49.8843084	3.5511227	Boulangerie de Macquigny				bakery	16		Rue d'Hauteville	
+relation	2955100			Marchais	8	02350	02457					
+way	287085089	49.5865165	3.8135520	Château de Marchais				museum				
+relation	418967			Marcy-sous-Marle	8	02250	02460					
+node	1376501157	49.7367439	3.7399857	Berger du Val de Serre				hotel				
+relation	153139			Marfontaine	8	02140	02463					
+way	481210147	49.8003239	3.7738409	Château de Marfontaine				museum				
+relation	153338			Marle	8	02250	02468					
+way	202812175	49.7417439	3.7714201	Musée des Temps Barbares				museum				
+relation	153339			Marly-Gomont	8	02120	02469					
+node	9737464407	49.9056369	3.7916926	La Mie des Marlysiens				bakery	1		Rue de l'Église	
+relation	74131			Molinchart	8	02000	02489					
+node	2155914236	49.5568190	3.5425927	Hottée de Gargantua				museum				
+relation	74124			Monampteuil	8	02000	02490					
+way	173515595	49.4685336	3.5598343	Axo'Plage				beach				
+relation	153423			Mons-en-Laonnois	8	02000	02497					
+node	13238594967	49.5378083	3.5527786	Boulangerie Maison Quennelle				bakery	12		Grand' Place d'Aix-en-Provence	
+relation	153429			Montbrehain	8	02110	02500					
+node	13811141856	49.9662156	3.3496380	Les délices de Quentin				bakery				
+relation	153431			Montcornet	8	02340	02502					
+node	13240489706	49.6944143	4.0155411	L'Atelier d'Arthur				bakery	38		Place de l'Hôtel de Ville	
+relation	2952233			Montescourt-Lizerolles	8	02440	02504					
+way	384279002	49.7360985	3.2482915	Aux Délices de Montescourt				bakery	37		Avenue de la Victoire	
+relation	73951			Montgobert	8	02600	02506					
+node	2306319351	49.3098500	3.1442012	Château de Montgobert				museum				
+relation	2951840			Montigny-l'Allier	8	02810	02512					
+way	379181178	49.1147845	3.0826428	Ancienne commanderie de Templiers de Moisy				museum				
+relation	2951098			Montreuil-aux-Lions	8	02310	02521					
+way	491880263	49.0213382	3.1932247	Boulangerie des Templiers				bakery	71	02310	Avenue de Paris	
+relation	150396			Mont-Saint-Jean	8	02360	02522					
+way	1238346083	49.7866047	4.2088205	Jardin Josette				hotel				
+relation	153441			Morgny-en-Thiérache	8	02360	02526					
+node	13279354821	49.7603949	4.0762264	Église Saint-Nicolas				museum				
+relation	153449			Nampcelles-la-Cour	8	02140	02535					
+way	406579555	49.7767405	4.0044553	Église Saint-Martin				museum				
+relation	444902			Neufchâtel-sur-Aisne	8	02190	02541					
+node	874303516	49.4318522	4.0334523	Boulangerie Bertrand				bakery	13		Rue Principale	
+way	223420628	49.4319591	4.0341031	Musée Driant				museum				
+relation	153458			Neuville-Saint-Amand	8	02100	02549					
+node	1676079889	49.8233036	3.3346185	Le Château				hotel				
+relation	2953281			Neuville-sur-Ailette	8	02860	02550					
+way	1108030569	49.4666088	3.6973359	Les jardins Guillemette				park				
+relation	2953123			Nogent-l'Artaud	8	02310	02555					
+way	329193869	48.9692338	3.3219577	Square Labédoyère				park				
+way	330418570	48.9651200	3.3181240	Parc du 8 mai 1945				park				
+way	460527030	48.9667572	3.3244865	La Mascara				theatre				
+relation	153053			Le Nouvion-en-Thiérache	8	02170	02558					
+node	2018131647	50.0167956	3.7857545	Au Pain de Benjamin				bakery	1		Rue Théodore Blot	
+node	13238580774	50.0143970	3.7835094	Boulangerie Copin				bakery	4		Rue du Rejet	
+way	191134831	50.0060223	3.7827368	Camping du Lac de Condé				hotel				
+way	191154117	50.0054130	3.7759485	Château du Nouvion				museum				
+way	191154269	50.0197235	3.8081236	Camping du Bel Étang				hotel	20 BIS	02170	Hameau de Marlemperche	
+way	808099000	50.0076795	3.7821361	Base de loisirs de l'Astrée				park				
+relation	73956			Oigny-en-Valois	8	02600	02568					
+way	161521919	49.2198298	3.1377254	Château d'Oigny-en-Valois				museum				
+way	161524826	49.2196146	3.1393413	Parc du Château d'Oigny-en-Valois				park				
+relation	153473			Origny-en-Thiérache	8	02550	02574					
+node	13994500202	49.8959424	4.0217883	Boulangerie-Pâtisserie Jean Baptiste DEBOUZY				bakery				
+way	381415961	49.8962100	4.0226700	Musée Monseigneur Pigneau de Behaine				museum				
+relation	447871			Origny-Sainte-Benoite	8	02390	02575					
+node	1144721813	49.8396951	3.4845333	Aux délices de la Sucrerie				bakery	22		Rue Pasteur	
+node	12922659494	49.8400783	3.4877217	Les Fournils de Mathis				bakery	73		Rue Pasteur	
+way	103253948	49.8381841	3.4876645	Jardin public de l'Abbaye				park				
+way	134565094	49.8325012	3.5024115	Square de Sainte-Benoite				park				
+relation	2952135			Oulches-la-Vallée-Foulon	8	02160	02578					
+way	362989700	49.4414165	3.7325220	Caverne du dragon				museum				
+relation	153474			Paars	8	02220	02581					
+node	5446407085	49.3280685	3.5976592	Domaine du château				museum				
+relation	153476			Parfondeval	8	02360	02586					
+way	1162839789	49.7423729	4.1565948	Parfondeval				hotel				
+relation	1808720			Pernant	8	02200	02598					
+way	425494998	49.3748791	3.2267054	Château de Pernant				museum				
+relation	969364			Pinon	8	02320	02602					
+node	2117629745	49.4872435	3.4480532	Boulangerie Petit				bakery	8		Rue de la Vendée	
+relation	74011			Ploisy	8	02200	02607					
+way	389428441	49.3328646	3.2946707	Square Maurice Leroux				park				
+relation	153490			Plomion	8	02140	02608					
+way	145991028	49.8076099	4.0195344	Église Notre-Dame				museum				
+relation	74018			Pommiers	8	02200	02610					
+node	2306265509	49.3912633	3.2753539	Boulangerie Kowalski				bakery	28		Rue Jean Caudron	
+relation	2946612			Prémontré	8	02320	02619					
+node	2035222034	49.5468346	3.4106019	Abbaye des Prémontrés				museum				
+relation	448658			Presles-et-Boves	8	02370	02620					
+node	3084555820	49.4019801	3.5133605	Le Domaine de la Nature				hotel				
+relation	448660			Presles-et-Thierny	8	02860	02621					
+way	188368070	49.5016535	3.6259650	Château de Presles				museum				
+relation	153495			Prisces	8	02140	02623					
+way	301805148	49.7800435	3.8620795	Église Saint-Médard				museum				
+relation	416648			Ressons-le-Long	8	02290	02643					
+way	254895530	49.3894445	3.1258655	Château de Montois				museum				
+way	254916397	49.3916218	3.1532359	Halte de Mainville				hotel				
+way	1174214127	49.3902156	3.1492352	Jardins du Petit Prince				park		02290	Allée de la Trésorerie	
+way	1174214506	49.3874733	3.1501926	Jardin de curé				park				
+way	1174214598	49.3859416	3.1489312	Jardins du lavoir				park				
+way	1174214725	49.3911425	3.1417304	Les Jardungles				park				
+relation	153607			Ribemont	8	02240	02648					
+node	5279636943	49.7973143	3.4613973	Au Bons Pains				bakery	2		Rue Blondel	
+way	511984563	49.7947075	3.4526959	Place de la Preslette				park				
+way	512000408	49.7960542	3.4580705	Jardin public				park				
+way	512363373	49.7979479	3.4550884	Parc du Pont bleu				park				
+way	512500431	49.7966696	3.4647569	Butte Saint-Germain				park				
+way	1421513003	49.7983712	3.4522117	Aire naturelle de Camping de Ribemont				hotel		02240	D58	
+relation	153617			Rogny	8	02140	02652					
+way	297159016	49.7693870	3.8076495	Église Saint-Évent				museum				
+relation	150381			Rozoy-sur-Serre	8	02360	02666					
+node	12639694601	49.7092786	4.1286317	Entre nous				hotel	62		Place de l'Europe	
+node	12691195409	49.7113782	4.1291149	Au Pain Paysan				bakery	152		Rue Gérard Adolphe Martin	
+node	12691204770	49.7103293	4.1287733	Le Fournil d'Autrefois				bakery	43		Rue Gérard Adolphe Martin	
+relation	1029505			Saint-Erme-Outre-et-Ramecourt	8	02820	02676					
+node	4346871489	49.5133824	3.8367413	Performing Arts Forum				theatre	13	02820	Rue Haute	
+node	7832169356	49.5269154	3.8584381	Le Fournil de la Gare				bakery	5		Route de Sissonne	
+relation	153625			Saint-Gobain	8	02410	02680					
+node	10211406787	49.5964689	3.3791181	Au Bon Pain				bakery	9		Rue Lucas de Néhou	
+way	83208787	49.5972749	3.3780146	Ermitage				cinema				
+relation	153627			Saint-Gobert	8	02140	02681					
+way	281573021	49.8007411	3.8140635	Église Saint-Rémi				museum				
+relation	150401			Saint-Michel	8	02830	02684					
+node	9450885219	49.9273117	4.1363342	Musée de la vie rurale et forestière				museum				
+node	10805354528	49.9185992	4.1328859	Boulangerie Le Saint-Michel				bakery	9		Rue de la République	
+relation	153626			Saint-Nicolas-aux-Bois	8	02410	02685					
+way	971134301	49.5836627	3.4367292	Ancienne abbaye bénédictine de Saint-Nicolas				park				
+relation	2953995			Sainte-Preuve	8	02350	02690					
+way	222723389	49.6154672	3.8823053	Domaine de Barive				hotel				Domaine de Barive
+relation	153656			Saint-Quentin	8	02100	02691					
+node	447567433	49.8499358	3.2849588	Musée Antoine Lécuyer				museum	28	02100	Rue Antoine Lécuyer	
+node	1191712750	49.8545906	3.2701605	La Manufacture				theatre				
+node	1241028489	49.8446132	3.2833872	Artisan Boulanger Pâtissier La Pétriė				bakery	50		Rue Gabriel Péri	
+node	1243620643	49.8549674	3.3091972	Camping de Saint-Quentin				hotel				
+node	1291964147	49.8462421	3.2871561	Théâtre Jean Vilar				theatre	16		Place de l'Hôtel de Ville	
+node	1315361068	49.8459119	3.2886592	Espace Saint-Jacques				museum	14	02100	Rue de la Sellerie	
+node	1317712984	49.8410672	3.2939601	CGR Saint-Quentin				cinema				
+node	1335819061	49.8519908	3.2989093	Boulangerie Pâtisserie le Moulin de Saint-Quentin				bakery	18		Rue de Bellevue	
+node	1335824004	49.8361365	3.3176195	Le Fournil de Nord				bakery	2		Avenue Pierre Choquart	
+node	1335826322	49.8533426	3.2827815	Boulangerie Pâtisserie Parent Mathieu				bakery	56		Rue du Président J.F. Kennedy	
+node	1335840129	49.8465255	3.2884689	Les Fournils de France				bakery	1		Rue des Toiles	
+node	1335851240	49.8457465	3.2896451	Poulaillon				bakery	37		Rue de la Sellerie	
+node	1335893317	49.8471898	3.2890284	Ibis				hotel	14		Place de la Basilique	
+node	1335894796	49.8460700	3.2844373	Le Florence				hotel	42		Rue Émile Zola	
+node	1335896515	49.8460954	3.2862998	Les coulisses du théâtre				hotel				
+node	1342508538	49.8403426	3.3080760	Boulangerie Jolibois				bakery	130		Rue de Guise	
+node	1403121008	49.8449196	3.2862360	Hôtel des Canonniers				hotel				
+node	1512542464	49.8390934	3.3005287	Boulangerie-Pâtisserie Bel Air				bakery	38		Rue du Général Leclerc	
+node	2007232681	49.8554435	3.2598720	B&b Hôtel Saint-quentin				hotel				
+node	3748492078	49.8462850	3.2764696	Marie Blachère				bakery			Boulevard de Verdun	
+node	3748492080	49.8458657	3.2757328	La Vignery				wine_shop	12	02100	Boulevard Verdun	
+node	4692589290	49.8391165	3.3009286	Le Saint-Quentin				hotel	79		Rue du Général Leclerc	
+node	11343326516	49.8502865	3.2864990	Le Kiss French				nightclub				
+node	11494663721	49.8470703	3.2866251	Les Gourmandises de Saint-Quentin				bakery	5		Place Gaspard de Coligny	
+node	12092007625	49.8424333	3.2935582	Le Picardy				hotel				
+node	12189701564	49.8475905	3.2886226	Le Parvis Gourmand				bakery	21	02100	Place de la Basilique	
+node	12229254442	49.8565850	3.2569645	Boulangerie Ange				bakery			Rue Antoine Parmentier	
+node	12456029749	49.8454491	3.2832656	Boulangerie Legrand				bakery	87		Rue Émile Zola	
+node	12504544298	49.8456392	3.2900874	Paul				bakery	1		Rue d'Isle	
+node	12557306766	49.8417391	3.2952230	Boulangerie Pâtisserie Dudebout				bakery	14		Place du 8 Octobre	
+node	12576181561	49.8385269	3.3016443	L'atelier du Pain				bakery	62		Rue du Général Leclerc	
+node	12576181573	49.8388990	3.3013541	Les délices du faubourg				bakery	91		Rue du Général Leclerc	
+node	12913927594	49.8440956	3.2752886	Atout'pains				bakery	4		Rue de la Chaussée Romaine	
+node	12913956045	49.8471239	3.2796931	Le Silo à Pain				bakery	7		Boulevard Henri Martin	
+node	12913969627	49.8600127	3.2984021	Boulangerie Pâtisserie Europe				bakery	44		Avenue Robert Schuman	
+node	12913993512	49.8430198	3.2771425	La Gourmandise				bakery	3		Rue de la Chaussée Romaine	
+node	12914017741	49.8641320	3.2912062	Marie Blachère				bakery	185		Rue Georges Pompidou	
+node	12914034640	49.8486589	3.2717839	Boulangerie Louise				bakery	98		Rue Alexandre Dumas	
+node	12927804095	49.8546710	3.2614330	Sophie Lebreuilly				bakery	2		Rue Charles Naudin	
+way	38050206	49.8502884	3.2922905	Parc des Champs Elysées				park				
+way	42739657	49.8482352	3.2906261	Square Winston Churchill				park				
+way	65708954	49.8512207	3.3095207	Réserve naturelle des marais d'Isle				nature_reserve				
+way	116740061	49.8448616	3.2957327	Place du Marché Franc				park				
+way	130231750	49.8538220	3.2674250	Kyriad				hotel				
+way	130231752	49.8552100	3.3096605	Auberge de jeunesse de Saint-Quentin				hotel				
+way	130235950	49.8502300	3.2688745	La Mie Câline				bakery	120		Rue Alexandre Dumas	
+way	130236300	49.8553725	3.2598550	B&b Hôtel Saint-quentin				hotel				
+way	130236600	49.8351630	3.3076295	Village des Métiers d'Antan & Musée Motobécane				museum	5	02100	Rue de la Fère	
+way	130237441	49.8602570	3.3066075	Château de la Pilule				museum				
+way	130242053	49.8420711	3.2949582	Monument de 1557				museum				
+way	130242372	49.8548045	3.2594760	Première Classe				hotel				
+way	130252333	49.8473560	3.2858915	Anciennes Halles municipales				market				
+way	130270541	49.8549730	3.2600120	Campanile				hotel			Rue Charles Naudin	
+way	243789337	49.8430995	3.2945725	ibis budget Saint-Quentin				hotel	84	02100	Rue Michelet	
+way	360749095	49.8421869	3.3016850	Plage d'Isle				beach				
+way	487192211	49.8532962	3.2673526	Bois de la Chocque				park				
+way	794883393	49.8637252	3.2657606	Petit parc de Cépy				park				
+relation	16511985	49.8454585	3.3107929	Le parc d'Isle				park				
+relation	153665			Septmonts	8	02200	02706					
+node	11899102618	49.3344807	3.3593098	Boulangerie du Donjon				bakery	2		Place de la Mairie	
+way	223973912	49.3352474	3.3599286	Château de Septmonts				museum				
+relation	2949526			Seraucourt-le-Grand	8	02790	02710					
+way	289266165	49.7831386	3.2137020	Le Vivier aux Carpes				hotel	10	02790	Rue Charles Voyeux	
+relation	2955576			Sergy	8	02130	02712					
+node	5457390144	49.1647114	3.5512769	Prévôté de Favières				museum				
+relation	2956077			Seringes-et-Nesles	8	02130	02713					
+way	68378007	49.2024258	3.5480643	Cimetière américain de Seringes-et-Nesles				museum				
+way	482793173	49.2039932	3.5690268	Château de Nesles				museum				
+relation	2955194			Sissonne	8	02150	02720					
+node	1782663214	49.5729822	3.8910470	La Maison du Pain				bakery	18		Rue du Maréchal de Lattre de Tassigny	
+way	1450675171	49.5686326	3.9044304	City Stade				stadium				
+relation	74004			Soissons	8	02200	02722					
+node	2306297701	49.3818101	3.3264459	Le Clovis				cinema				
+node	2306422466	49.3810600	3.3045782	Boulangerie Du Moulin au Pain				bakery	24		Rue Jean Moulin	
+node	2306719270	49.3792219	3.3280624	La Mie Câline				bakery	45		Rue Saint-Martin	
+node	2309363905	49.3796310	3.3279571	Boulangerie Saint-Martin				bakery	51		Rue Saint-Martin	
+node	2309670687	49.3744770	3.3283612	Le Loft				nightclub				
+node	2311684648	49.3903247	3.3195584	Boulangerie Saint-Cré'pain				bakery	45		Boulevard Victor Hugo	
+node	2313123879	49.3862606	3.3166392	Boulagerie Pains et Viennoiseries				bakery	5		Place Lamartine	
+node	2313556057	49.3813909	3.3076242	Boulangerie La Pétrisane				bakery	78		Avenue de Compiègne	
+node	2314201573	49.3816560	3.3246155	Boulangerie Maison Lenoir				bakery	8		Rue de la Buerie	
+node	2317528589	49.3843103	3.3255276	Boulangerie Pâtisserie Mathieu				bakery	8		Grand'Place Bernard et Jean Ancien	
+node	3424845432	49.3655326	3.3128180	Première Classe				hotel				
+node	3424845468	49.3660704	3.3121743	Campanile				hotel		02200		
+node	4347096394	49.3696138	3.3373000	Le terminus				hotel				
+node	4480846089	49.3654670	3.3121607	Hôtel Ibis				hotel		02200	Rue Jacques Brel	
+node	6252004650	49.3824197	3.3356382	Boulangerie Saint-Waast				bakery	12		Place d'Alsace-Lorraine	
+node	7050418143	49.3812115	3.3302490	Boulangerie La Passerelle				bakery	3		Rue de la Bannière	
+node	9019257108	49.3676938	3.3148821	Boulangerie Ange				bakery				
+node	13243248435	49.3853426	3.3313514	Boulangerie Le Péché Mignon				bakery	1		Avenue de Laon	
+node	13243265975	49.3728079	3.3340087	Boulangerie Pâtisserie L'Atelier de Raphaël				bakery	41		Avenue du Général de Gaulle	
+node	13243277210	49.3821581	3.3229955	Boulangerie Banette Marek				bakery	18		Rue du Saint-Christophe	
+node	13243279016	49.3748813	3.3369726	Boulangerie Isabelle & Andy Carrette				bakery	54		Avenue de Reims	
+node	13243337847	49.3749335	3.3080175	Pâtisserie Orientale Boulangerie Confiserie				bakery	6		Boulevard de Presles	
+node	13243549690	49.3713758	3.3412629	Boulangerie L'Escale				bakery	19		Rue de Villeneuve	
+node	13243574186	49.3780760	3.3290328	Boulangerie Le Moulin de Soissons				bakery	34		Rue Saint-Martin	
+node	13243608524	49.3860289	3.3176916	Boulangerie Les Délices de Lamartine				bakery	44		Rue Debordeaux	
+node	13243704792	49.3761577	3.3199767	Boulangerie La Mie Câline				bakery	14		Allée des Nobel	
+node	13243744674	49.3814154	3.3299660	Patiss'n				bakery	6		Rue de la Bannière	
+way	69832085	49.3846696	3.3274504	Musée de Soissons				museum				
+way	69832863	49.3761435	3.3247285	Arsenal de l'Abbaye Saint-Jean-des-Vignes				museum				
+way	69839724	49.3808978	3.3254030	Cathédrale Saint-Gervais et Saint-Protais				museum				
+way	221617421	49.3810110	3.3285624	Square Saint-Pierre				park				
+way	221972950	49.3750892	3.3299972	Parc de la République				park				
+way	223878875	49.3751610	3.3213155	Hôtel des Francs				hotel	62		Boulevard Jeanne d'Arc	
+way	389855496	49.3889473	3.3405325	Parc de l'arbre à l'oiseau				park				
+way	1102395172	49.3919820	3.3236026	Parc Saint-Crépin				park				
+way	1102397558	49.3935730	3.3276518	Le Mail				hotel				
+relation	153688			Tergnier	8	02700	02738					
+node	3033839723	49.6572005	3.2982625	Le Casino				cinema	7		Rue Marceau	
+node	4199356999	49.6579087	3.2979567	Hôtel des Voyageurs				hotel				
+node	4199417397	49.6544922	3.2950258	La Bakery				bakery	5		Boulevard Gambetta	
+node	4199417399	49.6546540	3.2941668	Au Pain d'Antan				bakery	3		Avenue Jean Moulin	
+node	4200380541	49.6543220	3.2933906	Boulagnerie Manuela et Jérôme François				bakery	14		Boulevard Gambetta	
+node	4200444952	49.6526127	3.2873432	Boulangerie Papilles en Vrilles				bakery	112		Boulevard Gambetta	
+node	7119128179	49.6496224	3.3101785	Camping de la Frette				hotel		02700	Rue de la prairie	
+node	13518997778	49.6565839	3.2850303	Le Fournil de Sophie				bakery	54	02700	Rue de Châteaudun	
+node	13820047888	49.6598388	3.2905017	Espace Louis Aragon				park				
+node	14102781501	49.6584545	3.3157650	Musée de la résistance et de la déportation de l'Aisne				museum	5	02700	place Carnegie	
+way	39827932	49.6568213	3.2917850	Parc Sellier				park				
+way	39947030	49.6607006	3.2849277	Square Marcel Laurence				park				
+way	39979167	49.6565861	3.3082197	Place Léon Lhérondelle				market				
+way	173601083	49.6572680	3.2983470	Centre Culturel François Mitterand				theatre				
+way	173607967	49.6556995	3.3225115	Le Privilège Club Discothèque				nightclub	3	02700	Rue des Balkans	
+way	300380552	49.6709735	3.2815024	Parc des Buttes-Chaumont				park				
+way	368735955	49.6609094	3.2816155	Complexe sportif Léo Lagrange				stadium				
+way	1513364938	49.6588328	3.3167761	Stade André Boulloche				stadium				
+way	1514024653	49.6713373	3.2979874	Stade Georges Marrane				stadium				
+relation	2955293			Trélou-sur-Marne	8	02850	02748					
+way	339930181	49.0776369	3.6368462	Sous Le Clocher				hotel				
+relation	969676			Trosly-Loire	8	02300	02750					
+node	13242761790	49.5182672	3.2288848	Au pain de Trosly				bakery	38		Route de Coucy-le-Château	
+relation	153696			Tupigny	8	02120	02753					
+way	1251236996	49.9609901	3.6148305	Falaises de Tupigny				nature_reserve				
+relation	2202429			Urcel	8	02000	02755					
+node	13246260538	49.4903513	3.5577911	Au Fournil Des Rois				bakery	8		Route des Rois	
+relation	153699			Urvillers	8	02690	02756					
+node	7279050169	49.7851789	3.3346309	Paul				bakery			Aire d’Urvillers	
+relation	444877			Vailly-sur-Aisne	8	02370	02758					
+node	6131174092	49.4089248	3.5168748	Boulangerie Pesta				bakery	29		Rue Alexandre Legry	
+node	9393818562	49.4090671	3.5187544	Boulangerie Pâtisserie Paume de Pain				bakery	7	02370	Boulevard Pierret	
+way	728072101	49.4084096	3.5166226	Place du Monument aux Morts				park				
+way	728235213	49.4106589	3.5162122	Place de la Mairie				park				
+relation	2952117			Vassogne	8	02160	02764					
+node	5940351505	49.4216660	3.7268050	Musée de Vassogne				museum	2		Rue de la Croix	
+relation	74005			Vauxbuin	8	02200	02770					
+node	5344795095	49.3637619	3.3090645	Marie Blachère				bakery				
+relation	153704			Vendeuil	8	02800	02775					
+node	1259953078	49.7187434	3.3452093	Auberge de Vendeuil				hotel				
+way	144156247	49.7150890	3.3504900	Boulangerie de Vendeuil				bakery	22	02800	Rue Louis Pasteur	
+way	766253391	49.7157574	3.3523793	Terrain de basket-ball				park				
+relation	150527			Vermand	8	02490	02785					
+way	125175202	49.8727960	3.1495135	Musée du Vermandois				museum				
+relation	153710			Verneuil-sous-Coucy	8	02380	02786					
+way	1006716577	49.5392898	3.3239886	Ferme Souchinet				park				
+relation	153711			Versigny	8	02800	02788					
+relation	8381450	49.6397077	3.4614913	Réserve naturelle des Landes de Versigny				nature_reserve				
+relation	153712			Vervins	8	02140	02789					
+node	1586080143	49.8328254	3.9019078	Cinéma Piccolo-Picollini				cinema				
+node	1586092894	49.8335693	3.9068247	Au Saint-Honoré				bakery	2	02140	Rue du Général Leclerc	
+node	3895217493	49.8345956	3.9067977	Musée de la Thiérache				museum	3	02140	Rue du Traité de Paix	
+node	4270115072	49.8342978	3.9074494	Au Pain Rustique				bakery	16	02140	Rue de la Liberté	
+node	4270115127	49.8329744	3.9042388	La Tour du Roy				hotel				
+node	4270115181	49.8351333	3.9069637	La Demeure de Coigny				hotel				
+node	12426968218	49.8411528	3.9186833	Atelier Mahoudeaux				bakery	22	02140	Rue d'Hirson	
+relation	2144520			Vesles-et-Caumont	8	02350	02790					
+way	175054038	49.6702655	3.7851563	Place Publique				park				
+relation	1066937	49.6640415	3.7890949	Réserve naturelle du marais de Vesles-et-Caumont				nature_reserve				
+relation	1775848			Vézilly	8	02130	02794					
+way	372687733	49.1805808	3.6912416	Place René Barbier				market				
+relation	1809448			Vic-sur-Aisne	8	02290	02795					
+node	2361046258	49.4057020	3.1141054	Château de Vic-sur-Aisne				museum				
+node	4550291726	49.4050645	3.1155913	La Mie du Pain				bakery	14		Place du Général de Gaulle	
+node	7899511585	49.4052879	3.1152348	Boulangerie Pâtisserie Franck Tonnelet				bakery	7		Place du Général de Gaulle	
+way	921981585	49.4074086	3.1219494	Square Jean Jaurès				park				
+relation	2952826			Viels-Maisons	8	02540	02798					
+node	1773421526	48.8963021	3.3983535	Fournil de Viels				bakery	7		Rue de Montmirail	
+way	474408127	48.8952493	3.3975302	Château de La Doucette				museum				
+relation	73972			Vierzy	8	02210	02799					
+way	69339169	49.2929397	3.2837298	Château de Vierzy				museum				
+relation	73984			Villeneuve-Saint-Germain	8	02200	02805					
+node	1684053103	49.3751329	3.3391871	Théâtre Le Petit Bouffon				theatre				
+node	13243608571	49.3800635	3.3572432	Boulangerie Vandin				bakery	142		Rue de la Mairie	
+way	223711664	49.3810970	3.3528700	Château de Villeneuve				museum				
+relation	153715			Villeneuve-sur-Fère	8	02130	02806					
+way	484311831	49.1786572	3.4736532	Maison natale de Paul Claudel				museum				
+relation	153717			Villequier-Aumont	8	02300	02807					
+way	200993536	49.6479600	3.2067380	Auberge de Villequier				hotel				
+relation	73941			Villers-Cotterêts	8	02600	02810					
+node	2306316571	49.2530103	3.0896156	Musée Alexandre Dumas				museum				
+node	2987802377	49.2544461	3.0912342	La Fromentine				bakery	5	02600	Rue du Général Mangin	
+node	2987802398	49.2538365	3.0925386	Le Régent				hotel	26	02600	Rue du Général Mangin	
+node	10949429330	49.2542877	3.0919192	Boulangerie Saint-Rémy				bakery	19		Rue du Général Mangin	
+node	10949431689	49.2541446	3.0907941	Aux Délices de Damien				bakery	5		Rue de Verdun	
+node	10949439598	49.2529859	3.0920171	Le Palais Gourmand				bakery	19		Rue Alexandre Dumas	
+node	10949446041	49.2515370	3.0955406	L'Arbre à Pain				bakery	6		Rue de Bapaume	
+node	11296153262	49.2554012	3.0922693	Cité internationale de la langue française				museum	1	02600	Place Aristide Briand	
+node	13245258104	49.2488264	3.0951240	Marie Blachère				bakery	4 bis		Avenue de la Ferté-Milon	
+node	13338624645	49.2546221	3.0929216	Hôtel du Parc				hotel				
+node	13338624646	49.2546611	3.0920814	Les Clubs				cinema	12		Place Aristide Briand	
+way	159440769	49.2497825	3.0746261	Château de Noue				museum				
+way	159441700	49.2638197	3.0979775	Bonanite				hotel				
+relation	2134624	49.2558527	3.0924678	Château de Villers-Cotterêts				museum				
+relation	2443827	49.2602199	3.0908138	Petit Parc				park				
+way	1410518895	49.2537734	3.0870347	Parc Salanson				park				
+way	1588848887	49.2579735	3.0923344	Parc du Château				park				
+relation	73973			Villers-Hélon	8	02600	02812					
+way	76585820	49.2666262	3.2607310	Château de Villers-Hélon				museum				
+relation	2951328			Villiers-Saint-Denis	8	02310	02818					
+way	423237632	48.9868166	3.2724453	Les Sapins des Vignobles				hotel				
+relation	153723			Viry-Noureuil	8	02300	02820					
+node	1635720119	49.6308587	3.2435380	Boulangerie Pâtisserie Charlier				bakery	4		Rue Gaston Trioux	
+node	6676185476	49.6395136	3.2535274	Sophie Lebreuilly				bakery				
+relation	73947			Vivières	8	02600	02822					
+node	4884181957	49.3008985	3.0996374	Château de Mazancourt				museum				
+relation	150403			Watigny	8	02830	02831					
+node	13780094701	49.9046704	4.2034660	Château de la Cloperie				museum				

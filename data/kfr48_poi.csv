@@ -1,0 +1,472 @@
+@type	@id	@lat	@lon	name	admin_level	postal_code	ref:INSEE	amenity	addr:housenumber	addr:postcode	addr:street	addr:place
+relation	111921			Albaret-Sainte-Marie	8	48200	48002					
+node	4217156194	44.8810813	3.2469183	Hôtel - Restaurant - Le Rocher Blanc				hotel	560		Route du Gévaudan	
+node	4218959413	44.8706582	3.2512531	Kyriad				hotel				
+node	13611957361	44.8899125	3.2636298	Le Plus Petit Musée de France				museum				
+way	366215899	44.8732625	3.2558620	Château d'Orfeuillette				museum				
+relation	1050361			Allenc	8	48190	48003					
+way	292969219	44.5282380	3.6881050	La Tour du Villaret				museum				
+relation	1050363			Altier	8	48800	48004					
+way	210468778	44.4734050	3.8620387	Camping municipal				hotel		48800		
+way	239784075	44.4707051	3.8510796	Château du Champ				museum				
+relation	1050364			Arzenc-de-Randon	8	48170	48008					
+way	681334818	44.6355307	3.6730453	Municipal Plot de L'Habitarelle				hotel		48170		
+relation	6837824			Peyre en Aubrac	8	48130	48009					
+node	2160806894	44.7483750	3.2219083	Hôtel del Faôu				hotel				
+node	3766304318	44.7229483	3.2849841	G. Jouve				bakery				
+node	5079647758	44.7213427	3.2825284	Solignac				bakery	8		Route d'Aubrac	
+node	9948941883	44.7217672	3.2836654	Hôtel-Restaurant Prunières				hotel	4	48130	Place du Relais	
+node	12101336401	44.7021225	3.2541383	Gîte d'étape - Le chant des oiseaux				hotel				
+node	13720285274	44.6582716	3.2855062	Boulangerie du Roc				bakery				
+node	14071212706	44.7210886	3.2823550	Chez Pierrot				hotel				
+node	14071218501	44.7228975	3.2844042	Les sentiers fleuris				hotel				
+way	142728610	44.7169925	3.2877630	Logis Hôtel Chez Camilou				hotel	319		Route du Languedoc	
+way	142729897	44.7224090	3.2873065	Gîte d'étape Ferme du Barry				hotel				
+way	320369351	44.6937195	3.3424005	Musée archéologique de Javols				museum				
+way	355744800	44.7223324	3.2851136	Espace Reversat-Vigné				park				
+way	548718361	44.7064905	3.2807462	Camping municipal				hotel				
+way	1472739077	44.7222436	3.2849479	Théâtre de verdure				theatre				
+way	1498144934	44.6566646	3.2873918	Espace Raymond Sevene				park				
+relation	1050369			Auroux	8	48600	48010					
+node	5046669263	44.7528326	3.7283202	Boulangerie Wasselin Michel				bakery				
+relation	404908			Les Monts-Verts	8	48200	48012					
+node	1341194689	44.8577697	3.2049130	Le Vermondois				hotel				
+way	244174784	44.8691546	3.2473117	Géoscope				museum				
+relation	287406			Pied-de-Borne	8	48800	48015					
+way	894052783	44.4752629	3.9855808	Les Chènevières				hotel				
+relation	287419			Balsièges	8	48000	48016					
+node	1636441214	44.4600945	3.4499910	Ferme Fortifiée du Choizal				museum				
+way	336059835	44.5029409	3.4624385	Camping Le Rocher de Moïse				hotel				
+relation	5812013			Banassac-Canilhac	8	48500	48017					
+node	1998695277	44.4409145	3.1980886	Hôtel Les 2 Rives, Logis hotels				hotel	1		La Mothe	La Mothe
+node	3392490136	44.4343275	3.2019696	Musée archéologique de Banassac				museum				
+node	3392530670	44.4529521	3.1968690	Château de Montferrand				museum				
+node	10240159309	44.4370993	3.1964468	Hôtel Eco Banassac				hotel	6	48500	Montée de Pissa Lebre	
+node	10747813368	44.4389393	3.1930089	O.S.C.A Nature Center				hotel				
+way	120152476	44.4355414	3.1446378	Camping municipal de la Vallée				hotel				
+way	332011593	44.4410778	3.1965683	Camping les Galets				hotel		48500	Allée de Migennes	
+relation	283818			Barjac	8	48000	48018					
+way	249571428	44.5004438	3.4064553	Le Clos des Peupliers				hotel				
+relation	1050374			Barre-des-Cévennes	8	48400	48019					
+node	4939781221	44.2424347	3.6595586	La Croisette Gite d'Etape & Camping				hotel				
+way	80790050	44.2423996	3.6576768	Annexe Camping La Croisette				hotel				
+way	167176415	44.2421232	3.6596044	La Croisette				hotel				
+relation	960978			Bassurels	8	48400	48020					
+node	5856575464	44.1609026	3.6098152	Aire naturelle de l’Aigoual				hotel				
+way	77602381	44.1801862	3.5925196	Réserve biologique intégrale du Marquairès				nature_reserve				
+relation	1050379			La Bastide-Puylaurent	8	48250	48021					
+node	1464319290	44.5920720	3.9056996	La Grand'Halte				hotel				
+way	240269748	44.5920165	3.9060190	Hôtel restaurant Les Genêts				hotel				
+way	397741999	44.5756423	3.8935613	L'Allier				hotel				
+relation	6837828			Mont Lozère et Goulet	8	48170;48190;48250	48027					
+node	1467628206	44.4903180	3.7392783	La Remise				hotel	10		Route de Mende	
+node	1915115944	44.5011881	3.7041487	Château du Tournel				museum				
+node	3395274308	44.5075942	3.6644059	Le Malmont				hotel	1		Avenue du Pont	
+node	3395276720	44.5073644	3.6622903	Le Fournil Bagnolais				bakery	7		Avenue du Pont	
+way	200635163	44.4532192	3.7482861	Le Montlo				hotel				
+way	200635168	44.4524518	3.7478127	Le Refuge				hotel				
+way	240293451	44.5531850	3.8366260	Gîte et Table d'Hôtes "Les Airelles"				hotel				
+way	240294310	44.5501220	3.8310547	Hôtel restaurant Les Sources				hotel				
+way	332405000	44.5081781	3.6610397	Le Tivoli				hotel				
+way	332405008	44.5040562	3.6687615	Square de la Plagette				park				
+way	397104153	44.4906586	3.7436782	La Gazelle				hotel				
+way	516682598	44.5481183	3.8422322	Camping municipal de Chasseradès				hotel				
+way	555922896	44.4452929	3.7478453	Station de ski Bleymard Mont Lozère				ski_resort				
+way	556037584	44.5419719	3.8020603	Gîte et Table d'Hôtes de l'Estampe				hotel				
+way	977486539	44.5571566	3.8356636	Ferme de Prat Claux				hotel				
+way	1196819483	44.5532191	3.8456306	Le Sous Bois De Jade				hotel				
+relation	1067629			Les Bondons	8	48400	48028					
+way	289813306	44.3842032	3.6216289	Maison des Menhirs				museum	74	48400	Route de Lozerette	
+relation	287426			Brenoux	8	48000	48030					
+way	37872021	44.5020386	3.5323506	Aérodrome de Mende-Brenoux				airport				
+relation	111902			Brion	8	48310	48031					
+node	2016849057	44.7728282	3.0445501	La Vallée du Bès				hotel				
+relation	283812			La Canourgue	8	48500	48034					
+node	5792481557	44.4076129	3.2416357	Camping du Golf				hotel				
+node	6723905386	44.4327676	3.2152679	Gîte communal				hotel				
+node	11018518259	44.4320187	3.2159316	Le Portalou				hotel	12	48500	Place du Portalou	
+way	333836314	44.4819660	3.2062011	Château de Montjèzieu				museum				
+way	382578557	44.4299388	3.2198417	Square 19 Mars 1962				park				
+way	715427845	44.4362553	3.2044700	Village de gîtes de la Canourgue				hotel				
+relation	1050410			Cassagnas	8	48400	48036					
+node	4227293091	44.2718368	3.7304917	Gite d'Etape Espace Stevenson				hotel				
+way	77602568	44.3164631	3.7590366	Réserve biologique dirigée de Bouges				nature_reserve				
+way	398930479	44.2726208	3.7301375	Espace Stevenson				hotel				
+way	449731185	44.2683277	3.7413695	Le Mimentois				hotel				
+relation	283811			Chanac	8	48230	48039					
+node	1995017489	44.4653462	3.3441024	Nativel				bakery	16	48230	Rue du Planaguet	
+node	3859255187	44.4795585	3.3171186	Château de Ressouches				museum				
+node	4883827736	44.4667483	3.3400382	Le Relais des Causses				hotel				
+way	187440834	44.4673942	3.3438313	Château de Chanac				museum				
+way	187474497	44.4645401	3.3480210	Camping Municipal La Vignogue				hotel				
+relation	1060733			Chastanier	8	48300	48041					
+way	832358011	44.7409361	3.7684071	Les Sous-Bois du Lac				hotel				
+relation	287410			Chastel-Nouvel	8	48000	48042					
+node	9269311786	44.5548599	3.5036490	Votre marché				bakery				
+relation	1060736			Châteauneuf-de-Randon	8	48170	48043					
+node	880958273	44.6339038	3.6753354	Hôtel de la Poste				hotel				
+node	5543140423	44.6400505	3.6741364	Colonie "Les Eaux Vives				hotel				
+relation	403827			Chaudeyrac	8	48170	48045					
+node	1462972337	44.6596768	3.7545671	Hôtel de France				hotel	5	48170	Rue des Hirondelles	
+node	2506773422	44.6625603	3.7875884	yourte le bourikot				hotel		48170		
+relation	5812015			Bédouès-Cocurès	8	48400	48050					
+way	233428459	44.3558838	3.6410774	Château du Miral				museum				
+way	233433673	44.3457279	3.6090329	Camping Chantemerle				hotel				
+way	273005367	44.3448542	3.6051726	Camping Chon du Tarn				hotel				
+relation	287432			Le Collet-de-Dèze	8	48160	48051					
+way	80524037	44.2451133	3.9213667	Le Vieux Moulin				hotel				
+way	175932232	44.2451346	3.9267200	Camping Cap Lozère				hotel				
+relation	1060746			Cubières	8	48190	48053					
+node	1467628024	44.5012145	3.7613321	Gîte d'étape Les Alpiers				hotel				
+way	200200931	44.4524147	3.7491110	Hôtel Bar Restaurant "Le Chalet du Mont Lozère				hotel				
+relation	283817			Esclanèdes	8	48230	48056					
+way	343166877	44.4816058	3.3571982	Place de l'Aire				market				
+relation	5812017			Florac Trois Rivières	8	48400	48061					
+node	2435123639	44.3251322	3.5933213	D. Soula				bakery				
+node	3063494191	44.3258534	3.5942643	La Gourmande				bakery				
+node	11104948868	44.3241311	3.5950291	Maison du site Causses & Cévennes UNESCO				museum				
+node	11993346869	44.3215005	3.5980508	L'Etape				hotel	7	48400	Place du Saguenay	
+node	13985823136	44.3218426	3.5957168	Hôtel des Gorges du Tarn				hotel			Rue du Pêcher	
+way	158584508	44.3228855	3.5969551	Parc Maury				park				
+way	158678165	44.3250721	3.5935988	Esplanade Marceau Farelle				market				
+way	177939238	44.3218480	3.5956075	Hôtel des gorges du Tarn				hotel				
+way	177939252	44.3257790	3.5926255	Hôtel Restaurant "Grand Hôtel du Parc"				hotel	47		Avenue Jean Monestier	
+way	177939267	44.3215480	3.5980385	Centre d'accueil des Cévennes				hotel				
+way	177939340	44.3232730	3.5934535	Château de Florac				museum				
+way	177940660	44.3266810	3.5933765	Hôtel Restaurant "Grand Hôtel du Parc"				hotel	47		Avenue Jean Monestier	
+way	235637606	44.3362962	3.5902642	Camping municipal Le Pont du Tarn				hotel				
+way	397104918	44.3178926	3.5992917	Camping Velay				hotel				
+way	397843724	44.3387539	3.5846612	Camping Le Val des Cévennes				hotel	5	48400	Route de Mende	
+way	430163867	44.3227694	3.5908214	Parc Paul Arnal				park				
+way	588443057	44.3229625	3.5915125	Théâtre de Verdure				theatre				
+way	819143837	44.3082610	3.5989103	La Tière				hotel				
+way	1095158252	44.3171573	3.5993337	Camping le Vagabond				hotel				
+relation	111910			Fontans	8	48700	48063					
+node	3522327894	44.7405128	3.3961500	La Grange d'Emilie (chambres d'hôtes)				hotel				
+way	433228362	44.7742870	3.3734803	Le Galier				hotel				
+relation	111899			Fournels	8	48310	48064					
+node	2159363833	44.8185888	3.1227070	Château de Fournels				museum				
+node	3004138273	44.8174721	3.1202109	Buffière				bakery				
+way	205936646	44.8163708	3.1144773	Les Hameaux de Lozère				hotel				
+way	980100962	44.8166534	3.1160452	Chez Prosper				hotel				
+relation	283804			Fraissinet-de-Fourques	8	48400	48065					
+node	762589707	44.2292311	3.5159919	Nimes le Vieux				museum				
+relation	283810			Gabrias	8	48100	48068					
+node	4810195472	44.5684782	3.3805311	Domaine de Cougoussac				museum				
+relation	1070498			Grandrieu	8	48600	48070					
+node	1431622808	44.7819034	3.6341038	Aire Naturelle : Le Valadio				hotel				
+node	2604730299	44.7843050	3.6342749	Bouquet				bakery				
+node	4888201568	44.7831315	3.6334927	Rolland				bakery				
+node	5060325746	44.7855871	3.6333225	Laurès				hotel				
+way	468746661	44.8017617	3.6620014	Le Vieux Moulin				hotel				
+relation	284395			Grèzes	8	48100	48072					
+node	2183330347	44.5122675	3.3378974	Château de Grèzes				museum				
+way	311348990	44.5139944	3.3332886	Espace culturel Moulin du vent				theatre				
+relation	287689			Hures-la-Parade	8	48150	48074					
+way	369602506	44.2179785	3.3241938	La Ferme Caussenarde d'Autrefois				museum		48150	Hyelzas	
+relation	1067627			Ispagnac	8	48320	48075					
+node	2533779195	44.3718969	3.5332325	Hôtel du Vallon				hotel		48320		
+node	2533779212	44.3705930	3.5357364	Les Vignes Rouges				hotel	4	48320	Chemin Royal	
+node	5761725563	44.3707991	3.5348812	Le Fournil				bakery	4	48320	Route Neuve	
+way	239472498	44.3729407	3.5293921	Camping municipal du Pré Morjal				hotel		48320		
+way	239472862	44.3711328	3.5311442	Les Cerisiers				hotel				
+way	437180119	44.3756186	3.5240471	Le Vieux Moulin				hotel				
+way	654752122	44.3767415	3.5463162	L'Aiguebelle				hotel				
+relation	403825			Langogne	8	48300	48080					
+node	1462971665	44.7276813	3.8562007	Grand Hotel 1899				hotel				
+node	1462971680	44.7253008	3.8557927	Musée de la Filature				museum	23	48300	Rue des Calquières	
+node	6898686024	44.7263532	3.8554906	Boulangerie du Porche				bakery				
+node	7616129736	44.7269597	3.8572415	Centre Culturel René Raynal				cinema				
+node	9870969130	44.7334792	3.8578137	Hôtel Gaillard				hotel				
+node	9871016320	44.7260895	3.8553588	Pâtisserie Maxime Girard				bakery				
+node	11105519572	44.7269486	3.8544853	Gerinte				bakery				
+node	11172683047	44.7252903	3.8549915	Hôtel du Languedoc				hotel				
+node	14385835540	44.7221598	3.8577192	Marché aux bétails				market				
+way	50936045	44.7263656	3.8548273	Halles				market				
+way	397103649	44.7268329	3.8653882	La Cigale de l'Allier				hotel	9	48300	Route de Saint-Alban en Montagne	
+way	429076744	44.7285283	3.8563338	Au Vieux Pétrin				bakery				
+way	429082645	44.7301032	3.8553987	Gîte "Les Carriats"				hotel				
+way	429109039	44.7280995	3.8566034	Hôtel restaurant gite Le Beauséjour				hotel	20	48300	Avenue du Maréchal Foch	
+relation	287421			Lanuéjols	8	48000	48081					
+way	291219323	44.5000330	3.5713970	Le Tombeau romain				museum				
+relation	3867297	44.4920320	3.5620220	Château du Boy				museum				
+relation	1070564			Laubert	8	48170	48082					
+way	397108945	44.5830465	3.6332815	Municipal La Pontière				hotel				
+relation	287688			Laval-du-Tarn	8	48500	48085					
+node	4810195469	44.4064428	3.3277578	Domaine de Grandlac				museum				
+way	118191092	44.3354772	3.3590346	Château de la Caze				museum		48210	Route des Gorges du Tarn	
+relation	403824			Luc	8	48250	48086					
+node	476548491	44.6521291	3.8889959	Château de Luc				museum				
+way	47449655	44.6470729	3.8915594	Gîte et Table d'Hôtes "de la Huchette"				hotel				
+way	47449684	44.6473979	3.8912351	Gîte et Table d'Hôtes "Lou Pascalou"				hotel				
+way	429193875	44.6526488	3.8927062	Aire Naturelle de Camping de Luc				hotel				
+relation	6837826			Prinsuéjols-Malbouzon	8	48100;48270	48087					
+relation	1931840	44.6495735	3.1934275	Château de la Baume				museum				
+relation	287414			La Malène	8	48210	48088					
+node	418732284	44.3016222	3.2949363	Ghost camp site				hotel				
+node	1919250149	44.3014429	3.3207200	Le Manoir de Montesquiou				hotel				
+node	5320284625	44.3025926	3.3201397	Gîte Dardenne				hotel				
+way	124524931	44.3012175	3.3199691	Hôtel Bar Restaurant de l'embarcadère				hotel				
+way	124525539	44.3022955	3.3203005	Boulangerie Le Fournil Malénais				bakery		48210	Route de la Canourque	
+way	769669982	44.3004610	3.3197952	Aire d'Attente des Bateliers				park				
+way	769669985	44.3008499	3.3179114	Le Pradet - Camping municipal				hotel				
+way	1103263434	44.3119331	3.3358975	Camping Gîtes de Plein Air "Le Gabitou"				hotel		48210		
+way	1282553405	44.3007765	3.3212776	Plage communale				beach				
+relation	111894			Le Malzieu-Ville	8	48140	48090					
+node	8883419018	44.8555670	3.3300491	Aux délices de la Tour				bakery		48140		
+node	9956411960	44.8561588	3.3309346	Couvent des Ursulines				museum				
+way	465636363	44.8509423	3.3388134	Camping de la Piscine				hotel				
+relation	283813			Marvejols	8	48100	48092					
+node	1392092543	44.5555955	3.2912008	Dépot de pain L'épi gaulois				bakery				
+node	1392102474	44.5548157	3.2917479	Boulangerie Artisanale du Rempart				bakery	3	48100	Boulevard Saint-Dominique	
+node	1393710071	44.5583880	3.2898890	Delmas				bakery				
+node	1393875112	44.5605740	3.2915970	brit hotel				hotel				
+node	1396198561	44.5522104	3.2901730	Barthez				bakery				
+node	1396210690	44.5516170	3.2915610	Le Trianon				cinema				
+node	1398463807	44.5526200	3.2932720	Hôtel de L'Europe				hotel	11			
+node	5679905044	44.5528394	3.2906956	Patisserie Malafosse				bakery	8	48100	Rue Sadi Carnot	
+way	42027329	44.5504504	3.3046100	Le Coulagnet				hotel				
+way	70439186	44.5475733	3.2891358	Domaine de Saint-Lambert				museum				
+relation	6837823			Massegros Causses Gorges	8	48210;48500	48094					
+node	1678118662	44.3602970	3.2303478	Aire de camping naturelle du Bouquet				hotel				
+node	11091891831	44.3096532	3.1732180	AUX 48 DELICES				bakery		48500	Place de la Mairie	
+node	14096697701	44.2766282	3.2264740	Moulin de Parayre				hotel	1	48210	Rue de la Tieule	
+way	81995840	44.3041238	3.2682041	La Blaquière				hotel				
+way	181654383	44.3148858	3.2432104	Camping Cassaduc				hotel			Route du Point Sublime	
+way	411696735	44.2873851	3.2327879	Camping Huttopia Gorges du Tarn				hotel				
+way	411696736	44.2789980	3.2303949	Terrados				hotel	7		Rue de Saint-Préjet	
+way	1155714309	44.2718244	3.2157098	Aux portes du Sauveterre				hotel				
+way	1286302316	44.2864290	3.2345637	Camping Huttopia Gorges du Tarn				hotel				
+relation	287404			Mende	8	48000	48095					
+node	767560405	44.5174695	3.5000605	Les glaneuses gourmandes				bakery				
+node	805167624	44.5164609	3.4990986	Le fournil Lozérien				bakery	3		Rue du Soubeyran	
+node	2264398931	44.5194867	3.4967615	Hôtel Urbain V				hotel	9		Boulevard Théophile Roussel	
+node	3428463079	44.5178926	3.5011579	Chocolaterie Dibela				bakery				
+node	4698017595	44.5187773	3.4977279	Boulangerie Pons				bakery	31	48000	Rue Notre-Dame	
+node	5679654840	44.5177156	3.4996222	Pâtisserie Majorel				bakery	2	48000	Rue de la République	
+node	6898673248	44.5176233	3.4999331	Y. Colomb				bakery				
+node	9956643833	44.5177620	3.5007800	Boulangerie d'Angiran				bakery	8		Rue d'Angiran	
+node	9976832120	44.5184996	3.4992389	Musée du Gévaudan				museum	3	48000	Rue de l'Épine	
+node	9976832219	44.5181101	3.4991779	La barrica				wine_shop				
+node	10807976653	44.5176851	3.5001634	Cirta Délices				bakery				
+node	14377044225	44.5164614	3.4881471	Marie Blachère				bakery				
+way	66499066	44.5176350	3.5003860	La halle				market				
+way	66499101	44.5165359	3.4843898	Brit Hotel Mende Confort				hotel	1	48000	Avenue de Ramilles	
+way	66500533	44.5192469	3.4999757	Le Trianon				cinema	5B	48000	Boulevard Lucien Arnault	
+way	66503199	44.5164810	3.4856194	Brit Hotel Mende Essentiel				hotel	2	48000	Avenue de Ramilles	
+way	66512642	44.5163888	3.4990184	Hôtel Le Commerce				hotel	2		Boulevard Henri Bourrillon	
+way	66513192	44.5180632	3.4887174	Hôtel Du Pont Roupt				hotel	2	48000	Avenue du 11 Novembre	
+way	66513275	44.5149676	3.4991035	Théâtre de Mende				theatre				
+way	66513886	44.5191008	3.5005569	Hôtel de France				hotel	9		Boulevard Lucien Arnault	
+way	325385771	44.5137893	3.4734721	Le Tivoli				hotel	8	48000	Impasse du Tivoli	
+way	335940605	44.5165990	3.4791870	Parc de Wunsiedel				park				
+way	674643534	44.5157301	3.5030689	Square du 19 Mars 1962				park		48000	Rue du Torrent	
+way	678385502	44.5181552	3.4900163	Jardin Pierre Couderc				park				
+relation	283798			Meyrueis	8	48150	48096					
+node	417796553	44.1964717	3.3778936	Grotte de Dargilan				museum				
+node	558424331	44.1828639	3.4398938	Château d'Ayres				hotel				
+node	2435123638	44.1787899	3.4290477	Boulangerie, Patisserie				bakery				
+node	2460326080	44.1784058	3.4287675	Hôtel Le Sully				hotel	28		Place Sully	
+node	5844704487	44.1783374	3.4285706	Hôtel Restaurant Sauveur				hotel				
+node	9406669426	44.1824915	3.4249543	Camping La Pègue				hotel				
+way	77602261	44.1347717	3.5489090	Réserve biologique intégrale de la Brèze				nature_reserve				
+way	121602116	44.1776420	3.4286155	Hôtel des Sapins				hotel				
+way	121602252	44.1764047	3.4288420	Hôtel-restaurant du Mont-Aigoual				hotel				
+way	121602325	44.1781095	3.4281450	Grand Hôtel de France				hotel				
+way	121602487	44.1777016	3.4281488	Hôtel de l'Europe				hotel				
+way	121602503	44.1827324	3.4400007	Château d'Ayres				museum				
+way	121604702	44.1776221	3.4282223	Hôtel Restaurant Familly				hotel				
+way	121605379	44.1852100	3.4365875	Gîte La Draille				hotel				
+way	123300203	44.1812247	3.4367578	Le Jardin des Cévennes				hotel				
+way	124489244	44.1954504	3.4542002	La Cascade				hotel				
+way	365951542	44.1863318	3.4388508	Le Pré de Charlet				hotel				
+way	754069617	44.1867887	3.4187117	Le Capelan				hotel		48150	Route de Millau	
+way	1020156861	44.1191105	3.5499466	Station de ski de Prat Peyrot				ski_resort				
+relation	21411471	44.1619093	3.4387290	Château de Roquedols				museum				
+relation	287403			Moissac-Vallée-Française	8	48110	48097					
+node	12825805369	44.1627995	3.7788422	Château de Moissac				museum				
+way	833323126	44.1627244	3.8012883	La Pélucarié				hotel				
+relation	1070735			Molezon	8	48110	48098					
+way	176367420	44.2184958	3.6736583	Magnanerie de la Roque				museum				
+relation	5812014			Bourgs sur Colagne	8	48100	48099					
+way	978057718	44.5251334	3.2686176	Camping Au Soleil Levant				hotel				
+relation	283814			Montrodat	8	48100	48103					
+node	6691270861	44.5534560	3.3298838	Square André Tichit				park		48100	Rue des Manjo-Prunos	
+relation	138714			Nasbinals	8	48260	48104					
+node	486615179	44.6459902	3.0704361	Cascade du Déroc				museum				
+node	497675839	44.6624629	3.0460395	La Route d'Argent				hotel				
+node	1995678805	44.6583291	3.0528030	Le Bastide				hotel				
+node	1995678809	44.6626610	3.0463141	Boulangerie Chassang				bakery		15110	Place de l'Église	
+node	2084517976	44.6627460	3.0451019	Hôtel de France				hotel				
+node	5221759218	44.6627731	3.0455506	Gîte communal				hotel				
+way	142699592	44.6674730	3.0459030	La Randonnée				hotel				
+way	142700089	44.6627293	3.0450751	Hôtel de France				hotel				
+way	198290143	44.6616704	3.0482468	Parc Pierrounet				park				
+way	234778308	44.6713653	3.0395945	Camping municipal de Nasbinals				hotel				
+relation	5812018			Naussac-Fontanes	8	48300	48105					
+way	444740829	44.7290115	3.8381950	Ancien château abbatial				museum				
+way	894052749	44.7327088	3.8381975	Camping Les Terrasses du Lac de Naussac				hotel				
+relation	283816			Palhers	8	48100	48107					
+way	715736774	44.5187269	3.2990028	Square de Chamaraude				park				
+relation	1070501			Pierrefiche	8	48300	48112					
+way	465586737	44.6911413	3.7397205	Camping GCU de Pierrefiche				hotel		48300		Le Bourg
+relation	287427			Le Pompidou	8	48110	48115					
+node	1329913609	44.1946712	3.6577832	Camping municipal Bel Air				hotel				
+relation	5812019			Pont de Montvert - Sud Mont Lozère	8	48220	48116					
+node	1469125816	44.3629561	3.7454296	Aux Sources du Tarn				hotel				
+node	1469125820	44.3628762	3.7436077	Boulangerie Vincent				bakery				
+node	1469125821	44.3628102	3.7437146	Auberge des Cévennes				hotel		48220	Rue de la Placette	
+node	2203099504	44.3631303	3.7448274	Restaurant La truite enchantée				hotel				
+way	232983355	44.4044989	3.7474236	La Barette camping				hotel		48220	Finiels	
+way	240405964	44.3421436	3.6976686	Château de Grizac				museum				
+way	423121249	44.3624162	3.7476529	Camping municipal de Pont-de-Montvert				hotel		48220		
+way	856308801	44.3635795	3.7451843	Parc du Temple				park			Rue du Temple	
+relation	287430			Pourcharesses	8	48800	48117					
+node	845891737	44.4612897	3.9278864	Camping Le Lac de Villefort				hotel				
+way	126592725	44.4500160	3.8984005	Château de Castanet				museum				
+way	832232867	44.4182297	3.9099150	La Palhère				hotel				
+relation	287428			Prévenchères	8	48800	48119					
+way	127386057	44.4956220	3.9468960	Château du Roure				museum				
+way	127386067	44.4776225	3.9344255	Auberge de la Régordane				hotel				
+way	127478141	44.4780597	3.9350227	Château de la Garde-Guérin				museum				
+way	840641682	44.5259774	3.9080932	Camping des Pervenches				hotel	7			
+relation	111911			Prunières	8	48200	48121					
+way	380284438	44.8166761	3.3220358	Château d'Apcher				museum				
+relation	283825			Recoules-d'Aubrac	8	48260	48123					
+node	1392388726	44.6935481	3.0346608	Hôtel Restaurant Le Relais de l'Aubrac				hotel				
+node	2026048105	44.6935912	3.0299303	Les Genêts d'or				hotel		48260		
+relation	9071855			Lachamp-Ribennes	8	48100;48700	48126					
+way	614773968	44.6492830	3.4167851	Camping de Ganivet				hotel		48700	Ganivet	
+relation	9080462			Monts-de-Randon	8	48000;48700	48127					
+node	2464525999	44.6337154	3.4787964	Boulangerie Patisserie L'Aurore				bakery		48700		
+node	4810195476	44.6956173	3.4848578	Domaine du château de Combettes				museum				
+way	324620829	44.6319510	3.4774250	O'Mineola				hotel			Rue de Fortunio	
+way	332747758	44.6027413	3.4108770	Château de la Grange				museum				
+way	1433987316	44.6420241	3.4854267	Camping Municipal de Randon				hotel				
+relation	409851			Rocles	8	48300	48129					
+way	465133519	44.7131488	3.7848426	Rondin des bois				hotel				
+way	681432243	44.7216049	3.7892052	Camping de La Rode				hotel				
+relation	960977			Rousses	8	48400	48130					
+way	315292956	44.2038939	3.5865187	Camping de la Quillette				hotel				
+relation	283801			Le Rozier	8	48150	48131					
+node	13807860545	44.1906321	3.2074115	La Charette Gourmande				bakery				
+node	14388651301	44.1915967	3.2222630	House of the Vultures Maison des Vautours				museum				
+way	297148836	44.1907345	3.2049162	Camping municipal du Brouillet				hotel				
+way	297148840	44.1908051	3.2032156	Camping des Peupliers				hotel				
+way	297148843	44.1918154	3.2036001	Camping de Brudy				hotel				
+relation	111897			Saint-Alban-sur-Limagnole	8	48120	48132					
+node	1562068497	44.7814944	3.3880968	La Mie de Pain				bakery				
+node	1562068498	44.7810117	3.3865085	Le Breuil				hotel				
+node	2765671723	44.7798542	3.3890615	Relais Saint-Roch				hotel				
+node	9951073785	44.7807412	3.3877071	Le Chemin des Sens				hotel	13		Grand Rue	
+node	9951090245	44.7803869	3.3879843	Refuge Pelerin				hotel	14		Grand Rue	
+node	9951103066	44.7797867	3.3876166	Scénovision de Saint-Alban				cinema				
+node	9951202280	44.7825749	3.3884928	La Butte Aux Oiseaux				hotel				
+node	9951202996	44.7816063	3.3878297	Le Lit Magnole				hotel	27		Grand Rue	
+node	9951227181	44.7812964	3.3880388	Le Gevaudan				hotel	38		Grand Rue	
+node	9951229072	44.7823101	3.3880836	Le Refuge Du Pelerin				hotel				
+node	9951259678	44.7812380	3.3880009	Aux Amis dans le Chemin				hotel	34		Grand Rue	
+node	11999282183	44.7805574	3.3879129	Chez Fanou				bakery				
+node	14075554769	44.7901466	3.3908515	Gîte La tortue et le lièvre				hotel	4		impasse l'Espérounado 1, 48120 Saint-Alban-sur-Limagnole	
+way	139473372	44.7806005	3.3888705	Gite d´Etape				hotel				
+way	139474057	44.7788220	3.3910415	Gite d´Etape				hotel				
+relation	1877126	44.7817285	3.3895200	Château de Saint-Alban				museum				
+way	142738601	44.7801087	3.3877990	Jardin St Roch				park				
+relation	1114104			Saint-Bauzile	8	48000	48137					
+node	3342189493	44.4780126	3.4964396	Boulangerie des 2 Vallées				bakery				
+node	3792910709	44.4764223	3.4944121	Camping municipal Les Berges du Bramont				hotel	82		Chemin des Terres Bleues	
+way	375952353	44.4692328	3.5026778	Château de Montialoux				museum				
+relation	6837825			Saint-Bonnet-Laval	8	48600	48139					
+way	182232293	44.8384978	3.7374504	Camping Les Eaux Vives				hotel				
+way	365600460	44.8212927	3.7458669	Château de Condres				museum				
+way	681416642	44.8386581	3.7363388	Camping municipal				hotel				
+relation	111901			Saint-Chély-d'Apcher	8	48200	48140					
+node	3764411722	44.7985251	3.2723893	Musée de la Métallurgie				museum				
+node	6854955445	44.8009616	3.2742431	Coeur d'Apcher Hôtel pédagogique				hotel		48200	Place du 8 Mai 1945	
+node	12003435645	44.8023122	3.2757435	Pain pâtisserie chocolaterie				bakery	96		Rue Théophile Roussel	
+node	12162706301	44.8030571	3.2716236	Espace du Péchaud				park				
+node	14100679980	44.7972541	3.2772695	Secrets de pains				bakery				
+way	158328992	44.8161784	3.2716171	Cosy camping				hotel				
+way	158383006	44.8034290	3.2759385	Le ciné théatre				cinema			Rue Théophile Roussel	
+relation	386239			Sainte-Croix-Vallée-Française	8	48110	48144					
+node	1902355759	44.1787310	3.7516527	Lou Treillat				hotel				
+relation	6837827			Gorges du Tarn Causses	8	48210;48320	48146					
+node	1329806956	44.3372095	3.4764007	Del Ron				hotel				
+node	1833352239	44.3357796	3.4798179	Les Osiers				hotel		48210	La Chadenède	
+node	1918024898	44.3657697	3.4124635	Auberge du Moulin				hotel				
+node	1918024924	44.3659641	3.4123779	Burlatis				hotel				
+node	1918024940	44.3644749	3.4105891	Hôtel Bleu Nuit				hotel				
+node	1918024941	44.3656110	3.4101235	Hôtel de Paris				hotel				
+node	1918024989	44.3655716	3.4119236	Au pain des gorges du Tarn				bakery				
+node	1918024993	44.3656246	3.4109984	Glaces Bio				ice_cream				
+node	1919285008	44.3361642	3.3844725	Auberge de la Cascade				hotel				
+node	3010087990	44.3357442	3.4910298	Aire naturelle de camping de Charbonnières				hotel			Chemin des Charbonnières	
+node	4947168221	44.3399898	3.5021137	Pfadfinder Kanucamp Tarnschlucht				hotel		48210		
+node	6665454950	44.3577383	3.5658221	Loz’aire Naturelle				hotel				
+node	9410061930	44.3869388	3.3941290	Utopix				museum				
+node	9752145866	44.3657863	3.4106720	Glaces Fermières de Lozère				ice_cream				
+way	65401235	44.3746093	3.4347709	Domaine Départemental des Boissets				museum				
+way	65401407	44.3609719	3.4085846	Hôtel Chante-Perdrix				hotel				
+way	180482396	44.3467355	3.3960809	Camping Nature et Rivière				hotel				
+way	319042198	44.3504188	3.4591974	Château de Prades				museum				
+way	397107080	44.3650817	3.4250882	Les Gorges du Tarn				hotel		48210		
+way	844359225	44.3389439	3.4695505	Le Site de Castelbouc				hotel		48210	Le Céret – Castelbouc	
+way	1020485094	44.3359817	3.4980082	Prat de Milou				hotel				
+way	1020485111	44.3738585	3.5251985	Pont de Quézac				museum				
+way	1160630035	44.3572549	3.5209672	Le Petit Monde				hotel				
+way	1204896289	44.3526751	3.4000087	Camping Couderc				hotel				
+relation	1113769			Saint-Étienne-du-Valdonnez	8	48000	48147					
+node	12121851047	44.4558923	3.5627857	Le Fournil d'Arnaud				bakery				
+way	291222250	44.4332105	3.5947134	Gîte d'étape de La Fage				hotel				
+relation	287690			Saint-Étienne-Vallée-Française	8	48330	48148					
+node	5159592684	44.1591177	3.8375132	Village de Gîtes et Camping "Le Martinet"				hotel				
+node	7809306627	44.1675943	3.8415603	Gîte d'étape Las Catoussieire				hotel				
+node	13920762857	44.1589648	3.8393191	écho camping de La Fare				hotel				
+way	115542972	44.1807998	3.8367247	Gîte et table d'hôtes La Ferme de Patience				hotel				
+relation	403826			Saint-Flour-de-Mercoire	8	48300	48150					
+node	5057186168	44.6851808	3.8259077	Gîte "La Tartine de Modestine"				hotel				
+node	9956649110	44.6956137	3.8255354	L'Arentelle				theatre				
+node	10805336305	44.6954844	3.8254728	Théâtre de l'Argentelle				theatre				
+relation	287422			Saint-Germain-de-Calberte	8	48370	48155					
+node	9929599044	44.2197798	3.8081809	La Baguette Magique				bakery				
+way	407841983	44.2246785	3.8010704	Le Petit Calbertois				hotel				
+way	407842029	44.2240062	3.7998384	Village Vacances Revea				hotel				
+way	407842911	44.2178345	3.8084175	Gîte d'étape et restaurant "Le Recantou"				hotel				
+way	1083714877	44.2165280	3.8126087	La Garde				hotel				
+relation	5812016			Cans et Cévennes	8	48400	48166					
+way	1543099819	44.2984216	3.6677954	Château de Saint-Julien-d'Arpaon				museum				
+relation	1070577			Saint-Léger-de-Peyre	8	48100	48168					
+node	4734670826	44.6063887	3.2826053	Musée des loups				museum				
+node	5446113770	44.6191577	3.2842254	Vallée de l'Enfer				museum				
+relation	1113925			Saint-Michel-de-Dèze	8	48160	48173					
+way	201129955	44.2305439	3.8628064	Camping naturiste La Combe de Ferrière				hotel				
+relation	283806			Saint-Pierre-des-Tripiers	8	48150	48176					
+way	378316959	44.2447576	3.3019555	Camping La Combe				hotel				
+relation	1113928			Saint-Privat-de-Vallongue	8	48240	48178					
+node	10012328519	44.2897211	3.8113752	Gîte "Las Fustier"				hotel		48240		
+relation	283796			Saint-Saturnin	8	48500	48181					
+way	700208298	44.4119360	3.1888315	Château de Saint-Saturnin				museum				
+relation	283807			Les Salelles	8	48230	48185					
+way	220775522	44.4821101	3.2793281	Place des Salelles				market				
+relation	111920			Serverette	8	48700	48188					
+way	1463077356	44.7010901	3.3889644	Camping Municipal Serverette				hotel				
+relation	287409			Vebron	8	48400	48193					
+node	2974075045	44.2403651	3.5787728	La Molière				hotel				
+node	13835575501	44.2287425	3.5770209	Auberge du Tarnon				hotel	5		Rue Lucien Ponge	
+way	232902820	44.2564664	3.5839818	Château de Salgas				museum				
+relation	1024512	44.2462546	3.5881489	Parc national des Cévennes (cœur)				nature_reserve				
+relation	1146938	44.2462546	3.5881489	Réserve de biosphère des Cévennes (zone centrale)				nature_reserve				
+relation	287423			Vialas	8	48220	48194					
+node	6458983605	44.3328442	3.8952563	Boulangerie				bakery	49		Rue Haute	
+node	9555943397	44.3190931	3.8792208	Camping à la Ferme				hotel		48220	Castagnols	
+node	12085292452	44.3316733	3.8975228	Camping la Rêverie/ La Pizzaïolette				hotel	448		Route de la Planche	
+node	13094704217	44.3281133	3.8876699	La Planche				beach				
+relation	287418			Villefort	8	48800	48198					
+node	3029576771	44.4405663	3.9317768	Boulangerie Roux				bakery				
+node	4946693574	44.4341225	3.9312507	Gite d'etape Sédariès				hotel				
+node	10897753120	44.4404552	3.9280855	Cinéma La Forge				cinema	33	48800	Avenue de la Gare	
+node	11109139207	44.4403899	3.9322318	L'éco pains de Villefort				bakery				
+node	14063685747	44.4391102	3.9320812	Le refuge glacé				ice_cream				
+way	118680641	44.4371325	3.9324880	Le matériel de la vie d'avant				museum				
+way	118681071	44.4395400	3.9319335	Chez Fernand				hotel				
+way	1196293068	44.4324559	3.9317654	Le Mas des Sédariès				hotel				

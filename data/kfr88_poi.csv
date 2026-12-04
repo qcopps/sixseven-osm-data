@@ -1,0 +1,882 @@
+@type	@id	@lat	@lon	name	admin_level	postal_code	ref:INSEE	amenity	addr:housenumber	addr:postcode	addr:street	addr:place
+relation	86654			Anould	8	88650	88009					
+node	9230992867	48.1885180	6.9535060	Boulangerie Pâtisserie Tisserand				bakery				
+node	11748369980	48.1958892	6.9486109	Marché d'Anould				market		88650	Rue de Saint-Dié	
+node	14135313269	48.1917235	6.9513388	Laroche Tradition				bakery				
+way	221306052	48.1836412	6.9585433	Camping Les Deux Pins				hotel	191	88650	Rue Léonard de Vinci	
+relation	941069			Arches	8	88380	88011					
+way	132556833	48.1182221	6.5296038	Les Moulins de Séverine				bakery				
+relation	941071			Archettes	8	88380	88012					
+node	6808475357	48.1237474	6.5341616	Allan Cussenot				bakery				
+relation	104356			Arrentès-de-Corcieux	8	88430	88014					
+way	222664196	48.1410330	6.8945700	Aire Naturelle "Les Collieures"				hotel	1	88430	Les Collieures	
+relation	938052			Autigny-la-Tour	8	88300	88019					
+way	241338363	48.3982840	5.7610826	Château d'Autigny-la-Tour				museum		88300		
+relation	939386			Auzainvilliers	8	88140	88022					
+node	11750079331	48.2371053	5.8408922	Marché des producteurs locaux				market		88140	Place du village	
+relation	941630			Avrainville	8	88130	88024					
+node	11903681777	48.3747338	6.2116276	Journée du terroir et de l’artisanat				market		88130	Place du village	
+relation	941072			La Baffe	8	88460	88028					
+node	12771860557	48.1619437	6.5750171	Au Pain du Marché				bakery				
+relation	6838538			La Vôge-les-Bains	8	88240	88029					
+node	2460059095	48.0506368	6.2494926	Féculerie du Moulin Gentrey				museum	1200		Le Moulin Gentrey	
+node	2482552035	47.9963453	6.2337898	Manufacture Royale de Bains-les-Bains				museum				
+node	3184311807	48.0002735	6.2609807	Hôtel-Restaurant de la Promenade				hotel				
+node	7769824035	48.0013707	6.2642777	Ciné Vôge				cinema				
+node	11747975717	47.9996954	6.2620183	Marché Hebdomadaire de La Vôge-les-Bains				market		88240	Place de la Fête	
+node	13070232401	48.0018797	6.2639777	Bains les Bains				bakery				
+node	14165509013	48.0011954	6.2681425	Hôtel-Restaurant du Parc				hotel				
+way	1134731958	48.0081240	6.2686069	Camping Les Pins				hotel				
+relation	86329			Ban-de-Laveline	8	88520	88032					
+node	11079441649	48.2440968	7.0651837	Aux Délices de Quentin				bakery	8		Place Colonel Denis	
+node	14144874596	48.2417638	7.0754741	Le Pain des Jours Heureux				bakery	5		À Honville	
+way	195576038	48.2425906	7.0629210	Le Haut-Fer de Ban-de-Laveline				museum	11		Rue des Aulnes	
+relation	87632			Ban-de-Sapt	8	88210	88033					
+node	8118061486	48.3479365	6.9950401	La Tiny Boulange				bakery				
+relation	117481			Barbey-Seroux	8	88640	88035					
+relation	1178072	48.1166741	6.8552008	Réserve biologique intégrale du Kertoff				nature_reserve				
+way	222843313	48.1337275	6.8462767	Camping du Champ de Roches				hotel	5		Le Vieux Pré	
+relation	117020			Basse-sur-le-Rupt	8	88120	88037					
+node	3509982837	47.9888336	6.7664408	Le Haut du Roc				hotel				
+relation	939353			Beaufremont	8	88300	88045					
+way	241169499	48.2575595	5.7556003	Château de Beaufremont				museum				
+relation	124557			Belmont-sur-Buttant	8	88600	88050					
+way	386759192	48.2182612	6.7751485	Colonie de Laxou				hotel				
+relation	269535			Bettoncourt	8	88500	88056					
+way	397914411	48.3498091	6.1622029	Square des Anciens d'Afrique du Nord				park				
+relation	940577			Bleurville	8	88410	88061					
+way	222121061	48.0395927	5.9353262	Camping "Aire Naturelle Ferme du Bignovre"				hotel		88410	Le Bignovre	
+way	1264134324	48.0614169	5.9632680	Marché Biologique de Bleurville				market		88410	Place du Prince	
+relation	145239			La Bourgonce	8	88470	88068					
+node	11749759631	48.3114464	6.8274524	Marché de produits locaux de La Bourgonce				market		88470	Place de la Mairie	
+relation	269585			Bouxurulles	8	88130	88070					
+way	1446863489	48.3382420	6.2349431	Boux’Terroir				market		88130	Route de Charmes, parking Boux'Fleur	
+relation	86282			La Bresse	8	88250	88075					
+node	2393398182	48.0004107	6.8713358	Du pain... Au lard !				bakery				
+node	3085174258	48.0048846	6.8737015	Cinéma Grand Écran				cinema	4		Rue du Souvenir	
+node	3830523314	48.0061898	6.8778714	Pinot Boulangerie				bakery				
+node	3969200875	47.9926895	6.8518638	Les Chatelminés				hotel				
+node	5712317221	48.0039767	6.8743428	La Boulangerie Bressaude				bakery		88250		
+node	5712317232	48.0041952	6.8742328	Influences				hotel	5		Rue de l'Église	
+node	6196574531	48.0065524	6.8776935	La Demeure des 2 Trésors				hotel	2		Rue de la Résistance	
+node	6595615891	48.0026743	6.9079716	Chalet de La Moselotte				hotel				
+way	65711793	48.0069530	6.9576113	Réserve naturelle de la Tourbière de Machais				nature_reserve				
+way	159723247	48.0040060	6.8763350	Ibis Gérardmer-La Bresse				hotel				
+way	159733427	48.0256844	6.9133112	Auberge des skieurs				hotel	1	88250	Route de Lipsach	
+way	222091934	48.0335441	6.9619439	Belle Hutte				hotel	1bis		Vouille de Belle Hutte	
+way	222353823	47.9998743	6.9189666	Domaine du Haut des Bluches				hotel	5		Route des Planches	
+way	404277791	48.0338986	6.9837345	La Bresse - Hohneck				ski_resort				
+way	417146319	48.0044679	6.8757167	Marché de la Bresse				market				
+way	485455705	48.0104172	6.9396737	Apéritifs Insolites				wine_shop	34	88250	Route de Vologne	
+way	563477779	48.0487399	6.9435000	La Bresse - Lispach				ski_resort				
+way	1254207106	47.9868688	6.8659096	La Bresse Brabant				ski_resort				
+relation	125211			Bruyères	8	88600	88078					
+node	3140627491	48.2111227	6.7184235	Les moulins de Barbara				bakery	14			
+node	3141279762	48.2087449	6.7219383	La Panetière du Mirador				bakery	6			
+node	3142389459	48.2082842	6.7228764	Musée Henri-Mathieu				museum	3			
+node	3907790725	48.2131246	6.7176888	Le Château				museum				
+node	11748393309	48.2110662	6.7186796	Marché de Bruyères				market		88600	Place Jean Jaurès	
+node	14153091272	48.2035967	6.7192313	Marie Blachère				bakery				
+way	128341414	48.2027701	6.7222474	Boulangerie Holveck				bakery	7			
+relation	940029			Bulgnéville	8	88140	88079					
+node	3864626905	48.2079018	5.8354477	Boulangerie Pâtisserie				bakery				
+node	3985240036	48.2148907	5.8270988	Le Colibri				hotel				
+node	7832852494	48.2087661	5.8342760	Boulangerie Destrignéville				bakery				
+node	7832852501	48.2083241	5.8322816	Écomusée Fernand Utzmann				museum				
+node	11750135597	48.2098206	5.8314152	Marché du Retronchamp				market		88140	Rue du Rhulemoine	
+node	14189994088	48.2091201	5.8335830	Musée Militaire				museum				
+way	107062390	48.1995029	5.8454117	Camping Porte des Vosges				hotel				
+way	195651768	48.2093170	5.8342315	Le Commerce				hotel	45	88140	Rue François De Neufchâteau	
+way	839469069	48.2076048	5.8319314	Square Nelson Mandela				park				
+relation	86239			Bussang	8	88540	88081					
+node	2062143183	47.8860254	6.8549408	Petitgenet				bakery	9 bis	88540	Rue d'Alsace	
+node	4201151137	47.8704601	6.8607195	Cascade de l'Ours				museum				
+node	5884219459	47.8969901	6.8992288	Total Art Oasis				hotel	5	88540	Route du Drumont	
+node	11750693342	47.8856165	6.8537462	Marché Artisanal de Bussang				market		88540	Place de la Mouline	
+node	13190987340	47.8831920	6.8481936	Le Coq en Pate				hotel				
+way	195730252	47.8965294	6.9003556	Total Art Oasis				hotel	5	88540	Route du Drumont	
+way	195732197	47.8821535	6.8471270	Théâtre du Peuple				theatre	40	88540	Rue du Théâtre du Peuple	
+way	221383876	47.8893210	6.8592486	Domaine de Champé				hotel	14	88540	Rue des Champs Naves	
+way	235978415	47.9016841	6.8671676	Azureva Bussang Minigolf				park				
+way	758224018	47.9005741	6.8577896	Bussang Larcenaire				ski_resort				
+relation	88522			Celles-sur-Plaine	8	88110	88082					
+node	4907091808	48.4776841	6.9803645	Scierie de La Hallière				museum				
+node	6649230850	48.4562756	6.9509831	Boulangerie de la Plaine				bakery	16	88110	Grande Rue	
+way	218940463	48.4557677	6.9482774	Square Docteur Louis Meire				park				
+way	221389133	48.4473042	6.9387324	Camping des Lacs				hotel	4	88110		La Grande Haie
+relation	150967			Chamagne	8	88130	88084					
+way	195747541	48.4088895	6.2802815	Maison natale de Claude Gellée				museum				
+relation	941552			La Chapelle-aux-Bois	8	88240	88088					
+way	1353801390	48.0046937	6.3147023	La Ferme Aventure				park				
+relation	117591			La Chapelle-devant-Bruyères	8	88600	88089					
+way	221643409	48.1891084	6.7747567	Camping "Les Pinasses"				hotel	215	88600	Route de Bruyères	
+relation	150963			Charmes	8	88130	88090					
+node	3046289479	48.3621072	6.2846468	Monument de Lorraine				museum				
+node	3123885516	48.3714114	6.2931464	Pâtisserie Cunin-Mentré				bakery	3			
+node	4230252315	48.3763914	6.2884946	Écomusée du Battant				museum				
+node	6118714213	48.3722924	6.2927387	Aux Charmes Gourmands				bakery	5			
+node	11747654386	48.3721362	6.2931106	Marché de Charmes				market		88130	Place de la Mairie	
+node	13895705690	48.3761064	6.2982968	Boulangerie Glohr				bakery				
+way	170160533	48.3661530	6.2769935	Le Sphinx				nightclub				
+way	172576228	48.3766498	6.2914541	L'île aux mille Charmes				hotel	20	88130	Rue de l'Écluse	
+way	549413036	48.3689933	6.2908973	Parc de la Peupleraie				park				
+relation	941575			Charmois-l'Orgueilleux	8	88270	88092					
+node	12881139460	48.1026918	6.2707765	Boulangerie Jacopin				bakery	24		Grande Rue	
+relation	153860			Châtel-sur-Moselle	8	88330	88094					
+way	222846810	48.3247434	6.4253984	Camping "Aire Naturelle de la Tuilerie"				hotel		88330	Ferme de la Tuilerie	
+way	241169501	48.3123281	6.3953202	Forteresse de Châtel-sur-Moselle				museum				
+relation	939378			Châtenois	8	88170	88095					
+node	3827058868	48.3015454	5.8370807	La Cholande Vosgienne				bakery	41		Rue de Lorraine	
+node	3841891354	48.3020012	5.8352528	Maison Devillard				bakery	26		Rue de Lorraine	
+node	10203997570	48.3103371	5.8357526	Art-Hippo				museum				
+relation	933172			Châtillon-sur-Saône	8	88410	88096					
+node	3421124711	47.9486440	5.8855596	Musée de Chatillon				museum				
+way	151917033	47.9487268	5.8855535	Maison du berger et du cordonnier				museum				
+relation	941542			Chaumousey	8	88390	88098					
+node	6221984178	48.1742254	6.3378628	Boulangerie M&B				bakery	217	88390	Rue d'Épinal	
+way	222625646	48.1618781	6.3547072	Camping "Amis de La Nature"				hotel	1007	88390	Chemin d'Ambafosse	
+way	976392250	48.1658351	6.3522331	Plage de La Folie Calette				beach				
+relation	157435			Chavelot	8	88150	88099					
+node	4349871277	48.2267420	6.4337263	Prest'hôtel				hotel	22		Rue de la Plaine	
+node	6672519469	48.2173118	6.4376101	Allan Cussenot				bakery				
+way	147939331	48.2230675	6.4321840	hotelF1 Épinal Nord				hotel			ZAC de la Cobrelle	
+way	895706793	48.2335069	6.4381408	Square Robert Bresson				park				
+relation	933478			Claudon	8	88410	88105					
+node	10879515405	48.0429844	6.0384625	Le Val de la Bonne Vie				hotel	2	88410	Chemin des Pins	
+way	221431893	48.0442898	6.0791071	Camping Nature La Clairière du Verbamont				hotel				
+relation	86646			Ban-sur-Meurthe-Clefcy	8	88230	88106					
+node	11900934251	48.1712597	6.9804420	Au terroir des Bohos				market		88230	Place de la Mairie	
+node	12860728090	48.1743087	6.9712452	Pâtisserie Noémie				bakery				
+way	77602133	48.0949462	6.9553965	Réserve biologique dirigée de la Tourbière du Col du Surceneux				nature_reserve				
+relation	1178108	48.1143829	6.9773135	Réserve biologique dirigée de la Haute-Meurthe				nature_reserve				
+way	177258967	48.1154695	6.9584884	Scierie du Lançoir				museum				
+relation	934927			Le Clerjus	8	88240	88108					
+node	5597395116	47.9544957	6.3017042	Motorhotel La Mouche				hotel				
+relation	940030			Contrexéville	8	88140	88114					
+node	3833821159	48.1805569	5.8949943	Les XII Apôtres				hotel				
+node	3833821164	48.1798613	5.8945112	Ronde des Pains				bakery	90		Rue Ziwer Pacha	
+node	3839537524	48.1874791	5.8940095	Hôtel du Nord				hotel				
+node	3871705337	48.1825531	5.8950980	Maison Thiriet				bakery				
+node	3972383062	48.1801396	5.8943728	Enzo Hôtels Contrexéville				hotel	28	88140	Rue Ziwer Pacha	
+node	7643378362	48.1892415	5.8843976	Marie Blachère				bakery				
+node	11750547134	48.1813635	5.8942474	Fête de l'Automne				market		88140	Parc thermal	
+way	121680767	48.1826281	5.8945234	Hôtel La Souveraine				hotel	215	88140	Rue du Shah de Perse	
+way	121680909	48.1957173	5.8806816	La Corniche				hotel		88140	Route des lacs	
+way	121680915	48.1891025	5.9065863	Beddy Bye Hôtel				hotel	896	88140	Avenue des Pierrottes	
+way	121684435	48.1802745	5.8915452	Hôtel de Lorraine				hotel	122	88140	Rue du Roi Stanislas	
+way	121684511	48.1848658	5.8948805	Hôtel des Vosges				hotel				
+way	221471968	48.1806912	5.8862631	Camping de Contrexéville				hotel		88140	Rue du Onze Septembre	
+way	383471575	48.1842485	5.8932695	Parc Thermal de Contrexéville				park				
+way	818436832	48.1790067	5.8927413	Parc de Bellevue				park				
+relation	117623			Corcieux	8	88430	88115					
+node	2928992982	48.1727016	6.8802777	Boulangerie Blaise				bakery	6	88430	Rue de l'Hôtel de Ville	
+node	2929009432	48.1717685	6.8809331	Boulangerie Panou				bakery	10	88430	Rue Henry	
+node	11748400351	48.1724450	6.8786972	Marché Hebdomadaire de Corcieux				market		88430	Place de la Mairie	
+way	167459704	48.1727334	6.8820712	Cinéma Corcieux				cinema				
+way	167761292	48.1689725	6.8897363	Le Clos de la Chaume				hotel	21	88430	Rue d'Alsace	
+way	167789484	48.1655935	6.8950254	Au Mica				hotel	8		Route du Plafond	
+way	167792116	48.1671696	6.8761892	Domaine des Bans				hotel	146	88430	Rue James Wiese	
+way	168512791	48.1704934	6.8807535	Camping de la Tour				hotel	4	88430	Rue James Wiese	
+relation	86251			Cornimont	8	88310	88116					
+node	4040976579	47.9629057	6.8369251	La Gourmandise				bakery				
+node	4040976584	47.9633197	6.8381996	Les Délices de Cornimont				bakery				
+node	4560832621	47.9597316	6.8326207	Paccagnini				bakery	72	88310	Rue de la 3e D.I.A.	
+node	4568704971	47.9878589	6.8411099	La Boulange du Gab'				bakery				
+node	4568704974	47.9882421	6.8415997	Musée des 1001 Racines				museum				
+node	11327693165	47.9639068	6.8413578	Salle Jacques Villeret				cinema				
+way	70124066	47.9685166	6.8415810	Notre Dame de la Paix				museum				
+way	328246070	47.9626555	6.8364813	Square du Saulcy				park				
+way	601511160	47.9637406	6.8480449	Camping des Têtes				hotel	53	88130	Rue des Têtes	
+way	665114569	47.9643393	6.8356240	Square de Steinen				park				
+relation	937910			Coussey	8	88630	88118					
+node	11061242805	48.4073178	5.6831943	Gîte des tourterelles				hotel				
+relation	86328			La Croix-aux-Mines	8	88520	88120					
+way	197359051	48.2237748	7.0506693	Musée des Mines d'Argent de la Croix				museum				
+relation	1246348			Damas-et-Bettegney	8	88270	88122					
+way	1339580462	48.2107857	6.2628560	Square de la 2e DB				park				
+relation	940578			Darney	8	88260	88124					
+node	3099969232	48.0893559	6.0454487	Centre d'animation de la préhistoire				museum				
+node	11816163372	48.0889829	6.0444623	Le Fournil de Darney				bakery				
+node	11816163375	48.0851241	6.0481979	Boulangerie Legros				bakery				
+node	11821966742	48.0846591	6.0488542	Marché des producteurs de Darney				market		88260	Rue de la Gare	
+relation	125596			Docelles	8	88460	88135					
+way	127723495	48.1401293	6.6123705	CTZ				hotel	22	88460	Rue de la Patience	
+way	1374860801	48.1442253	6.6225910	Aire de détente				park				
+relation	940077			Dombrot-le-Sec	8	88140	88140					
+node	13793724148	48.1456927	5.9108251	Aux Délices de Romain				bakery	181	88140	Rue du Centre	
+relation	941100			Dommartin-lès-Remiremont	8	88200	88148					
+node	11999983804	47.9996504	6.6436027	Maison du Patrimoine				museum				
+node	12108010101	48.0026482	6.6556950	Le fournil de la Grenouille				bakery		88200		
+node	12999363768	47.9879751	6.6736680	Le Roupillon du Franould				hotel				
+relation	939912			Dommartin-sur-Vraine	8	88170	88150					
+way	128359206	48.3363243	5.9018578	Château de Dommartin-sur-Vraine				museum				
+relation	269988			Dompaire	8	88270	88151					
+node	1933342306	48.2206905	6.2285193	Aux Délices D'Mours				bakery				
+way	668512209	48.2222524	6.2236572	Parc de jeu du Baxon				park				
+relation	935202			Domrémy-la-Pucelle	8	88630	88154					
+node	13409298620	48.4425681	5.6740507	Le centre Visages de Jehanne				museum				
+way	161619115	48.4421025	5.6745271	Maison natale de Jeanne d'Arc				museum				
+way	222667662	48.4441075	5.6768709	Camping Communal de Domrémy-la-Pucelle				hotel	7	88630	Rue Principale	
+relation	941577			Dounoux	8	88220	88157					
+node	4572202015	48.1051664	6.4444685	Boulangerie du Centre				bakery				
+way	239261467	48.1223010	6.4453075	Fort du Bambois				museum				
+relation	941515			Éloyes	8	88510	88158					
+node	2291277587	48.0930352	6.6103613	Thiriet				bakery				
+node	2291277590	48.0924878	6.6103841	Boulangerie Patisserie Pinot - Les Délices d'Aurélien				bakery	3			
+way	1100573506	48.0929566	6.6100963	Marché Hebdomadaire d'Eloyes				market		88510	Place du Commandant Humbel	
+way	1100573514	48.0917496	6.6120674	Parc de la Mairie				park				
+relation	78828			Épinal	8	88000	88160					
+node	2733249951	48.1766494	6.4384511	Charlise				bakery		88000		
+node	2949019163	48.1749669	6.4507509	Hôtel de la Basilique				hotel	5	88000	Rue des Halles	
+node	3123768223	48.1932203	6.4531670	Vinter				bakery				
+node	4085363688	48.1735659	6.4462163	Julien Lambert				bakery	2	88000	Quai du Musée	
+node	4406617209	48.1731327	6.4495291	Le Moulin du château				bakery				
+node	4453453027	48.1752943	6.4511831	La Huche				bakery				
+node	4808433702	48.1730280	6.4453310	Hôtel Restaurant Mercure				hotel	13	88000	Place Émile Stein	
+node	4808433705	48.1773156	6.4425756	Campanile				hotel	12	88000	Avenue Général de Gaulle	
+node	5633452748	48.1882521	6.4368081	Boulangerie-Pâtisserie Colomar				bakery				
+node	5741672121	48.1816915	6.4475176	Boulangerie Nédélec				bakery				
+node	6389075590	48.1754051	6.4505269	Aux Délices d'Antonin				bakery				
+node	6389322256	48.1744285	6.4502205	La Boule Dorée				bakery				
+node	7012693985	48.1838682	6.4465260	Musée de l'Image				museum	42	88000	Quai de Dogneville	
+node	7304465724	48.1747944	6.4455936	La boulangerie du quai				bakery				
+node	8491106913	48.1758439	6.4628058	La Grange aux Pains				bakery				
+node	9007217618	48.1967456	6.4666641	Boulangerie Feuillette				bakery	6 Bis	88000	Rue de la Bazaine	
+node	10219140934	48.1667899	6.4520138	Douceurs de famille				bakery				
+node	10796800505	48.1773945	6.4580430	La Glucoserie				museum				
+node	10895605326	48.1950679	6.4658873	Première Classe				hotel	52	88000	Route de Jeuxey	
+node	10895605539	48.1951572	6.4665341	Kyriad Direct				hotel	54	88000	Route de Jeuxey	
+node	11121215694	48.1508045	6.4528043	Les Toqués de la Farine				bakery				
+node	11747737693	48.1736419	6.4491058	Marché Place Georgin				market		88000	Place Georgin	
+node	11747739344	48.1852012	6.4444965	Marché des Paysans Bio d'Épinal				market			Port d'Épinal	
+node	11747815478	48.1740868	6.4505013	Marché "Place aux producteurs"				market			Place Saint Goëry	
+node	12227166901	48.1877631	6.4459538	Lie de vin				wine_shop				
+node	13072654142	48.1761822	6.4474223	La Mie Câline				bakery				
+node	13072655827	48.1756028	6.4482438	Poulaillon				bakery				
+node	13563846917	48.1736065	6.4495990	L'Arches de la Table				bakery				
+node	13615704250	48.1766814	6.4453755	Maison Charlise				bakery				
+node	13796610441	48.1644749	6.4487126	L'atelier du pain				bakery	72		Rue d'Alsace	
+node	14098535035	48.1620035	6.4553351	Parc de l'Île du Champ-du-Pin				park				
+node	14102530211	48.1762282	6.4463191	Mignon				ice_cream				
+node	14120976547	48.1734685	6.4515301	Musée du Chapitre				museum				
+way	34878433	48.1750270	6.4554408	Château d'Épinal				museum				
+way	38143305	48.1736650	6.4495468	Marché Couvert d'Épinal				market			Rue de la Comédie	
+way	74306061	48.1801263	6.4676903	Camping Épinal Parc Du Château				hotel	37		rue Chaperon Rouge	
+way	74314182	48.1759528	6.4581574	Parc Du Château				park				
+way	100800038	48.1809147	6.4457849	Maison Romaine				museum				
+way	100800650	48.1845038	6.4737922	Quick Palace Épinal				hotel	20	88000	Allée des Rapailles	
+way	100807507	48.1772070	6.4488299	ibis				hotel	21	88000	Quai Maréchal de Contades	
+way	100809875	48.1727853	6.4463684	Musée Départemental d'Art Ancien et Contemporain				museum	1	88000	Place Lagarde	
+way	100812394	48.1975352	6.4648220	Best Western Plus La Fayette				hotel	3	88000	Rue de la Bazaine	
+way	100817734	48.1736620	6.4502287	Théâtre Municipal				theatre				
+way	125667797	48.1704085	6.4469250	Parc du Cours				park				
+way	188070602	48.1787182	6.4605464	Cinés Palace Épinal				cinema				
+way	679331444	48.1783543	6.4323075	Le Moulin du Château				bakery				
+way	925498835	48.1756846	6.4461734	Lavoir-Théâtre Georges Brassens				theatre				
+way	929364878	48.1774505	6.4485541	Esplanade Mamadou Addi Bâ				park				
+way	931689085	48.1732851	6.4452369	Place Émile Stein				park				
+way	1342758311	48.1852729	6.4731359	Ibis Budget				hotel		88000	Rue des Rapailles	
+way	1454860100	48.1898247	6.4452960	L'Ile sous la Gosse				park				
+way	1540324302	48.1812942	6.4532628	Parc des Vues				park				
+way	1566573218	48.1850511	6.4589793	Stade du Plateau de la Justice				stadium				
+relation	146820			Étival-Clairefontaine	8	88480	88165					
+node	3186370225	48.3642260	6.8657003	L'ami du fournil				bakery	5	88480	Place Abbatiale	
+node	11748376257	48.3642602	6.8654726	Marché d'Étival-Clairefontaine				market		88480	Place Abbatiale	
+way	221520368	48.3632532	6.8374918	Camping D'étival				hotel	41	88480	Rue de Trieuché	
+way	1533039727	48.3661919	6.8391325	Beaulieu Park				park	9		Rue du Parc	
+relation	116853			Ferdrupt	8	88360	88170					
+node	5045161722	47.9065855	6.7361724	Planesses Yourte				hotel	59	88368	Rue des Planesses	
+relation	941636			Florémont	8	88130	88173					
+way	200666644	48.3619460	6.2580450	Maison Glohr				bakery				
+relation	145131			Fontenay	8	88600	88175					
+node	5030132175	48.2182456	6.5882845	Christophe Albert				bakery	4	88600	Route d'Aydoilles	
+relation	933477			Fontenoy-le-Château	8	88240	88176					
+node	1874015145	47.9739920	6.1996913	Musée de la Broderie, de la Métallurgie et du Patrimoine				museum		88240		
+node	2560900460	47.9746718	6.2007898	Boulangerie Pâtisserie Mickaël Marckert				bakery				
+node	11747882048	47.9745383	6.1996037	Marché de Fontenoy-Le-Château				market		88240	Place Gilbert	
+node	13811637383	47.9771823	6.2068767	Au Moulin Cottant				hotel				
+way	186998412	47.9738845	6.1983280	Tour des Lombards				museum				
+way	221523140	47.9561561	6.2108595	Camping Fontenoy-le-Château				hotel		88240	Route de Saint-Loup	
+relation	157517			Les Forges	8	88390	88178					
+node	7114180481	48.1785199	6.3867085	Boulangerie Patisserie Mougeot				bakery	28	88390	Route de Mirecourt	
+relation	940116			Frain	8	88320	88180					
+node	11380340568	48.0856889	5.8826492	Maison Belet				bakery				
+relation	86318			Fraize	8	88230	88181					
+node	3178442067	48.1859116	7.0022729	Boulangerie Pâtisserie				bakery	1			
+node	9122973412	48.1876978	6.9968931	Salle de Classe Musée				museum				
+node	11748423771	48.1849549	7.0021953	Marché Hebdomadaire de Fraize				market		88230	Place de la Mairie	
+node	13922336194	48.1831908	7.0030922	Boulangerie Patisserie				bakery				
+way	178924374	48.1851731	6.9910219	Camping de Clairegoutte				hotel	50	88230	Rue Eugène Mathis	
+way	1365354854	48.1855142	6.9995114	Parc Nicolas Geliot				park				
+relation	937914			Frebécourt	8	88630	88183					
+way	161621552	48.3902632	5.6619213	Château de Bourlémont				museum				
+relation	116159			Fresse-sur-Moselle	8	88160	88188					
+node	6173816026	47.8588295	6.8063448	Hôtel chateau du pont jean				hotel	46		Rue du Pont Jean	
+relation	87226			Gemaingoutte	8	88520	88193					
+way	1254360189	48.2541315	7.0823069	Camping Municipal "Le Violu"				hotel				
+relation	104048			Gérardmer	8	88400	88196					
+node	504478302	48.0615650	6.8377781	Cascade de Mérelle				museum				
+node	1532921902	48.0719396	6.8819654	Boulangerie Paline				bakery	6		Boulevard de Saint-Dié	
+node	1543303908	48.0471276	6.8426821	Saut de la Bourrique				museum				
+node	1561055463	48.0714297	6.8725039	Au Pain de mon Grand-Père				bakery	1	88400	Rue François Mitterrand	
+node	1588765978	48.0701059	6.8682290	Hôtel de la Paix				hotel	6			
+node	1588765979	48.0689775	6.8690293	Hôtel les Loges du Parc				hotel	12			
+node	1588785707	48.0684494	6.8726733	Les P'Tites Douceurs				bakery				
+node	1588880761	48.0702918	6.8742921	Boulangerie Michel				bakery	44	88400	Rue François Mitterrand	
+node	1588880899	48.0709508	6.8733128	Hôtel de Paris				hotel	13	88400	Rue François Mitterrand	
+node	1588881054	48.0757715	6.8763869	La Mie Chaud Pain				bakery				
+node	1589170887	48.0512083	6.8656767	Les Bas Rupts				hotel	181	88400	Route de La Bresse	
+node	1589173831	48.0665863	6.8688288	Hôtel Gérard d'Alsace				hotel	14			
+node	1589173839	48.0661365	6.8675595	Hôtel Les Sapins				hotel	6			
+node	1589173855	48.0693634	6.8675209	Cinéma du Casino du Lac				cinema	3			
+node	1589418971	48.0704286	6.8782351	Hôtel la Marmotte				hotel				
+node	1589565811	48.0694907	6.8387659	Auberge Au Bord du Lac				hotel	166		Chemin du Tour du Lac	
+node	1589570751	48.0715414	6.8392442	Hôtel Restaurant Chalet au Bord du lac				hotel	207		Route d'Épinal	
+node	1589573256	48.0722032	6.8384198	Hôtel Restaurant Les Reflets du Lac				hotel	201		Chemin du Tour du Lac	
+node	1589576640	48.0731501	6.8567354	Hôtel Le Manoir au Lac				hotel	59	88400	Chemin de la Droite du Lac	
+node	1589806113	48.0704063	6.8714020	Hôtel des Bains				hotel				
+node	1595402170	48.0780849	6.8802922	Hôtel Restaurant Au Gai Relais				hotel				
+node	1595402181	48.0782628	6.8806974	Hôtel Restaurant La Route Verte				hotel				
+node	1631889879	48.0680373	6.8412649	Appart'Hôtel Lido Gérardmer				hotel	138		Chemin du Tour du Lac	
+node	1632342888	48.0682721	6.8739485	Tilleul Plaza Résidence				hotel		88400	Rue des Vosges	
+node	1675553913	48.0506435	6.8376471	Ancienne École du Phény				hotel				
+node	1802400580	48.0786162	6.7895209	Au Fournil de Fred				bakery	616	88400	Route d'Épinal	
+node	2462656778	48.0646981	6.8562269	Hôtel L'Écho du Lac				hotel	4		Chemin de Sapois	
+node	2492104324	48.0923504	6.8857589	Résidence les Chalets de la Vologne				hotel	52			
+node	2503649282	48.0846011	6.9107054	Saut des Cuves				museum				
+node	3237736200	48.0719657	6.8670529	L'Annexe by La Réserve				hotel	4		Route d'Épinal	
+node	3411464481	48.0751348	6.8829916	Timgad				hotel	57		Boulevard Kelsch	
+node	3778449479	48.0703474	6.8770890	Boulangerie Pâtisserie B&B Vaxelaire				bakery				
+node	3780152072	48.0700810	6.8749067	Le Black Pearl				nightclub				
+node	3780638025	48.0691628	6.8738065	Le Grand Hôtel & Spa				hotel	19	88400	Rue Charles de Gaulle	
+node	4177588495	48.0719905	6.8813603	Salle André Bourvil				cinema				
+node	5514857158	48.0786966	6.8868454	Marie Blachère				bakery				
+node	11748420149	48.0709519	6.8785851	Marché des artisans de Gérardmer				market		88400	Place du vieux Gérardmé	
+node	12658228675	48.0683585	6.8701568	L'instant de bonheur				bakery	3C	88400	Rue du Lac	
+node	13226599932	48.0621172	6.8527714	L’Échappée Vosgienne				hotel				
+way	34015860	48.0651517	6.8542385	Camping de Ramberchamp				hotel	21	88400	Chemin du Tour du Lac	
+way	34015869	48.0711527	6.8771422	Parc Garnier				park				
+way	77602190	48.0740696	6.8040429	Réserve biologique dirigée de la Tourbière de la Morte Femme				nature_reserve				
+way	77602662	48.0861242	6.8659124	Réserve biologique dirigée de Gérardmer				nature_reserve				
+way	77602691	48.0729425	6.8959894	Réserve biologique forestière des Rochires				nature_reserve				
+relation	1178043	48.0553747	6.8009502	Réserve biologique dirigée de Housseramont - Noir Rupt				nature_reserve				
+way	143268669	48.0476772	6.8679316	Camping Les Myrtilles				hotel		88400	Chemin des Bas Rupts	
+relation	2170855	48.0686585	6.8680921	Parc du Trexeau				park				
+way	205089651	48.0705523	6.8072276	Camping Les Granges Bas				hotel	116	88400	Chemin des Granges-Bas	
+way	222346181	48.0626003	6.8550774	Les Sapins				hotel	18	88400	Chemin de Sapois	
+way	225815861	48.0514862	6.9025734	Gérardmer				ski_resort				
+way	417146318	48.0714162	6.8802671	Marché Hebdomadaire de Gérardmer				market		88400	Place du 8 Mai 1945	
+relation	86639			Gerbépal	8	88430	88198					
+node	2471724244	48.1495653	6.9214616	Boulangerie Du Four au Moulin				bakery	6		Place Maurice Lemaire	
+way	228203323	48.1346006	6.9119164	Les Tréxons				hotel	36			Les Tréxons
+relation	145146			Girecourt-sur-Durbion	8	88600	88203					
+way	219620898	48.2467493	6.6017545	Château de Girecourt-sur-Durbion				museum	2	88600	Allée du Château	
+relation	934918			Girmont-Val-d'Ajol	8	88340	88205					
+node	3657621497	47.9542355	6.5600732	Chalet de la Combeauté				hotel		88340		
+node	11761430005	47.9548656	6.5583171	Marché Nocturne de Girmont-Val-D'Ajol				market	25	88340	Le Village	
+relation	938777			Gironcourt-sur-Vraine	8	88170	88206					
+way	205537893	48.3097140	5.9223238	La Vraine				hotel	51			
+relation	157439			Golbey	8	88190	88209					
+node	5633452757	48.1917033	6.4179602	Boulangerie Louise				bakery				
+node	6366030916	48.1905928	6.4179549	Feuillette				bakery				
+node	6946347685	48.1980106	6.4393965	Boulangerie				bakery				
+node	11554836521	48.1922058	6.4396566	Boulangerie de l'avenue				bakery				
+node	11747953407	48.1974845	6.4390697	Marché dominical de Golbey				market		88190	Place de l'Eglise	
+way	480919336	48.1988043	6.4449271	Parc des Acacias				park				
+relation	9425817	48.2116794	6.4394464	Hôtel Atrium				hotel				
+relation	935078			Grand	8	88350	88212					
+way	128190801	48.3852070	5.4910255	Amphithéâtre de Grand				museum				
+relation	87603			La Grande-Fosse	8	88490	88213					
+node	9123030279	48.3396090	7.0686165	Musée de la Figurine				museum				
+relation	5815734			Granges-Aumontzey	8	88640	88218					
+node	1718402669	48.1452782	6.7887838	Boulangerie Les Gourmandises de Granges				bakery	2			
+node	11748453935	48.1452724	6.7894471	Marché de Granges Aumontzey				market			Rue Prosper Ancel Seitz	
+way	55149487	48.1325091	6.7916356	Gina-Park				hotel		88640		
+relation	1178078	48.1014251	6.8516378	Réserve biologique dirigée des Tourbières des Hautes Pinasses				nature_reserve				
+way	139708759	48.1203124	6.8284171	La Sténiole				hotel	1	88640	Le Haut Rain	
+way	139709069	48.1234980	6.8170851	Huttopia Forêt des Vosges				hotel	2	88640	Gadémont	
+way	610176060	48.1522530	6.7908756	Camping du Château				hotel				
+way	1196457073	48.1420151	6.7857955	Camping Pré Vologne				hotel	12	88640	Rue du Pré Dixi	
+relation	145145			Gugnécourt	8	88600	88222					
+node	5064215698	48.2418921	6.6239203	Au chant du pain				bakery				
+relation	941014			Hadol	8	88220	88225					
+node	4520424092	48.1105291	6.4864129	L'Encrier au Champ				museum	706	88220	Route de Dinozé	
+relation	939354			Hagnéville-et-Roncourt	8	88300	88227					
+node	12029479309	48.2352234	5.7553769	Château de Roncourt				hotel	1	88300	Rue du Château	
+relation	938053			Harchéchamp	8	88300	88229					
+way	237697338	48.3866879	5.7753187	Château de Couvonges				museum				
+way	237697347	48.3854584	5.7758399	Château du Châtelet				museum				
+relation	941587			Harol	8	88270	88233					
+node	9831097169	48.1371010	6.2572501	La Mi Do Ré				bakery				
+relation	933313			Hennezel	8	88260	88238					
+way	164643607	48.0533335	6.1171354	Boulangerie Calot				bakery	11	88260	Rue Jean Marulier	
+way	164644541	48.0405375	6.1042705	Musée du verre, du fer, du bois et de la résistance La Résidence				museum	11	88260	Rue du Moulin Robert	
+way	222133704	48.0508442	6.1056427	Ecolonie				hotel	1	88260	Thietry	
+way	1192268817	48.0499723	6.1008031	De Natuurlijke Tijd				hotel				
+relation	124622			Herpelmont	8	88600	88240					
+way	221601468	48.1782311	6.7413825	Camping Domaine des Messires				hotel				
+way	614211884	48.1778921	6.7442261	Camping beach				beach				
+relation	938068			Houéville	8	88300	88242					
+node	11869740049	48.3740335	5.8066285	Natur’ellement Glacée				ice_cream				
+relation	145210			Housseras	8	88700	88243					
+relation	1178123	48.3061275	6.7665900	Réserve biologique dirigée de Rambervillers				nature_reserve				
+relation	117650			La Houssière	8	88430	88244					
+node	13607665351	48.2328939	6.8629658	Haut-Fer de Brouaumont				museum				
+relation	934950			Isches	8	88320	88248					
+way	152406685	48.0173685	5.8267840	Château d'Harcourt				museum				
+relation	157438			Jeuxey	8	88000	88253					
+node	7026574266	48.2020560	6.4884084	Boulangerie Protin				bakery				
+node	12328301063	48.1873221	6.4780603	Boulangerie Ange				bakery				
+way	135583817	48.1857806	6.4839653	Château de Failloux				museum				
+way	1421239756	48.1995537	6.4755799	Le roi des vins				wine_shop	38		Rue du Saut le Cerf	
+relation	269906			Juvaincourt	8	88500	88257					
+way	77945354	48.3239835	6.0687409	Aéroport d'Épinal-Mirecourt				airport				
+relation	934971			Lamarche	8	88320	88258					
+node	11747993689	48.0708823	5.7808574	Marché de Lamarche				market		88320	Place Camille Picard	
+way	1441619618	48.0670095	5.7803107	Place des Promenades				park				
+relation	125239			Laval-sur-Vologne	8	88600	88261					
+node	1906735277	48.2047637	6.6749132	Auberge de la Faîte				hotel	1	88600	Chemin de Faite	
+node	6576257168	48.1987542	6.7081854	Boulangerie Cussenot				bakery				
+way	1357627531	48.1939255	6.7076609	Parc pédagogique Alain Thirion				park				
+relation	125255			Laveline-du-Houx	8	88640	88263					
+way	223917594	48.1451108	6.7216507	Camping du Rouge-Château				hotel	11	88640	Route d'Hérigoutte	
+relation	941601			Légéville-et-Bonfays	8	88270	88264					
+node	13746142413	48.1942202	6.1420036	Le Replay				nightclub				
+relation	941563			Lerrain	8	88260	88267					
+node	11821978816	48.1438061	6.1494905	Marché des Producteurs de Lerrain				market		88260	Parking boulangerie – Rue du Paquis	
+relation	87257			Lesseux	8	88490	88268					
+node	13045153601	48.2858440	7.0790624	Camping Aire du Gros Pré				hotel	232	88490	Rue des Bouleaux	
+relation	117466			Liézey	8	88400	88269					
+way	77602282	48.0900212	6.8358546	Réserve biologique dirigée du Rein de la Cagne				nature_reserve				
+relation	935000			Liffol-le-Grand	8	88350	88270					
+node	3184139921	48.3188494	5.5814896	Ma Petite Fournée				bakery	15	88350	Rue de l'Église	
+node	3185262552	48.3166081	5.5809995	Boulangerie de l'Orme				bakery	15 bis	88350	Rue de l’Orme	
+node	4434719558	48.3204298	5.5750287	Cabosse EURL				bakery	8	88350	Voie des Clous	
+node	11750602773	48.3174223	5.5811443	Marché de Liffol Le Grand				market		88350	Place d'Armes	
+way	161730859	48.3242581	5.5753623	Musée d'Histoire Bernard Counod				museum				
+relation	87256			Lusse	8	88490	88276					
+node	9632080086	48.2893124	7.1199623	Un pain après l'autre				bakery	13		La Pariée	
+way	210918631	48.2935606	7.0988851	Château de Bazelaire de Lesseux				museum				
+relation	940076			Martigny-les-Bains	8	88320	88289					
+node	11380341069	48.1045999	5.8234960	Au Fournil de Romain				bakery				
+node	11748049793	48.1044808	5.8238451	Marché de Martigny les Bains				market		88320	Place des Vosges	
+node	13462181422	48.1034597	5.8192138	Conservatoire privé des Mille Projets				museum	1	88320	Rue Bayen	
+way	1441620438	48.1071795	5.8272084	Parc Thermal				park				
+relation	269932			Mattaincourt	8	88500	88292					
+node	6985153537	48.2791295	6.1329708	Marché du terroir				market		88500	Rue du Centre - Halle Parpignan	
+node	12574033063	48.2792087	6.1346572	Marché du terroir estival				market				
+way	394608047	48.2788120	6.1348068	L’Île				park				
+way	495374431	48.2800565	6.1317862	Parc Notre-Dame				park				
+relation	116862			Le Ménil	8	88160	88302					
+node	2087035252	47.9075049	6.7829064	Boulange de David et Cindy				bakery				
+way	221696501	47.9071083	6.7812681	Camping de l'Orée du Bois				hotel	51bis	88160	Grande Rue	
+relation	269925			Mirecourt	8	88500	88304					
+node	1371279463	48.3015025	6.1356331	Musée de la lutherie et de l’archèterie				museum				
+node	3867199072	48.3033092	6.1341391	Au Fournil des Saveurs				bakery				
+node	3867199080	48.3014311	6.1341387	Maison Nollot				bakery				
+node	3895580381	48.2985658	6.1338359	Miller				bakery				
+node	11750599752	48.3035230	6.1338419	Marché de Mirecourt				market		88500	Place Jeanne d'Arc	
+node	13200473401	48.3002069	6.1344379	Maison de la musique Mécanique				museum	24	88500	Rue Chanzy	
+way	121433900	48.3000694	6.1327264	Le Rio				cinema	4 bis		Rue Sainte-Cécile	
+way	121450941	48.3116546	6.1320300	L'Atelier Nollot				bakery	420		Avenue Victor Hugo	
+way	238217228	48.3013260	6.1336095	Couvent de la Congrégation Notre-Dame				theatre				
+way	377704222	48.2948190	6.1313290	Parc Mougenot				park				
+way	377705447	48.3015125	6.1316855	Parc Voiriot				park				
+relation	936634			Mont-lès-Neufchâteau	8	88300	88308					
+way	66494918	48.3636400	5.6443800	Fort de Bourlémont				museum				
+relation	939956			Monthureux-sur-Saône	8	88410	88310					
+node	2461484557	48.0307208	5.9725433	Boulangerie Witrich				bakery	25	88410	Rue de l'Hôtel de Ville	
+node	2968450644	48.0299892	5.9685809	Boulangerie la Madone				bakery	24	88410	Place de la République	
+node	11748066225	48.0298106	5.9684806	Marché de Monthureux-sur-Saône				market		88410	Place de la République	
+relation	145163			Mortagne	8	88600	88315					
+node	11901489769	48.2695269	6.7539733	Marché dominical de Mortagne				market	34	88600	Rue du Bout du Dessous	
+relation	88543			Moussey	8	88210	88317					
+node	10828074505	48.4237380	7.0180352	Boulangerie				bakery	10	88210	Chemin du Vieux Moulin	
+way	240528214	48.4324900	7.0290204	Parc du Château				park				
+relation	88188			Moyenmoutier	8	88420	88319					
+node	9992337258	48.3781819	6.8932897	Chez Martin				bakery				
+node	11749813752	48.3783713	6.9119083	Marché des Jardins de l'Abbaye				market		88420	Abbaye de Moyenmoutier	
+way	1128019739	48.3943373	6.8614287	Camping Vosgina				hotel	1	88420	Rue de la Cheville	
+relation	87568			Nayemont-les-Fosses	8	88100	88320					
+node	11822025403	48.2863345	7.0011662	Marché de Nayemont				market		88100	Aire de loisirs des Gouty- Chemin des Goutys	
+relation	18476630			Neufchâteau	8	88300	88321					
+node	4018287204	48.3548008	5.6940433	Boulangerie Bastien				bakery	32	88300	Rue Saint-Jean	
+node	6208861955	48.3547438	5.6874512	Boulangerie La Néocastrienne				bakery	16	88300	Quai Pasteur	
+node	7350533354	48.3676373	5.7022288	La Fournée				bakery	874		Avenue de la Division Leclerc	
+node	11734360971	48.3551653	5.6912581	Marché couvert de Neufchâteau				market	18	88300	Rue Kennedy	
+node	11750558731	48.3551378	5.6912323	Marché du Terroir de Neufchâteau				market		88300	Grand’Place de Neufchâteau	
+node	13694784601	48.3549285	5.6927657	Boulangerie Blondot				bakery	56	88300	Rue Saint-Jean	
+way	97265360	48.3532355	5.6931690	Hôtel Saint-Christophe				hotel				
+way	97273273	48.3534690	5.6773785	Hôtel Le Richevaux				hotel				
+way	97273376	48.3676100	5.7034470	Au Piot Moulin				bakery	920	88300	Avenue de la Division Leclerc	
+way	238528098	48.3574469	5.6921198	Square Edmond Michelet				park				
+way	282795379	48.3557012	5.6949941	Square Michel de Montaigne				park				
+way	505898661	48.3576008	5.6868614	Camping intercommunal de Neufchâteau				hotel				
+way	668382377	48.3543841	5.6904388	Square Georges Clemenceau				park				
+way	701643863	48.3564157	5.6904299	Néopolis				cinema				
+way	1012991598	48.3507800	5.6974522	Square Berger				park				
+way	1480323776	48.3520274	5.6939106	Parce de la Mazarine				park				
+relation	939379			La Neuveville-sous-Châtenois	8	88170	88324					
+way	221690535	48.2932595	5.8685020	Camping "L'Arc en Ciel"				hotel				
+relation	939974			La Neuveville-sous-Montfort	8	88800	88325					
+way	1192735017	48.2224921	6.0168325	Square Hubert Voilquin				park				
+relation	153863			Nomexy	8	88440	88327					
+node	10980442737	48.3092178	6.3864362	Boulangerie La Gare				bakery				
+node	11748071328	48.3069561	6.3831566	Marché de Nomexy				market		88440	Rue de l'Hôtel de Ville	
+node	14287522280	48.3061995	6.3853436	Solange et Gourmandises				bakery				
+relation	940027			Norroy	8	88800	88332					
+way	241201146	48.2176370	5.9342240	Orée du bois				hotel				
+relation	86315			Plainfaing	8	88230	88349					
+node	2498905102	48.1496848	7.0075734	Théâtre de Verdure				theatre				
+node	6253521222	48.1720522	7.0153468	Au Fournil de Plainfaing				bakery				
+node	8926703273	48.1581990	7.0252599	La Hardalle				hotel				
+node	11749817996	48.1734254	7.0149868	Foire aux lapins. Marché Fermier				market		88230	Rue de l’Église	
+way	1427486133	48.1461290	7.0104838	Musée de la Confiserie des Hautes Vosges				museum				
+relation	938085			Pleuvezain	8	88170	88350					
+way	222115170	48.3824924	5.9251708	Camping du Haut Saintois				hotel				
+relation	934921			Plombières-les-Bains	8	88370	88351					
+node	5198894934	47.9634866	6.4567235	Cinéma Georges Feydeau				cinema				
+node	6282350862	47.9640365	6.4572508	L'Empereur, sa femme et le petit prince				hotel	2		Avenue du Général de Gaulle	
+node	11752228990	47.9669917	6.4636500	Marché Hebdomadaire de Plombières les Bains				market		88370	Place Beaumarchais	
+node	14096892453	47.9617382	6.4553004	Parc Tivoli				park				
+way	194073217	47.9530165	6.4288860	De Sportherberg				hotel				
+way	221856109	47.9652174	6.4164796	Camping du Fraiteux				hotel	81	88370	Rue du Camping	
+way	221859773	47.9679211	6.4478576	Camping de l'Hermitage				hotel		88370		
+way	467986866	47.9656947	6.4641682	Jardins en Terrasses				park				
+relation	117753			Les Poulières	8	88600	88356					
+node	2324205362	48.2014389	6.7977689	Boulangerie Frédéric Karcher SARL				bakery	52	88600	Rue de la Mairie	
+relation	941516			Pouxeux	8	88550	88358					
+node	6449952347	48.1038052	6.5800843	Aux Amis de la Route				hotel				
+node	11494968322	48.1080458	6.5651364	Les Moulins de Séverine				bakery				
+node	13342565143	48.1060429	6.5731905	Boulangerie Caroline et Sébastien				bakery	9		Rue de la Paix	
+relation	5827810			Provenchères-et-Colroy	8	88490	88361					
+node	6478484357	48.3172626	7.1081258	Boulangerie L'Étincelle				bakery	4	88490	Rue des Sources	
+relation	153813			Rambervillers	8	88700	88367					
+node	512562141	48.3460602	6.6371574	Marie-Laure et Thierry Felt				bakery				
+node	622064345	48.3444582	6.6348664	Maison Bannerot				bakery				
+node	663691167	48.3472782	6.6325739	Christine et Régis				bakery				
+node	2883229614	48.3389416	6.6386814	Camping Municipal de Rambervillers				hotel				
+node	3122507717	48.3466671	6.6316074	Musée de la Terre				museum	1			
+node	11748129390	48.3454971	6.6333565	Marché de Rambervillers				market		88700	Place des Promenades	
+node	14105290931	48.3434760	6.6416241	L'Amour du Pain				bakery				
+way	264920785	48.3505676	6.6339897	Château des Capucins				museum	16		Route de Lunéville	
+relation	116266			Ramonchamp	8	88160	88369					
+node	2929014641	47.8934735	6.7429867	Pinot				bakery				
+way	186936013	47.8929247	6.7374025	Le Clos Martin				hotel	5	88160	Rue du Clos Martin	
+relation	941015			Raon-aux-Bois	8	88220	88371					
+node	2516740033	48.0674821	6.5217643	Boulangerie Chez Steph'				bakery	62	88220	Route d'Arches	
+relation	88202			Raon-l'Étape	8	88110	88372					
+node	1749560722	48.4068601	6.8441398	La Halle aux Blés				cinema	32			
+node	1755818295	48.4048383	6.8469502	Maison Adam				bakery	98	88110	Rue Jules Ferry	
+node	1755818306	48.4067169	6.8439974	Maison Merling				bakery	10	88110	Rue Pierre Curie	
+node	2534197422	48.4176150	6.8294308	Menhir de Pierre-Borne				museum				
+node	3730620927	48.4068691	6.8439713	Marché de Raon l'Étape				market		88110	Rue Anatole France	
+node	5041464911	48.4083591	6.8481843	Motel l'Eau Vive				museum				
+node	5041464912	48.4066867	6.8443279	Halle aux Grains et Théâtre				theatre				
+node	7009835956	48.4069450	6.8446750	Patisserie Schwartz				bakery	41	88110	Rue Jules Ferry	
+node	7646985391	48.4029440	6.8363500	Kieffer Patrick				bakery	2	88110	Rue de Joly Bois	
+node	11749832587	48.4061996	6.8424567	Marché Hebdomadaire de Raon l'Étape				market		88110	Quai de la Victoire	
+way	162741168	48.4065699	6.8468801	Place des Jardins des Pâquis				park				
+way	245842747	48.4033590	6.8388660	Square Jean-Pierre Henry				park				
+relation	117759			Rehaupal	8	88640	88380					
+node	14111686840	48.1189882	6.7319259	Domaine du Haut Jardin				hotel	43 bis		Route de Gérardmer	
+relation	940580			Relanges	8	88260	88381					
+way	248961199	48.0979509	5.9990748	Château de Lichecourt				museum				
+relation	941536			Remiremont	8	88200	88383					
+node	791244067	48.0173181	6.5897047	Statue du Volontaire de 1792				museum				
+node	2481409435	48.0142051	6.5913200	Hôpital-hospice Sainte-Béatrix				museum				
+node	2582715284	48.0151071	6.5897788	Musée Charles Friry				museum	12	88200	Rue du Général Humbert	
+node	4808364957	48.0169584	6.5893987	Biscuiterie Pâtisserie Lejeune Renard				bakery				
+node	4808364962	48.0167626	6.5924054	Hôtel du Cheval de Bronze				hotel	59	88200	Rue Charles de Gaulle	
+node	4808364964	48.0142342	6.5885381	Inter-hotel Arum				hotel	16	88200	Faubourg du Val d'Ajol	
+node	5387652445	48.0173933	6.5899234	Patisserie Jean-Luc				bakery				
+node	5387652497	48.0170241	6.5916413	Papa Gâteau				bakery	43	88200	Rue Charles de Gaulle	
+node	5390940587	48.0161212	6.5932410	Musée Charles de Bruyères				museum				
+node	5390940595	48.0167354	6.5909960	Boulangerie des Chanoinesses				bakery				
+node	5491108693	48.0172099	6.5900760	Marché Hebdomadaire de Remiremont				market		88200	Rue Charles de Gaulle	
+node	5533237184	48.0120277	6.6030783	Boulangerie Ange				bakery				
+node	5939592005	48.0127914	6.6002160	Les Délices de l'Octroi				bakery				
+node	7117164486	48.0151546	6.5948077	Au Bon Pain				bakery				
+node	7117164489	48.0149420	6.5951510	Pâtisserie Jean-Luc				bakery				
+node	7119901657	48.0176902	6.5897490	Au Q de Bouteille				wine_shop				
+node	7119901681	48.0175390	6.5894942	À l'Épi d'Or				bakery				
+node	7193187081	48.0162123	6.5921435	Boulangerie Pâtisserie Strabach				bakery				
+node	7956138759	48.0119248	6.6046205	Majestic Le Volontaire				cinema		88200	Zone de la Filature	
+node	12512151992	48.0166193	6.5957847	Best Western le Chapitre				hotel				
+node	14048697901	48.0161927	6.5846894	Le fournil du point du jour				bakery	11	88200	Rue des États-Unis	
+way	71982435	48.0252045	6.5841120	Boulangerie Pâtisserie Hocquaux				bakery				
+way	71993463	48.0112517	6.6022407	Ibis Budget				hotel		88200	Faubourg d'Alsace	
+way	73837032	48.0153618	6.5917717	Jardin des Olives				park				
+way	89041976	48.0150506	6.5891338	Parc Monseigneur Rodhain				park				
+way	884205887	48.0176626	6.5880591	Square des Combattants d'AFN				park				
+relation	941578			Renauvoid	8	88390	88388					
+node	10973903130	48.1578806	6.3589860	Campsite A.S.C.P.A. Bouzey Aire Naturelle A.S.C.P.A. Bouzey				hotel				
+node	12099365102	48.1516394	6.3652009	camping à la ferme				hotel				
+relation	1020010			Robécourt	8	88320	88390					
+node	619757708	48.1402202	5.6948086	Fonderie de cloches				museum				
+relation	117047			Rochesson	8	88120	88391					
+node	3667681302	48.0227225	6.8149594	La Cascade de Battion				museum				
+node	4680764589	48.0223363	6.7880638	Boulangerie Pâtisserie Valdenaire				bakery				
+relation	117747			Les Rouges-Eaux	8	88600	88398					
+node	13834779177	48.2575719	6.8248513	Auberge de La Cholotte				hotel				
+relation	939391			Rouvres-en-Xaintois	8	88500	88400					
+node	3097265650	48.3112756	6.0320776	Hôtel-Restaurant Burnel				hotel	22	88500	Rue Jeanne d'Arc	
+relation	934919			Rupt-sur-Moselle	8	88360	88408					
+node	14313554761	47.9253190	6.6586819	Boulangerie-Pâtisserie Pinot - Les Délices de Clémence				bakery				
+relation	1178067	47.9493326	6.6977746	Réserve biologique dirigée de Longegoutte				nature_reserve				
+way	196667656	47.9480676	6.6333095	Camping du Pont de Maxonchamp				hotel	3			
+relation	941537			Saint-Amé	8	88120	88409					
+node	2014722387	48.0249859	6.6712178	Boulangerie Nurdin David				bakery	2	88120	Rue de l'Église	
+node	2581633637	48.0209574	6.6344203	Chapelle Sainte-Claire				museum				
+node	2581633646	48.0208660	6.6344375	Chapelle Sainte-Marguerite				museum				
+relation	940137			Saint-Baslemont	8	88260	88411					
+way	249026396	48.1514792	5.9939011	Château de Saint-Baslemont				museum				
+relation	86754			Saint-Dié-des-Vosges	8	88100	88413					
+node	2114427486	48.2878970	6.9499412	Maison Ritz				bakery				
+node	3109475896	48.2831717	6.9498523	Le petit mitron				bakery				
+node	3770631273	48.2846855	6.9487786	Au Pain du Coq				bakery	2		Place Saint-Martin	
+node	3770631281	48.2868743	6.9501243	Boulangerie Dauphine				bakery	6		Rue Dauphine	
+node	3770631289	48.2870926	6.9500449	Hôtel de France				hotel				
+node	3819751048	48.2873987	6.9450430	Cassis Framboise				bakery				
+node	3822483368	48.2843504	6.9524374	Ibis Budget				hotel	28		Quai Sadi Carnot	
+node	4337036030	48.2851157	6.9634261	Cinéma Excelsior				cinema				
+node	4337036031	48.2843070	6.9528405	Espace Georges Sadoul				theatre	28		Quai Sadi Carnot	
+node	4505163297	48.2808822	6.9677216	Train Land				museum				
+node	6506316263	48.2935270	6.9472133	Jardin des élues de la libération				park				
+node	6530533762	48.2858772	6.9112413	Village vacances				hotel	34	88100	Chemin du Réservoir	
+node	6535328264	48.2781565	6.9580832	Boulangerie Louise				bakery				
+node	6544329342	48.2852457	6.9518104	Ibis				hotel	5		Quai Jeanne d'Arc	
+node	7427896133	48.2833342	6.9494045	La Cave de La Pitch				wine_shop	3		Rue d'Alsace	
+node	9077541292	48.2878935	6.9552788	Au Four à Pain				bakery				
+node	9330786327	48.2860976	6.9511662	Boulangerie du Marché				bakery				
+node	10134088009	48.2930436	6.9388657	Chatey Frédéric				bakery	7-9		Rue Émile Durkheim	
+node	11749857134	48.2852578	6.9504477	Marché du Samedi de Saint-Dié-des-Vosges				market		88100	Quai du Maréchal de Lattre de Tassigny	
+node	12860324273	48.2931283	6.9350744	Boulangerie Ange				bakery	2	88100	Rue Marcel Mauss	
+node	13615605881	48.2780583	6.9536473	Philippe et Emmanuelle				bakery				
+way	26739013	48.2779014	6.9530893	Square Edgar Pisani				park				
+way	42463456	48.2885285	6.9509745	Musée Pierre Noël				museum	11	88100	Rue Saint-Charles	
+way	43060650	48.2890224	6.9477597	Square Nicolas Haxo				park				
+way	43888197	48.2952425	6.9297085	Le Papillon				nightclub				
+way	45236000	48.2890345	6.9523388	Parc de l'Évéché				park				
+way	201067643	48.2797709	6.9155903	Les Cabanes du Chêne Rouvre				hotel				
+way	201149072	48.2903960	6.9296775	hotelF1				hotel	8		Impasse Jean Prouvé	
+way	337028234	48.3218839	6.9566256	Roche des Corbeaux				museum				
+way	373621653	48.2839811	6.9484777	Square Ville de Friedrichshafen				park				
+way	468406502	48.2883420	6.9522254	Parc de la Médiathèque Victor Hugo				park				
+way	519035569	48.2849894	6.9465397	Jardin Simone Veil				park				
+way	531794046	48.2834713	6.9513594	Aux Vins de France				wine_shop	29	88100	Rue de la Prairie	
+way	573179898	48.2798763	6.9613528	Square Françoise Giroud				park				
+way	727202998	48.2816775	6.9580444	Jardin Camille Sée				park				
+relation	8461068	48.2862204	6.9466463	Parc Jean Mansuy				park				
+way	918927534	48.2914317	6.9428177	Square de Méckhé				park				
+way	1185697171	48.2864970	6.9473742	Tour de la liberté				museum	5		Place Jules Ferry	
+way	1250555025	48.2850727	6.9633172	Nova Ciné				cinema				
+relation	941534			Saint-Étienne-lès-Remiremont	8	88200	88415					
+node	2581633627	48.0255403	6.6226641	Cascade de Miraumont				museum				
+node	2620208074	48.0379090	6.6407172	Pierre Kerlinkin				museum				
+way	74508960	48.0211497	6.6088625	Boulangerie Patisserie Maison Ménard				bakery			Grande Rue	
+way	1537943490	48.0246513	6.6097212	Parc de la Moutière				park				
+relation	86747			Sainte-Marguerite	8	88100	88424					
+node	7201047306	48.2682477	6.9810672	Boulangerie Valério				bakery	312	88100	Rue d'Alsace	
+node	11822013047	48.2684375	6.9785706	Marché de Sainte-Marguerite				market	44	88100	Allée des sports	
+way	1016185498	48.2750844	6.9638875	Sommellerie de France				wine_shop	557		Rue Ernest Charlier	
+way	1016185499	48.2751422	6.9636999	Boulangerie Feuillette				bakery	557	88100	Rue Ernest Charlier	
+way	1243552771	48.2603204	6.9792809	Parc Charlemagne				park				
+way	1569853750	48.2668525	6.9783294	Stade Municipal Roland Bédel				stadium				
+relation	80509			Saint-Maurice-sur-Moselle	8	88560	88426					
+node	4503007602	47.8555550	6.8195910	Au Chalet de la Gourmandise				bakery				
+node	9393459985	47.8204904	6.8344650	Musée des Démineurs				museum				
+way	221931864	47.8544890	6.8103901	Camping "Les Deux Ballons"				hotel	17	88560	Rue du Stade	
+way	758228882	47.8505757	6.9156165	Rouge Gazon				ski_resort				
+relation	145235			Saint-Michel-sur-Meurthe	8	88470	88428					
+node	5722609130	48.3171727	6.8870297	Le Fournil de Pierrot				bakery	130		Place Georges Phélipeaux	
+relation	941538			Saint-Nabord	8	88200	88429					
+node	3881872737	48.0557841	6.5883499	Le Belcour Music Hall Cabaret				theatre				
+node	4808364954	48.0586030	6.5925440	Hôtel Les Trois Sapins				hotel	10	88200	Rue des Trois Sapins	
+node	11842260478	48.0455304	6.5809667	Maison Boquillon				bakery	2		Place de la Gare	
+node	11842269199	48.0459190	6.5810517	Marché couvert				market				
+node	13811617213	48.0478487	6.5792638	La maison du patrimoine				museum				
+way	74164718	48.0236199	6.5810290	Amphithéâtre				theatre				
+way	337586695	48.0380727	6.5558695	Arboretum de Saint-Nabord				park				
+relation	150791			Saint-Pierremont	8	88700	88432					
+node	14270080407	48.4368550	6.5765313	Le Relais Vosgien				hotel				
+relation	145284			Saint-Remy	8	88480	88435					
+way	1306744928	48.3459896	6.8279898	Auditorium de plein air				theatre				
+way	1306744929	48.3458993	6.8279898	Place du Couarail				park				
+relation	146735			La Salle	8	88470	88438					
+node	6979469940	48.3238995	6.8257928	Maison Poirel				bakery				
+relation	941543			Sanchey	8	88390	88439					
+way	185706406	48.1663016	6.3619861	Les Nids du Lac				hotel	19	88390	Rue du Lac	
+way	221928844	48.1522553	6.3642524	Camping à la Ferme Champ Miguet				hotel	1634	88390	Route de Bouzey	
+way	344086916	48.1615514	6.3626224	Plage des Américains				beach				
+relation	939385			Sandaucourt	8	88170	88440					
+way	241169500	48.2634475	5.8481619	Château de Sandaucourt				museum				
+relation	117089			Sapois	8	88120	88442					
+node	1800844855	48.0426607	6.7623499	Hôtel Le Grisard				hotel	11	88120		
+way	162744278	48.0423899	6.7658616	Le Chalet du Haut du Tôt				hotel	8	88120	Route du Mont Saint-Étienne	
+relation	88557			Le Saulcy	8	88210	88444					
+way	147248068	48.4103235	7.0449195	Château de Belval				museum				
+relation	86705			Saulcy-sur-Meurthe	8	88580	88445					
+node	303622105	48.2378231	6.9523058	Maison Choserot				bakery				
+node	14098301054	48.2403943	6.9530231	Glace des Vosges				ice_cream				
+relation	116877			Saulxures-sur-Moselotte	8	88290	88447					
+node	1830571074	47.9542734	6.7796764	Musée du bois				museum	20	88290	Rue du Moulin	
+node	3777121917	47.9505051	6.7827689	Entre Pains et Chocolats				bakery	115			
+node	3777401845	47.9492154	6.7712996	La Pépite des Vosges				bakery				
+node	4177644390	47.9501035	6.7761956	Marché Hebdomadaire de Saulxures-sur-Moselotte				market				
+node	4842043107	47.9780098	6.7765266	Tables de Charlemagne				museum				
+way	221969231	47.9530956	6.7493493	Camping du lac de la Moselotte				hotel	336			
+way	240300094	47.9475196	6.7680436	Château de Saulxures				museum				
+way	381113314	47.9476346	6.7687732	Square des Anciens d'A.F.N.				park				
+way	493404536	47.9540371	6.7801423	Arboretum				park				
+way	1034985664	47.9307582	6.7709349	Réserve biologique dirigée de Longegoutte-Géhant				nature_reserve				
+relation	88212			Senones	8	88210	88451					
+node	3179336170	48.3959388	6.9824040	Boulangerie Jacques Olivier				bakery	7			
+node	11749947134	48.3909864	6.9671087	Marché Paysan de Senones				market				
+node	11749977296	48.3949201	6.9818184	Marché Hebdomadaire de Senones				market		88210	Place Clémenceau	
+way	147234144	48.3959450	6.9834045	Second Château des Princes de Salm				museum				
+way	517324658	48.3941986	6.9790971	Parc de l'Abbaye				park				
+way	1019474144	48.3968878	6.9886923	Camping Municipal Jean Jaurès				hotel				
+way	1412502607	48.3943773	6.9834168	Jardins du Prince Charles				park				
+relation	937912			Sionne	8	88630	88457					
+node	12404984258	48.3908139	5.6215588	Château de Rorthey				museum				
+relation	941539			Le Syndicat	8	88120	88462					
+node	1953464108	48.0583567	6.7104962	Haxaire Boulangerie				bakery	43			
+node	1955605973	48.0329134	6.6740806	Saut de la Cuve				museum				
+node	5487240714	48.0246958	6.6796050	La Boulange des Délices				bakery				
+way	267519915	48.0147952	6.6671587	Terrae Genesis				museum	28			
+relation	941527			Tendon	8	88460	88464					
+node	766555763	48.0993073	6.6977292	Grande Cascade de Tendon				museum				
+node	2506289316	48.1104472	6.6815486	Petite Cascade de Tendon				museum				
+node	11750003749	48.1213951	6.6779970	Les marchés BIO Le Tholy et Tendon				market		88460	Place de la Mairie	
+relation	5827809			Thaon-les-Vosges	8	88150	88465					
+node	6616551751	48.2505637	6.4197325	4 + 1				bakery				
+node	8715534305	48.2486858	6.4187746	Boulangerie Pâtisserie Rouyer				bakery				
+node	9978551077	48.2605362	6.4106057	Boulangerie du Port				bakery				
+node	11748159345	48.2529744	6.4213035	Marché de Thaon Les Vosges				market			Place Jules Ferry	
+way	148144236	48.2459619	6.4275808	La Rotonde				theatre				
+way	784210147	48.2473503	6.4281354	Les parcs de la Rotonde				park				
+relation	939975			They-sous-Montfort	8	88800	88466					
+way	222028310	48.2275388	5.9685423	Camping "Les Hiérottes"				hotel		88800	Route de Vittel	
+way	222030725	48.2336432	5.9811860	Domaine les Mirabelles				hotel	26	88800	Impasse de l'Église	
+relation	116930			Thiéfosse	8	88290	88467					
+node	6087469644	47.9676612	6.7333357	Marché aux Hirondelles Thiéfosse				market		88290	ZAE du Val de la Moselotte	
+node	13645444816	47.9643655	6.7351644	Mainqueyon				beach				
+way	77602551	47.9555041	6.7084381	Réserve naturelle de la Tourbière des Charmes				nature_reserve				
+relation	116196			Le Thillot	8	88160	88468					
+node	2087009126	47.8809769	6.7657564	Les Variétés				cinema				
+node	2928872645	47.8787660	6.7661029	La Panetière des Arcades				bakery				
+node	2929018586	47.8780750	6.7652879	Boulangerie Patisserie				bakery				
+node	5092147964	47.8747744	6.7703589	Hôtel Château des Tanneurs				hotel				
+node	5109956625	47.8796083	6.7647994	Bar Restaurant Hôtel de la Place				hotel				
+node	11750728692	47.8803927	6.7633459	Marché Le Thillot				market		88160	Place de Lattre de Tassigny	
+way	204439031	47.8751719	6.7620888	Maison des Hautes-Mynes				museum	47			
+way	222722797	47.8888216	6.7574688	Camping Municipal du Clos de Chaume				hotel	36			
+relation	117113			Le Tholy	8	88530	88470					
+node	2585700822	48.0852926	6.7686568	Fournil des Lys				bakery	17	88530	Route du Rain Brice	
+node	11750040440	48.0830088	6.7437497	Les marchés BIO Le Tholy et Tendon				market		88530	Route du Petit Paradis	
+node	13084422260	48.0855058	6.7654098	Le Vosgien Givré				ice_cream				
+node	13970175199	48.0998877	6.6983656	Glaces				ice_cream				
+way	221122548	48.0884912	6.7271668	Camping de Noirrupt				hotel	15	88530	Chemin de l'Étang de Noir Rupt	
+relation	933179			Les Thons	8	88410	88471					
+way	137081652	47.9944341	5.8939496	Château des Thons				museum				
+relation	157505			Uxegney	8	88390	88483					
+node	11762029218	48.1933952	6.3705032	Marché d'Uxegney				market		88220	Place de la Fête	
+way	66483275	48.2020799	6.3845350	Fort d'Uxegney				museum				
+way	66488282	48.2043871	6.4004927	Fort de Bois l'Abbé				museum				
+relation	941579			Uzemain	8	88220	88484					
+node	13342966051	48.0858604	6.3455243	L'Art du Pain				bakery				
+relation	117016			Vagney	8	88120	88486					
+node	827505721	48.0087494	6.7171027	Boulangerie Pinot				bakery	2	88120	Rue Albert Jacquemin	
+node	1800844854	48.0498134	6.7460440	Cascade de la Pissoire				museum				
+node	2410671443	48.0087090	6.7187502	Boulangerie Pâtisserie Albeissen				bakery				
+node	2411172901	48.0083421	6.7146220	Cinéma L'Entr'actes				cinema	2			
+node	5062465484	48.0082300	6.7169615	Tassin				bakery				
+node	11052811187	47.9975781	6.7233806	Théâtre de Verdure				theatre		88120	Rue des Angles	
+way	222089590	48.0097205	6.7311929	Camping Intercommunal du Mettey				hotel		88120	Chemin du Camping	
+relation	934920			Le Val-d'Ajol	8	88340	88487					
+node	448902432	47.9523543	6.5174613	Cascade de Faymont				museum				
+node	1723971049	47.9252266	6.4825704	Boulangerie Pâtisserie La Gourmandise				bakery				
+node	1723971052	47.9258074	6.4834593	Boulangerie Pâtisserie Tronnenschlager				bakery				
+node	1723971055	47.9258997	6.4846420	Au fournil Ajolais				bakery				
+node	11752205122	47.9251120	6.4841619	Marché Hebdomadaire du Val D’Ajol				market		88340	Place du Sô	
+node	12825300320	47.9420290	6.5222427	Surpriise				bakery				
+way	193934259	47.9248700	6.4750206	L’Orée des Vosges				hotel	23 Bis		Rue des Œuvres	
+way	493246489	47.9257678	6.4821145	Square du Moulin				park				
+way	1156082485	47.9175465	6.5264742	La Crèche				hotel	9–11	88340	les Mousses	
+way	1375494854	47.9256805	6.4835770	Square Fleurot				park				
+relation	939973			Valleroy-le-Sec	8	88800	88490					
+node	11821988895	48.1897571	6.0115028	Marché nocturne à la ferme des Curtilles				market	90	88800	Rue des Curtilles	
+relation	86314			Le Valtin	8	88230	88492					
+node	10969299654	48.0912879	7.0228585	Hôtel le Vétiné				hotel				
+way	159232464	48.0972255	7.0215302	Auberge Lorraine				hotel				
+relation	8530434	48.1058043	7.0644248	Réserve naturelle du Tanet-Gazon-du-Faing				nature_reserve				
+way	758230302	48.0927183	7.0207024	Valtin				ski_resort				
+way	1352488780	48.0597625	7.0198809	La Schlucht				ski_resort				
+relation	145135			Vaudéville	8	88000	88495					
+way	242524281	48.2284225	6.5416812	Château de Crèvecœur				museum				
+relation	86246			Ventron	8	88310	88500					
+node	722514876	47.9244616	6.8717744	Les Roches				hotel				
+node	1708908328	47.9253223	6.8629165	Domaine de Montagne - Hotel Chalet Frère Joseph				hotel		88310		
+node	2047920736	47.9267153	6.8907036	Musée du Textile des Vosges				museum	8	88310	Rue Vieille Route du Col d'Oderen	
+way	563477778	47.9249545	6.8549844	Ventron				ski_resort				
+relation	941588			Ville-sur-Illon	8	88270	88508					
+node	12166178085	48.1836451	6.2045049	Musée Vosgien de la Brasserie				museum				
+relation	153909			Vincey	8	88450	88513					
+node	3174564285	48.3491339	6.3206747	Le Relais de Vincey				hotel	33	88450	Rue de Lorraine	
+node	7880916352	48.3412985	6.3333533	Fuentes				bakery				
+node	11748312436	48.3408216	6.3316386	Marché de Vincey				market		88450	Place de la Mairie	
+relation	939961			Vittel	8	88800	88516					
+node	1361720494	48.1992871	5.9511444	Boulangerie Fritsch				bakery	111			
+node	1361740717	48.2016690	5.9452619	Ronde des Pains				bakery	160			
+node	1361799008	48.2118926	5.9499124	Vittel Golf Ermitage				hotel		88800		
+node	2765508493	48.2019965	5.9436317	Cinéma-Espace Alhambra				cinema	223			
+node	2771950013	48.2049911	5.9462289	Hôtel Restaurant Le Normandy				hotel	346			
+node	2779207080	48.2043364	5.9420013	Club Med Les Curtilles				hotel	179			
+node	2779834859	48.2043763	5.9423469	Hôtel Mercure Vittel				hotel	158			
+node	2780274426	48.2038552	5.9443421	Maison du Patrimoine de Vittel				museum	116			
+node	5412679600	48.2002387	5.9493064	Au Péché Mignon				bakery	36	88800	Place Général de Gaulle	
+node	11750622827	48.2078296	5.9416221	Marché de l'Artisanat et du Goût				market		88800	Galerie Thermale	
+node	11750626361	48.2005224	5.9495443	Marché Alimentaire				market		88800	Place du Général de Gaulle	
+node	12139593745	48.2015424	5.9458890	Pâtisserie Chocolaterie "Alex & Amel"				bakery	203		Rue de Verdun	
+node	12953654602	48.2019281	5.9443568	À la pépite d'or				bakery				
+way	121735882	48.2119649	5.9499876	Hôtel de l'Ermitage				hotel				
+way	121736585	48.2065799	5.9410777	Grand Hôtel				hotel				
+way	165984372	48.2071610	5.9423991	Parc Thermal				park				
+way	222342367	48.2078934	5.9572706	Camping de Vittel				hotel	270			
+way	489117212	48.1854493	5.9233997	Vit Tel ta Nature				park		88800	Forêt Parc	
+way	1443017175	48.2012333	5.9407507	Boulangerie Pâtisserie Fritsch				bakery	4	88800	Rue Calouche	
+way	1589125775	48.2029257	5.9444845	Parc de la Bienfaisante				park				
+relation	935051			Vrécourt	8	88140	88524					
+node	11750631866	48.1745051	5.7035585	Marché du Terroir et des Artisans de Vrécourt				market		88140	Place du Général Leclerc	
+relation	87246			Wisembach	8	88520	88526					
+node	2732856556	48.2474819	7.1333934	Le Château de Faîte				museum				
+relation	941016			Xertigny	8	88220	88530					
+node	11665649735	48.0441984	6.4016925	Marché de Xertigny				market		88220	Place de la Brasserie	
+way	229036246	48.0441290	6.4030415	Château des Brasseurs				museum				
+way	1422586687	48.0435220	6.4037382	Arboretum du Château des Brasseurs				park				
+way	1448503669	48.0449260	6.4064866	La Grange aux pains				bakery				
+relation	86306			Xonrupt-Longemer	8	88400	88531					
+node	1725857071	48.0912115	6.9501843	Les Jardins de Sophie				hotel		88400	La Moineaudière	
+node	1745912447	48.0633078	6.9588545	Hôtel Restaurant L'Orée Du Bois				hotel				
+node	1962279907	48.0825993	6.9269549	Le Fournil des Lacs				bakery	4	88400	Rue du Hohneck	
+node	2340172316	48.0581297	6.9819394	Cascade de Retournemer				museum				
+node	2344460923	48.0830786	6.9473775	Les Myrtilles				hotel	2845			
+node	2501687987	48.0836838	6.9184398	Musée Faune Lorraine				museum	627	88400	Route de Colmar	
+node	2790198684	48.0833138	6.9471393	La Vallée				hotel	2817			
+node	2796335777	48.0891189	6.9355877	Auberge de Jeunesse de la Roche du page				hotel	1085		Route de la Roche du Page	
+node	6268152601	48.0828034	6.9238181	Hôtel Interlaken				hotel				
+node	11750077940	48.0811964	6.9264354	Marché des producteurs bio et artisans locaux				market		88400	Place de l'Église	
+node	13226884026	48.0785226	6.9466844	La Paillote				ice_cream				
+way	27433343	48.0671814	6.9498061	Les Jonquilles				hotel				
+way	77602426	48.0487375	7.0115520	Réserve biologique dirigée du Chaume Charlemagne				nature_reserve				
+way	139152916	48.0542499	7.0052361	Le Collet				hotel	9937		Route de Colmar	
+way	139519367	48.0798118	6.9421668	Camping Municipal Domaine de Longemer				hotel	121	88400	Route de la Plage	
+way	162656106	48.0686771	6.9486014	Domaine La Chaumière Gîtes & Camping				hotel	2404	88400	Route du Lac	
+way	162656108	48.0628113	6.9573366	Camping Du Lac				hotel				
+way	162656109	48.0710770	6.9460582	Bellevue				hotel		88400	Route du Lac	
+way	222066020	48.0842001	6.9488160	À l'Eau Vive				hotel	2799	88400	Route de Colmar	
+way	222420405	48.0619395	6.9654340	Camping Verte Vallée				hotel				
+way	222469997	48.0617913	6.9678984	La Vologne				hotel			Route de Retournemer	
+way	224880998	48.0633344	6.9626648	La Grange Mauselaine				hotel	2492	88400	Route de Retournemer	
+way	1254196497	48.0732451	6.9125267	Xonrupt - Le Poli				ski_resort				

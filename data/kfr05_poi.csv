@@ -1,0 +1,849 @@
+@type	@id	@lat	@lon	name	admin_level	postal_code	ref:INSEE	amenity	addr:housenumber	addr:postcode	addr:street	addr:place
+relation	8845466			Abriès-Ristolas	8	05460	05001					
+node	290842682	44.7737948	6.9567848	Le Ristolas				hotel				
+node	1894570580	44.7735563	6.9573159	L'Arche des Cimes				museum				
+node	5295339808	44.7941134	6.9272406	Le Chalet de Lanza				hotel				
+node	11145662605	44.8103599	6.8866766	bivouac possible				hotel				
+node	13081668101	44.7944036	6.9259855	La Tarte Queyrassine				bakery	4	05460	Avenue des Eaux Douces	
+way	99546808	44.7941204	6.9272415	Chalet de Lanza				hotel		05460		
+way	99546823	44.7949460	6.9261175	Le Villard Di Marco				hotel				
+way	177020994	44.8111875	6.9666101	Camping Municipal de Valpréveyre (Abriès)				hotel		05460	Valpreveyre	
+way	470711146	44.8056506	6.9773055	Zone d'hivernage du Tétras lyre				nature_reserve				
+way	470711148	44.8103359	6.9894565	Zone d'hivernage du Tétras lyre				nature_reserve				
+way	471176962	44.7585052	6.9510648	Zone de RefugeHivernal du Tétra-lyre				nature_reserve				
+way	601126293	44.8034215	6.9493215	Abriès				ski_resort				
+relation	9316551	44.7094443	7.0372990	Réserve naturelle de Ristolas - Mont-Viso				nature_reserve				
+way	816428459	44.7908567	6.9287802	Queyras Caravaneige				hotel		05460		
+way	816433379	44.7682764	6.9777707	Camping Municipal du Chardonnet Ou La Monta				hotel		05460	La Monta	
+way	1254287966	44.7717832	6.9608927	Ristolas en Queyras				ski_resort				
+relation	373838			Aiguilles	8	05470	05003					
+node	817518418	44.7816734	6.8667130	Yak Avenir				hotel				
+node	1986467561	44.7825241	6.8702784	La P'tite Auberge				hotel				
+node	4795436372	44.7801614	6.8632691	Les Balcons de Combes Rousset				hotel	220		Route de la Condamine	
+way	514894214	44.7887465	6.8927206	Le Gouret				hotel		05460		
+way	601125616	44.7742025	6.8854535	Aiguilles				ski_resort				
+way	613652236	44.7725570	6.8500105	Camping GCU de Aiguilles				hotel		05470	Chemin du Bois Forant	
+relation	1246236			Ancelle	8	05260	05004					
+node	9064457114	44.6235816	6.2064559	Le Fournil des Deux Vallées				bakery				
+way	69689505	44.6218650	6.2024152	Hotel Le Torrent				hotel		05260		
+way	157708832	44.6248149	6.2119501	Les Auches				hotel	90		Allée du Camping	
+way	167457771	44.6180705	6.2108696	Les Taillas				hotel				
+way	540000677	44.6102986	6.2131441	Ancelle				ski_resort				
+way	1159144858	44.6207841	6.1874630	La Martegale				hotel				
+relation	75179			L'Argentière-la-Bessée	8	05120	05006					
+node	286048056	44.7852340	6.5533891	Musée des Mines d'argent du fournel				museum	10		Rue du Château	
+node	2855652943	44.7948571	6.5588983	L'Edelweiss				bakery				
+node	6652979165	44.7907584	6.5574269	Hôtel de la gare				hotel				
+node	7644807269	44.7918235	6.5579340	L’Eau Vive				cinema				
+node	8972865098	44.7948723	6.5592718	Glaizette				hotel				
+node	9952699559	44.7941028	6.5595680	L’Arbre à Pain				bakery	5	05120	Avenue Charles de Gaulle	
+relation	1178077	44.7863016	6.4609934	Réserve biologique dirigée des Deslioures				nature_reserve				
+way	269076658	44.7779390	6.5588456	Camping des Ecrins				hotel		05120	Avenue Pierre Sainte	
+way	1049864508	44.7860371	6.5537085	Parc du Château				park				
+way	1050274909	44.7982457	6.5642481	Parc de la maison Planche				park				
+relation	373836			Arvieux	8	05350	05007					
+node	3932949114	44.7812452	6.7353494	La Ferme de l'Izoard				hotel				
+node	4013413304	44.7851788	6.7346893	Les Granges d'Arvieux				hotel				
+node	11347087334	44.7676134	6.7384071	la casse deserte				hotel				
+node	13125035978	44.7922411	6.7307379	Le four communautaire				museum				
+way	72558403	44.7662749	6.7390920	Pâtisserie La Roche				bakery	13	05350	Chemin de la Roche	
+way	72558969	44.7922490	6.7304596	Ancienne École				museum				
+way	601133334	44.7804700	6.7458119	Arvieux				ski_resort				
+way	816430401	44.7997375	6.7165122	Camping de l'Izoard				hotel		05350		
+relation	385805			Aspremont	8	05140	05008					
+node	3732138415	44.4883654	5.7294318	Au Petit Délice				bakery	39	05140	Chemin de Sellas	
+relation	276325			Aspres-sur-Buëch	8	05140	05010					
+node	4159114637	44.5211006	5.7342747	Camping du Chevalet				hotel		05140		
+way	112910361	44.5212735	5.7512720	Boulangerie Patisserie - Au petit délice				bakery		05140	Rue des Jardins	
+way	112910414	44.5219828	5.7519604	Hôtel du Parc				hotel				
+way	230023497	44.5220384	5.7520479	Hôtel Restaurant Chez les Papa's				hotel				
+way	1373537213	44.5228728	5.7494045	Square de l'Hotel de Ville				park		05140		
+relation	366219			Baratier	8	05200	05012					
+node	2040191696	44.5359634	6.4918020	Logis Hotels				hotel		05200	Chemin de Lesdier	
+node	6179071771	44.5499019	6.4862826	Haut Al'Pain				bakery	72			
+node	6594136204	44.5446309	6.4885250	Au pain montagnard				bakery	478		Route des Orres	
+node	6594142824	44.5443849	6.4883604	Black out				nightclub				
+node	8871083290	44.5389702	6.4959700	BaraTi'Pain				bakery	91	05200	Rue Guillaume Appolinaire	
+node	9977795122	44.5490885	6.4851868	La Manufacture				bakery				
+way	130402050	44.5461152	6.4927131	Le Petit Liou				hotel		05200		
+way	455028722	44.5451785	6.4899077	Lou Compass				hotel		05200	Route des Orres	
+way	455030994	44.5395683	6.4928510	Les deux Bois				hotel				
+way	455106463	44.5304946	6.5007837	Les Airelles				hotel	602	05200	Chemin de la Serbie	
+way	958748329	44.5381112	6.4892859	Camping Le Verger				hotel				
+relation	1365389			Barret-sur-Méouge	8	05300	05014					
+way	221118791	44.2612515	5.7381331	Camping des Gorges de la Méouge				hotel				
+way	1484968816	44.2341445	5.7516216	Réserve naturelle des Baronnies Orientales				nature_reserve				
+way	1484968830	44.2298207	5.7353929	Réserve naturelle des Baronnies Orientales				nature_reserve				
+relation	1368605			La Bâtie-Montsaléon	8	05700	05016					
+way	248782609	44.4578552	5.7490831	Glamping de la Jument Noire				hotel				
+relation	937357			La Bâtie-Neuve	8	05230	05017					
+node	2403177776	44.5658918	6.1958951	Boulangerie Navarro				bakery	40		Avenue François Mitterrand	
+node	2403621612	44.5658349	6.1954392	Salle de la Tour				theatre				
+relation	937365			La Beaume	8	05140	05019					
+node	1984962537	44.5547078	5.6206161	Cadran solaire				museum				
+relation	85421			Briançon	8	05100	05023					
+node	340202727	44.8999711	6.6446428	Musée de la Mine				museum				
+node	871919872	44.8964088	6.6347651	Hôtel de la Chaussée				hotel	4	05100	Rue Centrale	
+node	1027170727	44.8916285	6.6339168	Hôtel de Paris				hotel				
+node	1030045760	44.8957686	6.6331142	Hôtel Mont Brison				hotel	3	05100	Avenue du General de Gaulle	
+node	1030045806	44.8949193	6.6333027	Hôtel Vauban				hotel	6 a	05100	Avenue du General de Gaulle	
+node	1032139541	44.8900366	6.6350220	Eden Studio				cinema				
+node	2300493970	44.8979485	6.6388224	Hôtel Edelweiss				hotel	32		Avenue de la République	
+node	2309105849	44.9048256	6.6293245	Suite-Home Briançon Serre-Chevalier				hotel		05100		
+node	2312193038	44.8971339	6.6356762	Au Bon Vieux Levain				bakery	2		Place de l'Europe	
+node	2313646072	44.8959792	6.6364984	Le Fournil Briançonnais				bakery				
+node	2372844916	44.8896950	6.6345008	La boulangerie de Nana				bakery	39	05100	Rue Pasteur	
+node	2970177576	44.9018821	6.6457771	L'atelier du boulanger				bakery				
+node	3074901447	44.8838106	6.6265383	Marie Blachère				bakery				
+node	3731454682	44.8994204	6.6428997	Auberge de la Paix				hotel	6	05100	Rue Porte Méane	
+node	4221092024	44.8997516	6.6433889	Myrtille Framboise				ice_cream	32		Grande Rue	
+node	4222542206	44.8998768	6.6429708	Résidence du Temple				hotel	3		Place du Temple	
+node	6213031427	44.8981982	6.6431860	Maison du Parc National des Écrins et Musée du Ski				museum				Place Médecin Général Blanchard
+node	6216201942	44.9021866	6.6469619	Hôtel Le Cristol				hotel	6		Route d'Italie	
+node	7080211100	44.8975011	6.6343497	Florent Guibaud				bakery				
+node	7775570049	44.9006122	6.6328146	Cosmo				cinema				
+node	7899827086	44.8962686	6.6364150	Alef				bakery	19		Rue Centrale	
+node	9964314757	44.8971625	6.6344579	Maison Eptroïa				ice_cream				
+node	10290160209	44.9031256	6.6297650	Boulangerie Ange				bakery				
+node	10881993356	44.8823151	6.6241054	Sophie Lebreuilly				bakery	356	05100	Route des Maisons Blanches	
+node	12055428701	44.9063306	6.6290431	Inter Hôtel				hotel	8		Avenue du Galibier	
+node	12056906266	44.8983470	6.6342464	Gâteau Alpin				bakery	16		Avenue du 159e Ria	
+node	12056943301	44.8969165	6.6340766	SoWell Parc Hôtel				hotel				
+node	13002232254	44.8896274	6.6329024	Résidence Orfea Briançon				hotel		05100		
+node	13130678058	44.8903216	6.6334907	Village Vacances des Cheminots				hotel				
+node	14064573918	44.9029392	6.6315442	Alef				bakery				
+way	73567494	44.8990436	6.6429979	Centre d'art contemporain				museum				
+way	73567729	44.8980143	6.6357144	Marché couvert du 15/9				market				
+way	73569239	44.9004857	6.6435535	Pension des Remparts				hotel	14		Avenue Vauban	
+way	73569673	44.8982611	6.6383322	Théâtre du Briançonnais				theatre		05100	Avenue de la République	
+way	73571664	44.8896374	6.6293606	Patinoire René-Froger				stadium				
+way	73576192	44.9057248	6.6301066	Boulangerie Au Bon Lamé				bakery				
+way	73576796	44.8895802	6.6336553	Hôtel de la Gare, Pizzeria				hotel				
+way	73577020	44.8868485	6.6334990	Hôtel Saint-Antoine				hotel	12		Rue Joseph Sylvestre	
+way	73577365	44.9049939	6.6296758	Suite Home				hotel				
+way	156259446	44.8889121	6.6523309	Fort du Randouillet				museum				
+way	156264007	44.8921938	6.6503237	Communication Y				museum				
+way	156267911	44.8961906	6.6502966	Fort des Têtes				museum				
+way	167733682	44.8942408	6.6853618	Fort de l'Infernet				museum				
+way	171607817	44.8964578	6.6333135	Jardin de Rosenheim				park				
+way	220657980	44.8961079	6.6411756	Parc de la Schappe				park				
+way	220920919	44.9048248	6.6515252	Fort des Salettes				museum				
+way	221662817	44.9011194	6.6426722	Jardin chanoine Motte				park				
+way	222066467	44.8978304	6.6330941	Jardin d'Independencia				park				
+way	222540841	44.8968057	6.6332234	Place de Susa				park		05100		
+way	243919853	44.8980893	6.6580006	Fort Dauphin				museum				
+way	290030542	44.8953671	6.6326694	Jardin Jean Rousson				park				
+way	664096681	44.8761120	6.6160910	Camping des 5 Vallées				hotel				
+way	1092711261	44.9020257	6.6396755	Square de Termier				park				
+relation	366218			Ceillac	8	05600	05026					
+node	840465120	44.6687721	6.7786024	Boulangerie Richard				bakery				
+node	840465125	44.6677840	6.7772881	Boulangerie Colombet				bakery				
+way	72650011	44.6662458	6.7754922	Gîte-Auberge Les Baladins				hotel	62		Rue du Claus	
+way	308169082	44.6611401	6.7810827	Camping Municipal les Moutets				hotel				
+way	599427142	44.6347265	6.8067890	Ceillac en Queyras				ski_resort				
+way	810246982	44.6538876	6.7886925	Les Mélèzes				hotel		05600	La rua des Reynaud	
+relation	373383			Cervières	8	05100	05027					
+node	2502728990	44.8686964	6.7212395	Le Petit Cerf - Mountain Lodge (ancien Hôtel d'Izoard)				hotel	2	05100	Place du 4 Septembre 1944	
+node	14094929927	44.8327977	6.7063089	Monica's tree				park				
+relation	556876			Chabottes	8	05260	05029					
+node	2172422017	44.6425457	6.1689306	Au four et au moulin				bakery				
+node	2836200383	44.6504678	6.1729227	Les sittelles				hotel	35	05260	route de Saint-Bonnet, Les Ribières	
+relation	906454			Champoléon	8	05260	05032					
+node	12050828618	44.7739239	6.3161844	Camp spot				hotel				
+way	69501908	44.7241355	6.2478885	Gîte "Chez Louisette"				hotel				
+way	1197943903	44.7200860	6.2573167	Bivouac des Borels				hotel				
+relation	367081			Châteauroux-les-Alpes	8	05380	05036					
+node	5319073602	44.6149613	6.5208873	Maison du Parc de l'Embrunais				museum	102	05380	Rue Sainte-Irenée	
+node	14105668201	44.6132155	6.5167948	Camping à la ferme Les Pommiers				hotel		05380	Chemin des Eymes	
+node	14121801002	44.6138497	6.5206936	Aux petits Godon				bakery	22		Rue des Aubergeries	
+node	14124242702	44.6138399	6.5210795	Marché de Chateauxroux				market				
+node	14127717501	44.6142999	6.5186102	Marché producteur et artisans bio et/ou locaux				market				
+way	130402802	44.6030951	6.5239078	Les Cariamas				hotel	1001		Chemin des Traverses	
+way	255914630	44.6200943	6.5451011	New Rabioux				hotel	1500		Route de la Vague	
+way	667527968	44.6156409	6.5167366	Camping Les Pins				hotel	1		Impasse Camping les Pins	
+way	1164340450	44.6023054	6.5283150	Les Eygas				hotel				
+relation	373028			Château-Ville-Vieille	8	05350	05038					
+node	2017147911	44.7684350	6.8292818	Pierre Fiche				museum				
+node	2392779197	44.7556705	6.7896703	Fort de Château-Queyras				museum				
+node	2953188793	44.7612574	6.8213740	Guilazur				hotel	61		Route de Saint-Véran	
+node	6905837100	44.7627203	6.8213256	Le Pain des Cimes				bakery	55	05350	Impasse du Villard	
+relation	7913940			Aubessagne	8	05500;05800	05039					
+node	6190725402	44.7576355	6.0065959	Le Bercail				hotel				
+node	8978460288	44.7685352	6.0182708	Hôtel Château des Herbeys				hotel		05800	Route Napoléon	
+relation	367132			Chorges	8	05230	05040					
+node	3053744921	44.5475228	6.2686960	Boulangerie Navarro				bakery				
+node	3069986971	44.5273766	6.2875789	Les Horizons du Lac				hotel		05230		
+node	4915181666	44.5260624	6.3184390	La Cle des Champs				hotel				
+node	5733362686	44.5453720	6.2771605	Boulangerie Navarro				bakery	47	05230	Grande Rue	
+node	5779249021	44.5531790	6.2557373	Le Sprak				nightclub				
+node	6579682619	44.5454885	6.2766293	Boulangerie pâtisserie artisanale traditionnelle Amat-Cartasso				bakery	4	05230	Rue des Eyguières	
+node	9269736598	44.5452959	6.2769111	Chez James				ice_cream	32	05230	Grande Rue	
+way	66335244	44.5530654	6.2586293	Ax'Hôtel				hotel	88	05230	Rue de la Source	
+way	467763444	44.5221061	6.3227212	Baie de la Chapelle André Trigano				hotel				
+way	467763445	44.5279990	6.3187870	Le Serre Du Lac				hotel		05230		
+way	467763446	44.5232234	6.3261091	Plage des Pommiers				beach				
+way	467763447	44.5206927	6.3245146	Base Nautique du Camping des Pompiers				hotel				
+way	467779064	44.5086105	6.3139566	Plage des Tremouilles				beach				
+way	610498526	44.5281985	6.3238033	Baie Saint-Michel				hotel		05230		
+way	702426776	44.5420293	6.3144100	Camping Belle-vue				hotel				
+way	843048319	44.5133547	6.3044933	CLUB NAUTIQUE de CHANTELOUBE				hotel		05230	Les Annettes	
+way	879591168	44.5394669	6.2814902	La Valière				hotel		05230	Route des Moulettes	
+way	1433553650	44.5474327	6.2817633	Parc des Moulettes				park				
+relation	365965			Crévoux	8	05200	05044					
+way	601113519	44.5323320	6.6121095	Crévoux				ski_resort				
+relation	366220			Crots	8	05200	05045					
+node	4253045789	44.5317945	6.4727282	Château de Picomtal				hotel	295	05200	Avenue du Château	
+node	5760443255	44.5420353	6.4793544	Les Bartavelles				hotel	807		Route de Gap	
+node	5842142309	44.5312758	6.4393877	La Pinede				hotel				
+node	13119427693	44.5338002	6.4698749	La Boulange				bakery				
+way	72393924	44.5318108	6.4726013	Château de Picomtal				museum				
+way	130402057	44.5384042	6.4524338	La Garenne				hotel		05200	La Garenne	
+way	224942010	44.5372155	6.4565010	Manu				hotel		05200		
+way	1203927661	44.5400364	6.4529028	Chanterenne				beach				
+relation	76329			Embrun	8	05200	05046					
+node	1728784181	44.5642140	6.4962375	Hôtel Logis De La Mairie				hotel		05200	Place Barthelon	
+node	1728784316	44.5641001	6.4961340	Patisserie Chocolaterie Eyriey				bakery		05200	Place Barthelon	
+node	4269769765	44.5512944	6.4827666	Hôtel Le Lac				hotel				
+node	5891166175	44.5648861	6.4962821	Maitrepierre				bakery				
+node	5891166176	44.5646233	6.4965543	Aux Pains Gourmands				bakery				
+node	6612874268	44.5648574	6.4958510	M'ice				ice_cream				
+node	8785311480	44.5642445	6.4972101	Cave de la Tonnelle				wine_shop	6		Rue Colonel Bonnet	
+node	11964883004	44.5655149	6.4973700	Hôtel du tourisme				hotel				
+node	12105409685	44.5647412	6.4954699	BaraTi'Pain				bakery				
+node	12161625243	44.5642616	6.4957740	Marché d'Embrun				market				
+node	12206625092	44.5645069	6.4957485	Le goût du pain				bakery				
+way	130398923	44.5548613	6.4871606	La Vielle Ferme				hotel		05200		
+way	161082149	44.5518841	6.4767917	La Clapière				hotel		05200	Avenue du Lac	
+way	178940480	44.5593265	6.4810825	Les Tourelles				hotel	13	05200	Route des Puys	
+way	207214263	44.5576521	6.5071866	La Madeleine				hotel				
+way	207214278	44.5562114	6.5055837	La Tour				hotel				
+way	207638982	44.5486535	6.4966827	Les Grillons				hotel				
+way	279280814	44.5630506	6.4993931	Jardin du Roc				park				
+way	345295401	44.5514984	6.4741873	camping de l'UCPA				hotel				
+way	625121432	44.5659715	6.4962902	Le Roc				cinema	27	05200	Boulevard Pasteur	
+way	625121440	44.5666813	6.4984808	Boulangerie Jules				bakery				
+way	625131957	44.5662026	6.4957681	Petit parc				park				
+way	700538224	44.5652203	6.4935790	Parc des Noisettes				park				
+way	987159801	44.5628835	6.4956918	Centre d’Interprétation de l’Architecture et du Patrimoine				museum				
+relation	1365439			Éourres	8	05300	05047					
+way	1484968846	44.2247538	5.6917589	Réserve naturelle des Baronnies Orientales				nature_reserve				
+way	1484968848	44.2070928	5.6891984	Réserve naturelle des Baronnies Orientales				nature_reserve				
+way	1484968857	44.2062617	5.7278747	Réserve naturelle des Baronnies Orientales				nature_reserve				
+way	1484968860	44.1991171	5.6944650	Réserve naturelle des Baronnies Orientales				nature_reserve				
+relation	20281906	44.2278085	5.7905772	Réserve naturelle des Baronnies Orientales				nature_reserve				
+relation	366362			Espinasses	8	05190	05050					
+node	3544056085	44.4651602	6.2310569	Hôtel de la Poste				hotel				
+relation	80450			Eygliers	8	05600	05052					
+node	2221779826	44.6765127	6.6169061	La Galette de Vauban				bakery	721		Rue Catinat	
+node	4269764705	44.6745180	6.6169619	Hôtel Lacour				hotel				
+node	4269776677	44.6742834	6.6166589	Hôtel Lacour 2				hotel	765		Route de la Gare	
+node	5838286085	44.6714722	6.6178921	Auberge Eygliers				hotel	26		Route de Réotier	
+node	6424350971	44.6755096	6.6486545	La Maison du Guil				hotel	1337	05600	Chemin de la Font d'Eygliers	
+way	344089674	44.6784988	6.6096456	Les Iscles				hotel		05600		Plan d'eau - Les Iscles
+way	1069157237	44.6756963	6.6096008	Base de loisirs d'Eygliers				park		05600		
+relation	5811919			Garde-Colombe	8	05300	05053					
+node	4176845777	44.3465194	5.7707387	Hôtel de la Gare				hotel		05300		
+node	9195742173	44.3459611	5.7711616	Boulangerie L et S Francou				bakery				
+node	10174245560	44.3434476	5.7678571	Le Pitchou Pan				bakery	24		Route d'Orpierre	
+way	320730581	44.3595423	5.7599457	Les Cigales				hotel				
+way	839556231	44.3399665	5.7637681	Lagrand Soleil				hotel		05300	Route de Saléon Lagrand	
+relation	374341			La Fare-en-Champsaur	8	05500	05054					
+node	4272989515	44.6700125	6.0763913	Boulangerie du Champsaur				bakery	22		Route de Gap	
+relation	939212			La Faurie	8	05140	05055					
+way	112994168	44.5671425	5.7407760	Boulangerie de la Faurie				bakery		05140	Route de Grenoble	
+way	836345839	44.5653990	5.7482955	La Garrigue				hotel				
+relation	1246242			Forest-Saint-Julien	8	05260	05056					
+node	11258309346	44.6337925	6.1357523	Manse				hotel				
+relation	75184			Freissinières	8	05310	05058					
+node	2961629576	44.7532114	6.5332832	Auberge Le Relais des Vaudois				hotel		05310	Les Ribes	
+node	4880039053	44.7535550	6.5410281	Les 5 saisons				hotel	208		Route de la Grioure	
+node	8569021850	44.7536594	6.5377229	Gîte de la Cure				hotel				
+node	12965862301	44.7381505	6.5675355	Maison des elixirs				wine_shop				
+way	1319011302	44.7420210	6.5613018	Les Allouviers				hotel	959		Route de Benjamin Vallotton	
+relation	952253			La Freissinouse	8	05000	05059					
+node	3552031814	44.5414846	6.0138716	Boulangerie Zurek				bakery	69		Route de Gap	
+relation	367142			Gap	8	05000	05061					
+node	639150783	44.6213969	6.0840643	Centre Oxygénation				hotel				
+node	1054937610	44.5592310	6.0440177	Hôtellerie Les Olivades				hotel		05000		
+node	1255767094	44.5614473	6.0852465	Tempo (ex-CMCL)				theatre				
+node	1255767096	44.5622653	6.0858366	Musée départemental				museum				
+node	1414759574	44.5775327	6.0559223	Écomusée				museum				
+node	1434192542	44.5630834	6.0872320	Conservatoire de musique				theatre				
+node	1871486103	44.5702006	6.0834157	Banette				bakery				
+node	1900233022	44.5563990	6.0768405	Mon Hôtel à Gap				hotel	4	05000	Place Frédéric Euzières	
+node	1902044520	44.5302751	6.0469700	Hôtel Ma Chaumière				hotel				
+node	1902116084	44.5555785	6.0751874	Le bon levain				bakery				
+node	2190368190	44.5646825	6.0919026	Gaphotel				hotel		05000		
+node	2218590836	44.5611271	6.0827824	Parc du Diocèse				park				
+node	2364503992	44.5406467	6.0578735	Avantici Citotel Gap				hotel		05000		
+node	2436959164	44.5596042	6.0858939	Le pain de Sylvain				bakery	3 C		Boulevard Bellevue	
+node	3201602416	44.5602151	6.0779624	Patisserie Jasmin				bakery	37	05000	Rue Jean Eymar	
+node	3239089899	44.5599976	6.0773436	Boulangerie Lopain de Terre				bakery	2 bis	05000	Rue de la Charité	
+node	3266816473	44.5635774	6.0861020	Le Michelet				hotel	2		Avenue de la Gare	
+node	3335009424	44.5702972	6.0844588	La Canadienne				hotel	9		Rue Mauzan	
+node	3438752170	44.5666235	6.0959993	Sophie Lebreuilly				bakery				
+node	4080133595	44.5601713	6.0811483	La Mie Câline				bakery	5	05000	Rue Carnot	
+node	4258311692	44.5585044	6.0772839	La Boulangerie de Jules				bakery				
+node	4258311693	44.5588130	6.0765945	Les Dauphins				bakery				
+node	4358665475	44.5390518	6.0546537	Moulin de Païou				bakery	62		Avenue de Provence	
+node	4744020462	44.5603025	6.0803506	Chocolatier Pelletier				bakery				
+node	4744023368	44.5598085	6.0800395	Le soleil des Écrins				bakery				
+node	5720336315	44.5649637	6.0926486	Boulangerie Ange				bakery	22		Avenue Emile Didier	
+node	7226795354	44.5651122	6.0909495	Comptoir à Vin				wine_shop				
+node	7306388956	44.5442303	6.0629888	Boulangerie Pâtisserie Joubert				bakery	11	05000	Avenue François Mitterrand	
+node	8002700074	44.5567034	6.0778400	La Délicieuse				bakery				
+node	8006891414	44.5450574	6.0644522	Les Vins de Régusse				wine_shop		05000		
+node	8709878359	44.5639979	6.0836652	Fournil des vieux garçons				bakery	23	05000	Avenue Commandant Dumont	
+node	9747062513	44.5597670	6.0804239	La Petite Boulangerie				bakery	11		Rue de France	
+node	10893364604	44.5680262	6.0981292	Celanne				bakery	79	05000	Avenue d'Embrun	
+node	10893424259	44.5604376	6.0786295	Les Délices d'Adeline				bakery	27 ter	05000	Rue Jean Eymar	
+node	11054987205	44.5653646	6.1234658	Le Gapençais - Le secret des glaces fermières				ice_cream	133	05000	Route des Fauvins	
+node	11056153075	44.5475784	6.0659484	La Mascotte du Trièves				bakery	77	05000	Avenue Jean Jaurès	
+node	12029198784	44.5588776	6.0788884	Mastro gelataio				ice_cream	1	05000	Rue du Content	
+node	12155452021	44.5811222	6.1078484	L'art du Pain				bakery				
+node	12334787201	44.5371122	6.0521932	Boulangerie Lieval				bakery	78	05000	Avenue de Provence	
+node	12572413415	44.5657688	6.0918477	Sophie Lebreuilly				bakery	55		Avenue Emile Didier	
+node	13630182198	44.5648785	6.0861473	Le Centre / Le Club				cinema	7	05000	Route du Forest d'Entrais	
+node	14254510489	44.5661141	6.0896306	Marie Blachère				bakery				
+node	14255994685	44.5619633	6.0666422	Hôtel Le Carina				hotel	30	05000	Route de Chabanas	
+way	75974183	44.5422260	6.0633454	Parc Jardin Bernard Givaudan				park				
+way	90881427	44.5364360	6.0530675	Hôtel Nestor				hotel		05000		
+way	90882978	44.5596560	6.0791420	Chapelle des Pénitents				theatre				
+way	90883408	44.5651189	6.0953124	Le Quattro				theatre	56		Avenue Émile Didier	
+way	90889069	44.5616770	6.0654865	Le Pavillon Carina				hotel	27	05000	Route de Chabanas	
+way	90898382	44.5664869	6.1012387	Hôtel F1.COM				hotel		05000		
+way	90900505	44.5462825	6.0633570	Havvah Hôtel				hotel	1	05000	Avenue de Provence	
+way	90902958	44.5550935	6.0779775	Théâtre La passerelle				theatre				
+way	90903152	44.5568965	6.0789265	Le Palace				cinema	61		Rue Carnot	
+way	116713475	44.5569398	6.0770808	Square Voltaire				park				
+way	116811692	44.5621765	6.0863471	Parc de la Pépinière				park				
+relation	2367380	44.5527855	6.0696433	Les Matagots				park				
+way	318866124	44.5517343	6.0712482	Paul Gadenne				park				
+way	322767137	44.5568258	6.0810869	Parc Saint Jacko				park				
+way	377540718	44.5810494	6.0837706	Camping Locations Alpes Dauphiné				hotel				
+way	386701456	44.5368002	6.0534253	B&B Hôtel				hotel	13	05000	Rue Belle Aureille	
+way	532671371	44.5496689	6.0732263	Parc Galleron				park				
+way	558259340	44.5541715	6.0786195	Jardin Croix Rouge				park				
+way	591845324	44.5680620	6.0821792	Place du Rochasson				park				
+way	760839982	44.5594225	6.0844815	Ibis				hotel	22	05000	Boulevard Georges Pompidou	
+way	1095469831	44.5829905	6.0837014	Camping Napoléon				hotel	76		Route de Grenoble	
+way	1172438445	44.5601751	6.0776891	Boulangerie Patisserie				bakery	47	05000	Rue Jean Eymar	
+relation	276613			Le Glaizil	8	05800	05062					
+way	226357720	44.7668610	5.9761935	Château de Lesdiguières				museum				
+relation	114007			La Grave	8	05320	05063					
+node	2779041761	45.0449912	6.3010408	Les Chalets de La Meije				hotel		05320	Le nouveau village	
+node	5466733702	45.0459983	6.3048206	Ensemble religieux				museum				
+node	7362102012	45.0581895	6.3153577	Le Chalet Fleuri				hotel				
+node	9907609851	45.0457919	6.3069037	Le Boule à Meije				bakery				
+node	12163414841	45.0932880	6.3515556	Ancien refuge Carraud				hotel				
+way	45146740	45.0194743	6.2793819	La Grave				ski_resort				
+way	173370434	45.0454838	6.3039320	Le Castillan				hotel				
+way	173370554	45.0519015	6.3041066	La Chaumine				hotel				
+way	173370621	45.0452011	6.3057780	Hôtel des Alpes				hotel				
+way	173370642	45.0465929	6.3080539	Hôtel Le Serac				hotel		05320		
+way	173371828	45.0442958	6.3000444	Gîte Le Rocher				hotel		05320	D1091	
+way	173371942	45.0427322	6.2973899	Camping Le Gravelotte				hotel		05320		
+way	173371943	45.0460743	6.3067278	Hôtel Auberge Edelweiss				hotel		05320		
+way	173371987	45.0452406	6.3068791	Gîte Le vieux Guide				hotel		05320		
+relation	16355353	45.0456047	6.3091491	Camping de la Meije				hotel				
+relation	16355354	45.0457216	6.3117158	L'Arboretum				park				
+way	1254208731	45.0566242	6.2819487	Le Chazelet				ski_resort				
+relation	906305			La Chapelle-en-Valgaudémar	8	05800	05064					
+node	5319116861	44.8174481	6.1952304	Maison du Parc du Valgaudemar				museum		05800		
+node	6871188648	44.8181700	6.1916102	Aire naturelle de camping Les Prés Ronds				hotel				
+node	13031691491	44.8146918	6.1936888	Révembulle				hotel				
+relation	9316142	44.8300076	6.2557740	Réserve naturelle de la haute vallée de la Séveraisse				nature_reserve				
+way	1290851695	44.8244353	6.2307017	Les Bouleaux				hotel				
+way	1291350925	44.8189222	6.1956417	Les Marines				hotel				
+way	1291354276	44.8180937	6.1931812	Camping municipal Les Mélèzes				hotel				
+relation	80451			Guillestre	8	05600	05065					
+node	1798575711	44.6595745	6.6403330	Auberge des Quatre Vents				hotel				
+node	2940043108	44.6597760	6.6495588	La Guillestrine				bakery	16		Rue Maurice Petsche	
+node	2940043110	44.6598757	6.6498116	Boulangerie - Patisserie				bakery				
+node	2940043111	44.6607451	6.6522243	La boulangerie artisanal				bakery				
+node	3053722509	44.6646437	6.6469977	Les Barnières				hotel	187		Chemin des Barnières	
+node	6577378185	44.6601605	6.6491724	Mastro Gelataio				ice_cream				
+node	7644807270	44.6618273	6.6486517	Le Riou Bel				cinema				
+node	7880920944	44.6619559	6.6492827	Catinat fleuri				hotel				
+way	368512966	44.6590599	6.6500163	Parc le Chant du Rif-bel				park				
+way	558332084	44.6610973	6.6502226	Parc de la Plantation				park				
+way	675225229	44.6573505	6.6336293	Saint-James les Pins				hotel				
+relation	11244015	44.6586365	6.6375333	La Rochette				hotel		05600	Routes des Campings	
+way	1160925374	44.6618950	6.6506704	Le Catinat Fleuri				hotel	120		Chemin d'Eygliers	
+relation	16147060	44.6586985	6.6272530	Le Villard				hotel				
+way	1319014246	44.6647828	6.6533897	L'Epervière				hotel				
+way	1319015083	44.6548880	6.6473802	La Ribière				hotel				
+relation	376335			Laragne-Montéglin	8	05300	05070					
+node	1328041374	44.3475266	5.8093300	Château d'Arzeliers				museum				
+node	1776953161	44.3153779	5.8246918	Le Jardin				hotel				
+node	4159130376	44.3130913	5.8330728	Camping de Montéglin				hotel	26		Avenue de Montéglin	
+node	4176870658	44.3148920	5.8218133	Cinéma Théâtre le Phénix				cinema	1		Rue de la Paix	
+node	4240861729	44.3174795	5.8230712	Platane				park				
+node	5405067804	44.3138108	5.8230488	La P'tite Cave				wine_shop	38	05300	Place de la Fontaine	
+node	6723012885	44.3138826	5.8224205	Manfredi & Filles				bakery	2	05300	Place de la Fontaine	
+node	9877435658	44.3138612	5.8268401	La Gourmandise				bakery	1		Avenue de Montéglin	
+node	10886460477	44.3146622	5.8227952	Musée de Laragne				museum				
+node	12336976922	44.3127031	5.8276627	Marie Blachère				bakery				
+way	103368920	44.3140214	5.8254676	Les Terrasses				hotel				
+way	103371427	44.3148108	5.8227957	Château Gaspard de Perrinet				museum				
+way	103371510	44.3158236	5.8210115	La Gourmandise				bakery	21	05300	Avenue Arthur Audibert	
+way	969922044	44.3179892	5.8195881	Les Floralies				park				
+way	1043842620	44.3163883	5.8200540	Square Maréchal de Lattre de Tassigny				park				
+way	1043856163	44.3146300	5.8232111	Jardin des Figuiers				park				
+way	1212584798	44.3154071	5.8216235	Espace Suzanne Bonnet				park				
+relation	374340			Laye	8	05500	05072					
+way	710311429	44.6409698	6.0734247	Jungle Aventure				park				
+way	1137687339	44.6362912	6.0614910	Laye				ski_resort				
+relation	972061			Manteyer	8	05400	05075					
+way	548826689	44.5122634	5.9438020	Céüse				ski_resort				
+way	1160823535	44.5497966	5.9501186	Au Blanc Manteau				hotel		05400	Route de Céüze	
+relation	971982			Molines-en-Queyras	8	05350	05077					
+node	2954713803	44.7303791	6.8427355	Hôtel Le Chamois				hotel	40		Rue du Temple	
+node	4321279589	44.7366839	6.8394062	La Maison de Gaudissard				hotel		05350		
+node	5075433948	44.7265689	6.8754831	La Lobio				hotel	62		Rue du Vieux Coin	
+node	11134029259	44.7308999	6.8424145	Le pains des cimes				bakery				
+node	13271311653	44.7235800	6.8479527	Musée de l'Abeille				museum				
+way	816406607	44.7242241	6.8644045	Camping de Chanterane				hotel		05350	Aire naturelle Chanterane	
+relation	972052			Le Monêtier-les-Bains	8	05220	05079					
+node	682117437	44.9749903	6.5063254	Le Lumière				cinema				
+node	1687874069	44.9763495	6.5084821	Hôtel de l'Europe et des Bains				hotel	23		Rue Saint-Eldrade	
+node	2015009506	44.9758200	6.5077765	Hôtel Alliey & Spa piscine				hotel			Rue de la Guisane	Le Village
+node	3830664360	45.0097219	6.4670610	La ferme des Boussardes				hotel				
+node	4216024551	44.9872862	6.4820122	Le Rebanchon				hotel			Rue du Lauzet	
+node	4402639900	44.9760931	6.5082040	Les Délices de Mya				bakery	311		Route de Grenoble	
+node	4938700907	44.9760618	6.5050137	Les Colchiques				hotel	123	05220	Chemin des Condamines	
+node	6208349251	44.9758762	6.5091163	Le Monêtier				hotel	376	05220	Route de Grenoble	
+node	6210540046	44.9767441	6.5081629	L'Auberge du Choucas				hotel			Rue de la Fruitière	
+node	6216087414	45.0143340	6.4638689	L'Aiguillette du Lauzet				hotel				
+node	7699941285	44.9758775	6.5095680	Boulangerie Flayol				bakery				
+node	7702701885	44.9764064	6.5078870	L'Eychauda				hotel				
+node	7831961862	44.9758523	6.5129859	VVF Villages L'Alpazur Serre Chevalier Briançon				hotel	698	05220	Route de Grenoble	
+node	9007964421	44.9766226	6.5061436	La Cave du Monetier				wine_shop				
+node	12067860475	44.9872290	6.4821041	Le Rebanchon				ice_cream				
+way	34610620	44.9758561	6.5075204	Musée d'art sacré				museum				
+way	156555424	45.0350135	6.4057235	Hôtel des Glaciers				hotel				
+way	156557606	44.9761070	6.5073525	Le Cairn				hotel				
+way	252712359	44.9802918	6.4969381	Camping des Deux Glaciers				hotel	255	05220		Le Casset
+relation	556888			Montbrand	8	05140	05080					
+node	13001824550	44.5907676	5.6819681	Le pain du Forest				bakery		05140		
+relation	366224			Mont-Dauphin	8	05600	05082					
+node	3191672452	44.6697399	6.6242009	Gîte du Glacier bleu				hotel				
+node	3502559701	44.6704410	6.6247037	Centre des Monuments Nationaux				museum	1		Chemin des Ecoliers	
+node	3724826549	44.6700785	6.6256501	Foire Cereomatic				market				
+node	4883086750	44.6692153	6.6239414	L'Echauguette				hotel	20	05600	Rue Catinat	
+node	13755140028	44.6693445	6.6212233	Jardin Historique de Mont-Dauphin				park				
+way	761726481	44.6679346	6.6235562	Parc de la Plantation				park				
+relation	556892			Montgardin	8	05230	05084					
+way	1238595892	44.5498799	6.2404222	Place Roger Mamo				park				
+relation	971050			Montgenèvre	8	05100	05085					
+node	5007562895	44.9324745	6.7262399	Praya				bakery				
+node	5071495670	44.9339783	6.7294902	Le Chalet des Gourmandises				bakery	188		Rue de l'Obélisque	
+node	5172925244	44.9313032	6.7234257	Chalet Saint-Bernard				hotel	64	05100	Rue de la Menuiserie	
+node	5172985073	44.9320239	6.7258075	l'Atelier				bakery				
+node	5173021449	44.9308448	6.7224459	Les Rois Mages				hotel				
+node	7209429379	44.9320712	6.7239832	Cinéma Jean Gabin				cinema	161		Rue Chante le Vent	
+way	45438172	44.9283055	6.7287755	Montgenèvre				ski_resort				
+way	126609324	44.9299458	6.6815401	Camping Le Bois des Alberts				hotel		05100		
+way	175090392	44.9309245	6.7238380	OVL Saint-Ouen				hotel			Route d'Italie	
+way	175090447	44.9315550	6.7187140	Le Grand Hotel				hotel				
+way	175090655	44.9374940	6.7428275	Villages Clubs du Soleil				hotel	934	05100	Rue des Baisses	
+way	175091678	44.9314705	6.7230620	Hôtel Valérie				hotel				
+way	478849214	44.9348606	6.7304404	Résidence Club MMV le Hameau des Airelles				hotel				
+way	627723447	44.9316266	6.7250029	CGH Le Napoléon				hotel				
+way	1570767996	44.9061769	6.7258124	Géodrome des sources de la Durance				museum				
+relation	556898			Montmaur	8	05400	05087					
+node	1562759051	44.5518565	5.8636372	Le Cy'Bon				bakery				
+node	6611791135	44.5716892	5.8834312	Camping Mon Repos				hotel				
+way	113089392	44.5709205	5.8728805	Château de Montmaur				museum				
+relation	196455			Neffes	8	05000	05092					
+way	1095076422	44.4968172	6.0309804	Les Gravières				hotel				
+way	1095076423	44.4974542	6.0286955	Les Bonnets				hotel				
+relation	971977			Névache	8	05100	05093					
+node	2185253328	45.0189757	6.6046274	Boulangerie du Cristol				bakery				
+node	3719023599	45.0182165	6.6202181	Les Mélézets				hotel				
+node	4798887707	45.0189527	6.6321285	Chalet d'en Hô				hotel		05100	Hameau des Chazals, Lotissement Roubion	
+node	14108118203	45.1084500	6.5901830	Spot bivouac				hotel				
+way	120462239	45.0197150	6.6345805	Centre de Vacances de la Ville de Vitrolles				hotel				
+way	890748212	45.0169514	6.6313667	Camping de la Lame				hotel				
+way	979396327	45.0341234	6.5439717	Camping de Fontcouverte				hotel				
+way	1233863373	45.0030192	6.6608386	Place de la Chapelle				park				
+relation	556942			Orcières	8	05170	05096					
+node	7020658312	44.6957238	6.3198050	Hôtel Les Gardettes				hotel		05170	Route des Baniols	
+node	7644807268	44.6952832	6.3215604	Le Poom				cinema	539		Rue des Grands Prés	
+node	12059987017	44.6964513	6.3256157	boulangerie Ricou				bakery		05170	Rue des Écrins	
+node	12066748331	44.6804877	6.3188099	Auberge de la Gravière				hotel				
+node	12100358004	44.6967607	6.3256902	L'atelier du Pain				bakery	44	05170	Montée du Roc Blanc	
+node	12765614332	44.6926675	6.3687900	Musée de la Casse				museum				
+node	13065202576	44.6963918	6.3204864	l'Ourson				ice_cream				
+node	13065202578	44.6961437	6.3204714	boulangerie Ricou				bakery	100	05170	Rue des Rotondes	
+node	14214024442	44.6948336	6.3188186	Hôtel Catrems & Montagnou				hotel	514	05170	Rue des Soleils	
+way	69596208	44.6913849	6.3227060	le relais de merlette				hotel	6928	05170	Route d'Orcières	les Veyers
+way	69597541	44.6916961	6.3228541	le relais de merlette				hotel		05170	Route d'Orcières	les Veyers
+way	69597683	44.6801941	6.3186662	Snack et glaces				ice_cream				
+relation	2420453	44.7365245	6.3425941	Réserve naturelle du cirque du grand lac des Estaris				nature_reserve				
+way	711938608	44.6805116	6.3167730	Accrobranche				park				
+way	1137686002	44.7149601	6.3275181	Orcières Merlette				ski_resort				
+way	1254213032	44.6718568	6.2825975	Serre Eyraud				ski_resort				
+way	1275259516	44.6928937	6.3679727	Camping de la Casse				hotel		05170		
+way	1302912710	44.6807721	6.3202846	Lou Draou				hotel		05170	Les Gravières	
+relation	1368313			Orpierre	8	05700	05097					
+way	112913453	44.3130683	5.6936847	UCPA				hotel				
+way	112913906	44.3151942	5.7108254	Le Moulin				hotel		05700		
+way	1321767767	44.3108103	5.6978708	Les Princes d'Orange				hotel		05700	Route des Princes d'Orange	
+relation	365963			Les Orres	8	05200	05098					
+node	999131403	44.4935182	6.5563223	Les Ecrins				hotel	3		Place des Etoiles	Centre Station 1650
+node	999282144	44.4935132	6.5568255	Point chaud Croq Chaud				bakery			Galerie Commerciale	Centre Station 1650
+node	1005533024	44.5141186	6.5503579	Musée Orrian				museum				Chef Lieu
+node	1013228330	44.5106837	6.5525352	Camping à la ferme				hotel				Le Pont
+node	1013242630	44.4913366	6.5573914	Les Trappeurs				hotel			Chemin de Riou Sec	Prébois
+node	1024677761	44.4805410	6.5624229	Sculptures sur neige				museum				
+node	1024702132	44.4977935	6.5554432	La Portette				hotel				Pramouton 1550
+node	3323629401	44.4929814	6.5566124	L'Ubac				cinema			Place Hodoul	Centre Station 1650
+way	86108247	44.4933966	6.5566910	Hôtel L'Escale Blanche				hotel	7	05200	Place des Etoiles	Centre Station 1650
+way	119317431	44.4977985	6.5554965	Hôtel La Portette				hotel	2		Traverse Sainte-Marguerite	
+way	119317603	44.4840251	6.5536540	Le Parc des Airelles				hotel	27		Route de Bois Méans	
+way	119318120	44.4906425	6.5553800	Hôtel Les Trappeurs				hotel				
+way	296909728	44.4826256	6.5691311	Les Orres				ski_resort				
+way	712240452	44.4874619	6.5543923	Alpin D'Hôme				hotel		05200	Chemin Elie Meyssirel : Liaison Les Orres 1650 à 1800	
+relation	6795543			Vallouise-Pelvoux	8	05290;05340	05101					
+node	279480539	44.8871286	6.4463255	Chalet Hôtel d'Ailefroide				hotel				
+node	279480545	44.8886124	6.4449970	Hôtel Engilberge				hotel		05340		
+node	1930936146	44.8467862	6.4880387	l'Edelweiss boulanger patisserie				bakery		05290	Chemin de la Vieille Poste	
+node	2401592044	44.8460294	6.4887387	Les Vallois				hotel				
+node	5058145888	44.8585260	6.4917283	Le Clot Saint-Joseph				hotel		05340		
+node	10135133154	44.8383341	6.4982975	Le Fournil du Lapin Blanc				bakery		05340	Route de la Gyronde	
+node	11257059937	44.8690727	6.4868104	Auberge st Antoine				hotel				
+node	11365938771	44.8454321	6.4902883	Hotel edelweiss la petite auberge				hotel				
+node	12250210201	44.8691389	6.4868192	Auberge st antoine				hotel				
+node	13046700501	44.8403286	6.4946061	Mounie				bakery	756		Route du Gyr	
+way	64208754	44.8762259	6.4794792	Museen des Claux				museum				
+way	72504941	44.8393121	6.4932568	Maison du Parc des Écrins de Vallouise				museum		05290		
+way	233399472	44.9379619	6.4121575	bivouac du glacier blanc				hotel				
+way	233399768	44.8721989	6.3864583	bivouac du sélé				hotel				
+way	238050198	44.8423207	6.4906057	Camping les Chambonnettes				hotel		05290	chemin des chambonnettes	
+way	238303221	44.8616242	6.4908960	Gite de la Blanche				hotel	1820	05340	Route de Pelvoux	
+way	238656380	44.8839128	6.4465554	Camping d'Ailefroide				hotel		05340		
+way	238656383	44.8827765	6.4055712	Refuge Lemercier				museum				
+way	612084748	44.8404680	6.4876571	Camping GCU de Vallouise				hotel		05290	D 504	
+way	706925416	44.8454890	6.4901703	Restaurant L'Edelweiss				hotel				
+way	1254211640	44.8614021	6.4732239	Pelvoux-Vallouise				ski_resort				
+way	1319007783	44.8660982	6.4847712	Le Freyssinet				hotel		05340	Plateau des Essarts	
+relation	76348			Prunières	8	05230	05106					
+node	26859063	44.5229774	6.3407309	La Presqu’île				hotel	32	05230	Chemin du Roustou	
+node	5873802350	44.5517121	6.3262723	Les Blanchons				hotel				
+node	13593057726	44.5202795	6.3408691	Plage				beach				
+way	383853486	44.5239049	6.3535113	Plage naturiste des Pintrons				beach				
+way	695682519	44.5272645	6.3597981	Nautic				hotel				
+relation	74759			Puy-Saint-André	8	05100	05107					
+way	74569165	44.8666082	6.6002828	Maison de la Géologie				museum				
+relation	8429995	44.8942383	6.5490741	Réserve naturelle des Partias				nature_reserve				
+way	705080793	44.8668057	6.6002716	Géoparc				museum				
+relation	74480			Puy-Saint-Vincent	8	05290	05110					
+node	6716278109	44.8188650	6.4867229	Le Pitchon				bakery				
+node	6716288173	44.8191540	6.4867198	Cinéma Jean Marais				cinema				
+node	14017249601	44.8197827	6.4844707	Igesa				hotel				
+way	237817765	44.8341053	6.4825712	L'Aiglière				hotel		05290	Clôt de Saint-romain	
+way	237951001	44.8255077	6.4896471	Croque Loisirs				hotel				
+way	599030875	44.8158035	6.4770155	Puy-Saint-Vincent				ski_resort				
+relation	367127			Puy-Sanières	8	05200	05111					
+way	208287045	44.5479879	6.4657146	Camping du Club Nautique Alpin Serre Ponçon				hotel		05200	Chemin de Chadenas	
+relation	556911			Rabou	8	05400	05112					
+relation	1178110	44.6285199	5.9899639	Réserve biologique intégrale du Bois du Chapitre				nature_reserve				
+relation	571553			Rambaud	8	05000	05113					
+node	8274476217	44.5443505	6.1305113	Refuge Pèlerins				hotel				
+relation	571582			Réallon	8	05160	05114					
+node	5759535094	44.6067045	6.3381442	Camping municipal de Réallon				hotel				
+node	11099051544	44.5794158	6.3776934	Fournil de la Mourette				bakery				
+way	90502741	44.5769370	6.3619880	Hôtel des 4 Saisons				hotel				
+way	843588599	44.5806978	6.3487069	Station de ski de Reallon				ski_resort				
+relation	971974			Réotier	8	05600	05116					
+node	4883278770	44.6671595	6.6004294	Fontaine pétrifiante de Réotier				museum				
+way	173508692	44.6792323	6.6051352	Camping La Fontaine				hotel	524	05600	Route de Saint-Crépin	
+relation	5811920			Val-Buëch-Méouge	8	05300	05118					
+node	6766195978	44.2286913	5.8578161	Boulangerie				bakery	6		Route de Sisteron	
+relation	1178071	44.2728738	5.7874794	Réserve biologique dirigée des Gorges de la Méouge				nature_reserve				
+way	951192454	44.2303498	5.8563630	Jardin public de la Toscane				park				
+way	1422432027	44.2210350	5.8642945	Camping Les Myotis				hotel				
+way	1484968807	44.2602755	5.7946890	Réserve naturelle des Baronnies Orientales				nature_reserve				
+way	1484968809	44.2440962	5.8199010	Réserve naturelle des Baronnies Orientales				nature_reserve				
+way	1484968810	44.2430254	5.8122503	Réserve naturelle des Baronnies Orientales				nature_reserve				
+way	1484968811	44.2420964	5.7940081	Réserve naturelle des Baronnies Orientales				nature_reserve				
+way	1484968812	44.2397094	5.7948432	Réserve naturelle des Baronnies Orientales				nature_reserve				
+way	1484968813	44.2394700	5.8139396	Réserve naturelle des Baronnies Orientales				nature_reserve				
+way	1484968814	44.2352444	5.8017516	Réserve naturelle des Baronnies Orientales				nature_reserve				
+way	1484968817	44.2204529	5.7988563	Réserve naturelle des Baronnies Orientales				nature_reserve				
+way	1484968819	44.2011679	5.8406437	Réserve naturelle des Baronnies Orientales				nature_reserve				
+way	1484968820	44.1934900	5.8991552	Réserve naturelle des Baronnies Orientales				nature_reserve				
+way	1484968821	44.1908616	5.8907323	Réserve naturelle des Baronnies Orientales				nature_reserve				
+relation	365962			Risoul	8	05600	05119					
+node	1820880305	44.6224669	6.6326940	Cinéma de la Forêt Blanche				cinema				
+node	1825359289	44.6217710	6.6322751	Vacances Léo Lagrange LE 1850				hotel				
+node	1825359295	44.6216277	6.6316247	Le Chardon Bleu				hotel				
+node	1825359309	44.6221494	6.6341505	Le Morgan				hotel				
+way	74069959	44.6431997	6.6331113	Le Rochasson				hotel	4	05600	Route du Serre de l'Ort	
+way	1137551498	44.5973932	6.6271439	Risoul				ski_resort				
+relation	366236			Rochebrune	8	05190	05121					
+way	348246226	44.4597404	6.2349629	Les Gorges de la Blanchet				hotel	97		Route des Greoliers	
+way	1063260023	44.4599743	6.1693720	Camping des 3 lacs				hotel				
+relation	79862			La Roche-de-Rame	8	05310	05122					
+node	6646766426	44.7608824	6.5747286	Ecomusée				museum				
+node	12833136501	44.7487474	6.5785043	Parc du  château				park				
+way	508812571	44.7569970	6.5794711	Le Verger				hotel		05310		Les Gillis
+way	871367968	44.7470695	6.5817365	Le Lac				hotel		05310		
+relation	952272			La Roche-des-Arnauds	8	05400	05123					
+node	427862682	44.5640212	5.9173653	Parc des Sérigons				hotel	300	05400	Chemin des Sérigons	
+node	2970154053	44.5616501	5.9559081	La Main à la Pâte				bakery				
+node	3081497498	44.5603076	5.9568199	Du pain et des envies				bakery	85		Route de Gap	
+relation	1367409			Rosans	8	05150	05126					
+node	1723311827	44.3955120	5.4710000	Tamier				hotel				
+node	11151481143	44.3883907	5.4747936	La Rosanaise				bakery				
+way	1202928634	44.3887369	5.4710030	Camping municipal				hotel				
+way	1202959216	44.3822539	5.4616468	Camping des Rosières				hotel				
+way	1202959217	44.3950174	5.4592649	Camping Les Hauts de Rosans				hotel		05150		
+relation	366363			Rousset-Serre-Ponçon	8	05190	05127					
+way	226860197	44.4678624	6.2668582	Maison de l'Eau et des Énergies				museum				
+way	830331636	44.4758383	6.2679938	La Viste				hotel				
+way	1066931998	44.4756572	6.2698400	Muséoscope du lac				museum	65		Route de Ste Catherine	
+relation	367076			Saint-André-d'Embrun	8	05200	05128					
+node	7727326465	44.5861420	6.5342382	Musée rural				museum				
+way	207163334	44.5724712	6.5385266	Le Mont Orel				hotel				
+way	207164816	44.5997335	6.5426841	La Place				hotel				
+way	701623981	44.5742098	6.5183463	L'Estang beach				beach				
+relation	365967			Saint-Apollinaire	8	05160	05130					
+way	712004421	44.5608832	6.3457196	Le Clos du Lac				hotel		05160	Route des lacs	
+relation	374327			Saint-Bonnet-en-Champsaur	8	05500	05132					
+node	1826812311	44.6817798	6.0753308	Central cinéma				cinema	2	05500	Rue de la Trésorerie	
+node	1851761252	44.6828705	6.0766328	Ricou pain				bakery				
+node	1851773916	44.6819742	6.0776709	Le Connétable				hotel	1	05500	Place du Champ de Foire	
+node	5274696023	44.7015299	6.0654725	Gîte L'Aventure				hotel		05500		Pisançon
+way	74606648	44.6826344	6.0760984	Le P'tit Paradis du Vin				wine_shop	12		Rue de Chaillol	
+way	74607420	44.6849998	6.0766491	La Cremaillère				hotel	2		Avenue des Droits de l'Homme	
+way	171866285	44.6813626	6.0774385	L'Enclos				park				
+way	192751802	44.7022745	6.0659580	Maison de la photographie Vivian Maier				museum		05500		Pisançon
+way	340650539	44.6832996	6.0775802	Square du 19 mars 1962				park				
+way	348243726	44.6682957	6.0857856	Les Rives du Drac				hotel	1186	05500	chemin du Gâ	
+way	1220301036	44.6772139	6.0840895	City stade				park		05500	Avenue de Merly	
+relation	74755			Saint-Chaffrey	8	05330	05133					
+node	1827510136	44.9331207	6.5889724	Boulangerie Au Palet d'Or				bakery				
+node	2171567792	44.9334167	6.5867075	Cinéma Le Serre d'Aigle				cinema	675		Rue du Centre	
+node	3847905197	44.9322492	6.5889900	Le Prorel				hotel	397		Rue du Centre	
+node	3847905199	44.9318157	6.5898879	La Boule de Neige				hotel				
+node	3847905200	44.9308229	6.5888793	Chalet Les Abeilles				hotel				
+node	5825683012	44.9335798	6.5892911	L'Élixir				nightclub				
+node	6210206888	44.9341265	6.5887740	Hôtel Plein Sud				hotel		05330	Rue de l'Eyrette	
+node	6216159677	44.9245605	6.5716951	Chalet Hôtel de Serre-Ratier				hotel				Serre Ratier
+way	74819928	44.9348083	6.5859972	Olympic Hôtel				hotel				
+way	74820280	44.9356545	6.5860560	Hôtel La Balme Alphand				hotel				
+way	74820473	44.9366588	6.5878763	Les Peyronilles				hotel				
+way	74820646	44.9360442	6.5874695	Le Bois des Coqs				hotel				
+way	74820667	44.9337288	6.5875677	Grand Hôtel & Spa Nuxe				hotel		05330		
+way	836880934	44.9263536	6.6086744	Square de Taleggio				park				
+relation	971973			Saint-Clément-sur-Durance	8	05600	05134					
+way	250151643	44.6461091	6.5831817	Les Mille vents				hotel	472	05600	route du Corset	
+relation	1368379			Sainte-Colombe	8	05700	05135					
+way	113097567	44.2964896	5.6466054	Hôtel logis Le Céans				hotel				
+way	123081563	44.2984220	5.6531205	Les Catoyes				hotel				
+way	233823616	44.2956549	5.6467839	Hôtel Logis Le Céans				hotel		05700	Les Bégües	
+relation	79872			Saint-Crépin	8	05600	05136					
+node	3441117752	44.7065436	6.6079595	Le fournil d'Antony				bakery				
+way	229176353	44.7010304	6.5990493	Aérodrome de Mont-Dauphin - Saint-Crépin				airport				
+way	965047435	44.7102407	6.5949545	Camping La Cabane				hotel		05600	Quartier La cabane	
+way	1319012693	44.7040310	6.6031766	Camping municipal de l'Île				hotel		05600		Île basse
+relation	2729053			Le Dévoluy	8	05250	05139					
+node	3517326490	44.6928732	5.9412007	La Souloise				hotel				
+node	5455084957	44.6882972	5.8917519	La Mie du Dévoluy				bakery				
+node	5461891190	44.6881819	5.8955717	L'Ecrin des neiges				hotel				
+node	8037643609	44.6877938	5.8915593	La Tanière				cinema				
+node	8037643610	44.6759469	5.9279689	Le Rex				cinema				
+way	69111159	44.6747448	5.9320431	Hôtel Club Chalets Margot				hotel		05250	Super Dévoluy Station	
+way	69112320	44.7215957	5.9249456	Gîte La Ruche				hotel				
+way	69112579	44.6931536	5.9408749	Hôtel-Restaurant Auberge La Souloise				hotel	2	05250	Impasse du Saut du Loup	
+way	181918873	44.7300283	5.8978942	La Neyrette				hotel	23	05250	Route des Gillardes	
+way	601136336	44.6689119	5.9084002	Dévoluy				ski_resort				
+way	766467480	44.6830385	5.9482245	Camping les Hauches				hotel		05250		
+relation	374125			Saint-Étienne-le-Laus	8	05130	05140					
+node	5434329474	44.5208630	6.1516437	L'hôtellerie				hotel				
+relation	906287			Saint-Firmin	8	05800	05142					
+node	1973718984	44.7815978	6.0284091	Dépôt de pain - Boulangerie Dumas				bakery				
+way	881763121	44.7821716	6.0227710	La Villette				hotel				
+relation	906313			Saint-Jacques-en-Valgodemard	8	05800	05144					
+node	6816027966	44.7662283	6.0319490	Gite d'étape "Les Paris"				hotel				
+node	13084247039	44.7823365	6.0649919	Hotel Loubet				hotel				
+relation	906462			Saint-Jean-Saint-Nicolas	8	05260	05145					
+node	4256068931	44.6683330	6.2280016	Ecomusée L'ancienne maison paysanne				museum				
+node	4256075022	44.6668565	6.2283154	Pâtisserie Ricou				bakery				
+node	5459592205	44.6719805	6.2317224	Manoir de Prégentil				museum				
+node	7279253700	44.6669030	6.2284203	La Belle Rouge				wine_shop				
+node	12443842107	44.6708587	6.2253418	Alpes Découverte - Centre de vacances Le Brudou				hotel	20	05260	Route de Saint-Jean	
+node	14039908160	44.6651484	6.2193110	Camping Le Diamant				hotel	04 92 55 91 25		29 Route du Diamant Pont du Fosse 05260 Saint Jean Saint Nicolas	
+way	69480646	44.6816948	6.2321511	Le Balcon du Champsaur				hotel				
+way	69481935	44.6713735	6.2152346	Ecole d'autrefois				museum	3	05260	Rue de l'Église	
+way	167986401	44.6668377	6.2290033	Jardin Public				park				
+way	168062596	44.6701999	6.2408075	Les 6 Stations				hotel	700	05260	Route d’Orcières - Pont du Fossé	
+way	729485370	44.6645420	6.2151169	Camping GCU de Pont-du-Fossé				hotel		05260	D 944	Pont du Fossé
+way	1136713759	44.6713855	6.2406871	La Pousterle				hotel				
+relation	279474			Saint-Julien-en-Beauchêne	8	05140	05146					
+node	5858989314	44.6168271	5.7090362	Les Alpins				hotel				
+node	6519195735	44.6345079	5.6555577	Village des Jeunes				hotel		05140		Vaunières
+relation	374326			Saint-Julien-en-Champsaur	8	05500	05147					
+way	454446647	44.6707385	6.1322802	Ferme de Baffol (fournil)				bakery	2	05500	Route des granges	
+relation	906484			Saint-Léger-les-Mélèzes	8	05260	05149					
+node	4248008120	44.6435137	6.1994079	Le Refuge des Animaux				museum		05260	Le Village	
+node	12451019991	44.6433242	6.2002904	La Panoufle				bakery				
+way	69465512	44.6447816	6.2001674	Les Fauvettes				hotel	6	05260	Route de Pont du Fossé	
+way	69465905	44.6427670	6.1997900	Le Grillon				hotel				
+way	69466053	44.6447105	6.2015808	Château de Saint-Léger				museum	80			
+way	69466238	44.6434864	6.1993949	Ecomusée				museum				
+way	168206730	44.6450554	6.2047196	Camping-Caravaneige La Pause				hotel				
+way	1137686932	44.6457614	6.2160113	Domaine Skiable Saint-Léger-Les-Mélèzes				ski_resort				
+relation	74522			Saint-Martin-de-Queyrières	8	05120	05151					
+node	7199871888	44.8537593	6.5830802	Écrins de Douceur				bakery				
+node	11542923069	44.8437897	6.5810588	Terrain de basket				park				
+way	166828770	44.8561721	6.5888899	Camping Iscle de Prelles				hotel				
+relation	906292			Saint-Maurice-en-Valgodemard	8	05800	05152					
+node	5861175722	44.8020241	6.1008246	Le Val des Sources				hotel				
+way	1163052585	44.8117990	6.1134819	Camping le Bocage				hotel				
+relation	971980			Saint-Michel-de-Chaillol	8	05260	05153					
+node	5918183192	44.6892352	6.1661535	La Bagatelle				hotel				
+way	539977729	44.6909854	6.1599880	Chaillol				ski_resort				
+relation	967748			Saint-Pierre-d'Argençon	8	05140	05154					
+way	840650522	44.5314013	5.6839603	Camping La Source				hotel				
+relation	1365597			Saint-Pierre-Avez	8	05300	05155					
+way	1484968808	44.2546145	5.7913769	Réserve naturelle des Baronnies Orientales				nature_reserve				
+relation	366221			Saint-Sauveur	8	05200	05156					
+way	207165680	44.5450709	6.4983811	Les Esparons				hotel				
+relation	571588			Saint-Véran	8	05350	05157					
+node	7917435406	44.7023154	6.8647578	Four Banal des Forannes				museum				
+node	7917437266	44.7028292	6.8634098	Musée du Soum				museum				
+way	99638430	44.7034311	6.8624532	Le Grand Tetras				hotel	51		Rue des Fontettes	
+way	99638531	44.6985250	6.8706110	Les Châlets du Villard				hotel				
+way	99638708	44.7117058	6.8496197	La Baïta du Loup				hotel		05350	La Chalp	
+way	601133274	44.7113910	6.8738785	Molines-en-Queyras - Saint-Véran				ski_resort				
+way	699022003	44.7021948	6.8666814	La Maison du Soleil				museum				
+way	1098826076	44.7008521	6.8682371	Hôtel Alta Peyra				hotel		05350	Quartier La Ville	
+relation	1365772			Salérans	8	05300	05160					
+way	1484968823	44.2364328	5.7204878	Réserve naturelle des Baronnies Orientales				nature_reserve				
+way	1484968824	44.2331703	5.6905708	Réserve naturelle des Baronnies Orientales				nature_reserve				
+way	1484968825	44.2348051	5.7162713	Réserve naturelle des Baronnies Orientales				nature_reserve				
+way	1484968826	44.2342118	5.7079783	Réserve naturelle des Baronnies Orientales				nature_reserve				
+way	1484968829	44.2322042	5.7275614	Réserve naturelle des Baronnies Orientales				nature_reserve				
+way	1484968845	44.2297129	5.7156594	Réserve naturelle des Baronnies Orientales				nature_reserve				
+relation	74754			La Salle-les-Alpes	8	05240	05161					
+node	2619764750	44.9460581	6.5595984	Au Coin du Feu				bakery	158		Route de Pré Long	
+node	4659606593	44.9435233	6.5527729	Chalet Montalembert				hotel				
+node	5036367351	44.9449484	6.5627260	Hôtel Christiania				hotel	461		Rue de la Guisane	
+node	5049595321	44.9434610	6.5651313	Rock Noir & spa				hotel	104	05240	Chemin des Écureuils	Place de l'Aravet
+node	5819125554	44.9446687	6.5625225	Hôtel Mont Thabor				hotel	1879		Route de Briançon	
+node	5819125561	44.9450256	6.5657573	La Vielle Ferme				hotel				
+node	5999984453	44.9429867	6.5649451	Le Serre Chevalier				hotel	14	05240	Allée des Peytavines	
+node	6210544666	44.9449509	6.5529377	Le Grand Aigle Hôtel & Spa				hotel	54		Chemin du Cavaillou	
+node	6210602175	44.9468716	6.5599436	Chalet des Touristes				hotel	54		Rue de la Guisane	
+node	11382463921	44.9445728	6.5655583	L'Alpain				bakery	287		Rue de la Guisane	
+way	30754182	44.9467104	6.5505521	Club Med Serre-Chevalier				hotel	378		Chemin des Charrières	
+way	33049313	44.9437753	6.5587663	UCPA Grand Serre Chevalier				hotel	197	05240	Route du Bez	
+way	244098606	44.9447975	6.5535145	Auberge de jeunesse				hotel	2	05240	Chemin du Cavaillou	
+way	599436073	44.9320568	6.5577802	Serre Chevalier				ski_resort				
+relation	197046			La Saulce	8	05110	05162					
+node	11292935676	44.4250266	6.0073240	Boulangerie Pâtisserie				bakery				
+way	1391606601	44.4236255	5.9984177	Place du 19 Mars 1962				park				
+relation	366361			Le Sauze-du-Lac	8	05160	05163					
+way	676042565	44.4983134	6.3455075	La Palatriere				hotel	201	05160	route d'Orbanne	
+relation	76347			Savines-le-Lac	8	05160	05164					
+node	726866183	44.5257001	6.4045188	Boulangerie du lac				bakery		05160	Place de l'Église	
+node	1689316118	44.5263568	6.4006680	Les Flots Bleus				hotel		05160		
+node	4744567985	44.5260214	6.4016571	Le Founil Savinois				bakery		05160	Contre Allée de la Combe d'Or	
+node	5694425468	44.5245236	6.4010389	Les Chaumettes				hotel	3	05160	Rue des Chaumettes	
+node	7366509340	44.5263686	6.4054310	La croustille dorée				bakery		05160	Avenue de la Combe d'Or	
+way	56631240	44.5238370	6.4011381	Les Sources				hotel	6	05160	Rue des Chaumettes	
+way	601392063	44.5166263	6.3762243	Camping GCU de Savines-le-Lac				hotel		05160	Le Pré d'Émeraude	Les Eygoires
+way	610314192	44.5196734	6.3849158	Le Grand Large				hotel		05160		
+way	652398731	44.5233726	6.4012531	Les Sources				hotel		05160	Rue du Barnafret	
+relation	971978			Serres	8	05700	05166					
+node	1755380102	44.4298847	5.7175451	Hôtel du Nord				hotel		05700		
+node	1755380107	44.4294582	5.7176168	Hôtel des Alpes				hotel		05700		
+node	4951360289	44.4293585	5.7168297	Boulangerie				bakery				
+node	4951415547	44.4279482	5.7179985	Boulangerie L'Épi d'Or				bakery	4	05700	Rue Marius Meyère	
+node	4951481681	44.4281727	5.7149753	Hôtel Fifi Moulin				hotel	13	05700	Rue Raymond Varanfrain	
+way	112912290	44.4130518	5.7237935	Le petit fournil du pain D'Aujour				bakery				
+way	706412405	44.4192361	5.7178791	Camping des Barillons				hotel				
+way	1156556279	44.4282539	5.7158010	Jardin de Katzenelnbogen Einrich				park				
+way	1321770464	44.4216363	5.7294412	Camping Les 2 Soleils - Ciela Village				hotel	845	05700	Chem. du Sacre	
+relation	196531			Sigoyer	8	05130	05168					
+node	1799483561	44.4781404	5.9770880	Hôtel Logis Muret				hotel		05130		
+way	1336281595	44.4858297	5.9492754	Camping Les Guérins				hotel				
+relation	196622			Tallard	8	05130	05170					
+node	1933715381	44.4616045	6.0553041	Au bon pain Tallardien				bakery				
+node	1933715454	44.4620371	6.0550734	Au Fournil d'Honoré				bakery		05130	Place du Commandant Dumont	
+node	1937349862	44.4591677	6.0364129	Hôtel Le Cap				hotel	11		Rue Charles Nungesser	
+node	2004952555	44.4527957	6.0322151	Le vieu four				bakery				
+node	2379868134	44.4461943	6.0315350	Hôtel Le Mas d'Estello				hotel		05130		
+node	11233687984	44.4620705	6.0545351	K.Mille Créations				bakery	2 bis	05130	Avenue Auguste Durand	
+way	42019341	44.4546826	6.0381016	Aérodrome de Gap - Tallard				airport				
+way	182979872	44.4598247	6.0561263	Château de Tallard				museum				
+way	183164627	44.4626082	6.0532186	Square du 19 mars 1962				park				
+way	183206386	44.4637358	6.0529186	Place Anselme Laugier				park				
+way	1139148652	44.4553254	6.0499357	Camping Municipal				hotel	7		Impasse du Chêne	
+relation	366237			Théus	8	05190	05171					
+node	11471573422	44.4655199	6.1953960	Vallauria				bakery	1395		Route de l'Eau Vive	
+relation	1368385			Trescléoux	8	05700	05172					
+node	8631227580	44.3518575	5.7287021	Gite du Mont-Garde				hotel				
+relation	972051			Val-des-Prés	8	05100	05174					
+node	13251088626	44.9494632	6.6791227	Four Communale				museum				
+way	511297921	44.9370024	6.6834763	La Clarée				hotel	8	05100	Route des Alberts	
+way	871367054	44.9186831	6.6751558	Les Gentianes				hotel				
+relation	365964			Vars	8	05560	05177					
+node	703334841	44.5654613	6.6889072	Nevalhaia Le Chalet				hotel		05560		
+node	703334928	44.5733533	6.6823968	L'Écureuil				hotel		05560		
+node	703334931	44.5757378	6.6829822	Les Carlines				hotel		05560	Rue Jean Commère	
+node	703607550	44.5731395	6.6655848	Le Chal'heureux				hotel		05560		
+node	843480288	44.5691971	6.6826460	Le Mélèze				cinema		05560	Galerie Le Point Show, niveau -1	
+node	5327608680	44.5732946	6.6805240	La véronnaise				bakery	56		Cours Fontanarosa	
+node	6277024985	44.5690518	6.6827078	Le Panestrel				hotel				
+node	7939741061	44.5947294	6.6900730	La Vieille Auberge				hotel	265		Grand-Rue	
+node	7939741063	44.5940017	6.6893743	Alpage & Spa				hotel				
+node	10310410651	44.5948731	6.6891105	Le Lièvre Blanc				hotel				
+node	13988341245	44.6193635	6.7251856	Aire du Val d'Escreins				hotel				
+way	56027674	44.5679593	6.6844815	Le Caribou				hotel				
+way	56031147	44.5733987	6.6825295	L'Écureuil				hotel		05560		
+way	56055163	44.5702742	6.6823946	Les Escondus				hotel		05560		
+way	56061298	44.5809457	6.6838620	Les Lorès				hotel		05560		
+way	56068390	44.5930879	6.6897955	Le Monte Pente				hotel	7		Cours François Bénard	
+way	56068489	44.5922303	6.6895293	La Mayt				hotel	73	05560	Rue de la Rochette	
+way	56069721	44.5957998	6.6889882	16 | 150				hotel		05560		
+way	296979402	44.5910800	6.6552897	Vars/Risoul				ski_resort				
+way	476700930	44.5654713	6.6889168	Nevalhaia Le Chalet				hotel		05560	Vallon de FontBonne - BP 7	
+way	671111640	44.5967517	6.6894943	Pra Ste Marie Odalys				hotel				
+way	1137551497	44.5823813	6.6713970	Vars				ski_resort				
+relation	556905			Veynes	8	05400	05179					
+node	886335453	44.5334478	5.8202467	Les Variétés				cinema		05400	Avenue des Martyrs	
+node	1562369220	44.5345085	5.8240901	Le moderne				hotel	18	05400	Place de la République	
+node	1562369221	44.5340961	5.8245925	Boulangerie Santiago				bakery		05400	Avenue Commandant Dumont	
+node	1562718692	44.5347394	5.8250492	Au P'tit Veynard				bakery	14	05400	Rue Jean Jaurès	
+node	2744979748	44.5346708	5.8235409	Ecomusée du cheminot Veynois				museum	3	05400	Rue du Jeu de Paume	
+node	9759626631	44.5365312	5.8324286	Aux Gourmand·e·s				bakery				
+way	75097476	44.5357927	5.8283159	Jardin Public Nelson Mandela				park				
+way	112902482	44.5422780	5.8513965	Croûter - pain, cantine, grenier				bakery	14	05400	hameau des Paroirs	
+way	112902745	44.5335420	5.8215205	Du pain sur la planche				bakery		05400	rue Paul Éluard	
+way	216924129	44.5196294	5.7990691	Les Rives du Lac				hotel	1032		Chemin du Plan d'Eau	
+way	216952276	44.5220548	5.8032823	Camping solaire				hotel				
+way	269548925	44.5344369	5.8234545	Jardin de l'écomusée du cheminot				park	3	05400	Rue du Jeu de Paume	
+way	439004248	44.5309337	5.8239737	Place du Commandant Mauduit				park				
+way	617872132	44.5186359	5.8004353	Camping Les Rives du Lac				hotel				
+way	840648167	44.5883087	5.8495143	Camping Les Prés				hotel				
+relation	74481			Les Vigneaux	8	05120	05180					
+node	494097376	44.8226665	6.5358879	Le Fournil des Écrins				bakery	324		Route de Vallouise	
+relation	11250654	44.8252528	6.5247991	Camping le Courounba				hotel		05120	Le Pont du Rif	
+way	438003511	44.8176106	6.5500836	Camping Les Vaudois				hotel		05120	La Ruinette	
+relation	971981			Villar-d'Arêne	8	05480	05181					
+node	5491195692	45.0423069	6.3360427	Les Mélèzes				hotel				
+way	149039460	45.0423670	6.3361240	Les Mélèzes				hotel				
+way	149039566	45.0437095	6.3372780	Le Faranchin				hotel				
+way	149039588	45.0440290	6.3361815	Les Agneaux				hotel				
+way	149040063	45.0420245	6.3363080	Auberge aux 3 Frênes				hotel		05480		
+way	625984797	45.0314957	6.3636803	Camping Municipal d'Arsine				hotel		05480	Arsine	
+way	729485384	45.0360937	6.3543959	Camping GCU de Villar-d'Arène				hotel		05480		La Ruine
+relation	374318			Villar-Loubière	8	05800	05182					
+node	863595153	44.8235860	6.1460730	Les eaux douces				hotel				
+node	12050828645	44.8444551	6.1204294	Camp spot (no water in August 26)				hotel				
+relation	74752			Villar-Saint-Pancrace	8	05100	05183					
+relation	1178070	44.8197617	6.6651297	Réserve biologique dirigée du Bois des Ayes				nature_reserve				

@@ -1,0 +1,359 @@
+@type	@id	@lat	@lon	name	admin_level	postal_code	ref:INSEE	amenity	addr:housenumber	addr:postcode	addr:street	addr:place
+relation	3209155			Andelot-Blancheville	8	52700	52008					
+node	3590300256	48.2327237	5.2591445	Abbaye royale Saint-Nicolas de Septfontaines				museum				
+way	782052573	48.2515831	5.2980379	Camping le Moulin				hotel	5	52700	Rue du Moulin	
+relation	3183702			Arc-en-Barrois	8	52210	52017					
+way	305726817	47.9515371	5.0050017	Camping Le Vieux Moulin				hotel				
+way	653044269	47.9475587	5.0069790	Château d'Arc-en-Barrois				museum				
+relation	3094359			Auberive	8	52160	52023					
+node	13716419601	47.7773551	5.0561481	Forestière de Charbonnières				hotel	9	52160	Rue du Val Clavin	
+way	653323725	47.7890054	5.0620602	Auberge de l'Abbatiale				hotel	3	52160	Rue de l'Abbatiale	
+relation	3190008			Autreville-sur-la-Renne	8	52120;52330	52031					
+node	4818386003	48.1153946	4.9761188	Château d'Autreville-sur-la-Renne				museum				
+relation	3068657			Bannes	8	52360	52037					
+way	1010921316	47.8949215	5.3951639	Camping Hautoreille				hotel	6	52360	Rue du Boutonnier	
+relation	185879			Bettancourt-la-Ferrée	8	52100	52045					
+node	12917018342	48.6502216	4.9590198	Boulangerie Ange				bakery	7	52100	Route de Bar-le-Duc	
+way	771154824	48.6495206	4.9558649	Ibis				hotel		52100	Route de Bar-le-Duc	
+relation	3197391			Bologne	8	52310	52058					
+node	4424131193	48.1869253	5.1039125	Château de Marault				museum				
+way	1270141793	48.2010217	5.1429403	City-Stade				park		52310		
+relation	904674			Bourbonne-les-Bains	8	52400	52060					
+node	3072975975	47.9623083	5.7588395	Hôtel La Mézelle				hotel	6	52400	Route de Vittel	
+node	3072975977	47.9516150	5.7481730	Thermotel				hotel		52400	Rue Amiral Pierre	
+node	4489498755	47.9524938	5.7470077	Le Fournil des Thermes				bakery				
+node	11240968985	47.9519874	5.7517459	Meublé Les Abeilles				hotel				
+way	64915828	47.9503269	5.7428939	Au Relais thermal				hotel	57	52400	Rue d'Orfeuil	
+way	64920571	47.9551493	5.7482434	Au Petit Mitron				bakery	27	52400	Rue des Capucins	
+way	133397602	47.9564917	5.7438028	Parc Montmorency				park				
+way	133406828	47.9540614	5.7499862	Parc du Château				park				
+way	1014578884	47.9570019	5.7391037	Camping Montmorency				hotel		52400	Rue du stade	
+relation	2347902			Bourg	8	52200	52062					
+way	178929079	47.8132509	5.3191017	Camping de la Croix d'Arles				hotel		52200	D974	
+relation	3193993			Bourg-Sainte-Marie	8	52150	52063					
+node	292619313	48.1789061	5.5559929	Hôtel Le Saint-Martin				hotel				
+way	452305054	48.1715863	5.5565799	Les Hirondelles				hotel				
+relation	9165837			Bourmont-entre-Meuse-et-Mouzon	8	52150	52064					
+way	617698034	48.1882807	5.5884821	Parc des roches				park				
+way	652313892	48.1988830	5.5855880	Boulangerie Agnes et François				bakery				
+relation	3190056			Braux-le-Châtel	8	52120	52069					
+node	3602452996	48.0999992	4.9398606	Fontaine Gallo-romaine				museum				
+relation	3199030			Briaucourt	8	52700	52075					
+node	3602686232	48.2115618	5.1883991	Château de Briaucourt				museum				
+relation	3095004			Chalancey	8	52160	52092					
+node	4818386002	47.6771888	5.1416227	Château de Chalancey				museum				
+relation	2012487			Chalindrey	8	52600	52093					
+node	461152169	47.8039545	5.4335668	Familial				cinema				
+node	4460317015	47.8073054	5.4450385	Aux Délices des Sorciers				bakery				
+way	176127506	47.8039465	5.4442720	Résidence Orfea Chalindrey				hotel	6	52600	Avenue Gambetta	
+relation	3093684			Vals-des-Tilles	8	52160	52094					
+relation	8431259	47.6650762	5.0849537	Réserve naturelle des pelouses et bois de Villemoron				nature_reserve				
+way	732563325	47.7035180	5.0494116	Arboretum des Charmettes				park				
+relation	2992388			Changey	8	52360	52105					
+node	4818386001	47.9268124	5.3852100	Château de Changey				museum				
+way	453839097	47.9129583	5.3812052	Lac de Charmes				museum				
+relation	904695			Châteauvillain	8	52120	52114					
+node	2996092043	48.0361286	4.9190436	Musée de Châteauvillain				museum	14	52120	Rue de Penthièvre	
+node	2996111368	48.0384987	4.9182163	Castel Boulangerie				bakery	1	52120	Rue Pasteur	
+node	2996237044	48.0362288	4.9229831	Parc aux Daims				park	12	52120	Rue du Parc et du 24 Août 1944	
+node	2996237045	48.0360916	4.9218015	Porte-Madame				museum	12	52120	Rue du Parc et du 24 Août 1944	
+node	2997303105	48.0350397	4.9177688	Ruines de la Porte Saint-Jacques				museum		52120	Rue Saint-Jacques	
+node	2997303106	48.0360247	4.9182668	Tour Carrée				museum		52120	Rue du Général Davenet	
+node	2997308062	48.0377073	4.9193628	Tour du Jardin				museum				
+node	2997308063	48.0377012	4.9187603	Mâchicoulis				museum		52120	Rue du Vieux Bourg	
+node	2997327239	48.0354078	4.9203428	Pigeonnier du château				museum	3	52120	Rue Soeur Hélène	
+node	2997349268	48.0377641	4.9154378	Tour des Linottes				park	7	52120	Rue de la Fontaine	
+node	4818386000	48.0376453	4.9190687	Château de Châteauvillain				museum				
+node	7909117852	48.0315009	4.9124023	Compagnie Nie Wiem				theatre	4	52120	Route de Chatillon	
+node	8126934087	48.0376632	4.9202829	Tour des Larrons				museum		52120	Ruelle Saint-Marc	
+node	8150933477	48.0360575	4.9190299	Tour de l'Auditoire				museum				
+node	8151130512	48.0342510	4.9144254	Boulangerie Pâtisserie Pelletier				bakery	47	52120	Rue Saint-Jacques	
+node	8151584702	48.0319131	4.9124084	Marché de producteurs locaux à Simone				market	4	52120	Route de Chatillon	
+way	65183043	48.0350480	4.9190253	Église Notre-Dame-en-son-Assomption				museum		52120	Place de l'Hôtel de Ville	
+way	1560547771	48.0030622	4.9952080	Réserve intégrale forestière d'Arc-Châteauvillain				nature_reserve				
+relation	3048703			Chatenay-Mâcheron	8	52200	52115					
+node	13408980348	47.8550852	5.3992535	Les Nuits Blanches				nightclub				
+way	26642056	47.8692202	5.4006143	Lac de la Liez				museum				
+relation	904595			Chaumont	8	52000	52121					
+node	4076456404	48.1101297	5.1356522	À l'Affiche				cinema	7	52000	Place Émile Goguenheim	
+node	4484036653	48.0908735	5.1449479	B&B Hotel				hotel				
+node	4487712142	48.1071058	5.1323574	Maison Caillet				bakery				
+node	6219730233	48.1109374	5.1369211	Royer				bakery				
+node	6219730234	48.1102519	5.1343730	Le Terminus				hotel				
+node	6349722822	48.1041979	5.1435832	Biscuit Addict				bakery	17	52000	Avenue de la République	
+node	6620521651	48.1105299	5.1354361	Le Signe - Centre national du graphisme				museum	1	52000	Place Émile Goguenheim	
+node	6911902977	48.1087346	5.1399138	L’Atelier de Sam & Nico				bakery	21	52000	Boulevard Thiers	
+node	7509813978	48.1071915	5.1363350	Le Nouveau Relax				theatre	15 bis	52000	Rue Lévy-Alphandéry	
+node	7812270938	48.1107143	5.1380715	La Cave Gourmande				wine_shop	30	52000	Rue Toupot de Béveaux	
+node	9430206785	48.1058938	5.1355576	Le Royal				hotel				
+node	9430206787	48.1056867	5.1354897	Maison Caillet				bakery				
+node	10176022410	48.1104059	5.1387772	Ibis Styles Chaumont Centre Gare				hotel	25	52000	Rue Toupot de Béveaux	
+node	12088933606	48.1113273	5.1394006	La Mie Câline				bakery	7	52000	Place de la Concorde	
+node	12639670301	48.1182042	5.1402336	Coudrat Marc				bakery	16	52000	Avenue Carnot	
+way	63779642	48.1101077	5.1403262	Marché Couvert				market				
+way	63801118	48.0976302	5.1455796	Somellerie de France				wine_shop				
+way	63805767	48.0869942	5.1456986	hotelF1				hotel				
+way	84228224	48.1156938	5.1408632	Square du Boulingrin				park				
+way	85477169	48.1117360	5.1352833	Square Philippe Lebon				park				
+way	220511093	48.1108667	5.1204107	Viaduc de Chaumont				museum				
+way	260586515	48.1194263	5.1314947	Camping Sainte-Marie				hotel	110	52000	Rue des Tanneries	
+way	558245032	48.1025374	5.1376708	Jardin Agathe Roullot				park				
+way	888733295	48.0832847	5.1440803	Le QG				nightclub				
+way	988479216	48.0995415	5.1445598	Marie Blachère				bakery				
+way	1275285772	48.1002074	5.1387088	Square Jean-Claude Pradalet				park				
+relation	1859575			Chevillon	8	52170	52123					
+node	11747500556	48.5240789	5.1122760	Boulangerie Bruno Claudin				bakery	1 bis	52170	Place de la Gare	
+way	1262280292	48.5177508	5.1192452	Stade municipal René Rollin				stadium				
+relation	3071255			Choiseul	8	52240	52127					
+way	663657236	48.0599126	5.5652859	Camping Saint-Nicolas				hotel	5	52240	Rue Saint-Nicolas	
+relation	3209936			Cirey-lès-Mareilles	8	52700	52128					
+way	652310259	48.2246077	5.3137652	Château de Morteau				museum				
+relation	3086573			Cirey-sur-Blaise	8	52110	52129					
+node	2895340080	48.3298010	4.9396764	Château de Cirey				museum				
+relation	3086185			Cohons	8	52600	52134					
+node	12584858157	47.7898252	5.3425169	Jardins suspendus de Cohons				park				
+relation	418840			Colombey-les-Deux-Églises	8	52330	52140					
+node	2461336360	48.2243918	4.8796313	Croix de Lorraine				museum				
+node	2461336372	48.2218375	4.8850252	Tombe du Général De Gaulle				museum				
+node	5211246178	48.2259248	4.8883854	Les Dhuits				hotel				
+node	6742625175	48.2251605	4.8895688	La Grange du Relais				hotel	26	52330	Route Nationale 19	
+node	9749127118	48.2253106	4.8879871	Aux Délices de Colombey				bakery	98	52330	Rue du Général de Gaulle	
+way	64830858	48.2233801	4.8794291	Mémorial Charles de Gaulle				museum		52330		
+way	64831255	48.2187334	4.8832093	La Boisserie				museum	1	52330	Rue du Général de Gaulle	
+way	865552453	48.2186699	4.8836598	Parc de La Boisserie				park				
+relation	3070822			Culmont	8	52600	52155					
+node	4745085543	47.8235892	5.4425951	Le Val Arbin				hotel				
+relation	965582			Cusey	8	52190	52158					
+way	65014871	47.6309082	5.3408721	Ancien Château				museum				
+relation	2991281			Dampierre	8	52360	52163					
+node	4818385995	47.9541907	5.3926968	Château de Dampierre				museum				
+relation	3125779			Dinteville	8	52120	52168					
+way	614121461	48.0330931	4.8047667	Château de Dinteville				museum				
+relation	2349901			Dommarien	8	52190	52170					
+way	434756184	47.6853300	5.3445721	Camping municipal				hotel		52190		
+relation	3104203			Dommartin-le-Franc	8	52110	52171					
+way	614845230	48.4292579	4.9605124	Metallurgic Park				museum				
+relation	3203697			Donjeux	8	52300	52175					
+node	4427331990	48.3582217	5.1741638	Château de Donjeux				museum				
+relation	3083530			Doulevant-le-Château	8	52110	52178					
+node	4420809544	48.3772615	4.9226861	Maison Thomas				bakery				
+relation	418803			Éclaron-Braucourt-Sainte-Livière	8	52290	52182					
+node	1077858682	48.5903088	4.8657436	Les Délices de Chloé				bakery				
+way	96321411	48.5552802	4.7909276	Camping Presqu'Ile de Champaubert				hotel	83	88430	Allée Du 14 Juin	
+way	1080396829	48.5717784	4.8470950	Yelloh! en Champagne				hotel				
+way	1252875737	48.5903022	4.8739040	Stade Marc Verpillot				stadium				
+relation	3095540			Enfonvelle	8	52400	52185					
+node	3087119945	47.9346570	5.8618394	Moulin de l'Achat				hotel		52400		
+relation	3100731			Le Val-d'Esnoms	8	52190	52189					
+node	4818385989	47.6826729	5.2479598	Château de Chatoillenot				museum				
+node	12170262367	47.7183318	5.2025110	Ferme de la Dhuys				hotel		52190	Ferme de la Dhuys	
+relation	3181779			Esnouveaux	8	52340	52190					
+way	789668656	48.1239556	5.3534986	Le Cor de chasse				park		52340	Chemin des Perches de Lachenaux	
+relation	3112642			Eurville-Bienville	8	52410	52194					
+node	4818385997	48.5736348	5.0456263	Château de Bienville				museum				
+node	4818385998	48.5826091	5.0398351	Château d'Eurville (ancien)				museum				
+way	652338878	48.5829773	5.0455935	Boulangerie Burniat				bakery	43a	52410	Rue de la Gare	
+way	1257548132	48.5786923	5.0470296	Stade municipal Louis Bazire				stadium				
+relation	3187241			Faverolles	8	52260	52196					
+way	560723767	47.9486110	5.2095824	Boulodrome				park				
+relation	3074720			Fayl-Billot	8	52500	52197					
+node	9942936017	47.7819163	5.6028202	Boulangerie Bleriot				bakery				
+node	10680116361	47.7824595	5.6010868	Maison de la Vannerie				museum				
+node	11049058805	47.7827367	5.6089829	Au Pétrin de Sousoune				bakery				
+relation	3097729			Flagey	8	52250	52200					
+node	3992171303	47.7966686	5.2341858	Ferme de la Croisée				hotel				
+relation	1859379			Fontaines-sur-Marne	8	52170	52203					
+node	2963298977	48.5501682	5.1152668	Menhir de la Haute-Borne				museum				
+node	2963298978	48.5502179	5.1115176	Aqueduc romain sur la montagne du Châtelet				museum				
+relation	1407743			Frampas	8	52220	52206					
+node	10980001164	48.5178977	4.8286397	Chambres d'hôtes du gros chêne				hotel	1		rue du Chêne	
+relation	3207090			Froncles	8	52320	52211					
+way	374236602	48.2960806	5.1474135	Au P'tit Creux				bakery	36 Bis	52320	Rue du 1er Mai	
+way	374349035	48.2955608	5.1484160	Boulangerie Pâtisserie Perreau				bakery	1	52320	Rue du Maréchal de Lattre de Tassigny	
+way	458980345	48.3016243	5.1471297	Camping Municipal des 2 Ponts				hotel				
+relation	3183092			Fronville	8	52300	52212					
+way	1218703481	48.4013317	5.1539947	Aire de loisirs				park				
+relation	3205951			Gudmont-Villiers	8	52320	52230					
+node	4426774696	48.3448021	5.1367619	Château de Gudmont-Villiers				museum				
+relation	3209698			Guyonvelle	8	52400	52233					
+node	5809868153	47.8534078	5.7169202	Arbre à Cabane				hotel				
+relation	418807			Humbécourt	8	52290	52244					
+node	7360392183	48.5813865	4.9057034	My Boulangerie				bakery	2	52290	Chemin d'Eurville	
+relation	3173556			Humes-Jorquenay	8	52200	52246					
+node	5085667207	47.9021890	5.3015040	Camping municipal				hotel		52200	Rue de la Mouche	
+node	6615995562	47.9050155	5.3010671	La Hûmoise				bakery				
+relation	3202817			Illoud	8	52150	52247					
+node	12346837877	48.2072521	5.5727509	La Divine Fromagerie				museum		52150		
+relation	904664			Joinville	8	52300	52250					
+node	3066514692	48.4400399	5.1372497	Soleil d'or				hotel				
+node	3066519036	48.4403967	5.1367482	Boulangerie HANNEQUIN				bakery				
+node	8251117626	48.4463584	5.1426101	Le Petit Bois				park				
+way	49415254	48.4464088	5.1430561	Le Petit Bois				park				
+way	49450561	48.4465759	5.1401060	Le Grand Jardin				park				
+way	64906218	48.4463591	5.1405575	Château du Grand Jardin				museum				
+way	672308999	48.4427763	5.1375382	Auditoire de Joinville				museum				
+way	998500657	48.4395880	5.1408197	Parc du Cavé				park				
+relation	418788			Juzennecourt	8	52330	52253					
+node	4424213394	48.1858974	4.9820976	Château de Juzennecourt				museum				
+relation	3205504			Lafauche	8	52700	52256					
+node	4427915890	48.2973078	5.4979590	Château de Lafauche				museum				
+relation	3112822			Bayard-sur-Marne	8	52170	52265					
+way	1258266173	48.5520811	5.0737788	Stade municipal René Gulphe				stadium				
+relation	904542			Langres	8	52200	52269					
+node	1985787277	47.8604291	5.3342025	Le Cheval Blanc				hotel	4	52200	Rue de l'Estres	
+node	2076246445	47.8623929	5.3340912	Boulangerie Diderot				bakery				
+node	2918434261	47.8625619	5.3337847	Maison Rui				bakery	16	52200	Place Diderot	
+node	7937724130	47.8592759	5.3333008	Crousti Chaud				bakery				
+node	9859792053	47.8604594	5.3335909	Au Fournil de Diderot				bakery				
+node	9859969135	47.8611132	5.3338134	Grand Hôtel de l'Europe				hotel	23		Rue Diderot	
+node	12314457409	47.8714968	5.3406670	La Langroise				bakery				
+way	63714311	47.8662120	5.3317401	Maison des Lumières Denis Diderot				museum	1	52200	Place Pierre Burelle	
+way	63715036	47.8649277	5.3336832	Musée d'Art et d'Histoire Guy Baillet				museum				
+way	63715816	47.8566378	5.3350231	Salle Jean Favre				theatre				
+way	63717367	47.8468055	5.3324456	Inn Design				hotel				
+way	63718673	47.8617565	5.3328640	Le New Vox				cinema				
+way	63719981	47.8642366	5.3351929	Cathédrale Saint-Mammès				museum				
+way	63722710	47.8601416	5.3339766	Théâtre Municipal				theatre				
+way	63722799	47.8632167	5.3319789	Hôtel De La Poste				hotel				
+way	83053640	47.8588938	5.3327266	Square Olivier Lahalle				park				
+way	128403207	47.8639526	5.3340067	Place Jeanne Mance				park				
+way	227523158	47.8601122	5.3292832	Camping Navarre				hotel	9	52200	Boulevard Maréchal de Lattre de Tassigny	
+way	489598272	47.8646237	5.3333406	Musée d'Art et d'Histoire Guy Baillet				museum				
+way	916335669	47.8585351	5.3308240	Ibis Budget				hotel			Place Bel Air	
+way	1008981415	47.8554987	5.3295472	Promenade de Blanchefontaine				park				
+way	1009626900	47.8506649	5.3249632	Promenade de Blanchefontaine				park				
+relation	2347992			Longeau-Percey	8	52250	52292					
+node	1419328791	47.7628708	5.3074160	La Longeoise				bakery				
+node	4818385996	47.7591465	5.3168509	Château de Percey-le-Pautel				museum				
+relation	3068910			Louvemont	8	52130	52294					
+node	11685268779	48.5517131	4.9098642	Musée du Sapeur Pompier				museum				
+way	458516027	48.5409973	4.9092305	Domaine du Buisson				hotel				
+relation	5827794			La Porte du Der	8	52220	52331					
+node	4417481799	48.4772220	4.7735313	Le Dervois				hotel				
+way	85794392	48.4779908	4.7711268	Place Notre-Dame				park				
+relation	2828719			Val-de-Meuse	8	52140;52240	52332					
+node	9571641184	47.9909875	5.5124520	Hôtel MAAS				hotel				
+way	663997700	48.0013273	5.4982556	Camping du Château				hotel				
+way	1289608788	48.0010173	5.4844784	Parc du Chenoy				park				
+relation	3072109			Nogent	8	52800	52353					
+node	5915925232	48.0274333	5.3411874	Musée de la coutellerie				museum				
+node	6341486815	48.0272286	5.3446437	Depoilly				bakery	2			
+node	10283016194	48.0289859	5.3426154	Franck Mouilleron				bakery	51		Rue du Maréchal de Lattre de Tassigny	
+way	348235604	48.0373210	5.3469526	Salle Robert Henry				theatre				
+way	627557452	48.0395553	5.3461672	Aire de Jeu de la Combe Greillé				park				
+way	673717388	48.0253179	5.3425192	Boutique à Jojo				museum				
+relation	15073638	48.0228817	5.3346189	Le Prieuré				park				
+relation	448074			Noncourt-sur-le-Rongeant	8	52230	52357					
+way	1057235917	48.4055891	5.2699024	La Forge Sainte-Marie				hotel				
+relation	3209691			Orquevaux	8	52700	52369					
+relation	1178115	48.3088059	5.4096573	Réserve biologique dirigée d’Orquevaux				nature_reserve				
+relation	3070105			Le Pailly	8	52600	52374					
+node	4465250022	47.7917999	5.4138339	Château du Pailly				museum				
+relation	3071075			Parnoy-en-Bassigny	8	52400	52377					
+node	4818385993	48.0406689	5.6579459	Château de Fresnoy				museum				
+relation	3045493			Peigney	8	52200	52380					
+node	1111852820	47.8709257	5.3789055	Camping de la Liez - Ciela Village - Haute Marne				hotel	29	52200	Rue des Voiliers	
+relation	3185878			Poissons	8	52230	52398					
+node	4427826398	48.4246489	5.2168494	Château				museum				
+node	9939932837	48.4243778	5.2189382	Boulangerie des Halles				bakery	25		Rue de Saint-Amand, 52230 Poissons, Frankrijk	
+relation	5812095			Le Montsaugeonnais	8	52190	52405					
+node	4456803524	47.6785546	5.2945137	Château de Prauthoy				museum				
+node	4456939002	47.6554543	5.2878753	La Ronde des Pains				bakery	15	52190	Avenue de Bourgogne	
+node	4456939013	47.6573836	5.2883934	Le Vauxois				hotel				
+relation	5827795			Rives Dervoises	8	52220	52411					
+way	567742847	48.4957422	4.6598838	Réserve naturelle de l'étang de la Horre				nature_reserve				
+relation	3069029			Rachecourt-sur-Marne	8	52170	52414					
+node	4558945165	48.5236874	5.1035197	Boulangerie Pâtisserie Tisset				bakery				
+way	1264148822	48.5262905	5.1032404	Stade Lucien Muel				stadium				
+relation	3081499			Rangecourt	8	52140	52416					
+way	889358201	48.0445250	5.4863684	Camping à la Ferme Perrot				hotel				
+relation	3208062			Reynel	8	52700	52420					
+way	652608050	48.2919757	5.3374935	Château de Reynel				museum				
+relation	3208146			Rimaucourt	8	52700	52423					
+node	4427892393	48.2507158	5.3297206	Château de Rimaucourt				museum				
+relation	1861723			Roches-sur-Marne	8	52410	52429					
+node	11771032181	48.6035365	5.0343007	Musée L'École d'Autrefois				museum	66	52410	Rue Henri Pouilly	
+relation	3183349			Rolampont	8	52260	52432					
+node	6799938029	47.9500093	5.2882695	Kaced Madjid				bakery				
+relation	3201835			Romain-sur-Meuse	8	52150	52433					
+node	4818385991	48.1724146	5.5340809	Vieux-Château				museum				
+node	4818385992	48.1708728	5.5353124	Château et son pigeonnier				museum				
+relation	3103419			Rouvres-sur-Aube	8	52160	52439					
+way	1307835763	47.8564859	4.9987126	Camping de la Vallee de l'Aube				hotel		52160	Rue du Stade	
+relation	418777			Saint-Dizier	8	52100	52448					
+node	2422692535	48.6388010	4.9768586	Boulangerie				bakery				
+node	4383886486	48.6370783	4.9477589	La Mie Câline				bakery				
+node	5282009745	48.6379971	4.9503395	La fourmil de la place				bakery				
+node	5282009749	48.6373572	4.9496126	Patricia & Eric Mansanti				bakery				
+node	5364574982	48.6369346	4.9477045	La Mie Câline				bakery				
+node	5442557653	48.6371614	4.9495385	Le Temps des Papilles				wine_shop				
+node	5450997226	48.6375130	4.9451993	Boulangerie				bakery				
+node	5578641227	48.6359472	4.9569891	Charpentier Vins				wine_shop				
+node	5589089700	48.6377147	4.9398563	Banette				bakery				
+node	5589120798	48.6373331	4.9407478	Boulangerie de la Noue				bakery				
+node	7198809132	48.6406021	4.9482720	Hôtel François Ier				hotel	32	52100	Avenue de Verdun	
+node	12911326234	48.6259984	4.9655903	Marie Blachère				bakery				
+node	12920132497	48.6280844	4.9595517	Boulangerie Ange				bakery				
+way	65660043	48.6257786	4.9841976	Hôtel de Champagne				hotel	19	52100	Avenue Jean Pierre Timbaud	
+way	65660515	48.6463979	4.9603454	Kyriad Direct				hotel		52100	Avenue Raoul Laurent	
+way	65662699	48.6379023	4.9481249	Musée				museum				
+way	65664996	48.6368019	4.9489881	Les Petites Halles				market				
+way	65666765	48.6393003	4.9467810	Le Picardy				hotel	15	52100	Avenue de Verdun	
+way	65675759	48.6363877	4.9537270	Ibis Styles				hotel	62	52100	Rue Gambetta	
+way	65682778	48.6366986	4.9471992	Théâtre Municipal				theatre				
+way	74594944	48.6418831	4.9484734	Parc de la Gare				park				
+way	74863151	48.6381352	4.9477253	Square Winston Churchill				park				
+way	74864805	48.6358796	4.9421637	Parc Jean Jaurès				park				
+way	76883157	48.6352071	4.9524583	Promenade louis-schatz				park				
+way	354350698	48.6350140	4.9386000	Parc de la marne				park				
+way	544122138	48.6359441	4.9634150	Parc Victor Hugo				park				
+way	544122139	48.6335697	4.9592526	Parc de l'hôpital psychiatrique				park				
+way	544124919	48.6360500	4.9523412	Parc du château				park				
+way	544741067	48.6375594	4.9587251	Espace Vert				park				
+way	546908252	48.6373795	4.9356731	Parc de l'église				park				
+way	549218489	48.6393489	4.9447179	Espace Vert				park				
+way	551322496	48.6339119	4.9510699	Le Jard				park				
+way	551708839	48.6238044	4.9632544	Brit Hotel				hotel		52100		Zone commerciale du Chêne Saint-Amand
+way	560168282	48.6321700	4.9479475	Parcours de santé				park				
+way	572629964	48.6392777	4.9523223	Ciné Quai				cinema				
+way	582478523	48.6379396	4.9576332	Parc Résidence Danpierre				park				
+way	1151984899	48.6369868	4.9523991	Marché Couvert "Les Halles"				market				
+way	1204729854	48.6428375	4.9640537	Amphithéatre				theatre				
+relation	5827796			Saints-Geosmes	8	52200	52449					
+node	4455743889	47.8453324	5.3334364	Marie Blachère				bakery				
+node	4457100863	47.8312375	5.3342254	La Brioche du Pailly				bakery				
+node	9317364620	47.8310432	5.3373358	Le Repère du Vin				wine_shop				
+way	135527272	47.8287477	5.3286616	Jum'Hotel				hotel				
+relation	3173497			Saint-Martin-lès-Langres	8	52200	52452					
+way	416154129	47.8925334	5.2763920	Château de Melville				museum				
+relation	3068735			Saint-Thiébault	8	52150	52455					
+node	3651042329	48.2011405	5.5795408	Hôtel Auberge de Cheval Blanc				hotel	16	52150	Rue Jean Jaurès	
+node	12347809290	48.2011879	5.5813837	Festival Des Pains				bakery				
+relation	904717			Semoutiers-Montsaon	8	52000	52469					
+way	1268653538	48.0534250	5.0681319	Contact Hotel Bio-Motel 52				hotel		52000	Route de Neuilly	
+way	1268658550	48.0618001	5.0568629	Le château				park				
+relation	3081968			Thonnance-les-Moulins	8	52230	52491					
+node	4427756622	48.4053113	5.3272565	Château de Brouthières				museum				
+relation	1810358			Trémilly	8	52110	52495					
+way	305391205	48.3648084	4.7837600	Château de Tremilly				museum				
+relation	3086404			Verbiesles	8	52000	52514					
+way	636940486	48.0786430	5.1669937	Château du Val-des-Escholiers				museum				
+relation	3200418			Vignory	8	52320	52524					
+node	858744331	48.2767645	5.1013973	Château Fort				museum				
+relation	1811715			Villars-en-Azois	8	52120	52525					
+way	337172853	48.0673743	4.7462522	Château de Villars-en-Azois				museum				
+way	337352683	48.0666733	4.7465658	La remise aux cuves				theatre				
+relation	5812096			Villegusien-le-Lac	8	52190;52600	52529					
+node	4818385987	47.7397899	5.2804202	Château de Prangey				museum				
+node	4818385988	47.7211793	5.3238894	Château de Piepape				museum				
+way	178927957	47.7403835	5.3075202	Camping du Lac				hotel	8	52190	Rue du Bocage	
+way	374612233	47.7245566	5.3006018	Motel Saint-Michel				hotel				
+relation	3089041			Vivey	8	52160	52542					
+relation	9958148	47.7484884	5.0723593	Réserve biologique intégrale du Bois des Roncés				nature_reserve				
+relation	3190690			Voisey	8	52400	52544					
+node	9199129667	47.8820301	5.7794499	Camp’eco				hotel	17	52400	Rue Neuve	
+relation	3164884			Vouécourt	8	52320	52547					
+way	353901637	48.2681822	5.1361536	Camping Les Rives de la Marne				hotel	2		Rue de Verdun	
+relation	418769			Wassy	8	52130	52550					
+node	4418010164	48.4989206	4.9460872	Boulangerie Pâtisserie Marie-Stuart				bakery				
+way	1047363994	48.4876207	4.9487755	Camping des Leschéres				hotel				

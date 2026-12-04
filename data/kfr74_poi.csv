@@ -1,0 +1,1980 @@
+@type	@id	@lat	@lon	name	admin_level	postal_code	ref:INSEE	amenity	addr:housenumber	addr:postcode	addr:street	addr:place
+relation	104976			Abondance	8	74360	74001					
+node	6239233069	46.2805733	6.7203027	Boulangerie Patisserie de l'Abbaye				bakery				
+node	6240422880	46.2806968	6.7205416	Franco-Suisse				bakery				
+node	11240696017	46.2796027	6.7200247	Marché				market				
+way	216149373	46.2805469	6.7195861	Le Mont Jorat				hotel				
+way	216149507	46.2639045	6.7281960	Chalet de Tavaneuse				hotel				
+way	216149753	46.2806892	6.7117120	Maison du Fromage Val d'Abondance				museum	291	74360	Route de Sous le Pas	
+way	216152343	46.2709380	6.7238430	Le Champlan				hotel				
+way	216152982	46.2789815	6.7206985	Les Touristes				hotel	139	74360	Route de Charmy l'Adroit	
+way	601130399	46.2686236	6.7025635	L’Essert – Abondance				ski_resort				
+way	1413585452	46.2811881	6.7206747	Jardin du Curé				park				
+relation	74346			Alby-sur-Chéran	8	74540	74002					
+node	7731785978	45.8160584	6.0176446	Salle Henri Chatenoud				cinema				
+node	9905034077	45.8169157	6.0206915	Musée de la cordonnerie				museum				
+way	62713351	45.8191080	6.0104371	Albhotel Grill				hotel	369	74540	Route des Asnières	
+way	62713862	45.8203798	6.0215586	Château de Montpon				museum				
+way	679010123	45.8063373	6.0177050	Parc				park				
+way	679014782	45.8174155	6.0189450	Parc et Bois de la Chapelle				park				
+way	679015364	45.8183667	6.0221656	Parc de la Chapelle				park				
+way	679024801	45.8176342	6.0205066	Les Jardins d'Henriette				park				
+way	1108016952	45.8170519	6.0207136	Marché d'Alby-sur-Chéran				market				
+relation	103757			Alex	8	74290	74003					
+node	861776387	45.8895539	6.2404309	Fondation Art Contemporain Claudine et Jean-Marc Salomon				museum	34	74000	Avenue de Loverchy	
+node	861776392	45.8897312	6.2404614	Château d'Arenthon				museum				
+relation	106652			Allinges	8	74200	74005					
+node	10958204744	46.3279335	6.4456788	Atelier des Pains				bakery	20	74200	Rue du Cercle Betemps	
+way	453007940	46.3240566	6.4428189	Meringues des Neiges				bakery	2380		Route de Bons-en-Chablais	
+way	737870405	46.3461533	6.4843543	La Châtaigneraie				park				
+way	994066783	46.3446419	6.4666448	Château de Chignans				museum				
+relation	103923			Allonzier-la-Caille	8	74350	74006					
+node	3666932906	46.0048179	6.1196791	Boulangerie Patisserie TrèsAlp'ain				bakery				
+way	113052165	46.0048635	6.1197010	TrèsAlp'ain				bakery				
+relation	75218			Amancy	8	74800	74007					
+node	2414987881	46.0690710	6.3191403	La Panière				bakery				
+way	1244220783	46.0741983	6.3144893	Maison Janin				bakery	521	74800	Rue du Quarré	
+relation	104968			Ambilly	8	74100	74008					
+node	3301298672	46.1944755	6.2280585	Les Minis				bakery	3	74100	Rue des Négociants	
+node	3305802089	46.1955000	6.2241234	Les Luhantines				bakery	41		Rue Jean Jaurès	
+node	3986722410	46.2007374	6.2304426	La Panière				bakery	57		Rue Ravier	
+node	7096129944	46.1996774	6.2271201	L'Atelier des Gourmandises				bakery	19	74100	Rue Ravier	
+node	12529877877	46.1925426	6.2240982	Maison Janin				bakery	1	74100	Rue de Genève	
+way	129168308	46.1967913	6.2217823	Parc Jean Beauquis				park				
+way	196220307	46.1931795	6.2251543	Ibis Styles				hotel	4	74100	Rue de Genève	
+way	196220363	46.1925653	6.2225139	Ibis Annemasse				hotel	38	74100	Rue de Genève	
+way	507754958	46.1971638	6.2237580	Parc du Clos Babuty				park				
+way	509427587	46.1937051	6.2232999	Parc Saint-François				park				
+way	509427589	46.1880370	6.2162618	Square Charles Albert				park				
+way	509427593	46.1931237	6.2245628	Square de la Croix d'Ambilly				park				
+relation	13985922	46.1966858	6.2279788	Square Clauduis Chavanne				park				
+relation	18408530	46.1969186	6.2189476	Les Berges du Foron				park				
+relation	92647			Andilly	8	74350	74009					
+node	12857123537	46.0617280	6.0790256	Delices al'pains				bakery	320	74350	Route d'Annecy	
+relation	6791758			Annecy	8	74000;74370;74600;74940;74960	74010					
+node	271395926	45.8983121	6.1227271	Ibis				hotel	12	74000	Rue de la Gare	
+node	339812151	45.9189463	6.1317494	Hôtel La Mama				hotel	69	74000	Avenue de France	
+node	366784540	45.9219313	6.1455523	Chevallier				bakery				
+node	421959127	45.9022044	6.1280054	Bonlieu Scène Nationale Annecy				theatre	1	74000	Rue Jean Jaurès	
+node	492079610	45.9156959	6.1293779	Chevallier				bakery	66		Avenue de la Plaine	
+node	492079611	45.9186421	6.1287926	Chevallier				bakery				
+node	492079613	45.9186575	6.1301498	La mie délice				bakery				
+node	492079614	45.9171192	6.1331980	Tres'Alpain				bakery	78		Avenue de France	
+node	492086299	45.9115439	6.1240203	Chevallier				bakery	22	74000	Avenue de Genève	
+node	492086328	45.9044125	6.1301673	Au Puits Savoyard				bakery	24		Rue de la Paix	
+node	495120878	45.8879031	6.0999752	Boulangerie Chevallier				bakery				
+node	500269680	45.9000222	6.1158720	Moxy				hotel	19	74000	Avenue du Rhône	
+node	500269695	45.9038248	6.1176589	Hôtel de Paris				hotel				
+node	1430259417	45.9545527	6.1133706	Château de Promery				museum				
+node	1446330131	45.8993604	6.1239644	Paul				bakery				
+node	1449636840	45.8974534	6.1232340	Campagne Boulangerie - Faubourg				bakery				
+node	1449636841	45.8983013	6.1250760	Boulangerie Artisanale				bakery				
+node	1518729107	45.9149915	6.1396630	La Boulangerie de Jean-François Dréan				bakery				
+node	1786404288	45.9054849	6.1191923	Festival des pains				bakery				
+node	1978970074	45.9027155	6.1433895	Pop Plage				nightclub				
+node	2000563567	45.9022767	6.1252766	La Mie Câline				bakery	23		Rue Sommeiller	
+node	2007934431	45.9389880	6.1224768	Chevallier				bakery				
+node	2007934437	45.9381919	6.1222873	Paul				bakery				
+node	2234304720	45.9044287	6.1002091	Chevallier				bakery				
+node	2409615779	45.8887193	6.1020145	Auditorium				theatre	1	74600	Place de l'Hôtel de Ville	
+node	2409615781	45.8877981	6.1009769	Ma boulangerie				bakery		74600		Place Saint-Jean
+node	2536806265	45.9001190	6.1243679	Royal Annecy Appart-hôtel				hotel				
+node	2659132158	45.8941725	6.1015912	La Panière				bakery	2		Rue des Pinsons	
+node	2935080127	45.9012707	6.1253649	Atipik				hotel	19	74000	Rue Vaugelas	
+node	2962697131	45.9019210	6.1248100	Théâtre de l'Echange				theatre				
+node	2962697132	45.8991379	6.1236205	Salle Pierre Lamy				theatre				
+node	3099612104	45.9046541	6.1285842	Boulangerie des Haras				bakery	12	74000	Rue Guillaume Fichet	
+node	3124412523	45.9018083	6.1252327	Chevallier				bakery	27	74000	Rue Carnot	
+node	3134844573	45.8973693	6.1128131	TresAlp'ain				bakery				
+node	3232884722	45.9098292	6.1378933	Boulangerie Chevallier				bakery				
+node	3233995197	45.9069367	6.1469320	Pan & Gatô				bakery	6	74940	Rue du Pré d'Avril	
+node	3234008265	45.9103236	6.1443471	Le Fournil des Pommaries				bakery	11	74940	Rue des Pommaries	
+node	3309251961	45.9028558	6.1223744	Novotel Annecy Centre				hotel	1	74000	Avenue Berthollet	
+node	3378193450	45.9066836	6.1075115	La Turbine				cinema		74960	Place Chorus	
+node	3379384775	45.9025556	6.1266518	Boulangerie Patisserie Campagne				bakery	6	74000	Rue du Président Favre	
+node	3448469528	45.8620236	6.0837734	Boulangerie Pâtisserie Patrice Collet				bakery				
+node	3546461468	45.9176030	6.1445407	Le Clos des Sens				hotel	13	74940	Rue Jean Mermoz	
+node	3579013334	45.9041032	6.1599306	Au Puits Savoyard 2				bakery	17	74940	Avenue de Chavoires	
+node	3640440188	45.8976558	6.1260521	Musée d'art contemporain et d'art régional				museum				
+node	3657729737	45.8982894	6.1278811	Perrière				ice_cream			Quai Perrière	
+node	3804326622	45.9138836	6.0929531	Pain de sucre				bakery				
+node	3804335116	45.9161386	6.0915961	La Boulangerie de Jean-François Dréan				bakery				
+node	4154124626	45.8984522	6.1235178	Les Nemours				cinema	22	74000	Place Sainte-Claire	
+node	4154247190	45.8887602	6.1019190	Auditorium				cinema	1	74600	Place de l'Hôtel de Ville	
+node	4154247191	45.9155092	6.0904881	Le Rabelais				cinema				
+node	4154247193	45.9155598	6.0905122	Le Rabelais				theatre				
+node	4202114840	45.9055108	6.1593056	Le Bel Abri				hotel	5		Avenue de Chavoires	
+node	4393446214	45.9133344	6.1361449	Le comptoir du Pain				bakery				
+node	4416171865	45.9023176	6.1238120	Allobroges Park Hotel				hotel	11	74000	Rue Sommeiller	
+node	4416258663	45.8987640	6.1281173	Hôtel de Savoie				hotel				
+node	4416258676	45.8975768	6.1248759	Les Jardins du Château				hotel				
+node	4416258677	45.8979671	6.1277302	Lofts & Lakes				hotel				
+node	4520935189	45.9007350	6.1273883	Splendid Hôtel				hotel				
+node	4666015489	45.8882425	6.0764332	Ma BOULANGERIE - MYBJ				bakery				
+node	4693879424	45.8982774	6.1259092	Chez Poustache				ice_cream	8	74000	Rue de l'Île	
+node	4718881212	45.8980280	6.1273982	Glacier des Alpes				ice_cream	16	74000	Rue Perrière	
+node	4759178809	45.9221338	6.1765922	Le fournil de mon père				bakery				
+node	4769556423	45.8937202	6.1177247	Annecy Hostel				hotel				
+node	4891589832	45.8976377	6.1268333	Observatoire régional des lacs alpins				museum				
+node	4932495510	45.9008595	6.1231626	Pâtisserie - Café Sébastien Vauxion				bakery	4 bis	74000	Rue de la Poste	
+node	4992699856	45.8896701	6.1368433	Hôtel Les Trésoms Lake & Spa Resort				hotel				
+node	5046663982	45.9002401	6.1270765	Rouge				bakery				
+node	5218483481	45.9013928	6.1239148	Mercure - Annecy Centre				hotel				
+node	5218483482	45.9013237	6.1251647	Atipik Hotel Alexandra				hotel				
+node	5742266385	45.9194582	6.0895795	Comme à la maison				bakery	31	74960	Route de Frangy	
+node	5833432326	45.9078577	6.1220737	Marché Place des Romains				market				
+node	5887092268	45.9178578	6.1324682	Marché de Novel				market			Avenue de France	
+node	5987065910	45.8920165	6.1108104	Chevalier				bakery				
+node	6044688788	45.8982771	6.1271620	terre adélice				ice_cream				
+node	6234738057	45.9038291	6.1200070	Hôtel les Terrasses				hotel				
+node	6467657423	45.9011839	6.1221899	Pain et copains				bakery	42	74000	Rue Vaugelas	
+node	6467938183	45.9010308	6.1225992	Maison Bria				bakery	41	74000	Rue Vaugelas	
+node	6467938485	45.9010480	6.1227274	Hôtel Campanile Annecy Centre Gare				hotel				
+node	6651767026	45.8774262	6.0838909	Les vins du capitan				wine_shop	64	74600	Route des Émognes	
+node	6822369022	45.8988635	6.1219053	Aristide				bakery		74000		
+node	6830378722	45.9010114	6.1242214	L'Alpain				bakery				
+node	6830378726	45.9010909	6.1248146	Fitzgerald Club				nightclub				
+node	6830378737	45.9008339	6.1247760	Hôtel Central				hotel				
+node	6830425514	45.9008056	6.1251096	Le P'tit Cru				wine_shop				
+node	6851307094	45.8991509	6.1263035	Trèsalp'ain Boulangerie				bakery				
+node	6889249966	45.8989775	6.1187246	Aux Caprices Gourmands				bakery				
+node	6889249973	45.8990906	6.1191919	Maison Doré				bakery				
+node	6889362132	45.9002796	6.1203405	Hébé				hotel	5		Avenue d'Aléry	
+node	6961493945	45.9024262	6.1260547	Hôtel Le Pré Carré				hotel	27	74000	Rue Sommeiller	
+node	7088099380	45.8977317	6.1283432	Le Téléphone Rose				nightclub				
+node	7088152294	45.8981863	6.1267378	Le palais des glaces				ice_cream				
+node	7126107362	45.9022141	6.1262609	Le Garage				nightclub	36	74000	Rue Sommeiller	
+node	7442935128	45.9070675	6.1084413	Boulangerie Rouge				bakery	11	74960	Avenue de la République	
+node	7442935129	45.9069607	6.1094468	Boulangerie Chevallier				bakery	9ter	74960	Avenue de la République	
+node	7443011610	45.8921713	6.1137858	Marie Blachère				bakery	10	74600	Avenue Henri Zanaroli	
+node	7604556590	45.9021259	6.1282253	Espace 300				cinema				
+node	7899588894	45.8982572	6.1160578	Les Têtes de l'Art café théâtre				theatre				
+node	8269239625	45.9044288	6.1246695	Le Glacier Carnot				ice_cream				
+node	8303120711	45.9067448	6.1236237	Sesame & Lin				bakery	1	74000	Avenue de Genève	
+node	8345190234	45.9031828	6.0959919	Théatre Renoir				theatre				
+node	8358994464	45.9180315	6.0850921	École de danse et théatre du Moulin				theatre				
+node	8417784700	45.8614289	6.0680752	Le comptoir du pain				bakery				
+node	8462253414	45.9071886	6.1056267	La fée des délices				bakery		74960		
+node	8519954371	45.9016984	6.1228890	La Panière				bakery				
+node	8628070395	45.9122864	6.1435625	Renaud Mouthon				bakery	11	74940	Rue des Écoles	
+node	8628070402	45.9118858	6.1439004	Jus de Goutte				wine_shop				
+node	8709416356	45.9060288	6.1520146	Rivage Hôtel & Spa				hotel		74940	Avenue du Petit Port	
+node	8709416606	45.9036464	6.1446544	L'impérial				hotel				
+node	8930863210	45.8977795	6.1284791	Glaciers (Glaces artisanales)				ice_cream				
+node	9517220073	45.8988807	6.1260519	Le péché mignon				bakery				
+node	9672030517	45.8982270	6.1276701	Glacier L’Arlequin				ice_cream	22		Rue Perrière	
+node	9682229652	45.8956696	6.1325897	Hôtel Le Pélican				hotel	20		Rue des Marquisats	
+node	9682710228	45.9171585	6.1559506	Château de la Pesse				museum				
+node	9834474017	45.8955724	6.1327568	Ô Bon Pain				bakery				
+node	9939625217	45.8983161	6.1248705	L'edelweiss				ice_cream				
+node	9978747525	45.9060026	6.1539544	La Java des Flacons				wine_shop				
+node	9979231507	45.9064624	6.1445640	l'Atelier de Rose				bakery				
+node	10048840455	45.8913860	6.1336293	Auberge de Jeunesse				hotel	4	74000	Route du Semnoz	
+node	10147565958	45.8971404	6.1227971	Icone				hotel				
+node	10308784454	45.9067657	6.1110067	Aspiration Gourmande				bakery				
+node	10587204899	45.9156721	6.1235834	chevallier				bakery		74000	Avenue de Genève	
+node	10587277908	45.9119975	6.1217561	Alveole				bakery	26	74000	Avenue du Parc des Sports	
+node	11089125494	45.8981953	6.1274818	Hôtel du Palais de l'Isle				hotel	13		Rue Perrière	
+node	11089130399	45.9016422	6.1229292	Hôtel des Alpes				hotel				
+node	11110167392	45.8986048	6.1241431	Par Faim Bio				ice_cream				
+node	11118898255	45.8989635	6.1261565	Rose des neiges				bakery				
+node	11118898258	45.8990970	6.1271485	Aux Cygnes Gourmands				bakery				
+node	11118898260	45.8989679	6.1270132	Les Délices de Manon				bakery				
+node	11405197993	45.8893478	6.1062891	Hôtel Mercure Annecy Sud				hotel			Avenue d'Aix les Bains	
+node	11417783763	45.9172257	6.1346110	Le Mikado				cinema				
+node	11533504237	45.8990861	6.1145282	Ibis Styles Annecy Gare Centre				hotel	1		Place de la Mandallaz	
+node	11738767118	45.9144986	6.0916293	Place Jean Jaurès				market				
+node	11757639783	45.9185594	6.1291431	Marché des Teppes				market				
+node	11824690443	45.8984052	6.1255687	casetta				ice_cream				
+node	11824690445	45.8983214	6.1256094	le chichi				ice_cream				
+node	11833403289	45.9032729	6.1203105	Les Terrasses				hotel				
+node	11928230693	45.8995889	6.1242238	Les Délices de la Brune				bakery				
+node	11949581526	45.9031721	6.1226812	Adagio				hotel		74000		
+node	12005716218	45.9042136	6.1006482	Marché du quartier du Vallon				market				
+node	12157595234	45.8985741	6.1269826	Centre d’Interprétation de l’Architecture et du Patrimoine				museum		74000	Passage de l'Île	
+node	12232093374	45.8983252	6.1245546	Marché de la vieille ville				market				
+node	12361356201	45.8982272	6.1242592	Yogolicious				ice_cream		74000		
+node	13108442262	45.9165047	6.1311296	Frais Et Doré				bakery	2		Rue du 19 Août 1944	
+node	13158475106	45.8922820	6.1343779	Parc des Marquisats - Clos Laeuffer				park				
+node	13590395959	45.9120460	6.1239875	Au sommet des vins				wine_shop	24		Avenue de Genève	
+node	13784105959	45.9048947	6.1199899	La chapelle				hotel				
+node	13815750669	45.9102808	6.1198893	espace archéologique: les thermes du boutae				museum				
+node	13986914251	45.9055728	6.1267450	Le Cinéma de la Cité				cinema				
+node	14167560047	45.9008172	6.1246190	La Cour Du 6				hotel	6 bis		Rue Royale	
+way	24393219	45.9134793	6.1472920	Parc Vignières-Pommaries				park				
+way	24522215	45.9018343	6.1318435	Le Pâquier				park				
+way	24669685	45.8984797	6.1213837	Île Saint-Joseph				park				
+way	24980106	45.8975492	6.1261941	Château d'Annecy				museum				
+way	25008757	45.9000261	6.1248227	Square Bernard Bosson				park				
+way	26184736	45.9035887	6.1446171	L'Impérial				museum				
+way	26184739	45.9035588	6.1433295	Parc Charles Bosson				park				
+way	26185233	45.8992588	6.1308557	Les Jardins de l'Europe				park				
+way	30620935	45.9043397	6.1474313	Plage d'Albigny				beach				
+way	30702787	45.9046133	6.1478368	Plage d'Albigny				park				
+way	30827049	45.9182936	6.1348136	Manoir de Novel				museum	60	74000	Avenue de Novel	
+way	33281390	45.9180235	6.1186418	L'Arcadium				theatre	32	74000	Boulevard du Fier	
+way	35784975	45.9055993	6.1442389	Hôtel Catalpa				hotel	34		Avenue d'Albigny	
+way	36257356	45.9035758	6.1284235	Bonlieu Hôtel				hotel	5		Rue de Bonlieu	
+way	36279570	45.9063805	6.1296221	Square du 8 Mai 1945				park				
+way	36941659	45.9033873	6.1235509	Pathé Annecy				cinema	7	74000	Avenue de Brogny	
+way	37202343	45.8997234	6.1269862	Square du Collège				park				
+way	37205550	45.8985763	6.1270145	Palais de l'Isle				museum	3		Passage de l'Île	
+way	37205553	45.8985463	6.1273591	Palais de l'Isle				museum				
+way	37255837	45.8989494	6.1252324	Maison Lambert				museum	15		Rue Jean-Jacques Rousseau	
+way	37666717	45.9051164	6.1182314	Square des Hirondelles				park				
+way	37704381	45.8987671	6.1139672	Square des Laurentides				park				
+way	37760411	45.9006560	6.1217860	Square de la Victoire de Stalingrad 1943				park				
+way	39579987	45.9003008	6.1221846	Hôtel Carlton				hotel	5		Rue des Glières	
+way	40430734	45.8977901	6.1293422	Place aux Bois				park				
+way	40432581	45.8975353	6.1243493	Jardin des Remparts				park				
+way	40433672	45.8978448	6.1249928	Hôtel du Château				hotel	16		Rampe du Château	
+way	40908759	45.8910787	6.1313232	Le Belvédère				hotel				
+way	40950917	45.8934097	6.1313254	Château de Trésum				museum				
+way	40955584	45.8927516	6.1374717	Plage des Marquisats				beach				
+way	40959726	45.8920533	6.1330753	Le Belvédère				hotel	7		Chemin du Belvédère	
+way	41019548	45.8896469	6.1384056	Hôtel des Marquisats				hotel				
+way	62398857	45.9335820	6.1284689	Café-Hotel du pont de Brogny				hotel	661		Route de la Roche	
+way	62399777	45.9336261	6.1286664	Boulangerie du Pont de Brogny				bakery				
+way	62491540	45.9226893	6.1421392	Château de la Cour				museum				
+way	62499135	45.9065355	6.1554510	Les Muses				hotel	61		Rue Centrale	
+way	62649400	45.9076900	6.1076930	Ibis				hotel				
+way	62655559	45.8949161	6.1094593	Première Classe Annecy Sud - Cran Gevrier				hotel				
+way	62655962	45.8935547	6.0871837	Ibis Budget Annecy				hotel	19	74960	Route de Nanfray	
+way	85254153	45.9185409	6.1429418	Parc Gabriel Fauré				park				
+way	206114457	45.9120700	6.1511227	Parc des Raisses				park				
+way	236053429	45.8903696	6.1079116	Comfort Aparthôtel				hotel	16		Rue du Champ de la Taillée	
+way	237190197	45.8886310	6.0925024	Parc du Pré de Vassy				park				
+way	256280732	45.9030164	6.1243835	Parc esplanade Paul Grimault				park				
+way	272998078	45.8975724	6.1274691	Square de la Côte Perrière				park				
+way	315876471	45.8863853	6.0981950	Square Angoulême				park				
+way	338045445	45.9149886	6.1406826	Square des Clarines				park				
+way	352059216	45.9271132	6.1276911	Parc du Petit Brogny				park				
+way	405709936	45.8964642	6.1297103	Parc le Trésum				park				
+way	455743817	45.9021743	6.1273516	Square des Martyrs de la Déportation				park				
+way	462034522	45.8970809	6.1319964	Parc Quai de la Tournette				park				
+way	513651361	45.9165323	6.1400522	Place de l'Abbaye				park				
+relation	7446673	45.9119176	6.1288036	Square de la Fraternité				park				
+way	536752626	45.9079999	6.1079304	Jardin Public du 8 mai 1945				park				
+way	551398343	45.8914875	6.1397536	Promenade Cheltenham				park				
+way	562162766	45.9105445	6.1388587	Parc des Artisans				park				
+relation	8332586	45.9012510	6.1214736	Square Verdun				park				
+way	596565660	45.8842437	6.0954487	Place Longiret				park				
+way	607862505	45.9014421	6.0967956	Square Riante Colline				park				
+way	609724190	45.9029886	6.1000146	Square des Pervenches				park				
+way	663500781	45.9237619	6.1476609	Parc du Lachat				park				
+way	696765366	45.9023100	6.1431715	Le Pop Plage				beach				
+way	759025423	45.8978925	6.1013027	Parc du Taillefer				park				
+way	784420314	45.9081253	6.1212599	Square des Romains				park				
+way	791027196	45.8792499	6.1009857	Parc de Malaz				park				
+way	865673634	45.9159735	6.1274776	Square Camille Mugnier				park				
+way	889285927	45.9036629	6.1239725	Brioche Dorée				bakery				
+way	891572225	45.8884619	6.1083230	Parc du Val Vert - Bassin de Loverchy				park				
+way	898023448	45.9039136	6.0940805	Aires des Jeux				park				
+way	905915245	45.8994989	6.1091900	Square Paul Valéry				park				
+way	911362296	45.9074018	6.1045771	Parc des Papeteries				park				
+way	955841144	45.9153206	6.0918888	Square Jean Chamey				park				
+way	961368140	45.9180903	6.1352636	Jardin du Manoir de Novel				park				
+way	973323066	45.9220456	6.1230635	Square Louise Michel				park				
+way	973323095	45.9187962	6.1241549	Square Gilette				park				
+way	978464837	45.9098987	6.1376953	Parc du Parmelan				park				
+way	981325197	45.9083705	6.1250875	Parc Jardin Galbert				park				
+way	981325198	45.9088991	6.1242294	Place Galbert				park				
+way	982351666	45.9059615	6.1489924	Parc du Colovry				park				
+way	982351710	45.9095824	6.1394023	Square des Salomons				park				
+way	1041580668	45.8981414	6.1265207	Place des Efléchères				park				
+way	1126921726	45.8744345	6.0872319	Megarama Annecy				cinema	1	74600	Rue du Tremblay	
+way	1145042140	45.9064225	6.0994243	Square du Jourdil				park				
+way	1182488310	45.9049550	6.1269171	Cité internationale du cinéma d’animation				museum				
+way	1264494549	45.9027763	6.1426633	Plage de l'Impérial				beach				
+way	1306045927	45.9208101	6.1300200	Parc de la Colline				park				
+way	1349001539	45.8942054	6.1178188	Square de Loverchy				park				
+way	1363361528	45.8983436	6.1184240	Holiday Inn				hotel				
+way	1461895325	45.8663650	6.1222880	Centre de vacances et de loisirs "Les Puisots"				hotel				
+way	1469174698	45.8952704	6.1311211	Parc des Trésums				park				
+relation	6553599	45.9047808	6.1273873	Haras				park				
+way	1540239053	45.9037924	6.1605418	Parc Eugène Sue				park				
+way	1569056058	45.9060013	6.1057993	Cercle de l'eau				park				
+relation	104959			Annemasse	8	74100	74012					
+node	1436480970	46.1932717	6.2360159	La Panière				bakery	7	74100	Place de la Libération	
+node	2982289433	46.1950305	6.2361606	Hôtel Du Centre Annemasse				hotel	10		Jean Deffaugt	
+node	3308298709	46.1926555	6.2346743	Voto Boulanger				bakery	1		Rue Fernand David	
+node	3308298710	46.1829783	6.2377425	Le chalet savoyard				bakery	80	74100	Route de Bonneville	
+node	3639330089	46.1953688	6.2344140	Hôtel Oskar				hotel	22		Avenue de la Gare	
+node	4579732577	46.1969598	6.2356078	Campanile				hotel	42	74100	Avenue de la Gare	
+node	4579827769	46.1967008	6.2366104	La Panière				bakery	10	74100	Place Antoine Lumière	
+node	4715097846	46.1978181	6.2382614	Boulangerie Blouin Olivier				bakery	2 bis		Rue du Docteur Charles Favre	
+node	5065699493	46.1933673	6.2364416	La Mie Câline				bakery	15		Avenue Louis Pasteur	
+node	5313900304	46.1944071	6.2374237	La Cerise Sur le Chameau				bakery	9	74100	Rue du Faucigny	
+node	5314626539	46.1934988	6.2340066	Lesage				bakery	8	74100	Place Jean-Jacques Rousseau	
+node	5314626542	46.1936636	6.2343148	Paul				bakery	3	74100	Place Jean-Jacques Rousseau	
+node	5315444585	46.1907855	6.2350051	Vins Duvernay				wine_shop	12		Rue Charles Dupraz	
+node	5323345136	46.1931729	6.2371438	Le Rêve Gourmand				bakery	19		Avenue Louis Pasteur	
+node	5334862277	46.1923332	6.2320795	Le Salève				cinema	5		Rue du Clos Fleury	
+node	5334927863	46.1921194	6.2331107	La Pause Gourmande				bakery	8		Passage Jean Moulin	
+node	5334928091	46.1923703	6.2326201	Le Kiss CLub				nightclub	14	74100	Rue du Clos Fleury	
+node	5390577196	46.1948555	6.2333645	Sugar & Salt				bakery	2	74100	Rue du Parc	
+node	5467928720	46.1918713	6.2374180	Théâtre Michel Servet				theatre	2		Avenue Jules Ferry	
+node	5535761551	46.1912727	6.2326773	Ciné Actuel				cinema	3	74100	Rue du 8 Mai 1945	
+node	6624998114	46.1864703	6.2482200	La Panière				bakery	17	74100	Avenue Maréchal Leclerc	
+node	7935683870	46.1923109	6.2360676	Place de la Libération				market				
+node	8205448484	46.1932486	6.2277634	Atalante				hotel	42	74100	Rue de Genève	
+node	8294226481	46.1897541	6.2350886	Le Cotton Club				nightclub	23	74100	Rue Marc Courriard	
+node	9051144592	46.1859531	6.2435496	Au Pétrin des Saveurs				bakery	21	74100	Avenue de Verdun	
+node	9051144593	46.1966778	6.2477003	Au Pétrin des Saveurs				bakery	50	74100	Rue de Romagny	
+node	10732173108	46.1942499	6.2572479	Paul				bakery	65	74100	Route de Thonon	
+node	11043689033	46.1948477	6.2331421	Au Fournil Doré				bakery	4	74100	Rue du Parc	
+node	11449379443	46.1926516	6.2344037	Amorino				ice_cream				
+way	70447300	46.1902052	6.2348722	Appart'hotel le Courriard				hotel	17	74100	Rue Marc Courriard	
+way	85845568	46.1980220	6.2363746	Hôtel de Paris				hotel	56	74100	Avenue de la Gare	
+way	87933847	46.1954485	6.2341221	Maison des Mémoires				museum	21		Avenue de la Gare	
+way	126986313	46.1912600	6.2369072	Parc Clemenceau				park				
+way	128239333	46.1859131	6.2413514	Square René Cassin				park				
+way	128672781	46.1935621	6.2312749	Parc Montessuit				park	12	74100	Rue de Genève	
+way	131076326	46.1917219	6.2269903	Parc la Fantasia				park	6	74100	Rue du Brouaz	
+way	131188037	46.1824546	6.2332965	Jardin des Iris				park				
+way	132475954	46.1963738	6.2402437	Parc Eugène Maitre				park				
+way	158620804	46.1926373	6.2554506	B&B HOTEL Annemasse Est				hotel	42		Route de Thonon	
+way	168808899	46.1825833	6.2332984	Coteaux du Vernand				park				
+way	168808900	46.1838627	6.2316791	Parc de Valleury				park				
+way	209281865	46.1846740	6.2275958	Les Bords d'Arve				park				
+way	210899597	46.1940699	6.2333492	Square Molière				park				
+way	215324568	46.1947915	6.2375999	Parc Olympe de Gouges				park	5	74100	Rue du Faucigny	
+way	215324576	46.1953864	6.2386914	Square Dom Bellot				park				
+way	217020496	46.1794053	6.2367270	Coteaux du Vernand				park				
+way	218178378	46.1815773	6.2414113	Parc du Pralère				park				
+way	236142143	46.1918779	6.2468837	La Panière				bakery	68		Route des Vallées	
+way	236796970	46.1935543	6.2473979	Square Naudin				park				
+way	236797008	46.1931068	6.2444291	Square des Combattants d'A.F.N.				park				
+way	237076534	46.1957963	6.2490967	Plaine de Jeux de Romagny				park				
+way	260108174	46.1965582	6.2332099	Square Stéphane Hessel				park				
+way	335787586	46.1973709	6.2524494	Square Michel Blanc				park				
+way	417381380	46.1894908	6.2226722	Espace des Gavilles				park				
+way	452206220	46.1971005	6.2330002	Nehô Suites				hotel	17	74100	Avenue Émile Zola	
+way	474158083	46.1975202	6.2681439	Kyriad Annemasse Genève				hotel	3	74100	Rue Gaspard Monge	
+way	577305367	46.1911926	6.2284999	Parc Mila Racine				park			Rue du Salève	
+way	647008443	46.1873631	6.2352435	Les Jardins du Planet				park				
+way	705282720	46.1969531	6.2327071	Placette Geneviève de Gaulle-Anthonioz				park				
+relation	9807775	46.1889108	6.2468844	Parc Raymond Aubrac				park				
+way	747904904	46.1986890	6.2374107	Novotel				hotel	6	74100	Esplanade François-Mitterrand	
+way	882873183	46.1964528	6.2356501	Studio 6				cinema	36	74100	Avenue de la Gare	
+way	920056186	46.2005192	6.2360185	Square des Enfants Georges Loinger				park				
+way	1160642943	46.1966592	6.2359730	Square des Enfants du Paradis				park		74100	Place Antoine Lumière	
+relation	105802			Anthy-sur-Léman	8	74200	74013					
+node	3758554362	46.3555570	6.4271023	Auberge d'Anthy				hotel	2	74200	Rue des Écoles	
+way	233681334	46.3515851	6.4045548	Plage de Séchex				beach				
+way	265309580	46.3483724	6.4332252	Ô pain qui chante				bakery	2	74200	Avenue de Verniaz	
+way	343862313	46.3512853	6.4104822	Camping du Lac				hotel	1	74200	Route du Clos	
+relation	7581239	46.3599543	6.4234503	Plage des Recorts				beach				
+relation	13760375	46.3599449	6.4326380	Parc des Rives				park				
+way	1123127897	46.3530366	6.4397765	Marie Blachère				bakery	1	74200	Route du Champ du Puits	
+way	1291524336	46.3596556	6.4165912	Plage des Balises				beach				
+relation	104895			Arâches-la-Frasse	8	74300	74014					
+node	2722069641	46.0251877	6.6407918	Le Four du Moulin				bakery				
+node	2722069660	46.0254314	6.6364661	Boulangerie des Campanules				bakery				
+node	3932219446	46.0422304	6.6330231	Le Fournil du Village				bakery				
+node	6591798887	46.0273963	6.6378143	Pierre & Vacances - Les Fermes du Soleil				hotel				
+node	7449689894	46.0257350	6.6394986	Chez Ballin				bakery				
+way	142059491	46.0056450	6.6941631	Les Lindars				hotel		74300		
+way	199335078	46.0073754	6.6936110	Résidence La Forêt				hotel			Route de Desserte de Flaine Forêt	
+way	234178214	46.0060545	6.6917300	RockyPop Flaine				hotel		74300	Route de Desserte de Flaine Forum	
+way	234178532	46.0276185	6.6310730	Les Tavaillons				hotel	276		Route du Mont Favy	
+way	234178648	46.0603427	6.6226536	Cité des jeunes				hotel				
+way	234178858	46.0223450	6.6413645	Les Flocons Verts				hotel				
+way	711940588	46.0077220	6.6907085	Auditorium Eric et Sylvie Boissonnas				theatre				
+way	712242518	46.0046266	6.6938866	Terminal Neige - Totem				hotel				
+way	712272319	46.0051215	6.6921781	Le Flaine				hotel			Route de desserte de Flaine Forum	
+way	712610257	46.0022215	6.7004689	Le Lapiaz				hotel				
+way	998205162	46.0258849	6.6381454	Amphithéâtre Marc Iochum				theatre				
+way	1245684196	46.0430107	6.6333402	Parc du Curé				park				
+relation	78999			Archamps	8	74160	74016					
+node	370403354	46.1366541	6.1241427	Best Western				hotel				
+node	370403355	46.1366942	6.1219047	Hôtel Ibis Archamps Porte de Genève				hotel	2		Rue Ada Byron	
+node	610536789	46.1396028	6.1215694	Capucine Genève				hotel	211	74160	Avenue Marie Curie	
+node	610536790	46.1397812	6.1211295	Logitop				hotel				
+node	7339675623	46.1346936	6.1331675	La Boulangerie				bakery				
+node	13235519684	46.1393369	6.1208698	Résidence Ecla Genève				hotel	112	74160	Rue des Frères Lumière	
+way	48367753	46.1387361	6.1201742	Place Léonard de Vinci				park				
+way	65598780	46.1121412	6.1419740	Château de Montfort				museum				
+way	65599091	46.1408912	6.1320889	Buffalo Hotel				hotel				
+way	65599745	46.1387316	6.1219605	Pathé Archamps				cinema		74160		
+way	289220881	46.1395711	6.1308926	Ibis Budget				hotel				
+way	1227322990	46.1178417	6.1675303	La Croisette				ski_resort				
+relation	102275			Argonay	8	74370	74019					
+node	3483659693	45.9434535	6.1297680	B&B Hôtel				hotel	50	74370	Impasse de la Lechèrte	
+node	4183901239	45.9394431	6.1431337	Marie Blachère				bakery				
+node	13980896102	45.9421487	6.1510309	La Source				bakery	439	74370	Route des Contamines	
+way	62518020	45.9434795	6.1298149	B&B Hotel				hotel				
+way	888284665	45.9410757	6.1421114	Parc Varenard-de-Billy				park				
+way	1467980088	45.9451490	6.1383460	Square Louis Jourdan				park				
+relation	106697			Armoy	8	74200	74020					
+way	525582182	46.3549350	6.5256496	Ancienne platrière d'Armoy				museum				
+relation	109757			Arthaz-Pont-Notre-Dame	8	74380	74021					
+node	4017704089	46.1590573	6.2715043	Patachou				bakery	510	74380	Route de Reignier	
+way	178247900	46.1584702	6.2847628	Château de Baudry				museum				
+relation	75370			Ayse	8	74130	74024					
+node	13141450401	46.0846549	6.4314617	Hotel Bellevue				hotel	387	74130	Route de Chez Chardon	
+relation	106308			Ballaison	8	74140	74025					
+way	291950154	46.2998420	6.3450615	Château de Boisy				museum	63	74140	Chemin du Manège	
+way	291950909	46.3036055	6.3257699	Château de Thénières				museum	370	74140	Impasse de Thénières	
+relation	103823			La Balme-de-Sillingy	8	74330	74026					
+node	1123618591	45.9613516	6.0400405	Comme dans un moulin				bakery				
+way	437691269	45.9676970	6.0339664	Domaine du Tornet				park				
+way	918373722	45.9780773	6.0363717	Domaine de la Caille				hotel				
+relation	103763			La Balme-de-Thuy	8	74230	74027					
+node	2449282290	45.8984079	6.2862835	Musée Départemental de la Résistance de Morette				museum		74230		
+relation	107215			La Baume	8	74430	74030					
+way	363717493	46.2943942	6.6148638	Camping municipal de la Baume				hotel	1064	74430	Route du Lac	
+relation	79715			Beaumont	8	74160	74031					
+node	10301396611	46.0949519	6.1017310	Le Fournil du Châble				bakery	126	74160	Grand' Rue	
+relation	107712			Bellevaux	8	74470	74032					
+node	4975942662	46.2643547	6.5368481	Les Moineaux				hotel		74470	Route du Borgel	
+node	11619644604	46.2573965	6.5318747	Les Épis du Roc				bakery	136	74470	Route de Thonon	
+node	14107846848	46.2553080	6.5297822	Maison de la Belle Vallée				museum				
+way	323824619	46.2121970	6.5729260	Centre de Vacances Les Rhodos				hotel	33	74470	Chemin de la Chèvrerie à Pététoz	
+way	472279311	46.2566867	6.5184976	Le Gai Soleil				hotel	2298	74470	Route de la Côte	
+way	508252666	46.2638784	6.5377926	Centre de vacances Les Moineaux				hotel		74470	Route de Borgel	
+way	601130333	46.2510158	6.5000208	Hirmentaz - Les Habères				ski_resort				
+way	1250029600	46.2558196	6.5303763	Les Cascades				hotel				
+way	1250029624	46.2566075	6.5307484	Musée de la Faune				museum				
+way	1556748535	46.2457397	6.5056712	Le Christania				hotel	1418	74470	Route d'Hirmentaz	
+way	1556748536	46.2458208	6.5065496	Les Skieurs				hotel	1373	74470	Route d'Hirmentaz	
+relation	105234			Bernex	8	74500	74033					
+node	7107780637	46.3617700	6.6788654	Le Boulanger d'Oche				bakery	285		Route de la Dent d'Oche	
+node	7732309605	46.3607945	6.6748924	Le Starting Block				cinema				
+way	66931791	46.3598885	6.6889252	Centre de vacances Le Refuge				hotel	1093	74500	Route de la Dent d'Oche	
+way	66932098	46.3568955	6.6803259	Chez Tante Marie				hotel	364		Route du Télésiège	
+way	66934048	46.3593857	6.6866114	Centre de vacances L'Ourson Malin				hotel	48		Route de la Chapelle	
+way	66934656	46.3540356	6.6453262	Centre de vacances Grange Blanche				hotel	2222		Route de Grange Blanche	
+way	388926506	46.3595799	6.6855320	Le Vieux Café				hotel	844		Route de la Dent d'Oche	
+way	601130395	46.3468805	6.7002305	Bernex				ski_resort				
+way	760230396	46.3597222	6.7012098	Centre de vacances Les Chautets				hotel	653		Route des Chauttets	
+way	760724776	46.3619910	6.6761324	Centre de vacances La Bonne Eau				hotel	38		Route du Sonjon	
+relation	107225			Le Biot	8	74430	74034					
+way	244809390	46.2824005	6.6405040	Centre de vacances Les Grands Prés				hotel	249		Route des Grands Prés	
+relation	75685			Bloye	8	74150	74035					
+node	11267636486	45.8273928	5.9441373	Château de Conzié				museum				
+relation	108721			Boëge	8	74420	74037					
+node	11241189630	46.2087896	6.4052851	Marché				market				
+way	122925938	46.2054630	6.3986023	Maison Janin				bakery	569	74420	Rue de la Vallée Verte	
+way	145071141	46.2249204	6.3951718	Centre de vacances Chalet des Forêts				hotel	2150		Rue de Saxel	
+relation	108752			Bogève	8	74250	74038					
+node	11096352990	46.1843543	6.4347030	Le Jorat				hotel				
+relation	105045			Bonne	8	74380	74040					
+node	929821715	46.1682518	6.3191722	La Panière				bakery				
+way	79676219	46.1658582	6.3063236	Maison forte de Loëx				museum	98	74380	Route de Loëx	
+way	79676881	46.1679912	6.3194697	Baud				hotel				
+relation	12354632	46.1727960	6.3313640	Château d'Orlyé				museum				
+way	919873531	46.1689513	6.3248381	Léon Voisin				park				
+relation	106978			Bonnevaux	8	74360	74041					
+node	12246295758	46.2976306	6.6699640	Farine Bise				bakery				
+way	225171527	46.2872865	6.6670630	Les Sapins Enchantés				hotel				
+relation	75366			Bonneville	8	74130	74042					
+node	1422323680	46.0754121	6.4056811	Colonne de Charles-Félix				museum				
+node	6935495630	46.0782359	6.4165520	Boulangerie de la Gare				bakery				
+node	8477230148	46.0961560	6.3942177	Cascade du Dard				museum				
+node	9605988038	46.0796284	6.4069334	CinéChâteau				cinema	51	74300	Rue Porte du Château	
+node	11240695577	46.0776236	6.4081241	Marché				market			Place de l'Hôtel de Ville	
+node	11289510769	46.0781474	6.4140072	Hôtel & Restaurant des Alpes				hotel				
+node	13394400728	46.0779914	6.4079571	Morel				bakery	82		Place de l'Hôtel de Ville	
+node	13394400730	46.0810524	6.4045291	La Maison des Pains				bakery	255		Avenue de Genève	
+node	13394441601	46.0782931	6.4075095	Goûter Desserts				bakery	11		Rue des Petites Chambrettes	
+node	13820458801	46.0739295	6.4099173	La Boulangerie du Marché				bakery	220	74130	Rue Charles Baudelaire	
+way	107782078	46.0777735	6.4135425	Agora				theatre				
+way	107784172	46.0747835	6.4044740	Ma Boulangerie				bakery				
+relation	1533090	46.0790025	6.4079533	Château de Bonneville				museum				
+way	725919326	46.0682547	6.4184540	Base Nautique du lac de Motte Longue				beach				
+way	733529791	46.0795479	6.4098225	Parc Broisat				park				
+way	918584933	46.0780879	6.4008058	Parc du Bois-Jolivet				park		74130		
+way	918585479	46.0788181	6.4004204	Parc du Bois-Jolivet				park		74130		
+way	918586240	46.0785113	6.4033778	Parc du Bois-Jolivet				park		74130	Rue d'Andey	
+way	1482843137	46.0789453	6.4123466	Parc de la poudrière				park				
+way	1482844757	46.0796069	6.4110756	Parc Les Ramettes				park				
+way	1484899107	46.0839059	6.4009750	Les Îles				park				
+relation	106379			Bons-en-Chablais	8	74890	74043					
+node	8014813110	46.2601016	6.3501410	Fournil de Langin				bakery	627	74890	Route du Salève	
+node	9171411364	46.2633388	6.3666268	Boulangerie Alain Chapeau				bakery	335	74890	Avenue du Jura	
+node	13739886918	46.2685193	6.3673924	L'épi d'or du Chablais				bakery	466	74890	Avenue Louis Armand	
+way	208379597	46.2535336	6.3437923	Château de Langin				museum				
+relation	103446			Le Bouchet-Mont-Charvin	8	74230	74045					
+node	4549207591	45.7977716	6.3643033	Le Relais du Charvin Bar-resto				hotel				
+way	1162576239	45.7974564	6.3640256	Jardin public				park				
+relation	106392			Brenthonne	8	74890	74048					
+relation	17164810	46.2718022	6.4011796	Château d'Avully				museum	465	74890	Chemin d'Avully	
+relation	104403			Brizon	8	74130	74049					
+node	4058121233	46.0323917	6.4267175	Gîte de la Fruitière				hotel		74130	Solaison	
+relation	108443			Burdignin	8	74420	74050					
+way	316452333	46.2345225	6.4465698	Centre de loisirs des Marmitons				hotel				
+relation	106461			Cervens	8	74550	74053					
+node	7732302060	46.2847770	6.4395505	Salle polyvalente				cinema				
+node	9767808668	46.2847234	6.4398289	Le Relais Des Délices				bakery	621	74550	Route des Collines	
+relation	104001			Challonges	8	74910	74055					
+node	9424764648	46.0177904	5.8288802	Gourmandises de Challonges				bakery				
+relation	104836			Chamonix-Mont-Blanc	8	74400	74056					
+node	246155061	45.9166219	6.8625764	Le Fournil Chamoniard				bakery				
+node	278556218	45.9405719	6.8882480	Hôtel Eden				hotel				
+node	503688749	45.9360967	6.9518839	Bivouac du Rognon des Drus				hotel				
+node	922936063	45.9199012	6.8685872	Le Morgane				hotel	145		Avenue de l'Aiguille du Midi	
+node	1051910798	45.9168132	6.8676623	Le Refuge des Aiglons				hotel	270	74400	Avenue de Courmayeur	
+node	1399643118	45.9192861	6.8688967	Le Fournil Chamoniard				bakery	210	74400	Avenue de l'Aiguille du Midi	
+node	1399742788	45.9088818	6.8546373	Auberge de jeunesse de Chamonix				hotel				
+node	1882368588	45.9334406	6.9171650	Musée de l'Hôtel du Montenvers				museum				
+node	2400463935	45.8786777	6.8873416	Musée de l'Alpinisme de Pointe				museum				
+node	2432124707	45.9247930	6.8683612	Hôtel du Clocher				hotel	110		Passage de l'Androsace	
+node	2615628855	45.9241502	6.8727414	La Panière				bakery				
+node	2616426685	45.9231568	6.8689527	Cinéma Vox				cinema	22	74400	Cour du Bartavel	
+node	2617583212	45.9833070	6.9263554	Drift Coffee & Wine				wine_shop	191		Rue Charlet Straton	
+node	2617583213	45.9833781	6.9263881	Villy's Bakery				bakery				
+node	2617946229	45.9840082	6.9267182	Hôtel de la Couronne				hotel				
+node	2617946232	45.9842550	6.9268215	Le Dahu				hotel				
+node	2617946234	45.9847853	6.9273017	Le Fournil Chamoniard				bakery	386		Rue Charlet Straton	
+node	2669860465	45.9196464	6.8703202	Oustalet				hotel	330	74400	Rue du Lyret	
+node	3017430036	45.9244079	6.8692538	Hôtel La Verticale				hotel	25	74440	Passage de l'Androsace	
+node	3644533827	45.9244804	6.8673315	Musée des Cristaux - Espace Tairraz				museum		74400		
+node	3734468056	45.9799028	6.9233992	Gite le Belvedere				hotel				
+node	4321780489	45.9142886	6.8653407	Camping Les Arolles				hotel	281		Chemin du Cry	
+node	4590357589	45.9982330	6.9369083	Hameau de Bec Rouge				hotel				
+node	4936435488	45.9223630	6.8684535	Chamon'Ice				ice_cream	84	74400	Rue du Docteur Paccard	
+node	4936435489	45.9206002	6.8667577	Da Luigi Dealers de glaces				ice_cream				
+node	4936435493	45.9222582	6.8689405	Grand Hotel des Alpes				hotel				
+node	5590167495	45.8786807	6.8872066	Le Pas dans le Vide				museum				
+node	5620528718	45.9234517	6.8691437	La Panière				bakery				
+node	5622457984	45.9241695	6.8696591	La Croix Blanche				hotel				
+node	5718433240	45.9948842	6.9274339	Boerne				hotel				
+node	7108680351	45.9806750	6.9246360	L'al'pain				bakery	620		Route du Plagnolet	
+node	7614939984	45.9253741	6.8707399	Alpina Eclectic Hotel				hotel	79	74400	Avenue du Mont-Blanc	
+node	7674557186	45.9117436	6.8550578	Alpenrose				hotel	1141	74400	Route des Pèlerins	
+node	8087761273	45.9842314	6.9270817	Givré				ice_cream				
+node	8100968940	45.9192041	6.8694097	Marie Blachère				bakery	247	74440	Avenue de l'Aiguille du Midi	
+node	9534179928	45.9252442	6.8696579	Chalet 4810				bakery	191	74400	Rue Joseph Vallot	
+node	9605798221	45.9194757	6.8686409	La mer de glaces				ice_cream				
+node	9680070649	45.9228896	6.8691182	Chez Richard				bakery				
+node	10013615578	45.9244561	6.8690220	Le Faucigny				hotel	118		Place de l'Église	
+node	10013615579	45.9238129	6.8689710	Hôtel Le Chamonix				hotel	11		Rue de l'Hôtel de Ville	
+node	10013615580	45.9229215	6.8686156	Park Hôtel Suisse				hotel	75		Allée du Majestic	
+node	10013615582	45.9217703	6.8694538	Hôtel Lyret				hotel	96		Rue du Lyret	
+node	10895125005	45.9942676	6.9298016	Chalet Pierre Semard				hotel	400	74400	Chemin des Frasserands	
+node	11076667606	45.9244761	6.8739985	Auberge du Manoir				hotel	8	74400	Route du Bouchet	
+node	11489103035	45.9707404	6.9169986	Mont Chou				bakery				
+node	11548489796	45.9244426	6.8699728	Côté Macarons				bakery				
+node	12258395401	45.9543345	6.9059451	Chalet Hôtel & Spa Jeu de Paume				hotel				
+node	12294342251	45.9241303	6.8698973	Gâteau et Cacao				bakery				
+node	12803761148	45.9202619	6.8667485	Les Ecrins de Soulane				hotel	73	74440	Avenue Ravanel le Rouge	
+node	13575203876	45.9559667	6.8328054	Bivouac des chalets d'Arlevé				hotel				
+node	13575203877	45.9815132	6.8962257	Bivouac Chéserys				hotel				
+node	13584865351	45.9302156	6.8262633	bivouac Brévent				hotel				
+node	14156010700	45.9210566	6.8672159	Amorino				ice_cream				
+way	22877324	45.9235947	6.8721910	Espace du Souvenir Français				park				
+way	25275551	45.9383520	6.8925034	Mer de Glace				hotel				
+way	45419106	45.9283879	6.8675997	Les Balcons du Savoy				hotel				
+way	45424264	45.9175223	6.8675314	Chamois Blanc				hotel				
+way	48877406	45.9747739	6.9248223	Camping du Glacier D'Argentiere				hotel	161		Chemin des Chosalets	
+way	97309699	45.9113976	6.8543243	Gare des Glaciers				hotel				
+way	97311299	45.9157185	6.8491373	Hôtel des Lacs				hotel	992	74400	Route des Gaillands	
+way	97312544	45.9254392	6.8672967	La Folie Douce				hotel				
+way	97313166	45.9332144	6.9162339	Glaciorium				museum				
+way	97313328	45.9534422	6.9011282	Excelsior Chamonix Hôtel & Spa				hotel	251	74400	Chemin de Saint-Roch	
+way	97313427	45.9240221	6.8713481	Musée Alpin				museum	89	74400	Avenue Michel Croz	
+way	97314183	45.9207004	6.8655035	Le Prieuré				hotel	149	74400	Allée Recteur Payot	
+way	97314776	45.9292395	6.8806556	Chamoniard Volant Hostel				hotel	45	74400	Route de la Frasse	
+way	97315062	45.9334121	6.9172336	Refuge du Montenvers				hotel		74400	Chemin du Montenvers	
+way	97315158	45.9227215	6.8729540	Langley Hotel Gustavia				hotel				
+way	97316128	45.9258686	6.8709927	Hôtel de l'Arve				hotel				
+way	97316901	45.9245156	6.8747054	Albert 1er				hotel				
+way	97317221	45.9258447	6.8757348	Hermitage Paccard				hotel				
+way	97317739	45.9395405	6.8820315	Régina				hotel	1354	74400	Route des Praz	
+way	97319195	45.9055056	6.8390739	Hôtel-Restaurant Aiguille du Midi				hotel	479	74400	Chemin Napoléon	
+way	97319745	45.9260972	6.8763261	Hermitage Paccard				hotel	63		Chemin du Cé	
+way	97319831	45.9158805	6.8494488	Vert Hotel				hotel	964	74400	Route des Gaillands	
+way	97320223	45.9283727	6.8688223	Chalet-Hôtel La Sapinière				hotel	102	74400	Rue Mummery	
+way	97321390	45.9348564	6.8896159	Hôtel L'Arveyron				hotel	1650	74400	Route du Bouchet	
+way	97321612	46.0036319	6.9475866	L'Olympique				hotel				
+way	97322265	45.9232437	6.8681370	Hôtel Mont Blanc				hotel				
+way	97322736	45.9329131	6.9171298	Temple de la Nature				museum				
+way	97322929	45.8991118	6.8294211	Bigsky				hotel	59		Route de vers le Nant	
+way	97322944	45.9237129	6.8630866	Chalet Ski Station				hotel				
+way	97323634	45.9172772	6.8668251	Plan B				hotel	196		Avenue de Courmayeur	
+way	97323673	45.9250090	6.8692217	Cosmique Hotel				hotel	37	74400	Impasse des Rhododendrons	
+way	97323985	45.9935371	6.9334125	Gîte d'étape le Moulin				hotel				
+way	97324044	45.9432038	6.8880782	Le Labrador				hotel	101	74400	Route du Golf	
+way	97325025	45.9443734	6.8974601	La Prairie				hotel				
+way	97325163	45.9770489	6.9253853	Hôtel les Grands Montets				hotel	340		Chemin des Arbérons	
+way	97325240	45.9211437	6.8594310	Auberge du Bois Prin				hotel	69	74400	Chemin de l'Hermine	
+way	97325291	45.9409414	6.8871961	Le Castel				hotel	100	74400	Route des Tines	
+way	97325778	45.9233102	6.8722215	Hôtel Pointe Isabelle				hotel				
+way	97325860	45.9400221	6.8831086	Les Lanchers				hotel	1459		Route des Praz	
+relation	1023769	45.9715004	6.8772427	Réserve naturelle des Aiguilles rouges				nature_reserve				
+way	227138585	46.0038828	6.9230763	Chalet de la Réserve Naturelle des Aiguilles Rouges				museum			Route des Montets	
+way	255852474	45.9222824	6.8713724	Parc Couttet				park				
+way	307485114	45.9151205	6.8617695	Camping Île des Barrats				hotel				
+way	317164369	45.9230761	6.8695583	Place Balmat				museum				
+way	350464748	45.9056910	6.8352934	Camping Les Marmottes				hotel	140	74400	Chemin des Doux	
+way	359804261	45.9243422	6.8671890	Les jardins de Fujiyoshida				park		74400		
+way	386515465	45.9176136	6.8700184	Hôtel Heliopic				hotel	610		Route Blanche	
+way	424534355	45.9221022	6.8726569	Lykke Hôtel & Spa				hotel				
+way	601786659	45.9144934	6.8479444	Accro'Park des Gaillands				museum				
+way	642247840	45.9500745	6.8660100	Brévent/Flégère (Chamonix)				ski_resort				
+way	642249053	46.0237819	6.9525315	Balme - Vallorcine				ski_resort				
+way	642251577	45.9643435	6.9445650	Les Grands Montets				ski_resort				
+way	642252996	45.9741390	6.9237970	Les Chosalets (Chamonix)				ski_resort				
+way	642256846	45.9254310	6.8840580	Les Planards (Chamonix)				ski_resort				
+way	642259707	45.8932424	6.9100112	Aiguille du Midi (Chamonix)				ski_resort				
+way	642270217	46.0037815	6.9523665	Vormaine				ski_resort				
+way	707860450	45.8983123	6.8306993	Le Grand Champ				hotel				
+way	729485409	45.9014656	6.8406496	Camping GCU de Chamonix-Les Bossons				hotel	325	74400	Route des Tissières	
+way	1089626085	45.9018881	6.8360096	Camping Les Cimes				hotel	28	74400	Route des Tissières	
+way	1089627288	45.9011852	6.8370071	Les 2 Glaciers				hotel	80	74400	Route des Tissières	
+way	1159696489	45.9069308	6.8395839	Parc Devouassoud				park				
+way	1165031302	45.9763480	6.9204684	Hôtel-Restaurant Les Randonneurs				hotel				
+way	1173378430	45.9248923	6.8694452	Appart' Hôtel Le Génépy				hotel	16	74400	Impasse du Génépy	
+way	1190199256	45.9058561	6.8364114	Camping les Ecureuils				hotel	279	74400	Chemin des Doux	
+way	1249503891	45.9010302	6.8379112	Les Verneys				hotel				
+relation	106713			Champanges	8	74500	74057					
+way	67233493	46.3776294	6.5545270	Colonie de vacances Les Alouettes				hotel	603 E		Route d'Évian	
+way	445138426	46.3715325	6.5498325	Camping La Prairie				hotel	18	74500	Rue de Savoie	
+relation	104989			La Chapelle-d'Abondance	8	74360	74058					
+node	4345121989	46.2951187	6.7848158	Le Feto				hotel				
+node	6239260041	46.2951647	6.7851681	Le Fournil				bakery	255		Route de Savoie	
+node	6444765874	46.2954251	6.7892772	Les Cornettes				hotel	81		Route des Frasses	
+node	6444765875	46.2952537	6.7898740	L'Ensoleillé				hotel		74360		
+way	66912867	46.2958611	6.7795774	Centre de Vacances Costa Nuova				hotel				
+way	66912997	46.3309384	6.7663174	Musée du Chalet de l'Arête				museum				
+way	66913067	46.2958335	6.7866495	Au Gai Soleil				hotel	17		Route des Moulins	
+way	66913292	46.2938280	6.7942826	Le Télécabine				hotel	513		Route des Frasses	
+way	66913628	46.2957628	6.7871119	Le Montfleury				hotel	18		Route des Moulins	
+way	66913833	46.2860155	6.8125656	Centre de Vacances Le Carlina				hotel				
+way	66913867	46.2907839	6.8038849	l’Hôtel Esprit Montagne				hotel		74360		
+way	66913903	46.2980699	6.7897005	Chalet Hotel-Restaurant Vieux Moulin				hotel				
+way	599366280	46.2831535	6.7731565	La Chapelle d'Abondance				ski_resort				
+way	853693928	46.2860503	6.8108556	Musée du ski ancien				museum		74360		La Ville du Nant
+way	1420179408	46.2962611	6.7882945	Hôtel Restaurant Les Gentianettes				hotel	73	74360	Route de Chevenne	
+relation	104981			Châtel	8	74390	74063					
+node	2133956380	46.2662761	6.8412518	Le Chamois				cinema	104		Route de Vonnes	
+node	4368033592	46.2659709	6.8416650	Le grenier Al'pain				bakery	139	74390	Route de Vonnes	
+node	5585710631	46.2668980	6.8415137	Boulangerie Grillet				bakery	52	74390	Route du Centre	
+node	5585737821	46.2667265	6.8422401	La Voga				nightclub	67	74390	Chemin de Sous le Crêt	
+node	10297368008	46.2544529	6.8219252	Le Schuss				hotel				
+node	12170419480	46.2639842	6.8399066	Macchi				hotel				
+node	13413200281	46.2678145	6.8413367	Les Armaillis				hotel	166	74390	Route du Centre	
+node	13579988668	46.2562553	6.8257685	Le grenier à pain				bakery			Route de Pré-la-Joux	
+way	66891595	46.2692246	6.8331522	Au Bois de Lune				hotel	1725		Route de la Dranse	
+way	66891701	46.2641754	6.8391951	L'Ours Blanc				hotel	364		Route du Linga	
+way	66892247	46.2725715	6.8380424	Le Val Joli				hotel	671		Route de Thonon	
+way	66892262	46.2638213	6.8387309	Le Panoramic				hotel	426	74390	Route du Linga	
+way	66892266	46.2622154	6.8405449	Fleur de Neige				hotel	564		Route de Vonnes	
+way	66892763	46.2505948	6.8107606	1861 Châtel Hostel				hotel	1423		Route de Pré-la-Joux	
+way	66892866	46.2644600	6.8418292	Le Choucas				hotel	303		Route de Vonnes	
+way	66893168	46.2630128	6.8387080	Le Nid Alpin				hotel	477		Route du Linga	
+way	66893625	46.2637031	6.8411745	Belalp				hotel	382		Route de Vonnes	
+way	66894627	46.2732285	6.8404547	Les Triolets				hotel	608	74390	Route du Petit Châtel	
+way	66895258	46.2658996	6.8417263	Les Rhododendrons				hotel	139	74390	Route de Vonnes	
+way	66896279	46.2625320	6.8384802	Le Tremplin				hotel	529		Route du Linga	
+way	66896378	46.2560345	6.8408657	La Vieille Douane				museum	1277	74390	Route de Vonnes	
+way	379061959	46.2574596	6.8299483	L'Oustalet				hotel	1428		Route des Freinets	
+relation	6122410	46.2617862	6.8034793	Zone naturelle protégée du Mont de Grange				nature_reserve				
+way	1459663978	46.2569177	6.8252397	Le Stella				hotel	53	74390	Chemin de Villapeyron	
+relation	20949265	46.2623325	6.8177597	Espace Liberté				ski_resort				
+way	1552314372	46.2639125	6.8563187	Snowpark de Chatel Secteur SUPER CHATEL				ski_resort				
+relation	109398			Châtillon-sur-Cluses	8	74300	74064					
+way	249201762	46.0879405	6.5841150	Boulangerie Tiffanie				bakery				
+relation	74549			Chavanod	8	74650	74067					
+node	8231896461	45.8848003	6.0626991	Délice Savoyard				bakery				
+way	694975975	45.8839420	6.0522898	Auditorium de l'Esty				theatre	3	74650	Place de la Mairie	
+relation	104170			Chêne-en-Semine	8	74270	74068					
+way	349868745	46.0621259	5.8654702	Aux délices de Charles				bakery	147	74270	Rue du Retord	
+relation	106040			Chens-sur-Léman	8	74140	74070					
+way	225307960	46.3288905	6.2634314	Château de Beauregard				museum	270	74140	Rue du Port	
+way	225308034	46.3271598	6.2674116	Les fournils du Lac				bakery				
+way	320030038	46.3084151	6.2731331	Musée Milouti				museum				
+way	320303853	46.3255647	6.2695859	Parc des Chenettes				park				
+way	435057619	46.3235754	6.2560721	Plage de Tougues				beach				
+way	907395420	46.3290885	6.2620753	Plage de Beauregard				beach				
+way	907395421	46.3252607	6.2575057	Plage de Tougues				beach				
+relation	92481			Chevrier	8	74520	74074					
+way	1372992450	46.1083483	5.9168196	Square Paul Collomb				park				
+relation	103853			Choisy	8	74330	74076					
+node	4801641601	45.9883853	6.0473826	Château de la Balme				museum				
+node	11343436570	45.9925421	6.0583280	L'Authentik				bakery				
+relation	92641			Clarafond-Arcine	8	74270	74077					
+node	1716827029	46.0853186	5.9008105	Château d'Arcine				museum				
+relation	104363			Clermont	8	74270	74078					
+relation	2302669	45.9728394	5.9083356	Château de Clermont				museum				
+relation	103427			Les Clefs	8	74230	74079					
+way	53193648	45.8632602	6.3276081	Pont Romain				museum				
+relation	75233			La Clusaz	8	74220	74080					
+node	2575987717	45.9063066	6.4258112	Alpen Roc				hotel				
+node	2629211581	45.9053873	6.4250636	Christiania				hotel				
+node	2629248017	45.9045797	6.4255244	Le Danay				cinema				
+node	2629248952	45.9057821	6.4250674	Manez				bakery				
+node	2631753704	45.9062309	6.4282831	l'Atelier du Pain				bakery				
+node	5329742066	45.9064253	6.4340588	Hôtel Prestige Odalys Le Chamoix				hotel				
+node	8861501721	45.9070553	6.4291805	Hôtel Saint-Alban				hotel				
+node	9633821237	45.9052727	6.4218831	Floralp				hotel				
+node	13026850249	45.8860574	6.4332291	Hôtel Borderan				hotel				
+node	14206318692	45.8833623	6.4342812	Logis Hôtel Restaurant U'Fredy				hotel	2978	74220	Route de l'Étale	
+way	163819184	45.9073010	6.4276703	Hôtel Beaulieu				hotel				
+way	163820352	45.9148000	6.4693910	Bellachat				hotel				
+way	163820397	45.9058095	6.4301205	Le Crêt du Loup				hotel	522	74220	Route du Col des Aravis	
+way	163820413	45.9072029	6.4271165	Carlina				hotel				
+way	163820504	45.9060205	6.4284935	L'Etale				hotel	359	74220	Route du Col des Aravis	
+way	163821841	45.9049245	6.4226600	Au Coeur du Village				hotel				
+way	163822473	45.9025462	6.4253027	La Ferme				hotel	1078	74220	Route du Col des Aravis	
+way	163822484	45.9051980	6.4309925	Hôtel Beauregard				hotel	90			
+way	476575664	45.9086600	6.4524241	Le Plan du Fernuy				hotel	1800	74220	Route des Confins	
+way	599427053	45.8840400	6.4509350	La Clusaz				ski_resort				
+way	673458407	45.8966673	6.4245727	Hameau des Alpes				museum				
+way	959551468	45.9201562	6.4809526	Tyrooo La Clusaz				park				
+relation	75352			Cluses	8	74300	74081					
+node	1403144769	46.0598842	6.5793154	Le Moment du Pain				bakery				
+node	1403161252	46.0598214	6.5802277	La Mie Câline				bakery				
+node	5034031437	46.0645393	6.5756781	Marie Blachère				bakery				
+node	5053353094	46.0564823	6.5814107	Histoire de Pains				bakery				
+node	5951388368	46.0682575	6.5786795	Perle des pains				bakery				
+node	6006916901	46.0696433	6.5633144	Fourrier Thierry				bakery	25	74300	Avenue de la Sardagne	
+node	7603545173	46.0582486	6.5813389	Cinétoiles				cinema	14		Place des Allobroges	
+node	10969742424	46.0559566	6.5799767	Musée de l'horlogerie et du décolletage				museum	100	74300	Place du 11 Novembre	
+node	12282544427	46.0484359	6.5953272	B&B Hotel				hotel				
+way	105789928	46.0703347	6.5718154	Mugnier Boulanger				bakery				
+way	105790859	46.0680550	6.5859050	Le 4C				hotel	301	74300	Boulevard du Chevran	
+way	105792325	46.0708260	6.5619115	Cappadoc				bakery				
+way	105799807	46.0582292	6.5812835	Théâtre des Allobroges				theatre				
+way	468562798	46.0764395	6.5580742	Parc des Esserts				park				
+way	509208569	46.0700465	6.5638625	Le Bargy				hotel				
+way	512635159	46.0562515	6.5814545	Hôtel National				hotel	6	74300	Place du Crétet	
+way	546305459	46.0692571	6.5612926	Espace Pierre Vallet				park				
+way	585440152	46.0689828	6.5600388	Marché de la Sardagne				market		74300		
+way	982859799	46.0608637	6.5837959	Ciné Cluses				cinema	110		Chemin de l'Épinette	
+way	1075509447	46.0561436	6.5805432	Parc Carpano				park				
+way	1456770842	46.0607298	6.5791755	Parc de Trossingen				park				
+relation	79000			Collonges-sous-Salève	8	74160	74082					
+node	322009244	46.1410318	6.1460378	Maison Theron				bakery				
+node	680227933	46.1422146	6.1393118	Le Fournil du Mitron				bakery				
+relation	75315			Combloux	8	74920	74083					
+node	2180456445	45.8950815	6.6447209	Le Fournil				bakery				
+node	11126224799	45.8963913	6.6357384	Aux Ducs de Savoie				hotel				
+node	11134572580	45.8923468	6.6276787	Résidence Les Roches Blanches				hotel				
+way	246557757	45.8956390	6.6410575	Hôtel Le coin Savoyard				hotel	300	74920	Route de la Cry-Cuchet	
+way	246557758	45.8950030	6.6443035	Hôtel l'Frédi				hotel			Route de la croix de pierre	
+way	246557761	45.8958145	6.6422340	Le Petit Boulanger de Montagne				bakery	14		Route de l'Église	
+relation	104726			Les Contamines-Montjoie	8	74170	74085					
+node	4818305606	45.8113197	6.7250510	Chalet-Hôtel La Chemenaz				hotel	10	74170	Allée de Nant Rouge	
+node	5607863506	45.8028616	6.7220502	Gîte Le Pontet				hotel				
+node	5819420185	45.8176679	6.7287173	Hôtel Le Christiania				hotel				
+node	8274713560	45.8224359	6.7270476	Aux délices de Montjoie				bakery				
+node	12086673710	45.8230042	6.7270335	Vanille Givrée				bakery	40	74170	Route des Saint Gervais	
+node	12328273503	45.8204430	6.7299292	Chalet Hotel Gai Soleil				hotel				
+node	14084258201	45.7977096	6.7214134	Chez Edgar				ice_cream			Chemin du Praz	
+node	14084262601	45.7977096	6.7214134	Chez Edgar				ice_cream	1137	74170	Chemin du Praz	
+relation	1023768	45.7800529	6.7512763	Réserve naturelle des Contamines-Montjoie				nature_reserve				
+way	98060841	45.8132724	6.7218268	Chalet Nant Rouge				hotel	132	74170	Chemin du Baptieux	
+way	98060881	45.8213473	6.7275986	Le Hameau du Ptou				hotel	41	74170	Chemin du P'Tou	
+way	98060954	45.8123441	6.7281056	Gîte les Mélèzes				hotel	220	74170	Chemin du Cugnon	
+way	98062321	45.8157140	6.7254261	La Ferme à Piron				hotel	110	74170	Chemin de la Vy	
+way	398938868	45.8030263	6.7223362	Camping du Pontet				hotel	2481		Route de Notre-Dame-de-la-Gorge	
+way	599425823	45.7949055	6.6865098	Les Contamines				ski_resort				
+way	1202586589	45.7735728	6.7173062	Aire de bivouac (TMB)				hotel				
+way	1202588026	45.7586290	6.7097336	Aire de bivouac				hotel				
+way	1226334406	45.8208861	6.7283026	Jardin Samivel				park				
+relation	109786			Contamine-sur-Arve	8	74130	74087					
+node	4338762555	46.1295315	6.3389689	Fournil de Marie Louise				bakery				
+node	8115191012	46.1363010	6.3365954	Gaspard est dans le Pétrin				bakery	337	74130	Route des Granges	
+way	63951776	46.1372960	6.3392691	Château de Villy				museum	230	74130	Route du Château	
+relation	75320			Cordon	8	74700	74089					
+node	3048888121	45.9231409	6.6119037	Boulangerie Demange				bakery	2900	74700	Route de Cordon	
+way	599425975	45.9136200	6.5895190	Cordon				ski_resort				
+relation	105042			Cranves-Sales	8	74380	74094					
+node	3038906306	46.1861791	6.2909108	Au Pétrin des Saveurs				bakery		74380	Route des Fontaines	
+node	13419388893	46.1881208	6.2909913	Chez L'Père Brunier				bakery	175	74380	Rue de la Poste	
+way	158621836	46.1862489	6.2823281	Parc des Petits Bois				park		74380	Route des Fontaines	
+relation	75191			Cruseilles	8	74350	74096					
+node	848276944	46.0373189	6.1216026	L'Ancolie				hotel	1050	74350	Route du Lac des Dronières	
+node	5452247583	46.0341978	6.1078566	Festival des Pains				bakery	171	74350	Grande Rue	
+node	6758809566	46.0334161	6.1070369	Boulangerie Pâtisserie Meunier				bakery	61		Grande Rue	
+way	966304793	46.0573350	6.0991875	Domaine des Avenières				hotel	1060	74350	Route du Château	
+way	1465333892	46.0134673	6.1106726	Site des Ponts de la Caille				park				
+relation	74368			Cusy	8	74540	74097					
+node	359528405	45.7652201	6.0307712	Le Refuge Des Gourmands				bakery	20	74540	Rte des Bauges	
+node	1832118205	45.7707722	6.0097083	Fésigny				museum				
+way	216249598	45.7646887	6.0322230	Boulangerie Paccard				bakery				
+way	1338576350	45.7660310	6.0306586	Camping Cusy				hotel				
+way	1555075015	45.7640430	6.0296790	Place du marché				market	150	74540	route d'aix les bains	
+relation	75319			Demi-Quartier	8	74120	74099					
+node	26858346	45.8795920	6.6420284	Camping Bornand				hotel	57	74120	Route du Grand Bois	
+node	474656673	45.8790675	6.6362824	Demi-Lune				hotel				
+node	13048724169	45.8799913	6.6389471	Les Demies Lunes				hotel				
+relation	104370			Desingy	8	74270	74100					
+node	316697718	45.9898360	5.8769626	Château de Pelly				museum				
+relation	103378			Dingy-Saint-Clair	8	74230	74102					
+node	7734152674	45.9117208	6.2213207	Salle Michel Doche				cinema				
+relation	104816			Domancy	8	74700	74103					
+node	5669377027	45.9108996	6.6580810	Marie Blachère				bakery				
+way	1154853558	45.9160992	6.6480321	Du Chesney				hotel				
+relation	74473			Doussard	8	74210	74104					
+node	1489591943	45.7771163	6.2270373	Hôtel Arcalod				hotel	237	74210	Rte de la Gare	
+node	1505400149	45.7751235	6.2200735	Boulangerie Patisserie Martins				bakery	84	74210	Rue de Macherine	
+node	3696579713	45.8023209	6.2056810	Le Taillefer				hotel	1530	74210	Route de Chaparon	
+node	4399570091	45.8146554	6.2093143	Port et Lac**				hotel	4200			
+node	7728332430	45.7758653	6.2195284	Ciné village Doussard				cinema				
+node	9439899749	45.7756107	6.2215675	Le Saint-Bernard				bakery				
+node	12609652601	45.7758857	6.2195019	Ciné-Théâtre de Doussard				theatre				
+node	14092768301	45.8034178	6.2086192	La Tartine				bakery	955	74210	Route de la Ravoire	
+way	65709147	45.7915546	6.2264635	Réserve naturelle du Bout du lac d'Annecy				nature_reserve				
+way	139035029	45.7741357	6.2263138	Camping la Ferme de la Serraz				hotel				
+way	158957679	45.7851634	6.2327720	Le Simon de Verthier				hotel	322	74210	Route Simon de Verthier	
+way	284254032	45.7910919	6.2198540	Camping La Nublière				hotel	30	74210	Allée de la Nublière	
+way	511448991	45.7927157	6.2196140	Plage municipale				beach				
+way	833124087	45.7921048	6.2151714	Lac Bleu				hotel		74210	Route de la Plage	
+way	836233770	45.8027761	6.2102446	Camping La Ravoire				hotel	862	74210	Route de la Ravoire	
+relation	106065			Douvaine	8	74140	74105					
+node	3089094946	46.3074187	6.3095540	Boulangerie Marie Blanchère				bakery				
+node	5732532800	46.2985017	6.3083439	L'épi d'or				bakery				
+node	7598005637	46.3092041	6.3116375	La Panière				bakery	2	74140	Rue des Vignes de Bachelard	
+way	197257919	46.3017737	6.3141011	Maison forte de Chilly				museum				
+way	197258184	46.3058780	6.2981995	Manoir Chapuis				museum	9	74140	Rue du Manoir	
+way	197258849	46.3057367	6.3186089	Musée du Cinéma Philippe Piccot				museum	43 bis	74140	Rue du Bourg Neuf	
+way	197260498	46.3027530	6.3004570	Château de Troches				museum	30	74140	Allée de Troches	
+way	991768819	46.3032978	6.3037412	Cinéma l'Espace				cinema		74140	Avenue du Stade	
+way	1221750349	46.3063197	6.3044594	Jardin Mercier				park				
+way	1316179856	46.3084123	6.3035075	Parc Saint-Loup				park				
+relation	102587			Duingt	8	74410	74108					
+node	841995362	45.8285108	6.2041608	Boulangerie du Lac				bakery	251	74410	Route d'Annecy	
+node	14247740101	45.8278926	6.1994845	Villa Carolina				hotel	624	74410	Route d'Annecy	
+way	37041100	45.8300184	6.2057251	Plage du Château				park				
+way	37041152	45.8313896	6.2060012	Château de Duingt				museum				
+way	490755113	45.8260188	6.1881935	Camping municipal les Champs Fleuris				hotel	631	74410	Voie Romaine	
+relation	5804792			Épagny Metz-Tessy	8	74330;74370	74112					
+node	3378363981	45.9370624	6.0907165	Comme dans un Moulin				bakery			Rue de la République	
+node	5632690752	45.9388189	6.1057117	Pain & Copains				bakery				
+node	6708404243	45.9403475	6.0797402	Marie Blachère				bakery		74330		
+node	12067934012	45.9336843	6.0829869	Boulangerie Ange				bakery	300	74330	Rue des Peupliers	
+node	12160864532	45.9346840	6.0857220	Best Western Kobalt Annecy				hotel	49		Rue du Parmelan	
+node	13105367615	45.9359409	6.0798950	Paul				bakery	482	74330	Avenue des Alpes	
+way	62546252	45.9289809	6.0842379	Hôtel Première Classe Annecy Epagny				hotel	26	74330	Impasse des Lys	
+way	62644790	45.9354039	6.1086011	Kyriad Annecy Nord Épagny				hotel		74370	Parc d'activité des Longeray	
+way	667938201	45.9290915	6.0991768	Aéroport Annecy Haute-Savoie Mont Blanc				airport				
+way	893383601	45.9437042	6.0993584	Les Crêts				park				
+relation	109484			Essert-Romand	8	74110	74114					
+way	288653144	46.1947905	6.6771922	Les Marmottes				hotel	639		Route de Morzine	
+relation	109295			Eteaux	8	74800	74116					
+node	12426523586	46.0630484	6.2926156	La Cie du Dahu				wine_shop	309	74800	Route du Clos du May	
+relation	102851			Étrembières	8	74100	74118					
+node	5451564890	46.1816632	6.2316781	Brioche Dorée				bakery	21	74100	Rue de l'Industrie	
+way	739538500	46.1758966	6.2246827	Parc des Frères Grenat				park				
+way	810199001	46.1773188	6.2288149	Château d'Etrembières				museum	135		Chemin du Château	
+way	958312563	46.1655930	6.1916488	Parc du bois Salève				park				
+relation	105749			Évian-les-Bains	8	74500	74119					
+node	809012629	46.4014669	6.5887325	Le Littoral				hotel				
+node	809040511	46.4011022	6.5947817	Alizé				hotel				
+node	1755113167	46.4003069	6.5882839	Continental				hotel				
+node	1755113168	46.4002633	6.5878324	Hôtel du Palais				hotel				
+node	1756130035	46.4015285	6.5874603	Marché				market				
+node	1758963835	46.4011310	6.5938791	L'Amandine				bakery				
+node	1765449340	46.4005513	6.5893886	Aux 7 Epis				bakery				
+node	8117337452	46.4009842	6.5887123	Place du Marché				market				
+node	10006954841	46.3937638	6.5805747	Epi d'Or				bakery	3	74500	Avenue de Thony	
+node	12326783822	46.4012516	6.5947383	Hôtel Alizé				hotel				
+node	13786155357	46.4004712	6.5906476	Pâtissier chocolatier				bakery				
+way	66970575	46.3967273	6.5938011	Hôtel Royal				hotel	960	74500	Avenue du Léman	
+way	66975323	46.3944063	6.5799519	Pavillons du Golf				hotel	13			
+way	66975531	46.4030354	6.6109218	Les Cygnes				hotel	8	74500	Avenue de Grande Rive	
+way	66975866	46.4006018	6.5895941	Glacier du Léman				ice_cream	64			
+way	66975952	46.4012113	6.5900587	Théâtre du Casino				theatre				
+way	66976007	46.3888101	6.5936219	Les Chalets d'Evian				hotel				
+way	66976037	46.3944601	6.5762941	ResidHotel Les Terrasses du Lac				hotel	6			
+way	66976138	46.4001209	6.5874138	Le bourgogne				hotel	75		Rue Nationale	
+way	66976269	46.4001334	6.5919424	Buvette Cachat				museum	19	74500	Rue Nationale	
+way	66976325	46.4001524	6.5875561	Aux Délices de Tom				bakery	73			
+way	66976563	46.4012697	6.5922908	Savoy Hôtel Evian				hotel	17	74500	Quai Charles-Albert Besson	
+way	66977219	46.4001437	6.5956697	Royal				cinema	12 ter			
+way	66977238	46.4001143	6.5948247	Le Bellevue				hotel	6			
+way	66977426	46.4006741	6.5908775	Le Madison				nightclub				
+way	66977865	46.3996205	6.5793803	Château du Martelay				museum	2	74500	Avenue Anna de Noailles	
+way	66977979	46.3983596	6.5776334	Evian Express				hotel	32			
+way	69771640	46.4010728	6.5844564	Jardin de Benicasim				park				
+way	163927138	46.4008201	6.5977037	Hilton				hotel	53	74500	Quai Paul Leger	
+way	164071908	46.3996358	6.5823860	Jardin Japonais				park				
+way	164315829	46.4009026	6.5915371	Maison Gribaldi				museum	2		Rue du Port	
+way	168866454	46.3994229	6.5757956	Parc Dolfuss				park				
+way	170490844	46.3978154	6.5847003	L'Oasis				hotel	11A			
+way	810199000	46.4012480	6.5916078	Palais Lumière				museum	15	74500		
+way	1349575970	46.3991874	6.5817312	Le Fournil Du Chablais				bakery				
+way	1354937574	46.4003520	6.5892747	Hôtel de France				hotel	59	74500	Rue Nationale	
+relation	105829			Excenevex	8	74140	74121					
+node	1891086271	46.3548359	6.3537228	Les Fournils du Lac				bakery			Rue du Centre	
+way	428853218	46.3585501	6.3490326	Le Chant'Oiseau				hotel	365		Route d'Yvoire	
+way	428855475	46.3599458	6.3499522	Bellevue				hotel				
+way	514889174	46.3455273	6.3566772	Le col Vert				hotel				
+way	514889175	46.3445564	6.3567531	Pourvoirie des Ellandes				hotel	1418		Route du Lac	
+way	853693925	46.3430120	6.3564707	Musée des Ailes Anciennes				museum	92	74140	Route de Morzy	
+way	978518053	46.3512515	6.3571040	Hôtel de la Plage				hotel		74140	Chemin de l'Hôtel de la Plage	
+relation	109290			Faucigny	8	74130	74122					
+node	474658708	46.1165072	6.3683091	Expomusee Faucigny				museum				
+relation	5804793			Faverges-Seythenex	8	74210	74123					
+node	2424315722	45.7463448	6.2917374	Boulangerie Peschet				bakery				
+node	4268623495	45.7122508	6.3147828	Camping val de tamié aire naturelle				hotel	255	74210	Route des Noyers	
+node	7726110559	45.7273585	6.2985101	Foyer rural				cinema				
+node	9919636473	45.7466491	6.2936928	Les Érables				bakery				
+node	9921296365	45.7477988	6.2912540	Très Alp'ain				bakery				
+node	9921434470	45.7458213	6.2978174	Muséum des Papillions et des Insectes				museum				
+node	9928274672	45.7541706	6.2919648	Musée Archéologique				museum				
+way	51071464	45.7060623	6.2783176	La Sambuy Seythenex				ski_resort				
+way	118330233	45.7466620	6.2940680	Hôtel de Genève				hotel				
+way	118330847	45.7456425	6.2975450	Château de Faverges				museum				
+way	118333722	45.7473535	6.2962055	Hôtel du Parc - Manoir du Baron Blanc				hotel	5	74210	5 Route d'Albertville	
+way	118335042	45.7456490	6.2974147	Donjon des Seigneurs				museum				
+way	180441604	45.7477209	6.2937824	Parc Simon Berger				park				
+way	181516123	45.7209780	6.2984790	Au pas de l'ours				hotel				
+way	366480047	45.7318669	6.2983895	Grotte et cascade de Seythenex				museum				
+way	679545194	45.7513210	6.3035235	Aux mangeurs de farine				bakery	727	74210	Route d'Albertville	
+way	958522013	45.7451274	6.2882291	Parc des Pins				park				
+way	1199961699	45.7212045	6.3126158	La Recorbaz				hotel	882		Route des Combes	
+way	1229715302	45.7514731	6.2811812	Le Petit Mazot				bakery	787	74210	Route d'Annecy	
+relation	106450			Fessy	8	74890	74126					
+way	316733667	46.2756929	6.4114371	Musée d'art et de folklore régional				museum	35	74890	Rue de l'Église	
+relation	106935			Féternes	8	74500	74127					
+way	69535546	46.3532829	6.5430193	Maison forte de Compey-Lucinge				museum	16	74500	Route de la Grotte aux Fées	
+relation	108510			Fillinges	8	74250	74128					
+node	8517730042	46.1591276	6.3434498	Ciné Fill'				cinema	875	74250	Route du Chef-Lieu	
+way	63566359	46.1628716	6.3534178	La Maison des Pains				bakery	30	74250	Route de la Vallée Verte	
+way	64104652	46.1632202	6.3548263	Callendrier				bakery	146	74250	Route de la Vallée Verte	
+way	64937285	46.1748506	6.3556377	La Maisonnée				hotel				
+way	706725044	46.1615744	6.3460696	Parc de la Sapinière				park				
+way	915022337	46.1618209	6.3525932	Auberge du Petit Savoyard				nightclub	20	74250	Route du Chef-Lieu	
+way	993930666	46.1505928	6.3212871	Campanile				hotel	279	74250	Route des Marais	
+way	1244220781	46.1501648	6.3247604	Maison Janin				bakery	205	74250	Route de Serry	
+relation	104008			Franclens	8	74910	74130					
+node	7734364251	46.0446505	5.8280909	Salle des fêtes				cinema				
+relation	104210			Frangy	8	74270	74131					
+node	1014366991	46.0188391	5.9279377	La Frangypane				bakery		74270		
+way	176393682	46.0171920	5.9215640	Musée de la Vache et des Alpages				museum				
+way	945458173	46.0219316	5.9378861	Plateau de la Sainte				park				
+relation	104932			Gaillard	8	74240	74133					
+node	7058575775	46.1919127	6.2100729	La Panière				bakery	124	74240	Rue de Genève	
+node	8483104156	46.1916520	6.2094892	Place du Marché				market				
+way	172397708	46.1840605	6.2215856	Hôtel Mercure				hotel	9		Rue des Jardins	
+way	205285060	46.1840345	6.2199444	Première classe				hotel	5		Rue des Jardins	
+way	205408533	46.1794930	6.2148215	Hôtel Porte de Genève				hotel	4		Rue René Cassin	
+way	206924107	46.1840666	6.2099164	Place de la Liberté				park				
+way	207376079	46.1891506	6.2082043	Parc du Petit Vallard				park				
+way	891371334	46.1869868	6.2077669	Square des hutins				park	46	74240	Rue de la Libération	
+relation	109476			Les Gets	8	74260	74134					
+node	1216365859	46.1599150	6.6709926	Loc'Hotel Alpen'sports				hotel				
+node	1216366140	46.1600402	6.6722228	Le Fournil du Mitron				bakery	188		Rue du Vieux Village	
+node	1217787473	46.1603045	6.6712158	La Troïka				bakery	91	74260	Rue du Centre	
+node	1217788010	46.1556360	6.6653190	L'Epi Gêtois				bakery				
+node	1217789787	46.1587304	6.6688008	La Montagne de Pain				bakery	350		Rue du Centre	
+node	6860585783	46.1623216	6.6676418	Les Crettets				hotel				
+node	10313833423	46.1448969	6.6506426	Le Grand Chamois				hotel				
+node	10313833424	46.1446221	6.6497413	Le Petit Chamois				hotel				
+node	11234703716	46.1557742	6.6651301	Marché traditionnel				market				Place du Marché
+node	11234704670	46.1581810	6.6682313	Igloo Chalet Club				nightclub	426	74260	Rue du Centre	
+node	11251648405	46.1538342	6.6670154	Le Labrador				hotel				
+node	11375952464	46.1481962	6.6549022	La Fruitière des Perrières				hotel				
+node	12128120765	46.1551946	6.6681897	Crychar				hotel				
+node	13367954968	46.1492677	6.6558707	Le Chinfrey				hotel				
+way	204960205	46.1582774	6.6696224	Bellevue				hotel	125		Route du Front de Neige	
+way	218149066	46.1557932	6.6645758	Chamois d'Or				hotel	826	74260	Rue du Centre	
+way	218149103	46.1576604	6.6671178	Chalet-Hôtel Régina				hotel	534		Rue du Centre	
+way	218149167	46.1566846	6.6675110	La Marmotte				hotel				
+way	218149249	46.1489600	6.6648225	La Grande Lanière				hotel	997		Route de la Turche	
+way	218150956	46.1608794	6.6727893	Musée de la musique mécanique				museum	294	74260	Rue du Vieux Village	
+way	218151419	46.1549950	6.6672740	Hôtel Alpina				hotel	55		Impasse de la Grange Neuve	
+way	218152301	46.1584665	6.6662070	Centre de Vacances Chalet Yaka				hotel	175		Rue de la Forge	
+way	218152576	46.1562036	6.6673761	Christiania				hotel	407		Route du Front de Neige	
+way	218153037	46.1565150	6.6664660	Le Club				cinema	683		Rue du Centre	
+way	218153071	46.1463620	6.6441195	Le vert Grillon				hotel	423	74260	Chemin de la Combe	
+way	218153273	46.1563691	6.6560941	Les Plantagenêts				hotel	1456	74260	Route du Bouchet	
+way	290646407	46.1505999	6.6428334	La Grange au Frêne				hotel	694	74260	Route des Platons	
+way	321831955	46.1551749	6.6675420	Panoramic				hotel	91		Impasse de la Grange Neuve	
+way	1149134160	46.1247658	6.6625776	Zone de protection du biotope du plateau de Loëx				nature_reserve				
+way	1422098961	46.1568518	6.6807023	Les Gets-Morzine				ski_resort				
+relation	103886			Giez	8	74210	74135					
+way	207694649	45.7542862	6.2467940	Résidence Le Birdie				hotel				
+way	233020287	45.7513485	6.2462175	Château de Gy				museum				
+way	1388201449	45.7507490	6.2559724	parc de jeu de Giez				park	135	74210	Rte du Bourgeal	
+relation	75227			Le Grand-Bornand	8	74450	74136					
+node	828762484	45.9432145	6.4357041	Hôtel Vermont				hotel		74450	Pont de Suize	
+node	1406903344	45.9733919	6.4541896	Le Charmieux				cinema				
+node	2130986825	45.9422476	6.4268915	Pâtisserie Boulangerie Maison Bétemps				bakery	40	74450	Route du Chinaillon	
+node	2725252235	45.9403369	6.4295916	Le Delta				hotel				
+node	7604571612	45.9412818	6.4303306	Les Rhodos				cinema	243		Route du Borne	
+node	7819920316	45.9442205	6.4354771	Rookie Mountains				hotel				
+node	9382480480	45.9426457	6.4276609	Boulangerie pâtisserie Vulliet				bakery				
+node	9919300825	45.9749810	6.4578654	Le petit marquis				bakery	7243		Route du Chinaillon	
+node	12069482069	45.9428556	6.4289066	Du Grain à la Bouteille Vigneron Caviste Restaurant				wine_shop	73	74450	Route de la Vallée du Bouchet	
+node	13521489749	45.9426457	6.4284486	Best Western Chalet Les Saytels				hotel	33	74450	Route de la Vallée du Bouchet	
+way	127033577	45.9745865	6.4568470	L'Alpage				hotel				
+way	127033743	45.9743845	6.4573685	Crémallière				hotel				
+way	127034298	45.9755575	6.4588525	Cortina				hotel				
+way	127038687	45.9747650	6.4546955	Le Village de Lessy				hotel				
+way	267331213	45.9396644	6.4275174	l'Escale				hotel	33	74450	Chemin du Plein Air	
+way	292325491	45.9403939	6.4424591	Le Clos Du Pin				hotel				
+way	601132346	45.9597585	6.4802086	Le Grand Bornand				ski_resort				
+way	714739727	45.9351714	6.4852066	Les Fermes de Pierre et Anna				hotel				
+relation	75187			Groisy	8	74570	74137					
+node	2074213887	46.0101470	6.1728111	La mie d’ici				bakery	286	74570	Rue de Boisy	
+node	2074213997	46.0116900	6.1764422	La Boulangerie des Cimes				bakery	35	74570	Rue de la Gare	
+node	2411468693	46.0088958	6.1715369	Château de Groisy				museum				
+node	6583255486	46.0024013	6.1908983	Camping Moulin Dollay				hotel			Route du Moulin Dollay	
+relation	74460			Gruffy	8	74540	74138					
+node	11118921361	45.7867552	6.0541816	Aux Sources du Pain				bakery				
+way	230382241	45.7916762	6.0569915	Musée de la Nature				museum				
+way	854199600	45.7887865	6.0556466	Parc Parent				park				
+way	1308764398	45.7918645	6.1006488	Aire de bivouac				hotel				
+relation	108395			Habère-Lullin	8	74420	74139					
+way	315779069	46.2347531	6.4555548	Aux Touristes				hotel	1259		Route Valla Verda	
+way	1215709582	46.2356932	6.4539647	Parc de la Mairie				park				
+way	1414410204	46.2353111	6.4527462	Square Général André Devigny				park				
+relation	108360			Habère-Poche	8	74420	74140					
+node	3765237140	46.2502644	6.4726635	Le Fournil d'Henri				bakery	180	74420	Route du Col	
+way	899446398	46.2657476	6.4646665	Les Cîmes du Léman				hotel	216	74420	Chemin de Sous Chez Ducrot	
+relation	75704			Hauteville-sur-Fier	8	74150	74141					
+node	4279658390	45.9046057	5.9589943	Autrucheland				hotel				
+node	9986325249	45.9036338	5.9748144	FIER ET CROUSTILLANT				bakery	23	74150	Route de Vaulx	
+relation	80993			Héry-sur-Alby	8	74540	74142					
+way	1007115784	45.7970792	6.0137978	Place de la mairie				park				
+way	1007115785	45.7969429	6.0133000	Place du Village				park				
+relation	104826			Les Houches	8	74310	74143					
+node	9525402299	45.8900192	6.7890098	Éric Jacquier				bakery	94	74310	Route des Trabets	
+node	9527735194	45.8903074	6.7980973	Éric Jacquier				bakery				
+node	9527735195	45.8900826	6.7980152	Musée Montagnard				museum				
+node	9868777737	45.8947388	6.7825285	Éric Jacquier				bakery				
+node	11122650705	45.8939649	6.8185681	Chibon				bakery				
+node	11446852673	45.8896715	6.7982108	Cinébus				cinema	47		Impasse du Nant-Fresnay	
+node	13075825517	45.8959890	6.8057480	Le Saint-Antoine				hotel				
+relation	1023767	45.9301231	6.8030567	Réserve naturelle de Carlaveyron				nature_reserve				
+way	88948799	45.8939880	6.8009148	Hôtel Chris-Tal				hotel	242		Avenue des Alpages	
+way	89635199	45.8949073	6.8038654	Hôtel du Bois				hotel				
+way	89765887	45.8891122	6.7918269	ibis Styles Les Houches Chamonix				hotel	333			
+way	89902398	45.8927815	6.7854707	Grand Balcon				hotel	444		Rue de Bellevue	
+way	90284708	45.8981714	6.8003543	Les Campanules				hotel				
+way	90540919	45.9026904	6.8018038	Statue du Christ-Roi				museum				
+way	90540962	45.8974026	6.8152537	RockyPop				hotel	1476	74310	Avenue des Alpages	
+way	290500953	45.8853282	6.8025058	Tremplin				stadium				
+way	642233789	45.8913577	6.8022125	Le Tourchet (Chamonix)				ski_resort				
+way	830315980	45.9288516	6.7693122	Camping de la Plaine Saint Jean				hotel				
+way	1204112132	45.8962899	6.7818364	Base de loisir des Chavants				park				
+way	1421522308	45.8912352	6.7875607	Camping Bellevue				hotel				
+relation	92625			Jonzier-Épagny	8	74520	74144					
+node	2440580593	46.0702899	5.9899855	Le Fournil Jonzierois				bakery	285	74520	Route de Novery	
+relation	106891			Larringes	8	74500	74146					
+way	1116007213	46.3743493	6.5743415	Château de Larringes				museum	60	74500	Chemin de Pugny	
+relation	102568			Lathuile	8	74210	74147					
+node	2450814726	45.8001974	6.2060915	Camping La Ferme				hotel	1170	74210	Route de Chaparon	
+way	136363143	45.7952053	6.2042766	l'Idéal				hotel	715	74210	Route de Chaparon	
+way	366315736	45.7999922	6.2030677	Les Fontaines				hotel	1295	74210	Route de Chaparon	
+way	830321168	45.7812533	6.2040560	Lo Velâjo				hotel	70	74210	Route du Bout du Lac	
+way	832194461	45.7899959	6.2136551	Camping Le Petit Lac				hotel				
+way	1308752482	45.7934455	6.2076689	Les Jardins du Taillefer				hotel				
+relation	103213			Leschaux	8	74320	74148					
+way	233246387	45.7552311	6.1167774	Gîte nature La Biolette				hotel				
+way	1308764394	45.7816705	6.0951768	Aire de bivouac				hotel				
+way	1308764395	45.7937042	6.1090833	Aire de bivouac				hotel				
+way	1308764396	45.7930516	6.1086799	Aire de bivouac				hotel				
+way	1308764397	45.7917151	6.1010470	Aire de bivouac				hotel				
+relation	106269			Loisin	8	74140	74150					
+node	10002807139	46.2899298	6.3089692	L'epi d'or du Chablais				bakery				
+relation	74546			Lovagny	8	74330	74152					
+node	1431045808	45.9034000	6.0318972	Fier et Croustillant				bakery				
+node	1674494758	45.8956404	6.0381684	Gorges du Fier				museum		74330	Route des Gorges du Fier	
+node	7049144505	45.8988203	6.0391237	Musée Léon Marès				museum		74330	Rue du Château	
+way	754554885	45.8983924	6.0384677	Château de Montrottier				museum	60	74330	Allée du Château	
+relation	105043			Lucinges	8	74380	74153					
+node	1775075746	46.1905424	6.3186704	Les délices de Jeanne et Matéo				bakery	81	74380	Place de l'Église	
+way	64047762	46.1912980	6.3190706	Le Manoir des Livres				museum	91	74380	Chemin du Château	
+way	83797250	46.1919413	6.3284700	Le Bonheur dans le Pré				hotel	2011	74380	Route de Bellevue	
+way	865773164	46.1901639	6.3201280	Maison d'écrivain Michel Butor				museum	216	74380	Place de l'Église	
+relation	105205			Lugrin	8	74500	74154					
+node	7962489872	46.4007742	6.6557072	Le Temple du Fromage				museum		74500	Avenue du Stade	
+node	11107553979	46.4026380	6.6646635	Au coin gourmand de BS				bakery				
+way	66850182	46.4001445	6.6591742	Maison forte de Chatillon				museum		74500	Chemin du Château	
+way	66851030	46.4056279	6.6488050	Château de Blonay				museum	38	74500	Route Nationale	
+way	66851502	46.4036067	6.6479743	Maison forte d'Allaman				museum	34	74500	Route de Crétal	
+way	232703631	46.4003129	6.6458226	Vielle Église				hotel				
+way	617440209	46.4046855	6.6677857	Parc de la Gryère				park				
+way	979503139	46.4071314	6.6821399	Pont Rouge				beach				
+way	1020872012	46.3991922	6.6641017	Les Myosotis				hotel				
+way	1020872026	46.4018107	6.6764339	Rys				hotel				
+way	1020872064	46.4080362	6.6994949	Plage des Chauffours				beach				
+relation	108357			Lullin	8	74470	74155					
+node	2327275222	46.2840027	6.5224135	Hôtel de la Poste				hotel				
+node	4422605072	46.2834280	6.5229053	Hôtel de l'Union				hotel				
+node	4877273767	46.2836708	6.5228835	Le Fournil Lullinois				bakery				
+way	1227316991	46.2874566	6.5084607	Grange des Bois				ski_resort				
+relation	106446			Lully	8	74890	74156					
+node	1816637621	46.2857619	6.4178445	Le Cardinalin				hotel				
+way	224809036	46.2882366	6.4067201	Château de Buffavent				museum	630		Route de Buffavens	
+way	577823312	46.2909920	6.4266506	Château de la Rochette				museum		74890	Route de Thonon	
+relation	106676			Lyaud	8	74200	74157					
+way	1205246050	46.3372653	6.5220857	Champ Dunant				park				
+relation	105361			Machilly	8	74140	74158					
+node	7734607656	46.2527765	6.3314965	Salle d’animation rurale				cinema				
+node	9225269756	46.2519091	6.3317341	Boulangerie Patisserie F. Bourguignon				bakery	320	74140	Route des Voirons	
+relation	75334			Magland	8	74300	74159					
+node	2039054197	46.0207083	6.6209174	Délices de l'Arve				bakery	1046	74300	Rue Nationale	
+node	2039075542	46.0194195	6.6220922	Au Vieux Pétrin				bakery	1223	74300	Rue Nationale	
+node	13068106896	46.0384395	6.6110315	Ma... Mie				bakery				
+way	712273534	46.0051654	6.6901684	Altaïr				hotel				
+relation	13766276	46.0006731	6.6991340	Flaine				ski_resort				
+relation	75304			Manigod	8	74230	74160					
+node	11711316362	45.8615911	6.3687102	La Manigodine				bakery	28		Route de Thônes	
+node	13648577506	45.8782451	6.4036380	Centre La Ruche La Salle				hotel	70	74230	Chemin de Beauregard	
+way	164909286	45.8777919	6.4059774	Hôtel Les Rosières				hotel				
+way	1285349906	45.8764130	6.4042088	Hameau de l'Ours				hotel				
+relation	74380			Marcellaz-Albanais	8	74150	74161					
+node	14019454879	45.8731630	6.0004671	Boulangerie de L'Albanais				bakery	36	74150	Place de l'Albanais	
+way	87048239	45.8614677	6.0134586	Musée français de la Fausse Monnaie				museum	1355	74150	Route de Chapeiry	
+relation	109777			Marcellaz	8	74250	74162					
+way	104964441	46.1441258	6.3561153	Boulangerie de l'Aurore				bakery				
+way	756948624	46.1446799	6.3560929	La Grenette				park				
+relation	105974			Margencel	8	74200	74163					
+way	589706442	46.3304413	6.4204828	Jardin des Evouettes				park	51		Route du Crêt du Coude	
+way	1394377041	46.3361116	6.4322434	Jardin du souvenir				park				
+relation	75357			Marignier	8	74970	74164					
+node	7734625383	46.0918606	6.5002517	La Bobine				cinema				
+node	10753603265	46.0916161	6.5073064	Boulangerie Delcourt				bakery	15	74970	Avenue de Chatillon	
+way	1389340931	46.0890197	6.5069592	Square de Nus				park				
+relation	74383			Marigny-Saint-Marcel	8	74150	74165					
+node	11267648531	45.8290899	5.9964685	Maison forte de Vons				museum				
+node	13730361727	45.8291619	5.9852315	Logis Hôtel Blanc				hotel	90		Avenue de Sindeldorf	
+relation	106717			Marin	8	74200	74166					
+node	12474300701	46.3765518	6.5282592	Craquant Croustillant				bakery	133	74200	Chemin des Écoles	
+way	67177432	46.3800411	6.5122879	Château de La Chapelle-Marin				museum	2750	74200	Chemin du Vieux Crêt	
+way	67178904	46.3820190	6.5088878	hotelF1				hotel				
+relation	5815712			Val de Chaise	8	74210	74167					
+node	9537462044	45.7608505	6.3353219	Flashback				nightclub				
+way	106372010	45.7622219	6.3362334	Chevallier				bakery	19		Route du Pont d'Ombre	
+way	110894082	45.7616017	6.3379775	Champ Tillet				hotel				
+way	948027424	45.7605925	6.3439778	Base De Loisirs				park				
+relation	104260			Marlioz	8	74270	74168					
+node	1448523501	46.0110662	5.9958194	Château de Sallenôves				museum				
+node	1448523503	46.0338999	6.0054861	Château de Marlioz				museum				
+relation	75356			Marnaz	8	74460	74169					
+node	1872355070	46.0606629	6.5295118	La belle époque				bakery	62A	74460	Avenue du Mont Blanc	
+relation	106072			Massongy	8	74140	74171					
+way	853997938	46.3300533	6.3261145	Le Nant des Mules				hotel	2	74140	Chemin du Nant des Mules	
+relation	105733			Maxilly-sur-Léman	8	74500	74172					
+way	66964635	46.4014285	6.6345308	Château de Maxilly				museum			Route de la Grandvin	
+way	673113663	46.3980240	6.6381707	Arboretum de Maxilly				park				
+relation	75312			Megève	8	74120	74173					
+node	1775791179	45.8574831	6.6188963	Au Coeur de Megeve				hotel	44	74120	Rue Charles Feige	
+node	4187402395	45.8580144	6.6219828	Chalet D'Antoine				hotel	187		Route Edmond de Rothschild	
+node	5550839921	45.8566067	6.6164241	Le montagnard				bakery		74120		
+node	6646143057	45.8620007	6.6260524	Le Chalet Zannier				hotel	367	74120	Route du Crêt	
+node	7230329676	45.8549868	6.6150888	Le Panoramic				cinema	90		Rue du Crêt du Midi	
+node	7838230124	45.8573894	6.6190624	Ladurée				bakery				
+node	8245061465	45.8302790	6.5970270	Flocon de sel				hotel	1775		Route du Leutaz	
+node	8861250405	45.8585595	6.6205234	Grand hôtel Soleil d'or				hotel	255		Rue Charles Feige	
+node	9202417327	45.8619589	6.6185698	Aux délices de Megève				bakery	290	74120	Route du Palais des Sports	
+node	9888010634	45.8581862	6.6177967	Lodge Park				hotel	100	74120	Rue d'Arly	
+node	11559200469	45.8560029	6.6107972	Les Fermes de Marie				hotel	163	74120	Chemin de Riante Colline	
+node	13031996467	45.8598495	6.6194782	Novotel Megève Mont Blanc				hotel				
+node	13158156008	45.8571034	6.6186529	Cœur de Megève				hotel				
+node	13158156015	45.8573189	6.6177959	Les 5 Rues				nightclub				
+node	13544018127	45.8552354	6.6171185	Hôtel Saint-Georges				hotel				
+node	13977375901	45.8535269	6.6152541	Au Coin du Feu				hotel	252	74120	Route de Rochebrune	
+way	23047924	45.8557838	6.6166478	Square Baronne de Rothschild				park				
+way	68156523	45.8564760	6.6171622	Hôtel Mont-Blanc Megève				hotel				
+way	68162911	45.8592424	6.6171403	La Grange d’Arly				hotel	10		Rue des Allobroges	
+way	345326770	45.8227751	6.6494240	Altiport de Megève				airport				
+way	599426637	45.8466580	6.6577903	Megève/Saint-Gervais				ski_resort				
+relation	17261841	45.8358080	6.6273765	Evasion Mont Blanc				ski_resort				
+way	913575074	45.8528734	6.6006726	Alpaga - Hôtel & Chalets 5 étoiles - Megève				hotel	66	74120	Allée des Marmousets	
+way	1008910024	45.8473943	6.6423575	Four Seasons Hotel Megève				hotel				
+relation	105175			Meillerie	8	74500	74175					
+node	4928303974	46.4050412	6.7226638	Pierre à Jean-Jacques Rousseau				museum				
+relation	102507			Menthon-Saint-Bernard	8	74290	74176					
+node	2872591141	45.8595450	6.1962587	Tweedle Tea				bakery				
+node	4200885046	45.8615961	6.1879678	Hôtel Beau Séjour				hotel	161	74290	Allée des Tennis	
+node	7737030507	45.8611568	6.1993810	Centre d'Animation de Menthon				cinema				
+node	9562250549	45.8597222	6.1962958	Le Fournil de mon Père				bakery				
+relation	174256	45.8639677	6.2035174	Château de Menthon-Saint-Bernard				museum		74290	Allée du Château	
+way	62966685	45.8544014	6.1889676	Palace de Menthon				hotel	665	74290	Route des Bains	
+way	420107672	45.8636877	6.1865971	Plage Municipale				park				
+way	442885351	45.8632097	6.1978118	Camping Le Clos Don Jean				hotel	435	74290	Route du Clos Don Jean	
+way	1038210929	45.8585092	6.1966428	Square des Poilus				park				
+way	1337359445	45.8556458	6.1890598	Square de la Muraz				park				
+way	1346888933	45.8560207	6.1929270	Square des Bains				park				
+relation	75198			Menthonnex-en-Bornes	8	74350	74177					
+node	7549990266	46.0530873	6.1720016	Le Fournil de Menthonay				bakery	48	74350	Place de la Mairie	
+relation	104270			Mésigny	8	74330	74179					
+node	13026724359	45.9857922	6.0163098	La palette gourmande				bakery				
+relation	106022			Messery	8	74140	74180					
+node	1379346571	46.3509070	6.2936103	L'épi d'or du Chablais				bakery	2		Rue du Veret	
+node	13442489156	46.3502740	6.2916322	Petits Pains et Gourmandises				bakery	25		Rue du Burg	
+way	782560621	46.3495943	6.2930809	Parc de l'École primaire de Messery				park				
+way	830330006	46.3426006	6.2855918	Camping Relais du Léman				hotel	67		Route des Repingons	
+relation	109381			Mieussy	8	74440	74183					
+node	3129299236	46.1338428	6.5209987	Boulangerie de Mieussy				bakery	447		Route de la Montagne	
+node	5584032521	46.1324144	6.5274332	Croq'Alp				museum	2	74440	Route de l'Étroit Denté	
+node	13376571766	46.1346113	6.5232858	Accueil Savoyard				hotel	42	74440	Montée des Soeurs	
+way	225166647	46.1607389	6.5518554	Les Roches 1500				hotel	2	74440	Route du Col de la Ramaz	
+way	1115969368	46.1388110	6.5254995	Château de Barbey				museum	215	74440	Route de Cloiset	
+relation	92644			Minzier	8	74270	74184					
+node	1450051568	46.0581350	5.9833200	Château de Novéry				museum				
+relation	102856			Monnetier-Mornex	8	74560	74185					
+node	12118027427	46.1542509	6.1935874	Le Salève secret				museum				
+way	182509186	46.1633680	6.2303345	Villa Emmanuel Oeuvre Evangélique et Missionnaire				hotel	115		Chemin de Saint-Georges	
+way	182509368	46.1638194	6.2026301	Château de l'Ermitage				museum				
+way	182509712	46.1522970	6.2237925	Les Petits Loups				bakery	158	74560	Chemin du Pont du Loup	
+relation	99658			Montagny-les-Lanches	8	74600	74186					
+way	689971247	45.8619529	6.0524985	Camping de Vidôme				hotel				
+way	1427925451	45.8623495	6.0418817	Pré Ombragé				hotel				
+relation	104964			Montriond	8	74110	74188					
+way	316597917	46.2095435	6.7209935	Hôtel Du Lac				hotel	2656	74110	Route du Lac	
+way	327738014	46.2106115	6.7361062	Le Bout du Lac				hotel	3896	74110	Route du Lac	
+way	329420303	46.1977402	6.6897278	Camping le Pré				hotel	281		Route du Pré	
+way	1285370190	46.2110176	6.7441162	Centre Vacances Jean Bosco				hotel	685	74110	Chemin des Albertans	
+relation	107811			Mont-Saxonnex	8	74130	74189					
+node	4317931188	46.0496830	6.4615465	Cascade du Dard				museum				
+way	1227322623	46.0374701	6.4974444	Mont Saxonnex				ski_resort				
+relation	104892			Morillon	8	74440	74190					
+node	1668759880	46.0850800	6.6723878	Vacancéoles Grand Massif				hotel				
+node	1846970092	46.0838194	6.6754898	Tiffanie				bakery				
+node	2338407437	46.0834615	6.6769977	Le Morillon Hôtels-Chalets de Tradition				hotel				
+node	11240692572	46.0835669	6.6763213	Marché au village				market				
+node	12145895589	46.0873535	6.6785719	Espace exposition du sentier du bord du Giffre				park	499	74440	Route du Lac Bleu	
+relation	104928			Morzine	8	74110	74191					
+node	577358956	46.1922568	6.7756059	Les Fontaines Blanches				hotel				
+node	672810312	46.1794220	6.7064562	Rex				cinema	170	74110	Rue du Bourg	
+node	2501815561	46.1913555	6.7769106	Cinema Les Portes du Soleil				cinema	7	74110	Place Centrale	
+node	3096840128	46.1500078	6.7643566	Les Mines d'Or				hotel	7145		Route de la Manche	
+node	4009104351	46.1921837	6.7758251	Le Fournil de Cannelle				bakery	85	74110	Promenade du Festival	
+node	4359424989	46.1892726	6.6908202	Chalet Timelis				hotel				
+node	6032004685	46.1822708	6.7028476	La Bombonière				bakery	129	74110	Route de la Plagne	
+node	6033657487	46.1807825	6.7025268	Opéra				nightclub				
+node	6354838618	46.1776915	6.7080834	Auberge Duplex				hotel	461	74110	Chemin de la Coutettaz	
+node	6504233710	46.1802936	6.7041089	La Bergerie				hotel	103	74110	Route du Téléphérique	
+node	6504262718	46.1810319	6.7034801	Les Airelles				hotel	25	74110	Taille de Mas du Pleney	
+node	6512600235	46.1860536	6.6977694	Névé				hotel	702		Route de la Plagne	
+node	6637150424	46.1919804	6.7712089	Maison Tavernier				bakery		74110	Rue du Douchka	
+node	8861527501	46.1923397	6.7726952	Hôtel MiL8				hotel	241		Rue des Traîneaux	
+node	9937400047	46.1803097	6.7068058	Marché de Morzine				market				
+node	9942120602	46.1800605	6.7024645	L'Équipe				hotel	733	74110	Avenue de Joux Plane	
+node	9942134312	46.1802299	6.7016567	Le Tremplin				hotel	166	74110	Taille de Mas du Pleney	
+node	9942491712	46.1839449	6.6986335	Fleur des Neiges				hotel	227	74110	Taille de Mas de Nant-Crue	
+node	9942776269	46.1811853	6.7041884	Le Samoyède				hotel	9	74110	Place de Baraty	
+node	9943290883	46.1831250	6.6995610	Les Bruyères				hotel		74110		
+node	9946843968	46.1796926	6.7032104	La Cendrée				hotel	667	74110	Avenue de Joux Plane	
+node	9948802469	46.1816635	6.7040668	Delices Folie’s				bakery				
+node	10028325080	46.1805162	6.7055973	La Cave à Maxit				wine_shop				
+node	10028369048	46.1790872	6.7076501	Les Épis du Roc				bakery				
+node	10028369052	46.1792099	6.7071841	Chez Céline				bakery				
+node	12144141764	46.1813615	6.7050924	Winenot				wine_shop	14		Chemin de la Vieille Plagne	
+way	45424557	46.1919302	6.7788674	Résidence Antares				hotel	397		Montée du Sirius	
+way	45424956	46.1879148	6.7761138	Résidence Sépia				hotel	273		Promenade du Pas du Lac	
+way	45425401	46.1911867	6.7710725	Kouria				hotel	180		Rue du Douchka	
+way	45425538	46.1914807	6.7702871	Saskia				hotel			Rue du Douchka	
+way	45425814	46.1924475	6.7735513	Épicéa				hotel				
+way	208571552	46.1902333	6.7523323	Résidence du Téléphérique				hotel	2819		Route des Ardoisières	
+way	225313156	46.1833865	6.7002805	Bonne-Valette				hotel	165		Taille de Mas des Champs de la Plagne	
+way	225313196	46.1788185	6.7068755	Le Chablais				hotel	315		Chemin de la Coutettaz	
+way	225313205	46.1889795	6.7465295	Les Lans				hotel	2394		Route des Ardoisières	
+way	225313268	46.1950620	6.6850925	Boulangerie Tavernier et Fils				bakery				
+way	225313428	46.1773554	6.7060005	La Clef des Champs				hotel	40		Avenue de Joux Plane	
+way	225313441	46.1918815	6.7774690	Belambra Clubs				hotel	223		Route des Crozats	
+way	225313478	46.1838121	6.6996782	Alpen Roc				hotel	140	74110	Taille de Mas des Champs de la Plagne	
+way	225313483	46.1841210	6.6950340	La Renardière				hotel	741	74110	Route de la Combe à Zore	
+way	225313485	46.1829885	6.6971455	Le Concorde				hotel	524	74110	Route de la Combe à Zore	
+way	225313491	46.1955375	6.6862364	Hôtel Les Fleurs				hotel	80	74110	Chemin du Pied de la Plagne	
+way	225313495	46.1786180	6.7116365	Philibert				hotel	494	74110	Route des Putheys	
+way	225313535	46.1752965	6.7072545	La Chaumière				hotel	68	74110	Taille de Mas des Nants	
+way	225313540	46.1900562	6.7776916	Adagio				hotel				
+way	225313563	46.1893935	6.7513995	Au coin du feu				hotel	2740	74110	Route des Ardoisières	
+way	225313564	46.1907679	6.7782010	Snow				hotel				
+way	225313570	46.1900483	6.7784961	Allegro				hotel				
+way	225313604	46.1763888	6.7095641	Le Soly				hotel	234	74110	Route de la Manche	
+way	225313623	46.1772941	6.7075258	Le Sporting				hotel	34		Route des Nants	
+way	225313645	46.1896948	6.7781186	Andante				hotel	79		Place des Ruches	
+way	225313654	46.1892485	6.7764895	Les Dromonts				hotel	40	74110	Place des Dromonts	
+way	225313659	46.1794185	6.7025145	Champs Fleuris				hotel	247		Route du Téléphérique	
+way	225313688	46.1690795	6.6929445	Le Viking				hotel				
+way	225313700	46.1816630	6.7093510	Les Cotes				hotel	265	74110	Chemin de la Salle	
+way	225313706	46.1778738	6.7069610	Village Club du Soleil				hotel	314	74110	Avenue de Joux Plane	
+way	225313710	46.1818765	6.7013746	Village Club Miléade Morzine				hotel	103	74110	Taille de Mas du Grand Hôtel	
+way	225317687	46.1823510	6.6998195	Bel'Alpe				hotel				
+way	225317927	46.1797510	6.7096753	Hideout Hostel				hotel	60	74110	Route des Udrezants	
+way	225317969	46.1844076	6.7060335	L'Oiseau Bleu				hotel	38	74110	Chemin du Mas Metout	
+way	225318085	46.1776485	6.7102475	Le petit Dru				hotel	289	74110	Route des Putheys	
+way	225318134	46.1802485	6.7101475	Le Grand Tétras				hotel	25	74110	Sentier de la Salle	
+way	225318412	46.1895270	6.7519740	La Kinkerne				hotel	2786	74110	Route des Ardoisières	
+way	225318709	46.1818740	6.7000455	Igloo				hotel	270	74110	Route de la Combe à Zore	
+way	225318753	46.1870395	6.6948420	Le Crêt				hotel	905	74110	Route de la Plagne	
+way	727325953	46.1897199	6.7543574	Les Prodains				hotel	2968	74110	Route des Ardoisières	
+way	727325954	46.1900500	6.7540680	Neige et Roc				hotel	2953	74110	Route des Ardoisières	
+way	996991945	46.1837900	6.7075725	Le Dahu				hotel	293	74110	Chemin du Mas Metout	
+way	1103532727	46.1855829	6.7051771	Alpina				hotel	672	74110	Route des Bois Venants	
+relation	20949263	46.1897144	6.7589350	Avoriaz				ski_resort				
+relation	86104			La Muraz	8	74560	74193					
+node	1537894379	46.1232879	6.2056643	Au Crist'Abel				bakery				
+relation	104306			Musièges	8	74270	74195					
+way	437690002	46.0169900	5.9421795	Le Celestin				hotel				
+relation	104896			Nancy-sur-Cluses	8	74300	74196					
+way	1227322319	46.0280111	6.5779058	Romme				ski_resort				
+relation	109764			Nangy	8	74380	74197					
+node	11565483465	46.1543629	6.3037652	Maison Janin				bakery	151	74380	Route d'Annemasse	
+way	1396463134	46.1394815	6.3162752	Ibis Budget				hotel	168	74380	Route d'Annecy	
+way	1451311136	46.1395516	6.3162002	Ibis Budget				hotel				
+relation	103228			Nâves-Parmelan	8	74370	74198					
+node	7737851552	45.9347574	6.1884423	Salle polyvalente				cinema				
+relation	106001			Nernier	8	74140	74199					
+way	197271687	46.3662525	6.3056885	Château de Nernier				museum	121		Route de la Croix de Marcille	
+relation	105736			Neuvecelle	8	74500	74200					
+way	66969883	46.3931679	6.5965298	La Verniaz				hotel	1404	74500	Avenue du Léman	
+way	66969887	46.3978870	6.5969694	Côté Lac				hotel	543		Avenue d'Évian	
+way	66970845	46.3944587	6.5959839	Ermitage				hotel	1230	74500	Avenue du Léman	
+way	66971174	46.4030889	6.6160706	L'Hostellerie du Lac				hotel	158		Rue du Lac	
+way	66971450	46.3970390	6.5987748	Château de Neuvecelle				museum	900			
+way	207885529	46.3935922	6.6023993	Parc Clair Matin				park				
+way	735000100	46.3947703	6.5929387	La Grange au Lac				music_venue	37	74500	Avenue des Mélèzes	
+way	854429641	46.3923978	6.5962548	La Verniaz (Chambres 50-78)				hotel				
+way	1163651939	46.3944647	6.5934710	La Source Vive				music_venue	37	74500	Avenue des Mélèzes	
+relation	79714			Neydens	8	74160	74201					
+node	9536440187	46.1185157	6.1106507	Pain Grange				bakery			723 Route de la Forge - 74160 NEYDENS	
+way	79745921	46.1224189	6.0956111	Ibis Styles				hotel	500	74160	Route des Envignes	
+way	951783087	46.1182351	6.1051227	Domaine de la Colombière				hotel	166	74160	Chemin Neuf	
+relation	105108			Novel	8	74500	74203					
+node	10995788103	46.3698884	6.7890381	Les Chemins du Léman				hotel	2007	74500	Route des Poses	
+relation	109235			Onnion	8	74490	74205					
+node	7731319051	46.1738954	6.4795882	Les Chavannes				cinema				
+node	7731319052	46.1739134	6.4795709	Les Chavannes				hotel				
+way	601130316	46.1808644	6.4602073	Massif des Brasses				ski_resort				
+relation	107173			Orcier	8	74550	74206					
+node	6412623546	46.3172289	6.4903396	L'Octogone				nightclub	130		Route du Lac	
+way	104661804	46.3172373	6.4904775	Le Lac à Jojo				hotel	130		Route du Lac	
+relation	75343			Passy	8	74190	74208					
+node	457922399	45.9240009	6.6539576	Mont Blanc Plage				hotel				
+node	1078605480	45.9217954	6.7133617	Le Four à bois				bakery				
+node	7742699888	45.9391513	6.7076831	La Caméra				cinema				
+node	8529230112	45.9391759	6.7066964	Le fournil du plateau				bakery	15		Place Théophile Vallet	
+node	10005211003	45.9491005	6.7425900	Aire naturelle de camping de Passy Plaine-Joux				hotel				
+node	12846415671	45.9275218	6.7196601	Boulangerie du Lac vert				bakery				
+way	78659649	45.9393958	6.7067453	Hotel Sabaudia				hotel				
+way	78662662	45.9447973	6.7163336	Sanatorium Martel de Janville				museum				
+way	78663156	45.9479289	6.7207954	Résidence Le Fontenay Mont-Blanc				hotel				
+way	78663478	45.9234147	6.6863078	Du pain et des douceurs				bakery	82	74190	Place de la Mairie	
+way	294930896	45.9541139	6.7510351	Passy - Plaine Joux				ski_resort				
+relation	1023758	45.9845538	6.7908327	Réserve naturelle de Passy				nature_reserve				
+way	468520970	45.9419071	6.7097673	Jardin des Cimes				park	447	74190	Route du Docteur Davy	
+way	676738806	45.9247603	6.6487095	Les Iles				hotel	245		Route des Lacs	
+way	907021411	45.9267165	6.6488018	Mont Blanc Village l'Ecureuil				hotel	132	74190		
+way	1443102471	45.9272677	6.7261058	Espace des Energies				park		74190	Avenue de Warens	
+relation	75383			Peillonnex	8	74250	74209					
+way	148803826	46.1310832	6.3757449	La boulange de Peillo				bakery	1058	74250	Route de Bonneville	
+relation	106645			Perrignier	8	74550	74210					
+node	11108375466	46.3037132	6.4371745	Boulangerie Favre				bakery	72	74550	Route de Thonon	
+relation	109593			Pers-Jussy	8	74930	74211					
+node	933195380	46.1089326	6.2636786	Le Petit Pers				bakery	74	74930	Chemin de Beule	
+way	314593645	46.1212044	6.2679465	Gourmandise de Pain				bakery				
+relation	8781103			Glières-Val-de-Borne	8	74130	74212					
+node	5939621164	45.9766761	6.3489933	Chez la Constance				hotel				
+node	12229321073	45.9577909	6.3880738	Boulangerie artisanale bio				bakery				
+way	107977673	45.9652820	6.3341439	Monument national à la Résistance du plateau des Glières				museum				
+way	107979109	45.9663680	6.3320132	Mémoire du Maquis				museum				
+way	638732518	46.0028797	6.3969315	Fournil de Julie				bakery	221	74130	Rue Guillaume Fichet	
+way	1144960794	45.9581965	6.3418860	Plateau des Glières				ski_resort				
+way	1586180917	46.0048658	6.3935283	Camping Les Marronniers				hotel	646		Route de l'Église	
+relation	74543			Poisy	8	74330	74213					
+node	1431081091	45.9175683	6.0833559	Chevallier				bakery				
+node	1431985951	45.9220504	6.0630739	La Panière				bakery	15	74330	Route d'Annecy	
+node	6697147517	45.9202513	6.0835747	Hôtel Ibis Budget				hotel	159	74330	Route de Closon	
+relation	75311			Praz-sur-Arly	8	74120	74215					
+node	5550839721	45.8384681	6.5725878	Le montagnard				bakery		74120		
+node	11133475905	45.8362070	6.5767873	Les Prés d'Arly				hotel	229	74120	Route des Thouvassières	
+node	12374673933	45.8322937	6.5561404	La choco				bakery				
+way	219002632	45.8359420	6.5656990	Belambra clubs				nightclub				
+way	323479908	45.8368280	6.5677628	Chantalouette				hotel				
+relation	88952			Présilly	8	74160	74216					
+way	31026811	46.0766651	6.0976570	La Maison du Salève				museum	775	74160	Route de Mikerne	
+way	685141374	46.0978298	6.0833413	Le Terroir				hotel	99		Chemin de Clairjoie	
+relation	105761			Publier	8	74500	74218					
+node	472413969	46.3969492	6.5362830	Hôtel de la Plage				hotel				
+node	1786118855	46.3931427	6.5356538	Le Fournil Du Chablais				bakery	631	74500	avenue de la rive	
+node	9909789005	46.3891782	6.5133585	Evian expérience				museum	800	74500	Rue des Vignes Rouges	
+way	65713021	46.3979925	6.5155741	Réserve naturelle du delta de la Dranse				nature_reserve				
+way	67006491	46.3918232	6.5529656	Le Manoir du Golf				hotel				
+way	67008521	46.3842939	6.5161309	Château de Blonay				museum	375	74500	Chemin des Chapelles	
+way	67008627	46.3954423	6.5651833	La toupine				theatre				
+way	67454317	46.3941434	6.5466216	Parc Maxima				park				
+way	201741846	46.4003782	6.5196524	Camping municipal Parc de la Dranse				hotel	821		Route de la Dranse	
+way	201905192	46.3938702	6.5291305	Les Huttins				hotel	350		Rue de la Plaine	
+way	423197781	46.3996363	6.5310977	Plage du miroir				beach				
+way	423199513	46.4014562	6.5268385	Plage du Mottay				beach				
+way	451604795	46.3978345	6.5671115	Jardins de l'Eau du Pré Curieux				park				
+way	474484228	46.3871951	6.5426870	Esplanade Jean Moulin				park				
+way	547418204	46.4020385	6.5232607	Parc du Port Pinard				park				
+way	787048469	46.4007014	6.5269837	Parc du Mottay				park				
+way	810565318	46.3956388	6.5529198	Établissement thermal d'Amphion-les-Bains				hotel	2121	74500	Avenue de la Rive	
+way	851895920	46.3875156	6.5201163	Les Fournils du Lac Amphion				bakery	420	74500	Rue des Vignes Rouges	
+way	871488526	46.3964015	6.5569894	Jardin votif Anna-de-Noailles				park				
+way	980497062	46.3949030	6.5392996	Marché d'Amphion				market				
+way	1026733673	46.3905905	6.5198287	Hôtel B&B				hotel	723	74500	Rue de la Dent d'Oche	
+way	1090323194	46.3873806	6.5445165	Chez Totor				nightclub	23	74500	Route du Pays de Gavot	
+way	1095116117	46.3984713	6.5325257	Parc du Miroir				park	175	74500	Rue des Tilleuls	
+way	1229012853	46.3875056	6.5430727	Le Fournil du Chablais				bakery	3	74500	Place du 8 Mai 1945	
+relation	74478			Quintal	8	74600	74219					
+node	2210479075	45.8402584	6.0841295	La Boulangerie				bakery	17	74600	Route de Viuz	
+relation	109638			Reignier-Ésery	8	74930	74220					
+node	806619790	46.1296555	6.2916806	Dolmen de la Pierre aux Fées				museum				
+node	1777035591	46.1376827	6.2704692	L'Art du Pain				bakery	109	74930	Grande Rue	
+node	5787752330	46.1360435	6.2687820	Au Pétrin des Saveurs				bakery	334	74930	Grande Rue	
+way	80547381	46.1265281	6.2663610	La Tour d'Ivoire				hotel				
+way	469721602	46.1353949	6.2701135	Parc Ancien Hôpital Local				park				
+relation	75330			Le Reposoir	8	74950	74221					
+way	1227322457	46.0084576	6.5340421	Le Reposoir				ski_resort				
+way	1274802207	45.9909255	6.5185179	Cascades de Glace du Reposoir				ski_resort				
+way	1485685609	46.0064267	6.5039335	Le Reposoir Chalet Neuf				ski_resort				
+relation	75202			La Roche-sur-Foron	8	74800	74224					
+node	4586139487	46.0658494	6.3119199	La Roche Des Pains				bakery				
+node	4586140189	46.0654908	6.3130465	Délicat Délice				bakery				
+node	4586749176	46.0659237	6.3131279	Baty Rachel				bakery				
+node	4589869880	46.0683136	6.3127749	Les Afforêts Hôtel ***				hotel	101	74800	Rue de l'Égalité	
+node	5141636136	46.0693325	6.3074153	Les délices de Tom				bakery	278	74800	Avenue de la Libération	
+node	8688087371	46.0761064	6.3053085	Patachou				bakery	30	74800	Rue de Grébelin	
+node	14293160001	46.0673081	6.3137928	Le Fournil du Loup				bakery	34	74800	Faubourg Saint-Martin	
+way	111113563	46.0666805	6.3154735	Cinéma Le Parc				cinema	60	74800	Rue du Collège	
+way	111114455	46.0759425	6.3061155	Hôtel Le Foron				hotel				
+way	111116755	46.0672785	6.3145135	Château de Saix				museum	134		Rampe du Cretet	
+way	111117420	46.0669885	6.3126385	La grenette				market				
+way	381371909	46.0611549	6.3098356	Espace Marcel Hugonnot				park				
+way	556551285	46.0582712	6.3198608	Parc de la Bénite				park				
+relation	22297889	46.0663780	6.3162141	Parc du Château de l’Echelle				park				
+way	1309126642	46.0671185	6.3154985	Château de l'Echelle				museum				
+relation	74341			Rumilly	8	74150	74225					
+node	1012526160	45.8665949	5.9429823	Boulangerie de la Grenette				bakery				
+node	4422152193	45.8570824	5.9503726	Marie Blachère				bakery	11	74150	Rue René Cassin	
+node	4751512000	45.8722860	5.9400907	Les Lumieres de la Ville				cinema				
+node	5241198108	45.8597716	5.9482436	La Paniere				bakery				
+node	5696096852	45.8638181	5.9471212	Quai des Arts				theatre				
+node	5696988147	45.8642868	5.9447632	Boulangerie Patisserie Confiserie Audiger				bakery				
+node	7056652026	45.8619761	5.9480724	Notre Histoire - Musée de Rumilly				museum				
+way	233318401	45.8625421	5.9448090	Place des Forts				park				
+way	542087371	45.8639237	5.9463473	Place d'Armes				park				
+relation	92645			Saint-Blaise	8	74350	74228					
+node	6757560541	46.0735618	6.0846126	Rey au Mount Sion				hotel	131	74350	Route d'Annecy	
+node	8208879997	46.0740147	6.0860439	La maison du Père Fouettard				museum				
+node	11350721556	46.0740737	6.0859881	Demeure du Père Noël				museum				
+relation	105047			Saint-Cergues	8	74140	74229					
+way	225020462	46.2233070	6.3127556	hotelF1				hotel	361	74140	Route des Vouards	
+way	722712121	46.2214149	6.3119124	Hôtel B&B				hotel	104	74140	Rue des Voirons	
+relation	74344			Saint-Félix	8	74540	74233					
+node	11046016142	45.8025823	5.9752144	Le Refuge Des Gourmands				bakery	261		Route d'Annecy	
+node	14022056293	45.8083990	5.9834515	Le Caveau Du Vigneron				wine_shop	1172	74540	Route d'Annecy	
+relation	103744			Saint-Ferréol	8	74210	74234					
+way	120006551	45.7595385	6.3165550	Florimont				hotel	1006		Rue du Champ Canon	
+way	435564635	45.7984488	6.3211383	Club Soleil Mont Blanc				hotel		74210	les Quevys au Sape	
+relation	104744			Saint-Gervais-les-Bains	8	74170	74236					
+node	2610836257	45.8929841	6.7088410	Pile Pont Expo				museum				
+node	2717319039	45.8921983	6.7124618	Fournil du centre				bakery				
+node	2717319040	45.8887137	6.7128083	Jérôme Lesève				bakery				
+node	3016298601	45.8920312	6.7134942	Le mazot du boulanger				bakery				
+node	3034993218	45.8546573	6.7232694	Musée d'Art Sacré				museum				
+node	3915401969	45.9062569	6.7036064	Zanin				bakery				
+node	4948213327	45.8378986	6.7591858	Aire de bivouac tolérée de Miage				hotel				
+node	7731259476	45.8935197	6.7121308	Théatre Montjoie				cinema				
+node	7731259477	45.8934969	6.7121355	Théatre Montjoie				theatre				
+node	11167512838	45.8876577	6.7086956	Mont-Blanc & Spa				hotel	400		Rue du Mont Joly	
+node	11167512839	45.8874299	6.7083281	Mont-Blanc & Spa				hotel	400		Rue du Mont Joly	
+node	11486115962	45.8742117	6.6861178	Hôtel Arbois Bettex				hotel				
+node	13945436443	45.9037621	6.6940065	Pinpin				bakery				
+way	27264826	45.8998560	6.7052651	Parc Thermal du Fayet				park				
+way	84128004	45.9080295	6.7007702	Résidence Orfea St Gervais				hotel		74190	Rue du Stade	
+way	223944642	45.8888820	6.7090878	La Max Burry				bakery				
+way	234567260	45.8555647	6.8190390	Camping de Tête Rousse				hotel				
+way	246399019	45.8900695	6.7084435	Résidence Le Grand Panorama				hotel	950	74170	Avenue du Mont d'Arbois	
+way	246399167	45.9046595	6.7024780	Plan B				hotel				
+way	246399249	45.8735648	6.7713761	Hôtel de Bellevue				hotel				
+way	246399521	45.8934290	6.7117740	Hôtel La Féline Blanche				hotel	138	74170	Rue du Mont Blanc	
+way	246399723	45.8923990	6.7102805	Cœur des Neiges				hotel				
+way	246399827	45.9048988	6.7015604	La Chaumiere				hotel				
+way	246399969	45.8924995	6.7129255	Maison forte de Hautetour				museum				
+way	246403403	45.8969739	6.7099132	Le Saint Gervais Hotel & Spa				hotel	680	74170	Rue du Mont Lachat	
+way	246404702	45.8904405	6.7134445	Hôtel Le Régina				hotel	79	74170	Avenue de Miage	
+way	246404776	45.8918725	6.7116600	Val d'Este				hotel				
+way	246405573	45.8898375	6.6996034	La Ferme de Cupelin				hotel	198	74170		
+way	377883641	45.8941609	6.7111902	Jardin du Mont Blanc				park				
+way	447819151	45.8836171	6.7589834	Les Houches (Chamonix)				ski_resort				
+way	569101709	45.8524812	6.7235583	L'Armancette				hotel	4088	74170	Route de Saint-Nicolas de Véroce	
+way	793063453	45.9059245	6.7022665	Hôtel des deux gares				hotel				
+relation	105112			Saint-Gingolph	8	74500	74237					
+node	13430072301	46.3935348	6.8039307	Au Four Neuf				bakery	5		Rue Nationale	
+way	66784475	46.3985575	6.7677599	Hotel Le Léman				hotel				
+way	1307334236	46.3993524	6.7654613	Balcon de Bret				park				
+relation	107239			Saint-Jean-d'Aulps	8	74430	74238					
+node	4431361192	46.2349677	6.6553509	Boulangerie Patisserie Pauvert				bakery				
+node	6182051584	46.2334852	6.6559090	Le Petit Mitron				bakery	1908	74430	Route des Grandes Alpes	
+node	7742794998	46.2322621	6.6552598	L'Isle d'Aulps				hotel				
+way	126077218	46.2023239	6.6355553	Aux Joyeux Dahus				hotel				
+way	126077506	46.2420920	6.6491972	Domaine de Découverte de la Vallée d'Aulps				museum	961	74430	Route de l'Abbaye	
+way	332480528	46.2419420	6.6499816	Abbaye Sainte-Marie-d'Aulps				museum	961		Route de l'Abbaye	
+way	361444791	46.2291368	6.6582361	Le Solerey				hotel	2440		Route des Grandes Alpes	
+way	601130338	46.2083615	6.6052141	Roc d'Enfer				ski_resort				
+relation	19457834	46.2215228	6.7160579	Les Portes du Soleil				ski_resort				
+relation	75229			Saint-Jean-de-Sixt	8	74450	74239					
+node	939966315	45.9230100	6.4104857	Boulangerie Capucine				bakery	94	74450	Place Aimé Dupont	
+node	947017839	45.9221356	6.4081090	Maison Perreau				bakery	184	74450	Route de Thônes	
+node	12296192804	45.9245512	6.3908347	AEC Vacances				hotel				
+way	80506798	45.9245789	6.4133704	Hôtel Beau site				hotel	125	74450	Route du Danay	
+way	81150661	45.9222786	6.4097926	Hôtel Les Aravis				hotel	47	74450	Route de Thônes	
+relation	20780114	45.9247709	6.4034701	Camping du Crêt				hotel				
+relation	75376			Saint-Jeoire	8	74490	74241					
+node	7643903644	46.1377209	6.4602416	La Boulangerie de Saint-Jeoire				bakery	292	74490	Rue du Faucigny	
+node	9388471955	46.1195495	6.4894243	Savoie Bretzel				bakery	46	74490	Chemin des Beulets	
+way	224861807	46.1400787	6.4556705	Château de Beauregard				museum	217	74490	Montée de Beauregard	
+way	428933793	46.1681985	6.4698135	La Clef des Champs				hotel	253		Route d'Aveyran	
+way	862852772	46.1421464	6.4762853	Camping Chounaz				hotel	1040	74490	Route de Chounaz	
+relation	89869			Saint-Jorioz	8	74410	74242					
+node	2095799247	45.8347683	6.1618358	TrèsAlp'ain				bakery				
+node	6545000405	45.8313414	6.1744940	La grande boulangerie				bakery				
+node	7731183615	45.8316470	6.1611387	Ciné Laudon				cinema				
+node	9718930377	45.8343034	6.1663966	Les Tilleuls				hotel	167	74410	Route de l'Ancienne Gare	
+node	13690912434	45.8275060	6.1834065	Ternelia - Le Pré du lac				hotel				
+node	13998309889	45.8255752	6.1517590	Auberge du Semnoz				hotel				
+way	37427677	45.8418102	6.1655219	Le Solitaire du Lac				hotel	615	74410	Route de Salles	
+way	37524167	45.8294227	6.1815296	Camping Europa				hotel	1444	74410	Route d'Albertville	
+way	37575695	45.8300615	6.1776892	Camping International du Lac d'Annecy				hotel	1184	74410	Route d'Albertville	
+way	610475300	45.8380923	6.1673066	Camping GCU de Saint-Jorioz				hotel				
+way	701106923	45.8299737	6.1494621	Résidence Hôtelière Les Châtaigniers				hotel	146		Route de Lornard	
+way	830323161	45.8180983	6.1485350	Camping Le Crêtoux				hotel	1059	74410	Route d'Entredozon	
+way	839282396	45.8364390	6.1782263	Camping Univers				hotel				
+relation	79716			Saint-Julien-en-Genevois	8	74160	74243					
+node	635126501	46.1396974	6.0879853	Les Châteaux de Ternier, Le Château Comptal				museum				
+node	1960745957	46.1447495	6.0800894	Cinéma "Le Rouge et Noir"				cinema				
+node	2995721087	46.1454421	6.0825783	La Panière				bakery	11	74160	Avenue de Genève	
+node	4724537058	46.1417925	6.0838421	Savoie Hôtel				hotel	9		Avenue Louis Armand	
+node	5641007376	46.1411488	6.0934924	Marie Blachère				bakery				
+node	6595960886	46.1392865	6.0895159	Les Châteaux de Ternier, Château de la Poype				museum				
+node	7140924666	46.1392335	6.0719833	La Nature Du Vin				wine_shop	3	74160	Route des Vignes	
+node	8624885165	46.1417514	6.0809957	Merveilles de pain				bakery	4	74160	Le Mail	
+node	8963827192	46.1392105	6.0715813	L'atelier du pain				bakery	3	74160	Route des Vignes	
+node	8969220889	46.1422833	6.0799211	Merveilles de Pâtisseries (J.L. Guerraz)				bakery	16	74160	Grande Rue	
+node	9227783859	46.1422627	6.0801099	Sugar & Salt				bakery				
+way	77599714	46.1438294	6.0793013	Maison Marie Rivier				hotel	4	74160	Rue Monseigneur Paget	
+way	77600057	46.1267143	6.0683562	Château d'Ogny				museum				
+way	302018830	46.1449320	6.0816377	Square Victor Hugo				park				
+way	503093323	46.1467972	6.0928952	Aire de jeux du Puy-Saint-Martin				park				
+way	568380654	46.1472589	6.0733970	Stade de la Paguette				stadium				
+way	826222555	46.1453996	6.0759560	Jardin-forêt du Crêt Millet				park				
+way	1055892360	46.1454035	6.0768432	Parc Marie-Rose Guilhermet				park				
+way	1075209151	46.1297742	6.0879912	AC Hotel by Marriott				hotel		74160		
+relation	75221			Saint-Laurent	8	74800	74244					
+node	11913872728	46.0475833	6.3583469	Chez Geoffrey				bakery				
+relation	105729			Saint-Paul-en-Chablais	8	74500	74249					
+node	9700441217	46.3791157	6.6296296	Le Fournil Du Chablais				bakery	30	74500	Rue de Blonay	
+way	69398200	46.3681574	6.6561413	Le Cro-Bidou				hotel	1101		Route de la Plage	
+way	69399685	46.3612381	6.6558757	Centre de vacances Le Chenex				hotel	758		Route du Chenay	
+way	69402566	46.3631677	6.6555865	Centre de vacances Le Clair Martin				hotel	546		Route du Chenay	
+way	764351085	46.3644830	6.6571624	Le Bois Joli				hotel	210	74500	Route du Chenay	
+relation	75216			Saint-Pierre-en-Faucigny	8	74800	74250					
+node	3728300800	46.0727733	6.3924365	La Panière				bakery	3504		Avenue du Mont Blanc	
+node	10618688634	46.0597361	6.3683957	Dégerine				bakery	9		Rue des Plantées	
+way	107965527	46.0571075	6.3770955	Château de Cohendier				museum				
+way	107965542	46.0527790	6.3768545	Château d'Arcine				museum				
+way	107965868	46.0533434	6.3706291	Château de Rumilly-sous-Courcillon				museum				
+way	263635631	46.0569898	6.3766956	Parc Cohendier				park				
+way	321213864	46.0595675	6.3671380	Place de l'Église				market				
+relation	75217			Saint-Sixt	8	74800	74253					
+way	111162748	46.0521190	6.3310696	Château de St SIXT				museum				
+relation	104522			Sales	8	74150	74255					
+way	699672212	45.8731037	5.9608777	Parc de la Mairie de Sales				park				
+relation	75324			Sallanches	8	74700	74256					
+node	1121226246	45.9368999	6.6299386	Le Boulanger du Justin				bakery				
+node	1121226248	45.9395150	6.6298462	Le Fournil des Quatre Têtes				bakery	341	74700	Avenue de Genève	
+node	1121226251	45.9330148	6.6328546	La Vallée				bakery	70		Place du Midi	
+node	1121236566	45.9385224	6.6331260	Boulangerie Baudelin				bakery				
+node	2152915083	45.9364720	6.6300981	Délicat Délice				bakery				
+node	2152915091	45.9355879	6.6326636	Pains & Compagnie				bakery				
+node	6328807280	45.9363177	6.6280933	Lollipop				ice_cream				
+node	6328887980	45.9371874	6.6298478	Biscuiterie Saint-Agône - Les Saintoiseries				bakery	87	74700		
+node	6337425210	45.9417489	6.6364355	Zanin				bakery				
+node	6885986689	45.9440830	6.6301477	La Panière				bakery				
+node	7890632628	45.9537446	6.6284703	Chevalier				bakery				
+node	11232994783	45.9463774	6.6355832	Marie Blachère				bakery	21			
+node	11240707746	45.9363616	6.6302559	Marché				market				
+node	12567018803	45.9554291	6.6295939	Ibis styles				hotel				
+node	14314668403	45.9243963	6.6429433	Chocola'thé				bakery				
+way	65187004	45.9344010	6.6315495	Hôtel du Mont-Blanc				hotel				
+way	65192522	45.9511815	6.6292230	Ibis				hotel				
+way	65198530	45.9355360	6.6245800	Château de Rubins - Observatoire des Alpes				museum	105	74700		
+way	467460739	45.9550140	6.6294569	Hôtel Ibis Budget				hotel	2055	74700		
+way	599426194	45.8794335	6.5789790	Les Portes du Mont-Blanc				ski_resort				
+way	630162733	45.9554653	6.6296012	Hôtel Ibis Styles				hotel	2115	74700	Avenue de Genève	
+way	722995069	45.9416040	6.6290138	Ciné Mont-Blanc				cinema				
+way	907021409	45.9362759	6.6459827	Le relais de la Vallée Blanche				hotel			Clos de la Grande Prairie	
+way	1510222523	45.9542903	6.6376658	Base de loisirs des Ilettes				park				
+relation	104263			Sallenôves	8	74270	74257					
+way	1373470800	45.9993433	5.9828333	Clos Fontaine				park				
+relation	104887			Samoëns	8	74340	74258					
+node	645870899	46.0835148	6.7266320	Gros Tilleul				museum				
+node	3610801023	46.0838222	6.7250537	À la Jaÿsinia				bakery	111	74340	Grande Rue	
+node	3642467368	46.0828388	6.7244125	La Feuille de Vigne Savoyarde				wine_shop	112			
+node	8025200675	46.0822917	6.7229033	Alexane				hotel	20			
+node	8264452329	46.0843996	6.7242780	Le nez en l'air				wine_shop	4			
+node	10069593794	46.0828691	6.7221034	Marché du mercredi				market				
+node	10751449680	46.0823307	6.7234871	Alexane				hotel				
+way	50702765	46.0811991	6.7275571	Le Criou				cinema	219	74340	Rue des Billets	
+way	50706229	46.0832231	6.7269012	Les Halles				market		74340		
+way	50706882	46.0838738	6.7259076	Maison la Jaÿsinia				museum	40			
+way	124519275	46.0769145	6.7200280	Boulangerie Tiffanie				bakery	722			
+way	126617758	46.0783960	6.7273690	AEC Vacances - Les Becchi, Samoëns				hotel	239	74340	Route du Grand Massif	
+way	126619288	46.0818145	6.7255280	Tiffanie				bakery				
+way	126619519	46.0845402	6.7224458	Le Gai Soleil				hotel				
+way	126620445	46.0731040	6.7016845	La Boule de Neige				hotel				
+way	126620592	46.1019024	6.7009858	Écomusée du Clos Parchet				museum	153	73340	Clos Parchet	
+way	126621294	46.0886540	6.7159640	L'Edelweiss				hotel	809			
+way	862430775	46.0777145	6.7164979	Le Giffre				hotel	1064	74340	Route du Lac aux Dames	
+way	864712116	46.0559288	6.7044444	Club Med Grand Massif Samoëns Morillon				hotel	3868	74340	Route des Saix	Samoëns 1600
+way	982736083	46.0840908	6.7237850	Square des Sept Monts				park				
+relation	13766277	46.0296764	6.7179213	Le Grand Massif				ski_resort		74300		
+relation	13766275	46.0467806	6.7179213	Villages				ski_resort				
+way	1117165611	46.0844052	6.7190590	Résidence Neige et Roc				hotel	255			
+way	1117171962	46.0848982	6.7175111	Le Bérouze				hotel	375			
+way	1118082653	46.0657041	6.7488217	Le Tannay Gris				museum				
+way	1136398140	46.0792149	6.7254845	CGH La Reine de Près				hotel	132			
+way	1308990846	46.1018572	6.7007480	Écomusée du Clos Parchet				museum	153	73340	Clos Parchet	
+relation	109788			Scientrier	8	74930	74262					
+way	70523208	46.1186467	6.3163314	Au Pétrin des Saveurs				bakery	21	74930	Rue des Écoles	
+relation	105994			Sciez	8	74140	74263					
+node	1816637629	46.3339910	6.3899544	Les Fournils du Lac				bakery	428	74140	Avenue de Bonnatrait	
+node	4624371463	46.3326340	6.3749554	Les Fournils du Lac				bakery	60		Route d'Excenevex	
+node	6027848697	46.3328623	6.3806997	Musée de Préhistoire et Géologie Jean Hallemans				museum	207	74140	Route du Moulin de la Glacière	
+node	6027848704	46.3328775	6.3808585	Théâtre du Guidou				theatre	207	74140	Route du Moulin de la Glacière	
+node	7742844166	46.3328705	6.3807853	Cinétoile				cinema	207	74140	Route du Moulin de la Glacière	
+way	197282194	46.3345637	6.3941403	Maison de la Mémoire et de la Citoyenneté				museum	27	74140	Route de Choisy	
+way	197286425	46.3330931	6.3803599	Musée départemental des Sapeurs-Pompiers				museum	217	74140	Route du Moulin de la Glacière	
+way	298864575	46.3389912	6.3928161	Brise du Léman				hotel	799	74140	Chemin de Songy	
+way	299022216	46.3409647	6.3979156	Camping du Chatelet				hotel	658	74140	Chemin des Hutins Vieux	
+way	299023127	46.3401906	6.3963000	Camping de La Renouillère				hotel	655	74140	Chemin des Hutins Vieux	
+way	299023128	46.3422917	6.3967348	Le Grand Foc				hotel	111	74140	Chemin du Châtelet	
+way	428073727	46.3451365	6.3601905	La Pinède				hotel	10	74140	Avenue de la Plage	
+way	525238291	46.3413137	6.3918565	Plage municipale de Sciez				beach				
+way	729485416	46.3403948	6.3742087	Camping GCU de Sciez				hotel		74140	Domaine de Coudrée	
+way	830328963	46.3273193	6.4019411	L'Orée des Bois				hotel				
+relation	12248301	46.3401339	6.3753176	Domaine de Guidou				nature_reserve				
+relation	14104502	46.3402795	6.3832470	Château de Coudrée				hotel		74140	Avenue de Coudrée	
+way	1115959617	46.3234865	6.3681800	Château de la Tour de Marignan				museum	286	74140	Route de la Tour de Marignan	
+way	1232947265	46.3290174	6.3570302	Parc Soldati				park				
+relation	75354			Scionzier	8	74950	74264					
+node	12294024023	46.0701936	6.5521496	V and B				wine_shop				
+way	105836802	46.0662030	6.5597600	Mossiere				bakery				
+way	105837455	46.0657920	6.5521080	Au coin du four à bois				bakery	250	74950	Avenue des Lacs	
+way	105838315	46.0636260	6.5488535	Marie Blachère				bakery				
+way	105839608	46.0683945	6.5557475	Interhotel du Faucigny				hotel	170	74950	Rue César Vuarchex	
+way	732396015	46.0662927	6.5580515	Boulangerie Ange				bakery				
+way	1159620671	46.0562785	6.5502465	Grenette				market				
+relation	75279			Serraval	8	74230	74265					
+node	7742891139	45.8247303	6.3344208	Salle des fêtes				cinema				
+relation	102487			Sevrier	8	74320	74267					
+node	1455440304	45.8475703	6.1462967	Chevallier				bakery				
+node	1455440361	45.8671000	6.1398399	Valentin catier				bakery				
+node	6544999015	45.8428508	6.1516106	Délices du Lac				bakery				
+node	10968701809	45.8506116	6.1445662	L'atelier de Matt et Lulu				bakery				
+node	12534072471	45.8641436	6.1420278	Ecomusée du lac d'Annecy				museum		74320	Route des Avollions	
+node	14309816732	45.8766540	6.1419510	Cote ouest				hotel				
+way	37194191	45.8484866	6.1521365	Camping Les Rives du Lac				hotel				
+way	70565430	45.8474030	6.1463305	Le Lac Bleu				hotel				
+way	70568094	45.8532976	6.1438054	Hôtel Résidel				hotel				
+way	70569304	45.8515761	6.1444263	wine et vin shop				wine_shop	3610	74320	Route d'Albertville	
+way	111615146	45.8551418	6.1451301	Camping au Coeur du Lac				hotel	3233	74320	Route d'Albertville	
+way	301977672	45.8747557	6.1410911	Le Verger				hotel	10	74320	Route de la Chapelle	
+way	348218271	45.8428265	6.1417898	Le Panoramic				hotel	22	74320	Chemin des Bernets	
+way	388478099	45.8626204	6.1436982	Plage municipale de Sevrier				park				
+way	435525040	45.8430388	6.1543795	Camping de L'Aloua				hotel	492	74320	Route de Piron	
+way	837001969	45.8563240	6.1464514	Plage du Clos Berthet				park				
+way	1433037067	45.8632925	6.1422986	Les Jardins du Prieuré				park				
+way	1458175242	45.8442381	6.1507581	Musée de la Cloche Paccard				museum	215	74320	Route de Piron	
+relation	75653			Seyssel	8	74910	74269					
+node	1222800731	45.9592868	5.8352411	Maison Hadrien				bakery				
+node	5634802018	45.9621971	5.8365383	Chevallier				bakery	13		Route de Genève	
+node	9961778735	45.9527508	5.8533820	Gite Auberge de l'Edelweiss				hotel				
+node	14056903368	45.9566585	5.8340545	Le Glacier du Port				ice_cream				
+way	61940537	45.9629849	5.8359683	Camping du Haut-Rhone				hotel	23	74910	Rue des ACACIAS	
+way	61940640	45.9588636	5.8360715	Le Condate				cinema				
+way	131539774	45.9576858	5.8334795	Hôtel Beau Séjour				hotel				
+way	718980657	45.9492561	5.8335176	Base Nautique AquaLoisirs				park				
+way	1188814507	45.9598450	5.8354805	Jardin Public Le Candate				park				
+relation	107478			Seytroux	8	74430	74271					
+way	225301759	46.2502690	6.6189355	Le Bois des Luison				hotel				
+way	225301780	46.2466764	6.6128333	Centre de vacances l'Écho des Montagnes				hotel	99		Route des Mudry	
+relation	75706			Sillingy	8	74330	74272					
+node	1455440458	45.9453362	6.0343838	Comme dans un moulin				bakery				
+node	6738287377	45.9570402	6.0394516	Boulangerie Chevalier				bakery		74330	Route de Bellegarde	
+way	1062263776	45.9465304	6.0483420	Boulangeire du Must				bakery				
+relation	104871			Sixt-Fer-à-Cheval	8	74740	74273					
+node	1193448770	46.0272988	6.7719408	Cascade du Rouget				museum				
+node	4590876822	46.0556735	6.7755671	Tiffanie				bakery		74740		
+way	225319600	46.0717612	6.8135052	Le Choucas				hotel				
+way	225322154	46.0421015	6.7724045	Le Salvagny				hotel				
+relation	1023742	46.0491074	6.8112280	Réserve naturelle de Sixt-Passy				nature_reserve				
+way	463773645	46.0341344	6.7707036	Point accueil jeune du Pont de Sales				hotel	2870	74740	Route du Lignon	
+way	923366901	46.0738912	6.8364537	Le Pelly				hotel	9000	74740	Route du Pelly	
+relation	5815711			Talloires-Montmin	8	74210;74290	74275					
+node	466242040	45.8231441	6.2215062	Plage d'Angon				beach				
+node	1379008535	45.8425420	6.1903040	Jet de la Rose				beach				
+node	4154149673	45.8397134	6.2144447	Ciné Talloires				cinema				
+node	4205811528	45.8397929	6.2113675	Le Cottage				hotel				
+node	4205811536	45.8410508	6.2115197	Abbaye de Talloires				hotel		74290	Chemin des Moines	
+node	4216207135	45.8390705	6.2139276	Le Lac				hotel				
+node	4216207136	45.8389228	6.2147725	La Charpenterie				hotel				
+node	6897045014	45.8058345	6.2446799	Domaine du Paron				hotel				
+node	9310342572	45.8401246	6.2148435	Le Fournil de mon Père - Maison Neveu				bakery				
+node	9323180599	45.8385803	6.2146319	Beau Site				hotel				
+node	9348192661	45.8395420	6.2147655	Le cottage				hotel				
+node	9801185791	45.8392292	6.2109851	Auberge du Père Bise				bakery				
+node	12151656925	45.8391962	6.2132259	Le Jade				hotel				
+node	13052994380	45.8160129	6.2288644	Plage de la Balmette				beach				
+node	13061899069	45.8526496	6.2042473	Résidence Florimontane				hotel				
+way	65714490	45.8448082	6.1987961	Réserve naturelle du Roc de Chère				nature_reserve				
+way	70580857	45.8547597	6.2139347	Les Alérions				hotel	496	74290	Route de Bluffy	
+way	70583340	45.8515489	6.2044924	Golf et Montagne				hotel				
+way	70583886	45.8392742	6.2105419	Auberge du Père Bise				hotel				
+way	70583889	45.8524647	6.2051668	Roc de Chère				hotel				
+way	116345069	45.8298924	6.2198353	Camping du Lac				hotel	558	74290	Route d'Angon	
+way	159342443	45.8276357	6.2206987	Camping le Lanfonnet				hotel	946	74290	Route d'Angon	
+way	442742435	45.8264779	6.2201450	La Chapelle Saint-Claude				hotel	320	74290	Chemin du Ponton	
+way	498234420	45.8252313	6.2243728	Hôtel Les Grillons				hotel	1119	74290	Route d'Angon	
+way	698581705	45.8456097	6.2138795	L'Horizon				hotel	754	74290	Le Thoron	
+way	923537390	45.8058996	6.2489457	Montmin - Col de la Forclaz				ski_resort				
+relation	109421			Taninges	8	74440	74276					
+node	2637169447	46.1479807	6.5940085	Le Pain des pistes				bakery		74440	Immeuble Chalune	
+node	4371007710	46.1076933	6.5901904	Tradition et Gourmandises				bakery	26		Avenue de la Glière	
+node	4371071024	46.1073097	6.5937249	Tiffanie				bakery				
+node	7635174446	46.1054755	6.5911572	Au Ciné ce soir				cinema				
+node	7964489629	46.1085815	6.5920966	Maison du Patrimoine				museum	9	74440	Rue des Arcades	
+node	11240683804	46.1484192	6.5941286	Marché Savoyard				market				
+node	11240699854	46.1076415	6.5909538	Marché hebdomadaire				market				
+node	12207239896	46.1071297	6.5911217	Au Vin qui Chante				wine_shop				
+relation	2989680	46.1025401	6.5972271	Chartreuse de Mélan				museum				
+way	439380963	46.0999621	6.5872544	Camping des Thézières				hotel	166		Route du Stade	
+way	601130394	46.1505868	6.5682753	Praz de Lys Sommand				ski_resort				
+way	733063354	46.1072662	6.5913910	Parc de l'Église				park				
+way	1570522927	46.1095799	6.5899518	Parc du Château				park				
+relation	75353			Thyez	8	74300	74278					
+way	1498753733	46.0752936	6.5466850	Base de loisirs de Thyez				park		74300	Chemin des Lacs	
+relation	105190			Thollon-les-Mémises	8	74500	74279					
+node	808118529	46.3919658	6.7067087	La Thollongande				bakery				
+node	7604587182	46.3901366	6.7157082	Le Roc				cinema				
+way	66883166	46.3940575	6.7148617	Domaine de Maravant				hotel	264		Impasse de la Buissonnière	
+way	66883274	46.3925948	6.7295250	Centre Vacances Comité Central d'Entreprise Crédit du Nord				hotel				
+way	66884035	46.3913637	6.7055155	Le Bellevue				hotel	45	74500	Route de Borée	
+way	66884764	46.3907742	6.7046196	Bon-Séjour				hotel	105	74500	Passage du Bon-Séjour	
+way	601130398	46.3810420	6.7400692	Thollon les Mémises				ski_resort				
+relation	75295			Thônes	8	74230	74280					
+node	1794443922	45.8819424	6.3252587	Fontaine				bakery	6	74230	Rue des Portiques	
+node	1794457315	45.8816407	6.3257990	Cinéma Edelweiss				cinema			Passage des Addebouts	
+node	1794477887	45.8823511	6.3246803	Hôtel du midi				hotel	5	74230	Place de l'Hôtel de Ville	
+node	1794478393	45.8836600	6.3229409	Hôtel de l'Hermitage				hotel		74230	Avenue du Vieux Pont	
+node	2073918546	45.8831919	6.3265367	Boulangerie Patisserie Petit Michel				bakery	23 bis	74230	Rue de la Saulne	
+node	2425614171	45.8937589	6.3047272	Boulangerie des Aravis				bakery	2	74230	Rue des Vernaies	
+node	2447977901	45.8857679	6.3164693	La Panière				bakery		74230		
+node	2447985674	45.8825178	6.3191497	Fasthôtel				hotel	1	74230	Allée François Cochat	
+node	4457187885	45.8825176	6.3250987	Aux délices d'O Thônes				bakery	5		Rue de la Saulne	
+node	4460540284	45.8816772	6.3240667	Musée des Vallées de Thônes				museum	1	74230	Rue Blanche	
+node	13416275072	45.8808183	6.3250466	La Sélection Duchateau				wine_shop	7		Rue des Clefs	
+way	449086141	45.8784985	6.2977108	Ecomusée Du Bois Et De La Forêt (Scierie des Etouvières)				museum		74230	Route de Montremont	
+way	830319272	45.8918560	6.3349351	Camping Le Lachat				hotel	13	74230	Allée de Pré Varens	
+way	918346866	45.8861547	6.3038519	Camping Le Tréjeux				hotel				
+relation	105786			Thonon-les-Bains	8	74200	74281					
+node	1215867062	46.3699303	6.4813376	Le France				cinema				
+node	2378951697	46.3806531	6.4920553	Le Fournil Du Chablais				bakery	64	74200	avenue d'evian	
+node	2400407794	46.3701556	6.4796745	Fournil du Chablais				bakery	6	74200	Place des Arts	
+node	2725797460	46.3706370	6.4784202	La Calèche				bakery				
+node	4856109006	46.3807992	6.4962204	Boulangerie Treboux				bakery				
+node	5044632051	46.3709336	6.4812682	La Mie Câline				bakery	9	74200	Place des Arts	
+node	5537445278	46.3735871	6.4782194	Musée du Chablais				museum	2		Rue Michaud	
+node	6535576986	46.3671820	6.4829717	Le Fournil Du Chablais				bakery	13	74200	place de crete	
+node	8148981559	46.3792083	6.4973281	Banette				bakery	7	74200	Rue Amédée de Foras	
+node	8993737536	46.3728265	6.4842877	Pain Ô Chante				bakery				
+node	10044606597	46.3716882	6.4801000	Vray				bakery				
+node	10045922442	46.3692704	6.4750363	Philippe Bernard				bakery				
+node	10773404905	46.3698044	6.4944969	Le Fournil Du Chablais				bakery	13	74200	avenue de la dranse	
+node	11091610178	46.3642031	6.4636530	La Cave Adelin				wine_shop	91	74200	Avenue du Général de Gaulle	
+node	11146180892	46.3716757	6.4778218	Chaumontet & Co.				bakery	20 bis	74200	Rue Vallon	
+node	11402778668	46.3703540	6.4814304	Le Comte Rouge				hotel	10		Boulevard du Canal	
+node	12029937349	46.3721263	6.4814293	Place du Marché				market				
+node	12116985903	46.3710507	6.4800585	Boulangerie des arts				bakery				
+way	24241766	46.3698955	6.4737376	Parc Thermal				park		74200		
+way	67041522	46.3822650	6.4988485	Château de Thuyset				museum	10	74200	Avenue de Thuyset	
+way	67044468	46.3753535	6.4782987	Château de Rives				museum	2		Quai de Rives	
+way	67045504	46.3750945	6.4775678	Écomusée de la Pêche et du Lac				museum	38	74200	Quai de Rives	
+way	67045676	46.3744627	6.4819244	Ibis				hotel	2 Ter	74200	Avenue d'Évian	
+way	67046935	46.3568667	6.4561312	Château de Morcy				museum	70		Chemin de Morcy	
+way	67047322	46.3997112	6.5046933	Le Must				nightclub	119	74200	Avenue de Saint-Disdille	
+way	67049538	46.3678364	6.4835886	L'Arc en Ciel				hotel	18		Place de Crête	
+way	67050324	46.3563305	6.4472101	Maison forte de Marclaz				museum	85	74200	Avenue de Genève	
+way	67051100	46.3731095	6.4773439	Château de Bellegarde				museum	2			
+way	67051369	46.3723390	6.4801459	Château des Guillet-Monthoux				museum	15		Rue Chante Coq	
+way	67052413	46.3877533	6.4868736	Château de Ripaille				museum	83	74200	Avenue de Ripaille	
+way	67052453	46.3722949	6.4750845	Hôtel Savoie Léman				hotel	40	74200	Boulevard Carnot	
+way	67052672	46.3665213	6.4693276	Le Fournil Du Chablais				bakery	46	74200	avenue du general de gaulle	
+way	67055478	46.3519029	6.4426293	Côté Sud Léman				hotel	6	74200	Rue du Pamphiot	
+way	67055996	46.3628771	6.4657688	Ibis Budget				hotel	16 bis	74200	Avenue de la Grangette	
+way	126104153	46.3636219	6.4576471	Parc du Pillion				park		74200	Chemin du Pillon	
+way	183819239	46.3528728	6.4673641	Ciné Léman				cinema	63	74200	Avenue de Senevulaz	
+way	201741845	46.3995606	6.5082831	Camping Saint-Disdille				hotel	117	74200	Avenue de Saint-Disdille	
+way	202086200	46.3998856	6.5007674	Parc de la Châtaigneraie				park				
+way	208245563	46.3742377	6.4801794	Parc du Belvédère				park				
+way	208247636	46.3683638	6.4790220	Square des Anciens d'Indochine				park				
+way	221363085	46.3738859	6.4780515	Parc sous Sonnaz				park				
+way	229271481	46.3870053	6.4834159	Thonon Plage				park				
+way	328890089	46.3749399	6.4820756	Square Paul Jacquier				park				
+way	421790928	46.3979419	6.5018698	Camping La Dranse				hotel	100	74200	Avenue de Saint-Disdille	
+way	421791979	46.3971078	6.5022738	Le Disdillou				hotel	98	74200	Avenue de Saint-Disdille	
+way	422593408	46.3920942	6.4834761	Plage de Ripaille				beach				
+way	435981238	46.3937527	6.4847522	Plage naturiste de Ripaille				beach				
+way	491651195	46.3888992	6.4829571	Plage municipale				beach				
+way	491656891	46.3566499	6.4729491	Camping Le Lac Noir				hotel	28	74200	Avenue de Senevulaz	
+way	491968765	46.3605864	6.4797059	Étang de la Dame				park				
+way	729491314	46.3736495	6.4783174	Château de Sonnaz				museum	2		Rue Michaud	
+way	741869938	46.3675686	6.4834638	Les Marronniers				hotel	17		Place de Crête	
+way	845968479	46.3874236	6.5027850	Le Fournil du Chablais				bakery	7	74200	Zone Industrielle De Vongy 1 Champ Dunand	
+way	854421623	46.3825638	6.5041831	A La Tasse à Moustache				hotel	11	74200	Route d'Évian	
+relation	13753787	46.3712142	6.4668029	Parc Municipal de Montjoux				park				
+relation	13760395	46.3651154	6.4487062	Parc de Corzent				park				
+way	1128257284	46.3734861	6.4780344	Square Eberbach				park				
+way	1214635702	46.3630542	6.4661762	Ibis Styles				hotel				
+way	1319017620	46.3563006	6.4530961	Camping de Morcy				hotel				
+way	1546515413	46.3770370	6.4790523	Glacier du Léman				ice_cream		74200	Place du 16 Août 1944	
+relation	6838452			Fillière	8	74370;74570	74282					
+node	1860241946	45.9965032	6.2452420	Fournil des Glières				bakery	33	74570	Rue Saint-François de Sales	
+node	1867279157	45.9968825	6.2478999	Délices Al'pain				bakery				
+node	3081400652	45.9968177	6.2461978	Le parnal				cinema				
+node	3408380442	45.9750773	6.2188301	Hôtel Auberge Camelia				hotel				
+node	3666931943	45.9643881	6.1322025	Boulangerie Patisserie Chevallier				bakery				
+node	11534026880	45.9625428	6.1653216	Sacripan				bakery				
+way	77602579	45.9781161	6.3279129	Réserve biologique dirigée de la Montagne des Frêtes				nature_reserve				
+way	87002929	45.9588438	6.3209819	Les Lanfian'nes				hotel	862		Route du Plateau	
+way	87005003	45.9935979	6.2555832	Château de Thorens				museum				
+way	731831949	45.9641641	6.3284695	La Métralière				hotel	1596	74570	Route des Glières	
+way	1099947596	45.9645044	6.3264181	Auberge des Glières				hotel	305	74570	Chemin de l'Auberge	
+way	1188476818	45.9853198	6.2692726	Camping Rural Les Combes d'Usillon				hotel				
+way	1475666998	45.9971683	6.2473865	Square Lieutenant Simon				park				
+way	1475677286	45.9760012	6.2171755	Ancien cimetière d'Aviernoz				park				
+relation	75372			La Tour	8	74250	74284					
+way	224912257	46.1321690	6.4311637	Aux Délices de La Tour				bakery	135	74250	Route des Charmottes	
+relation	103980			Usinens	8	74910	74285					
+node	1219337327	45.9919515	5.8501217	Château de Châtel				museum				
+relation	105252			Vacheresse	8	74360	74286					
+way	70089683	46.3258905	6.6722398	Le Plein Soleil				hotel	788	74360	Route du Chef-Lieu	
+way	70089848	46.3254759	6.6737364	Hôtel-Restaurant Au Petit Bonheur				hotel				
+relation	90998			Valleiry	8	74520	74288					
+node	5400207432	46.1077205	5.9673402	Merveilles de pain				bakery				
+node	8895826435	46.0965925	5.9645201	Brioche Dorée				bakery				
+way	169085921	46.1082060	5.9684768	Chevalier				bakery				
+way	572932806	46.1078720	5.9662058	Parc des Primevères				park				
+relation	8781199			Vallières-sur-Fier	8	74150	74289					
+node	1816678412	45.9008227	5.9350234	Au bon levain				bakery				
+node	3263750976	45.9187478	5.9543225	Château de Chitry				museum				
+way	367224092	45.9325813	5.8919046	Église Saint-André				museum				
+way	660297193	45.9023542	5.9270791	Les Charmilles				hotel				
+relation	104843			Vallorcine	8	74660	74290					
+node	9934142760	46.0205128	6.9117290	Grotte à Farinet				museum				
+way	63749619	46.0502508	6.9421910	La Maison de Barberine				museum				
+relation	1023759	45.9994305	6.8737588	Réserve naturelle du vallon de Bérard				nature_reserve				
+way	228002171	46.0240765	6.9241959	Camping des Montets				hotel				
+way	228002173	46.0236668	6.9248287	Camping des Montets				hotel				
+way	294934330	46.0169425	6.9159511	La Poya (Chamonix)				ski_resort				
+relation	75705			Vaulx	8	74150	74292					
+node	6048802856	45.9287856	5.9983083	La Bona Forna				bakery		74150		
+way	713330404	45.9186870	5.9865772	Jardins Secrets				museum	1561		Route de Lagnat	
+relation	106067			Veigy-Foncenex	8	74140	74293					
+node	3066623675	46.2693834	6.2559438	L'épi d'or du Chablais				bakery				
+node	3066623676	46.2704113	6.2571042	Les Fournils du Lac				bakery				
+node	3070150850	46.2723486	6.2589387	Les Caves du Léman				wine_shop				
+node	5041165999	46.2740255	6.2479566	Adonis Excellior Grand Geneve				hotel	120	74140	Route de la Chaux	
+way	1072102714	46.2728707	6.2583032	Parc des Vannées				park				
+relation	109437			Verchaix	8	74440	74294					
+node	11240707663	46.0883208	6.6786039	Marché local				market				
+way	660593131	46.0905149	6.6738374	La Grigne				bakery	31		Rue de l'Épure	
+way	830316994	46.0893370	6.6765818	Camping municipal Lac et Montagnes				hotel				
+relation	107163			La Vernaz	8	74200	74295					
+way	317012428	46.3043839	6.6158906	Les Gorges du Pont du Diable				museum				
+way	317012612	46.3041387	6.6159370	Exposition sur les Gorges du Pont du Diable				museum	231	74200	Route des Grandes Alpes	
+relation	88958			Vers	8	74160	74296					
+node	13319649780	46.0920186	6.0214364	Boulangerie Crouzier				bakery	28	74160	Route de Valleiry	
+relation	105041			Vétraz-Monthoux	8	74100	74298					
+node	5965844951	46.1727466	6.2616945	Au Pétrin des Saveurs				bakery	3	74100	Les Places	
+node	13421703333	46.1881900	6.2674818	Dada				bakery	104		Route de Taninges	
+way	166776260	46.1852574	6.2763689	Au Pétrin des Saveurs				bakery	134	74100	Route de Taninges	
+way	169785154	46.1689813	6.2695083	Stade municipal Gilbert Duchêne				stadium	1	74100	Allée des Garennes	
+way	706164974	46.1848730	6.2602745	Parc de Haut-Monthoux				park		74100		
+relation	4039987	46.1734884	6.2602787	Place des Tilleuls				park		74100	Place des Tilleuls	
+relation	102502			Veyrier-du-Lac	8	74290	74299					
+node	829506601	45.8839663	6.1774569	Hôtel Le Mont Baron				hotel				
+node	4213832466	45.8889405	6.1720681	Yoann Conte				hotel	13	74290	Vieille Route des Pensières	
+node	7734583159	45.8865913	6.1746899	Cinémathèque des Pays de Savoie et de l'Ain				cinema				
+way	62951525	45.8831695	6.1780003	Maison Panatier				bakery				
+way	62953732	45.8814113	6.1799527	Salle polyvalente				park		74290	Route de Morat	
+way	62953746	45.8847578	6.1789791	Château de Fésigny				museum				
+way	62954312	45.8842348	6.1770994	La Panière				bakery				
+way	62954350	45.8815774	6.1788074	Hôtel Restaurant La villa du lac				hotel	12	74290	Rue de la Tournette	
+way	830804125	45.8795930	6.1754578	Camping de la Plage ATC				hotel	1	74290	Route de la Brune	
+way	1196754373	45.8787988	6.1751002	Plage de La Brune				park				
+relation	108753			Villard	8	74420	74301					
+node	7625325914	46.2175279	6.4395989	Le Refuge des Petits Gourmands				bakery	1675	74420	Route des Alpes du Léman	
+way	143604606	46.2171101	6.4420199	La Trace				cinema	430	74420	Route de la Veillaz Devant	
+relation	103366			Villaz	8	74370	74303					
+node	5516394067	45.9519627	6.1944461	Maison Monette				bakery	355	74370	Avenue de Bonatray	
+node	5959525247	45.9507098	6.1914268	Delices Alp'pains				bakery				
+way	1245547903	45.9510705	6.1901334	Jardin Roger Allard-Metral				park				
+relation	104971			Ville-la-Grand	8	74100	74305					
+node	4673743537	46.2027105	6.2491435	Musée du Batiment				museum	1	74100	Rue du Commerce	
+node	4673794976	46.2027467	6.2487026	Au Pétrin des Saveurs				bakery	6 bis	74100	Rue du Commerce	
+node	4712091913	46.2008629	6.2438060	Maison Janin				bakery	13	74100	Rue de la République	
+node	6908508587	46.2065344	6.2848055	Au Pétrin des Saveurs				bakery	2	74100	Rue des Chasseurs	
+node	7600753429	46.2022380	6.2594672	La Cave Bordelaise				wine_shop	39 bis	74100	Rue des Voirons	
+node	7952116678	46.2028348	6.2489395	Marché de Ville-la-Grand (Dimanche matin)				market				
+node	14284688174	46.2046011	6.2835172	Marie Blachère				bakery	36	74100	Rue de Montréal	
+way	80130314	46.2031030	6.2703337	Première Classe				hotel	3	74100	Rue Chantemerle	
+way	130805164	46.2009982	6.2507405	Parc du Porte Bonheur				park				
+way	160432585	46.2046852	6.2412114	Parc des Iles du Foron				park				
+way	184584668	46.2038907	6.2305593	Parc du Foron				park				
+way	323063882	46.2001266	6.2503897	Jardin du Fossap				park				
+way	330734651	46.2049531	6.2525727	Parc des écureuils				park				
+way	331691147	46.2030828	6.2488117	Jardin des Amours				park				
+way	409445960	46.2033681	6.2474248	Espace de détente Eugène Gaignerot				park				
+way	418556893	46.2102247	6.2643764	Château de Marsaz				museum				
+way	437877497	46.2083429	6.2558932	Moulin de Carra				museum				
+way	452114733	46.2024001	6.2779691	La Panière				bakery	6	74100	Rue de Montréal	
+way	477083030	46.1990430	6.2449014	Jardin des Cités SNCF				park				
+way	672896391	46.2037974	6.2699340	Ace Hôtel				hotel	1	74100	Rue Chantemerle	
+relation	75190			Villy-le-Pelloux	8	74350	74307					
+way	113218078	45.9942515	6.1288375	P'tit Dej- Hôtel Annecy Nord - Samhotel.com				hotel	148	74350	Impasse des Glaises	
+relation	106953			Vinzier	8	74500	74308					
+node	9628707961	46.3468471	6.6092786	Camping Municipal Vinzier				hotel				
+way	69607846	46.3489223	6.6194870	Accueil GR5				hotel				
+relation	88959			Viry	8	74580	74309					
+node	2425422079	46.1170196	6.0371986	Boulangerie Pâtisserie du Centre				bakery	164	74580	Rue des Coulerins	
+way	180854060	46.1209848	6.0002138	Château d'Humilly				museum		74580		
+way	180854585	46.1129302	6.0390232	Château de Moulinsard				museum	584	74580	Route de Frangy	
+relation	2413489	46.1183508	6.0349224	Château de Viry				museum				
+way	475171419	46.1261938	6.0297361	HotelF1				hotel				
+way	603982066	46.1155347	6.0357970	Parc des grands				park				
+relation	74477			Viuz-la-Chiésaz	8	74540	74310					
+node	8853141049	45.8296702	6.0471619	Fournil des Éparis				bakery	271		Allée de la Chanson	
+node	10313177323	45.8097151	6.0620287	Fournil & délices				bakery				
+way	601113698	45.7959967	6.1018691	Le Semnoz				ski_resort				
+way	1557580150	45.8070479	6.0586001	Plaine ludique et sportive				park				
+relation	75382			Viuz-en-Sallaz	8	74250	74311					
+node	5584004125	46.1456196	6.4097107	Maison de la Mémoire				museum	800		Avenue de Savoie	
+node	13994690240	46.1478683	6.4106286	Marché de Viuz-en-Sallaz				market		74250		
+way	96186662	46.1451982	6.4090929	Maison Janin				bakery	725	74250	Avenue de Savoie	
+way	153160687	46.1444011	6.3971037	Maison Janin				bakery	3098	74250	Route du Fer à Cheval	
+way	328199865	46.1443110	6.4097185	Écomusée Paysalp				museum	628	74250	Avenue de Savoie	
+way	328200506	46.1672780	6.4164575	Centre de Vacances Les Airelles				hotel	3054		Route des Brasses	
+way	328204800	46.1579971	6.3904461	Au Coin du Feu				bakery	1171		Route de Sevraz	
+relation	75359			Vougy	8	74130	74312					
+way	107363132	46.0680945	6.4725835	Boulangerie Vougy				bakery				
+relation	105995			Yvoire	8	74140	74315					
+node	4299083706	46.3701976	6.3274527	Glacier Les Galets				ice_cream			Rue de l'Église	
+node	12085619299	46.3697149	6.3260994	Ô Paint qui chante				bakery	54	74140	Rue des Terroz	
+way	69011716	46.3673662	6.3469352	Château de Rovorée				museum	1715	74140	Route d'Excenevex	
+way	69011752	46.3697882	6.3268014	Le Vieux Logis				hotel				
+way	69011904	46.3712658	6.3263263	Château d'Yvoire				museum		74140	Rue du Lac	
+way	69011969	46.3684808	6.3228042	Villa Cécile				hotel	156	74140	Route de Messery	
+way	69012287	46.3700306	6.3271215	La Grange à Marie				museum				
+way	69012337	46.3689009	6.3276143	Le Pré de la Cure				hotel	1		Place de la Mairie	
+way	69012350	46.3705797	6.3246445	Hôtel du Port				hotel				
+way	123800804	46.3705303	6.3261142	Jardin des 5 sens				park	12	74140	Rue du Lac	
+way	429943973	46.3673656	6.3284826	Camping Mathieu - Léman				hotel	212		Route d'Excenevex	
+way	435055847	46.3703926	6.3282182	Parc des Boucherets				park				
+relation	13767424	46.3677193	6.3453354	Domaine de Rovorée				park				

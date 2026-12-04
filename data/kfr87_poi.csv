@@ -1,0 +1,766 @@
+@type	@id	@lat	@lon	name	admin_level	postal_code	ref:INSEE	amenity	addr:housenumber	addr:postcode	addr:street	addr:place
+relation	114171			Aixe-sur-Vienne	8	87700	87001					
+node	3693438729	45.7979800	1.1438015	Le Fournil de Lucie				bakery	11		Place Saint-Georges	
+node	5235219148	45.7958481	1.1365442	Boulangerie Magadoux				bakery	6	87700		Place Aymard Fayard
+node	5371244322	45.7958365	1.1362621	Pâtisserie Boulesteix				bakery	12	87700	Place Aymard Fayard	
+way	70701536	45.7963760	1.1395228	Gîte Paroissial des Pèlerins de Saint-Jacques				hotel	27		Rue Rochefroide	
+way	70704575	45.8205248	1.1188239	Château de Losmonerie				museum				
+relation	8388428	45.7986516	1.1387706	Les Grèves				hotel		87700	Rue Jean-Claude Papon	
+way	555955856	45.7955278	1.1360387	Place Aymard Fayard				market				
+way	558303814	45.7963593	1.1423664	Vestiges du château des vicomtes de Limoges				museum			Rue Jeanne d'Albret	
+way	558622846	45.7933338	1.1289492	Parc Jacques Prévert				park			Avenue François Mitterrand	
+way	558880294	45.8034354	1.1211111	Parc Gilles Clément				park				
+way	559152690	45.7989362	1.1538758	Sanctuaire Notre-Dame d'Arliquet				park			Rue d'Arliquet	
+way	559264494	45.8021938	1.1537565	Étangs d'Arliquet				park				
+way	563333666	45.7946678	1.1391934	Parc des Roches Bleues				park			Rue des Deux Ponts	
+way	865479925	45.7955885	1.1330427	Maison Deluret				bakery	3	87700	Avenue Pasteur	
+relation	114712			Ambazac	8	87240	87002					
+node	3034478021	45.9575558	1.4001491	Musée de la minéralogie et pétrographie				museum	5	87240	Avenue de la Libération	
+way	155623283	45.9584280	1.4009650	La Boulangerie LB				bakery	9	87240	Avenue du Général de Gaulle	
+way	155623572	45.9561330	1.4011595	Il était une fois				bakery	5110	87240	Rue Jules Ferry	
+way	155630953	45.9572625	1.4013970	Aux délices du coin				bakery	7	87240	Avenue de Soufflenheim	
+way	333883938	45.9724370	1.4125025	L'écrin nature				hotel		87240	Etang de Jonas	
+relation	114728			Arnac-la-Poste	8	87160	87003					
+node	6718386506	46.2654147	1.3735995	Boulangerie P & F Fraigne				bakery	1	87160	Place du Champ de Foire	
+node	10796850097	46.2648854	1.3752226	Musée du Vélo du Haut Limousin				museum	2		Rue de la Piscine	
+node	12245225717	46.2472956	1.3859504	Château De Montmagner				hotel				
+relation	114746			Beaumont-du-Lac	8	87120	87009					
+node	3623952009	45.8007694	1.8636536	La Pierre à Pain				bakery	1775	87120	Route de l'Île	
+way	176785682	45.7896471	1.8829114	Plage de Nergout				beach				
+way	176786572	45.8020171	1.8658367	Centre International d'Art et du Paysage				museum				
+way	211247435	45.7859418	1.8708794	Plage de Pierrefitte				beach				
+relation	254381			Bellac	8	87300	87011					
+node	3051809302	46.1202333	1.0478557	Boulangerie Patisserie Baron Frères				bakery	24		Rue Thiers	
+node	3132109786	46.1217023	1.0498128	Le Central				hotel				
+node	7050403602	46.1030380	1.0845109	Le Champ de Tir bis				park				
+node	9116505122	46.1222689	1.0488622	Maison natale de Jean Giraudoux				museum	4	87300	Avenue Jean Jaurès	
+node	10577912985	46.1242294	1.0459547	Hôtel de la Gare				hotel				
+node	10583006068	46.1217785	1.0528222	Hôtel du Parc				hotel	2		Avenue de la Libération	
+node	12155447041	46.1285984	1.0527690	Marie Blachère				bakery		87300	Zone d'Activité Les Couchets	
+way	41934111	46.1216010	1.0478424	Jardin La Fontaine				park				
+way	68269330	46.1217640	1.0499068	Santat				hotel				
+way	68272171	46.1220110	1.0455499	Cinéma Le Lux				cinema	3	87300	Avenue de la Liberté	
+way	68272174	46.1203505	1.0458618	Théâtre du Cloître				theatre				
+way	154144485	46.1239614	1.0483816	Stade Léo Lagrange				stadium				
+way	281552770	46.1157055	1.0501511	Parc du Vincou				park				
+way	944632967	46.1212829	1.0514653	Parc Charles Sylvestre				park				
+way	944633007	46.1266381	1.0513857	Camping municipal				hotel				
+way	944681534	46.1253433	1.0594398	Parc Jolibois				park				
+way	944681557	46.1217022	1.0469598	Parc de la Mairie				park				
+way	1295082895	46.1170962	1.0538793	Jardin du Lien				park			rue Barbes	
+relation	942844			Berneuil	8	87300	87012					
+way	248856781	46.0694540	1.1059388	Square du Général Navelet				park				
+relation	114766			Bersac-sur-Rivalier	8	87370	87013					
+way	427076576	46.0843109	1.4319466	Esplanade d'Oermingen				park				
+relation	953891			Bessines-sur-Gartempe	8	87250	87014					
+node	1712452901	46.1475416	1.3652178	Camping Municipal de Morterolles sur Semme				hotel				
+node	5176596860	46.0678211	1.3184948	Château de Monismes				museum				
+node	14049585665	46.1087461	1.3683309	Boulangerie Redon				bakery	8	87250	Avenue du 8 Mai 1945	
+node	14430206201	46.1312189	1.3723220	Manoir Henri IV				hotel	11	87250	Avenue de Brugeaud	
+way	235628522	46.1094140	1.3687070	Espace Valadon				museum	6	87250	Avenue du 11 Novembre 1918	
+way	235628758	46.1077480	1.3664505	The Originals City, Hôtel de France				hotel		87250	Avenue du 8 Mai 1945	
+way	235628775	46.1234092	1.3720389	Urêka				museum				
+way	235630140	46.0995235	1.3537620	Camping les Pignons vert				hotel			Rue de la Lande	
+way	235631916	46.1091915	1.3686815	Maison Faurie				bakery	6	87250	Avenue du 11 Novembre 1918	
+way	358589787	46.0997917	1.3526315	Plage de Sagnat				beach				
+way	388533647	46.0994680	1.3536059	Les Pignons Verts				hotel				
+way	837368119	46.1109488	1.3660107	La vallée du Ri Maury				park				
+way	1284407251	46.1106489	1.3668286	Arboretum du Ri-Maury				nature_reserve		87250	Chemin des Hors	
+relation	2098080			Blond	8	87300	87018					
+node	12107623576	46.0570247	0.9782875	Fonclair Holidays				hotel				
+way	235815825	46.0453930	1.0171660	Boulangerie Danielle et Damien				bakery	10	87300	Rue Frédéric Mistral	
+way	260087245	46.0429822	1.0234067	Camping municipal de Blond				hotel				
+relation	114775			Boisseuil	8	87220	87019					
+way	70740236	45.7788090	1.3166909	Boulangerie Chez Sylvain				bakery	2	87220	Rue de la Tour	
+relation	114800			Bonnac-la-Côte	8	87270	87020					
+node	26858792	45.9322220	1.2902780	Leychoisier				hotel				
+node	10610651405	45.9413818	1.2843042	L'Épi Gourmand				bakery	23	87270	Place de l'Europe	
+way	720848890	45.9414320	1.3082807	Café Dancing de Maison Rouge				nightclub				
+way	1433307153	45.9419903	1.2860592	Le Jardin des champignons				park				
+relation	114176			Bosmie-l'Aiguille	8	87110	87021					
+way	70752148	45.7802487	1.2016277	Boulangerie TournePains				bakery	9	87110	Avenue de la Vienne	
+way	1094785430	45.7783342	1.2037801	Terrain multisports				park				
+relation	114805			Bujaleuf	8	87460	87024					
+node	2325782086	45.7955356	1.6297082	Boulangerie Martin				bakery	20	87460	Route d'Eymoutiers	
+way	131264206	45.8048468	1.6338238	Plage Sainte-Hélène				beach				
+way	212400434	45.8020953	1.6293738	Camping municipal Bujaleuf				hotel				
+relation	114861			Bussière-Galant	8	87230	87027					
+node	11102971439	45.6072104	1.0265838	Boulangerie Chateau				bakery	25	87230	Avenue de la Gare	
+node	11235328337	45.6265576	1.0357282	Boulangerie Maumège				bakery	8	87230	Avenue Richard Coeur de Lion	
+way	1304856346	45.6400381	1.0869145	Espace Naturiste de Bos Redon				hotel		87230	Bos redon	
+relation	9082269			Val-d'Oire-et-Gartempe	8	87320;87330	87028					
+node	5176596850	46.2682387	0.9536943	Château de la Côte-au-Chapt				museum				
+node	12157879083	46.2293667	0.8948570	Repaire des Artistes				theatre				
+node	12420466113	46.2358963	0.9046113	Le Fournil de Bussière				bakery	78	87320	Avenue de la Libération	
+way	68393954	46.2380445	0.8984262	Route 66 Hotel				hotel				
+relation	116026			Les Cars	8	87230	87029					
+node	6776351334	45.6804615	1.0723378	Boulangerie Maumège				bakery	2	87230	Rue de l'Artillerie	
+node	6864538685	45.6784360	1.0774599	gites les ribières				hotel				
+relation	115942			Le Chalard	8	87500	87031					
+way	646571216	45.5496301	1.1303991	Maison de l'Or en Limousin				museum				
+relation	114888			Châlus	8	87230	87032					
+node	5728434576	45.6543263	0.9778337	Boulangerie Gallas				bakery	12	87230	Rue Salardine	
+node	11491676007	45.6548182	0.9765888	Aux Délices des Petits Choux				bakery	6	87230	Rue du Marché	
+node	11780916038	45.6544515	0.9778808	Pâtisserie Fayemendy				bakery	5	87230	Rue Salardine	
+node	12710259738	45.6491813	0.9808066	Parc du Vallon des Granges				park				
+way	385574815	45.6530225	0.9805605	Au fil du temps				hotel				
+way	385574827	45.6576655	0.9793125	Château de Châlus-Chabrol				museum				
+way	385574992	45.6348525	0.9656120	Famille Jonker				hotel		87230	Le Lac	
+way	385576695	45.6549755	0.9770440	Hôtel du Centre				hotel				
+way	385576801	45.6550140	0.9789810	Écomusée du Pays de Châlus				museum				
+way	385577326	45.6512320	0.9809770	L'Escale Gourmande				hotel	41	87230	Avenue François Mitterrand	
+relation	8495891	45.6693469	0.9767077	Réserve naturelle du réseau des Landes et Tourbières Atlantiques du Parc Naturel Régional du Périgord-Limousin				nature_reserve				
+relation	17231721	45.6555134	0.9782681	Château de Châlus-Maulmont				museum				
+relation	114996			Champagnac-la-Rivière	8	87150	87034					
+node	5728426123	45.7096292	0.9119671	Boulangerie Boulesteix				bakery	15	87150	Rue du Caillaudou	
+node	12811704906	45.7328386	0.9326169	Farine et Tartine				bakery		87150		Les Jarosses
+way	229632560	45.6754317	0.8917559	Château de Brie				museum				
+way	1123213092	45.7156540	0.9195491	Terrain de Camping Verger				hotel		87150		
+relation	114979			Champsac	8	87230	87036					
+way	385670345	45.7027290	0.9585281	Square du Souvenir				park				
+relation	115009			Château-Chervix	8	87380	87039					
+node	5176596853	45.5632752	1.3326596	Château de Lavaud-Bousquet				museum				
+node	12398201828	45.6090048	1.3532580	Fournil du Petit Gueulard				bakery	18	87380	Rue de la Tour	
+relation	115007			Châteauneuf-la-Forêt	8	87130	87040					
+node	11896362349	45.7167113	1.6016347	Camping Le Cheyenne				hotel	18	87130	Avenue Michel Sinibaldi	
+way	151113825	45.7140120	1.6072634	Pâtisserie Martin				bakery	19	87130	Place Eugène Degrassat	
+way	220145261	45.7146234	1.6083094	Le Colisée				cinema	1	87130	Place du Colisée	
+relation	115072			Châteauponsac	8	87290	87041					
+node	10781864292	46.1330019	1.2758796	Marché Châteauponsac				market		87290	Place des Tilleuls	
+way	68202200	46.1322246	1.2764120	Boulangerie Patisserie Dervin				bakery	2	87290	Rue des Cotilles	
+way	362390457	46.1312532	1.2749190	Musée René Baubérot				museum			Place Saint-Thyrse	
+way	533214605	46.1316826	1.2718600	Camping de la Gartempe				hotel				
+way	1051841243	46.1314852	1.2748586	Musée René Baubérot				museum		87290	Rue de la Porte Fortifiée	
+relation	115998			Le Châtenet-en-Dognon	8	87400	87042					
+way	610860163	45.9381859	1.5041508	Le Châlet du Lac				hotel		87400		Le Dognon
+relation	115021			Cheissoux	8	87460	87043					
+node	2191235256	45.8179926	1.6529899	Lous Suais Camping Naturiste				hotel				
+relation	115064			Cieux	8	87520	87045					
+node	2419031446	45.9913754	1.0468311	La source, Hotel Restaurant				hotel				
+node	12982388609	45.9742838	1.0651503	L'Acropolis				nightclub				
+relation	115057			Cognac-la-Forêt	8	87310	87046					
+way	182332128	45.8250230	0.9960285	Camping des Alouettes				hotel	1			Les Alouettes
+way	302484652	45.8341962	1.0101578	Boulangerie Guignandon				bakery	2	87310	Rue Alpinien Bourdeau	
+way	302486370	45.8345900	1.0111208	Château de Cognac				museum				
+way	302486606	45.8344350	1.0096338	Musée du chanvre et de la ganterie				museum				
+relation	115164			Compreignac	8	87140	87047					
+node	2571234809	45.9927741	1.2749239	L'Épi Gourmand				bakery	10	87140	Rue Roland Pleinevert	
+node	2595398404	46.0265290	1.2930838	Camping Jeunes de Chabannes				hotel				
+way	253638106	46.0266511	1.2923722	Site de Chabanne				park				
+way	253638114	46.0266630	1.2908186	Plage de Chabannes				beach				
+way	260307256	46.0145524	1.2789192	Camping municipal Montimbert				hotel				
+relation	114174			Condat-sur-Vienne	8	87920	87048					
+node	12836967632	45.8011075	1.2368774	Boulangerie Au four et au moulin				bakery	62	87920	Avenue de Limoges	
+way	70823226	45.7901442	1.2523859	Komplex Discothèque				nightclub				
+relation	115162			Coussac-Bonneval	8	87500	87049					
+node	12857050374	45.5111057	1.3253611	Boulangerie Le Fournil Arédien				bakery	20	87500	Avenue du 11 Novembre 1918	
+way	230200502	45.4933740	1.3466672	Château de Chauffaille				museum				
+relation	3086571	45.5120320	1.3255860	Château de Coussac-Bonneval				museum				
+relation	114168			Couzeix	8	87270	87050					
+node	5176596852	45.8584950	1.2462562	Château du Mas de l'Age				museum				
+node	7354580386	45.8769718	1.2386106	Boulangerie Douceurs et Tradition				bakery		87270	Place du 8 Mai 1945	
+node	11551721680	45.8635271	1.2433091	Parc du mas de l'age				park				
+node	12905521344	45.8764952	1.2376969	La Maison des Gourmandises				bakery	163	87270	Avenue de Limoges	
+node	12905539935	45.8803749	1.2374927	Boulangerie Lozana				bakery	6	87270	Rue du Docteur Robert Pascaud	
+relation	115777			La Croisille-sur-Briance	8	87130	87051					
+node	13534280223	45.6412518	1.5741428	Hangar Ataraxie				theatre	1051		Route de Linards	
+way	166883746	45.6292900	1.5841060	Aux saveurs de Bryan				bakery	5	87130	Route du Mont Gargan	
+relation	2134864			Cromac	8	87160	87053					
+node	5176596851	46.3389933	1.3019483	Domaine du château de Lascroux				museum				
+way	113566530	46.3324232	1.3120280	Camping du Lac				hotel				
+relation	115167			Cussac	8	87150	87054					
+way	169017171	45.7117438	0.8336174	Château de Cromières				museum				
+way	333665456	45.7056335	0.8512555	Festival des Pains				bakery	3	87150	Rue de Saint-Mathieu	
+relation	946811			Dompierre-les-Églises	8	87190	87057					
+node	5902468187	46.2248854	1.2561177	Camping Les Jonchères				hotel				
+way	667246706	46.2176949	1.2698656	Château de Dompierre				museum				
+relation	116007			Le Dorat	8	87210	87059					
+node	7666918931	46.2150939	1.0797105	Le Cinéma				cinema		87210	Place Charles de Gaulle	
+node	11062424381	46.2139664	1.0839444	Le Fournil de Julien				bakery	6		Av du Mal de Lattre de Tassigny	
+way	67506533	46.2157365	1.0800115	Boulancherie Pâtisserie				bakery	11	87210	Place Charles de Gaulle	
+way	1081153812	46.2151149	1.0791753	Jardin Pierre Robert				park				
+way	1081153813	46.2153302	1.0788129	Jardin Santillana-del-Mar				park				
+way	1091609104	46.2182948	1.0763903	Jardin Anglais				park				
+way	1102428433	46.2117857	1.0810155	La Planche des Dames				hotel				
+relation	115179			Dournazac	8	87230	87060					
+relation	17930103	45.6361011	0.8980309	Château de Montbrun				museum				
+relation	115186			Eyjeaux	8	87220	87063					
+node	12684589015	45.7947516	1.3725171	aire de camping				hotel				
+way	122758048	45.7774702	1.3928933	Château d'Eyjeaux				museum				
+way	1314438860	45.7753059	1.3920826	Aire de loisirs				park				
+relation	117384			Eymoutiers	8	87120	87064					
+node	2360136751	45.7386892	1.7402334	Le Jean-Gabin				cinema	30	87120	Avenue de la Paix	
+node	5777409813	45.7388718	1.7422425	Boulangerie Martin				bakery	12	87120	Avenue de la Paix	
+node	10812773816	45.7386024	1.7440990	ChouBeurrePomme				ice_cream	4	87120	Rue des Ursulines	
+node	10815403917	45.7389409	1.7434635	Échoppe Pelaude				bakery				
+way	34255944	45.7394326	1.7424617	Relais du Haut-Limousin				hotel				
+way	217871090	45.7373146	1.7541563	Musée de Minéralogie				museum				
+way	217871095	45.7378997	1.7546485	Espace Paul Rebeyrolle				museum				
+way	218481540	45.7506128	1.6917658	Camping du Domaine des Monts de Bussy				hotel				
+way	234409079	45.7388809	1.7462297	Parc du Pré Lanaud				park				
+way	1163096896	45.7313685	1.7525554	Camping municipal Saint Pierre Château				hotel				
+relation	115189			Feytiat	8	87220	87065					
+node	2795881516	45.8157241	1.3116941	Boulangerie Weber				bakery	4	87220	Avenue Martial Valin	
+node	3389340354	45.8135681	1.3206102	Boulangerie Chez Sylvain				bakery	2	87220	Allée d'Italie	
+node	3389340363	45.8102813	1.3307067	Boulangerie Les deux épis				bakery	8	87220	Place Croix des Rameaux	
+node	5176892558	45.8271059	1.3386181	Château de Laugerie				museum				
+way	70989336	45.8179441	1.2963616	Kyriad				hotel				
+way	70990793	45.8095965	1.2988569	The originals				hotel	6		Avenue du Ponteix	
+way	965400801	45.8067781	1.2986446	Sure Hotel				hotel				
+relation	117360			Flavignac	8	87230	87066					
+way	402215631	45.7149403	1.0795730	Château de Faye				museum				
+way	447833353	45.7041485	1.0941710	Refuge Pèlerin				hotel	9	87230	Place Saint-Fortunat	
+way	623540463	45.7034122	1.0925109	Le Fournil de Flavignac				bakery	57	87230	Place du Général de Gaulle	
+way	1536129682	45.7005308	1.0947251	Camping Municipal				hotel	15	87230	Rue du 19 Mars 1962	
+relation	953895			Fromental	8	87250	87068					
+way	73920685	46.1598728	1.3952828	Château de Fromental				museum				
+relation	115795			La Geneytouse	8	87400	87070					
+node	10582432240	45.8114961	1.4403973	Les Pierres Initiatiques de Saint Nicolas				museum				
+relation	454845			Glandon	8	87500	87071					
+way	62806462	45.4803438	1.2240273	Boulangerie La Tourte				bakery	29	87500	Rue de Saint-Yrieix	
+relation	114175			Isle	8	87170	87075					
+node	484718271	45.8043201	1.2250409	Boulangerie Maison MG				bakery	24	87170	Rue du Général de Gaulle	
+node	3874884468	45.8040529	1.2256059	Boulangerie Saint-Martin				bakery	67	87170	Avenue René Gourinchas	
+way	67085100	45.8109039	1.2326808	Le Home du Buisson				hotel	2		Rue du Buisson	
+way	67087806	45.8053912	1.1874355	Château de Gigondas				museum				
+way	126499863	45.8084623	1.2169833	Parc des Bayles				park				
+way	175036500	45.8049686	1.2258559	Square Georges Dumas				park				
+way	359825191	45.7947017	1.1723610	Square Marc Desprat				park				
+way	1233532598	45.8168289	1.1806892	Boulangerie Chez Sylvain				bakery	165	87170	Route des Hauts de l'Aurence	
+relation	115522			Javerdat	8	87520	87078					
+way	1418178087	45.9535343	0.9859254	Champ de Foire				park				
+relation	115727			Jourgnac	8	87800	87081					
+node	5176892557	45.7194187	1.2149590	Le Vieux Château				museum				
+relation	1825495			Ladignac-le-Long	8	87500	87082					
+way	302935362	45.5914711	1.1123844	Camping de Bel-Air				hotel				
+relation	115865			Laurière	8	87370	87083					
+way	198161105	46.0767810	1.4755345	Boulangerie Redon				bakery	5	87370	Place du 8 Mai 1945	
+relation	114172			Limoges	8	87000;87100;87280	87085					
+node	344183733	45.8349166	1.2450677	Bernardaud				museum				
+node	1836911059	45.8859570	1.2908340	Ibis Limoges Nord				hotel	26		Rue Frédéric Bastiat	
+node	1839023188	45.8878530	1.2913850	Ptit Déj Hôtel Limoges Nord				hotel				
+node	1839027820	45.8868790	1.2900680	Brit Hotel				hotel	27	87280	Rue Frédéric Bastiat	
+node	1925388482	45.8198702	1.2658167	Le Baccara				bakery	6	87000	Place Paul Parbelle	
+node	2401898499	45.8287659	1.2269917	La Tovatine n'Go				bakery	34	87000	Boulevard du Mas-Bouyol	
+node	2504110102	45.8295081	1.2561418	La Valise à Macarons				bakery	15		Place de la Motte	
+node	2504117851	45.8300547	1.2564741	La Mie Câline				bakery	25	87000	Place de la Motte	
+node	2512173585	45.8292897	1.2559713	Chez Renard				bakery	3	87000	Rue Léonard Limosin	
+node	2512193664	45.8298838	1.2497427	Délices des Gourmets				bakery	37bis	87000	Place des Carmes	
+node	2512211061	45.8299735	1.2528783	Le Fournil des Arènes				bakery	20	87000	Rue des Arènes	
+node	2747127845	45.8362612	1.2596887	Paul				bakery	39 bis	87000	Avenue Garibaldi	
+node	2747127858	45.8379636	1.2585515	Pat à Pain				bakery	55	87000	Avenue Garibaldi	
+node	2747127865	45.8338471	1.2611741	Times Club				nightclub	23 bis	87000	Avenue Garibaldi	
+node	2749284411	45.9090667	1.2969805	L'Épi Gourmand				bakery	91	87280	Avenue Georges Guingouin	
+node	2753621930	45.8311879	1.2592961	Paul				bakery	38	87000	Rue Jean Jaurès	
+node	2753657024	45.8316801	1.2357862	Boulangerie Rego				bakery	176	87000	Rue Armand Dutreix	
+node	2753657031	45.8322530	1.2339582	Pat à Pain				bakery	198	87000	Rue Armand Dutreix	
+node	2753811011	45.8395706	1.2575158	Pâtisserie Carthage				bakery	88 bis	87000	Rue François Chénieux	
+node	2753811015	45.8395029	1.2574828	Boulangerie Suchaud				bakery	88 bis	87000	Rue François Chénieux	
+node	2753811020	45.8410949	1.2582773	Pain Pallaisse Lechat Gadeau				bakery	14	87000	Avenue du Général Leclerc	
+node	2758249865	45.8190300	1.2345721	Boulangerie Passion Du Pain				bakery	45	87000	Rue de la Conque	
+node	2758310270	45.8180400	1.2226490	Cocoriko				bakery	62	87000	Avenue du Roussillon	
+node	2760218722	45.8334323	1.2650540	L'Arkange				nightclub				
+node	2760239903	45.8366948	1.2593669	La Croissanterie				bakery	39 bis	87000	Avenue Garibaldi	
+node	2763517397	45.8439900	1.2598619	Grain de Farine				bakery			Avenue du Général Leclerc	
+node	2763563990	45.8433475	1.2725417	Festival Des Pains				bakery	1		Rue de la Brégère	
+node	2763773715	45.8504077	1.2451555	Le Fournil De L'Aurence				bakery	106	87100	Rue de Bellac	
+node	2763835284	45.8192216	1.2511778	Maison Vareille				bakery				
+node	2764079532	45.8299920	1.2644807	Le Lady's Night				nightclub				
+node	2764079549	45.8293747	1.2627143	Desem				bakery	5		Place Wilson	
+node	2764099780	45.8354150	1.2711700	Patisserie				bakery			Avenue des Coutures	
+node	2764193821	45.8336020	1.2688180	Côté Patio				bakery	7		Avenue Locarno	
+node	2764273236	45.8345352	1.2680891	Kyriad Limoges Centre Gare Atrium				hotel	22	87000	Allée de Seto	
+node	2764276953	45.8348951	1.2683042	B&B Hotel Limoges Gare				hotel	24	87000	Allée de Seto	
+node	2764419296	45.8318549	1.2586404	La Petite Chocolatière				bakery	46		Rue Jean Jaurès	
+node	2764419306	45.8308183	1.2596885	La Mie Câline				bakery	30		Rue Jean Jaurès	
+node	2766605990	45.8844228	1.2805744	La mie de pain				bakery	45		Avenue Louis de Broglie	
+node	2772794607	45.8332705	1.2477133	La Tovatine n'go				bakery	25	87000	Rue de la Mauvendière	
+node	2776732018	45.8513164	1.2586992	La Ronde des Pains				bakery				
+node	2776755127	45.8403410	1.2576340	La Ronde Des Pains				bakery				
+node	2776781893	45.8334188	1.2548916	La Tresse Dorée				bakery	16		Rue Montmailler	
+node	2777416166	45.8283767	1.2585572	Madeleines Bébé				bakery	1	87000	Rue Vigne de Fer	
+node	2777416175	45.8283261	1.2583161	Capaline				bakery	4	87000	Rue Vigne de Fer	
+node	2779867884	45.8279344	1.2605472	Le Vanity				nightclub	9	87000	Rue des Petites Pousses	
+node	2779867931	45.8303900	1.2587698	Le Nitro Club				nightclub	13	87000	Rue du Temple	
+node	2779867966	45.8292723	1.2585637	Patisserie artisanale J. Y. Delage				bakery				
+node	2779903375	45.8296989	1.2564615	Ritet Beyrand Patisserie				bakery				
+node	2779903385	45.8294711	1.2566016	Chez Coco				bakery				
+node	2779912661	45.8295287	1.2566878	La boutique des Pains				bakery				
+node	2779912664	45.8294469	1.2564975	Original cupcakes				bakery				
+node	2779912670	45.8294343	1.2564545	Au Paradis Daus Leichardiers				bakery				
+node	2779937475	45.8255916	1.2713712	Suchaud				bakery				
+node	2779991797	45.8306289	1.2560788	Les quilles de Saint Martial				wine_shop				
+node	2779991807	45.8312504	1.2560298	Aux palets d'or				bakery	33	87000	Rue Adrien Dubouché	
+node	2780065865	45.8310153	1.2650091	S. Colignon				bakery	3	87000	Rue du Maupas	
+node	2780106336	45.8271882	1.2637067	Night Fever				nightclub	2	87000	Rue Orpheroux	
+node	2780296204	45.8145030	1.2780334	Boulangerie				bakery				
+node	2787682497	45.8259490	1.2804117	L'épi gaulois				bakery				
+node	2792121421	45.8306605	1.2666152	Le Buck				nightclub			Boulevard Saint-Maurice	
+node	2792170185	45.8326167	1.2553055	Le Speakeasy				nightclub				
+node	2792850254	45.8300027	1.2554677	Robert Coudert				ice_cream				
+node	2795357475	45.8138783	1.2419613	Parneix				bakery				
+node	2795357479	45.8141662	1.2251680	Grain de Farine				bakery	8		Rue Victor Schoelcher	
+node	2795797435	45.8337230	1.2521359	Le rendez-vous				bakery	21	87000	Rue Bernard Palissy	
+node	2795817770	45.8406980	1.1983959	La Belle Amie				bakery				
+node	2795817774	45.8436968	1.1920518	La Landréenne				bakery				
+node	2795829956	45.8408059	1.2578654	Au Fin Palais				bakery	1	87100	Avenue du Général Leclerc	
+node	2795829958	45.8524424	1.2655927	La Boulangerie de Manon				bakery	226	87100	Avenue du Général Leclerc	
+node	2795829959	45.8406508	1.2441040	Pâtisserie Ste Thérèse				bakery	125	87100	Avenue des Ruchoux	
+node	3062489739	45.8320612	1.2549180	Les pâtisseries de Marie				bakery	5	87000	Boulevard Victor Hugo	
+node	3261519441	45.8128918	1.2518097	Marie Blachère				bakery				
+node	3262234891	45.8410383	1.2441707	Boulangerie Olivier Chabal				bakery				
+node	3386008100	45.8336899	1.2722471	Expression 7				theatre	7		Avenue Jean Gagnant	
+node	3483690093	45.8885832	1.2914722	B&b Hôtel				hotel	46		Rue Frédéric Bastiat	Z.I. Nord Bleue
+node	3685849236	45.8287298	1.2656415	Accueil Pèlerin des Sœurs de Saint-Francois d'Assise				hotel				
+node	4181069503	45.8340669	1.2575567	Espace Noriac				theatre	10	87000	Rue Jules Noriac	
+node	4705820296	45.8328828	1.2642163	Orléans Lion d'Or				hotel				
+node	4705820303	45.8331183	1.2648299	Grand Écran Limoges Lido				cinema	3	87000	Avenue du Général de Gaulle	
+node	4864766786	45.8793638	1.2918363	Paul				bakery				
+node	4892865788	45.8343201	1.2687758	Bijou				bakery				
+node	4925138876	45.8457750	1.2454433	La Ronde des Pains				bakery				
+node	5133549763	45.8289397	1.2574026	Immeubles				museum				
+node	5176892555	45.8986776	1.3053299	Château des Essarts				museum				
+node	5176892556	45.8564714	1.1897563	Château de Beauvais				museum				
+node	5839883285	45.8290901	1.2582836	Boulangerie Gavroche				bakery				
+node	6177077387	45.8222032	1.2465727	Jean-Yves Rebeyrole				bakery	65		Rue Pierre et Marie Curie	
+node	7040637746	45.8319554	1.2728426	Musée du Four des Casseaux				museum	1	87000	Rue Victor Duruy	
+node	7316504817	45.8518558	1.2539582	Inter Caves				wine_shop	147		Rue des Tuilières	
+node	7985066620	45.8378728	1.2375281	Musée géologique de plein air				museum				
+node	10068143187	45.8321932	1.2608582	Mercure Accor Hotels				hotel				
+node	11246017775	45.9082080	1.2929445	Au cœur du café				bakery				
+node	11808155277	45.8442974	1.2887397	Marie Blachère				bakery	217	87000	Avenue des Casseaux	
+node	11910507288	45.8399962	1.2564785	L'Aiglon				hotel	8	87000	Rue du Crucifix	
+node	11947410457	45.8440109	1.2842238	Stade				park				
+node	12069319358	45.8312177	1.2633754	Hôtel de la paix				hotel	25	87000	Place Jourdan	
+node	12072238064	45.8356047	1.2754983	Marie Blachère				bakery	24	87000	Avenue des Casseaux	
+node	12393316482	45.8313039	1.2591311	Valentin				ice_cream	40		Rue Jean Jaurès	
+node	12400896801	45.8374575	1.2616310	Hôtel le Saint-Martial				hotel				
+node	12710505689	45.8289759	1.2685433	Musée des Compagnons du Tour de France et des M.O.F.				museum				
+node	12752665517	45.8481613	1.2404117	Gradins				park				
+node	12912249511	45.8303667	1.2554987	Le Fournil de Dylan				bakery	1	87000	Place d'Aine	
+node	12912252480	45.8291183	1.2571695	Chez Renard				bakery	21	87000	Rue Lansecot	
+node	13160610707	45.8547226	1.2867362	Kyriad Limoges - Ester				hotel				
+node	13245658501	45.8299851	1.2584884	Musée des cultures du monde				museum				
+node	13576197201	45.8385501	1.2321185	La Panetière				bakery	100	87100	Boulevard de la Borie	
+node	13817252408	45.8289250	1.2602851	Frac-Artothèque				museum	17 bis	87000	Rue Charles Michels	
+node	14046168571	45.8339644	1.2653837	Baigneurs				bakery				
+way	25379307	45.8306249	1.2521669	Jardin d'Orsay				park				
+way	25783264	45.8353149	1.2638858	Champ de Juillet				park				
+way	31002667	45.8267402	1.2616328	Place Franklin D. Roosevelt				park				
+way	40713416	45.8220625	1.2791588	Parc du Mas Rome				park				
+way	40760738	45.8220859	1.2292539	Jardin du Puy Châtu				park				
+way	40776634	45.8265344	1.2479636	Square des Émailleurs				park				
+way	43924143	45.8629641	1.1823490	Aéroport International de Limoges-Bellegarde				airport	81	87100	Avenue de l'aéroport	
+way	45514734	45.8277617	1.2669272	Jardin de l'Évêché				park				
+way	70110635	45.8112349	1.2820116	Complexe Hôtelier Black & Green - Limoges				hotel	270			
+way	70179841	45.8878841	1.2914519	Ptit Déj Hôtel Limoges Nord				hotel				
+way	70180729	45.8750519	1.2871115	Ibis budget Limoges Nord				hotel	110		Avenue de Brachaud	
+way	70181475	45.8656749	1.2689207	Hôtel Campanile				hotel	21		Allée du Moulin Pinard	
+way	70182911	45.8671040	1.2709539	Novotel Limoges le Lac				hotel	2	87280	Avenue d'Uzurat	
+way	70183524	45.9026776	1.2954235	Hôtel-Restaurant à la Résidence				hotel				
+way	70184473	45.8895391	1.2913617	B&B Hôtel Limoges (1)				hotel	52		Rue Frédéric Bastiat	
+way	70184992	45.8862571	1.2910581	Inter Hotel Arion				hotel	30		Rue Frédéric Bastiat	
+way	70185233	45.8883003	1.2913290	hotelF1				hotel				
+way	70372530	45.8475215	1.2433817	Palais des Sports de Beaublanc				stadium				
+way	70373180	45.8542444	1.2848437	Grand Écran Limoges Ester				cinema	260	87000	Rue Aristide Briand	
+way	70412513	45.8303851	1.2610097	Pavillon du Verdurier				museum				
+way	70413505	45.8300928	1.2655901	Musée de la Résistance				museum		87000		
+relation	14480073	45.8281749	1.2660933	Musée des Beaux-Arts - Palais de l’Évêché				museum				
+way	70424211	45.8249650	1.2319175	Le Diablotin				bakery				
+way	70518434	45.8302406	1.2584647	Maison des Templiers				museum				
+way	70518903	45.8284034	1.2573897	Chapelle Saint-Aurélien				museum				
+way	70519280	45.8287844	1.2575808	Musée de la boucherie				museum	36	87000	Rue de la Boucherie	
+way	70525403	45.8345082	1.2622387	Hôtel de Paris				hotel	5	87000	Cours Vergniaud	
+way	70525481	45.8391826	1.2578244	L'Officine				wine_shop	75		Avenue Garibaldi	
+way	70525793	45.8367316	1.2644994	Théâtre de la Passerelle				theatre	5	87000	Rue Général du Bessol	
+way	70525837	45.8322165	1.2587930	Opéra				theatre	48	87000	Rue Jean Jaurès	
+way	70525863	45.8394026	1.2592970	Le Marceau				hotel	2		Avenue de Turenne	
+way	70570654	45.8518961	1.2537852	Boulangerie Feuillette				bakery	141	87100	Rue des Tuilières	
+way	70674277	45.8401625	1.2571644	Les Halles Carnot				market				
+way	70674988	45.8436306	1.2539801	Frédéric Noel				bakery	76		Avenue Émile Labussière	
+way	70675187	45.8328676	1.2552498	Grand Écran Limoges Centre				cinema	11	87000	Place Denis Dussoubs	
+way	70676639	45.8366623	1.2545498	Théâtre de l'Union "Centre Dramatique National"				theatre	20	87000	Rue des Coopérateurs	
+way	70677447	45.8325962	1.2551159	Ibis				hotel				
+way	134379156	45.8412293	1.2249895	Parc de l'Aurence II				park				
+way	134682329	45.8442965	1.2547449	Parc Victor Thuillat				park				
+way	134682331	45.8438886	1.2517190	Square David Haviland				park				
+way	198616460	45.8382785	1.2269439	Parc du Talweg				park				
+way	224355507	45.8210866	1.2861520	Parc du bas Fargeas				park				
+way	224355603	45.8235632	1.2721300	Parc de l'Auzette				park				
+way	231842247	45.8601282	1.2628851	Parc de l'Aurence I				park				
+way	231842248	45.8619318	1.2687114	Parc du Moulin Pinard				park				
+way	240610105	45.8321207	1.2165331	Parc du Mas Jambost				park				
+way	272079671	45.8147338	1.2172873	Parc LaFayette				park				
+way	284416865	45.8294852	1.2566953	Halles centrales				market				
+way	343690903	45.8573322	1.2539978	Jardin du Moulin du Gué				park				
+way	345025172	45.8506718	1.2691478	Jardin Ronsard				park				
+way	360371982	45.8326425	1.2527034	Musée national Adrien Dubouché				museum	8	87000	Place Winston Churchill	
+way	382007017	45.8182019	1.2179448	Parc du Roussillon				park				
+way	384707724	45.8168689	1.2868151	Square Marguerite Priolo				park				
+way	386513253	45.8214001	1.2678740	Île aux Oiseaux				park				
+way	386516337	45.8277044	1.2684856	Pollinarium				park				
+way	387003079	45.8341475	1.2774499	Parc des bords de Vienne				park				
+way	616349845	45.8333497	1.2703885	Jardin Jean Gagnant				park				
+way	621282647	45.9117932	1.3018935	Place Jean Fiacre				park				
+way	621314499	45.8759668	1.2995534	Square de la Forêt				park				
+way	718196764	45.8482999	1.2411423	Stade d'Honneur				stadium				
+way	737948338	45.8433015	1.2295954	Parc des Étoiles				park				
+way	780244500	45.8534688	1.2485550	Jardin du Vigenal				park				
+way	827910638	45.8223079	1.2669244	Le jardin des lavandières				park				
+way	829971529	45.8300941	1.2714786	Jardin du port du Naveix				park				
+way	863610583	45.8189907	1.2748404	Square du Lavandou				park				
+way	909246103	45.8396104	1.2600297	Marché Marceau				market				
+way	922309024	45.8443714	1.2922576	Moulin du Poudrier				park				
+way	944361626	45.8241402	1.2527529	jardin de Nazareth				park				
+way	1076958975	45.8774303	1.2994967	Square du Printemps				park				
+way	1245863647	45.8833097	1.2837626	Boulangerie Feuillette				bakery	4	87280	rue Nicolas Appert	
+way	1430884461	45.9146143	1.3009495	Parc Madeleine Riffaud				park				
+relation	21139887	45.8341790	1.2652569	Brit Hotel				hotel				
+relation	116090			Linards	8	87130	87086					
+way	644569253	45.7007345	1.5324283	Le Saint-Martin				bakery	2	87130	Rue Henri Lagrange	
+relation	946563			Lussac-les-Églises	8	87360	87087					
+node	1672077291	46.3454991	1.1746073	Au Pain Doré				bakery	2	87360	Place de la Fontaine	
+way	1108009367	46.3438855	1.1801371	Camping les Forges				hotel				
+relation	116102			Magnac-Bourg	8	87380	87088					
+node	2628201343	45.6170515	1.4359403	Auberge de l'Étang				hotel				
+node	12397496736	45.6175360	1.4308789	L'Épi Magnacois				bakery		87380	Place des Docteurs Donnet	
+way	256938107	45.6187710	1.4287693	Camping Les Écureuils				hotel				
+relation	116114			Magnac-Laval	8	87190	87089					
+node	3389057072	46.2148310	1.1674528	Boulangerie Patisserie				bakery	4	87190	Rue Fénelon	
+node	11062458018	46.2153783	1.1660957	Le comptoir du goût				wine_shop				
+way	331806716	46.2153930	1.1646155	Aire de Jeux				park				
+way	1081153818	46.2095027	1.1681192	Jardin des Enfants				park				
+way	1421556486	46.2138798	1.1656483	Théatre de verdure				theatre				
+relation	116127			Marval	8	87440	87092					
+node	934825674	45.6548459	0.7895104	La nozilliere				hotel				
+way	540457659	45.6274865	0.7978258	Château de Marval				museum				
+way	617063986	45.6671417	0.7880223	Camping Le Grand Lac				hotel				
+relation	116134			Masléon	8	87130	87093					
+way	335349054	45.7634626	1.5666643	Boulangerie Adanjo				bakery	17	87130	Route de Limoges	
+relation	116137			Meilhac	8	87800	87094					
+node	12081804860	45.6966798	1.1225719	Gîtes le Hameau les Sous				hotel				
+relation	454796			Meuzac	8	87380	87095					
+node	12069836952	45.5447338	1.4264577	Archives de médiathèques				museum				
+node	12398100933	45.5519898	1.4378948	La Maison Des Gourmandises				bakery		87380	Place du 8 Mai 1945	
+relation	1824928			La Meyze	8	87800	87096					
+node	12857715584	45.6158301	1.2139881	Boulangerie Le Fournil Arédien				bakery	14	87800	Rue Gabriel Débrégeas	
+way	386520454	45.6152449	1.2140547	Square de Pitterm				park				
+relation	5815733			Val-d'Issoire	8	87330	87097					
+node	3042810450	46.0503047	0.8492390	Camping municipal				hotel				
+node	4820891191	46.1075247	0.9090470	Hôtel-restaurant Le Chêne Vert				hotel	22	87330	Avenue de Seltz	
+node	7390921544	46.0392536	0.8438557	Dépôt Le Comptoir des Lions				market				
+node	10135376717	46.1072917	0.9094827	Au Paradis de la Boul'ange II				bakery	13	87330	Place de la République	
+relation	2098140			Montrol-Sénard	8	87330	87100					
+node	14205970999	46.0306377	0.9582721	Le fournil de la ferme				museum				
+node	14205983257	46.0312100	0.9584426	Le bûcher de l'école				museum				
+node	14206045476	46.0296500	0.9588269	13 - Le café-buvette « Chez Angèle »				museum				
+node	14206054019	46.0297404	0.9588589	11 - La bergerie				museum				
+node	14206059883	46.0292714	0.9588210	18 - La forge du Maréchal-Ferrand				museum				
+node	14206063306	46.0293985	0.9588731	17 - La grange des bouilleurs				museum				
+node	14206066774	46.0295722	0.9588730	14 - La grange étable				museum				
+node	14206071492	46.0297190	0.9588746	12 - Le cordonnier				museum				
+node	14206073693	46.0292878	0.9587067	16 - Le jardin de Grand-Mère				museum				
+node	14206074065	46.0305646	0.9587796	9 - L'abreuvoir				museum				
+node	14206074781	46.0297638	0.9588426	10 - Le sabotier				museum				
+node	14206077275	46.0295064	0.9588500	15 - L'étable : expositions				museum				
+way	640966204	46.0307634	0.9587634	3a - Le lavoir				museum				
+way	640966314	46.0307711	0.9583939	1 - La maison « Chabatz d’Entrar » et son étable-cellier				museum				
+way	640966466	46.0311633	0.9584208	4 - L'école communale				museum				
+way	640966825	46.0314496	0.9586861	7 - Le four à pain				museum				
+way	640966827	46.0314447	0.9585199	6 - Le toit à cochons et à poules				museum				
+way	1039285524	46.0295982	0.9596907	Aire de Bivouac de Montrol-Sénard				hotel				
+way	1075476001	46.0307981	0.9588149	3b - La halle				museum				
+way	1091865817	46.0308172	0.9584116	8 - Le grenier				museum				
+relation	116155			Mortemart	8	87330	87101					
+node	2577034132	46.0407793	0.9560106	Château des Ducs				museum				
+node	6643874949	46.0416329	0.9564360	Le Relais				hotel	1	87330	Place Royale	
+relation	117440			Nantiat	8	87140	87103					
+way	77994842	46.0105456	1.1768775	Les gourmandises de Nantiat				bakery	20	87140	Rue du 8 Mai 1945	
+relation	116186			Nedde	8	87120	87104					
+node	4940458722	45.7195160	1.8314324	Boulangerie Cros				bakery	2	87120	Route d'Eymoutiers	
+node	5176892553	45.7176761	1.8329760	Château de Nedde				museum				
+node	5193693472	45.7194340	1.8317002	Le Verrou				hotel				
+way	220065374	45.7006792	1.8168892	Cité des Insectes				museum	588		Impasse de Chaud	
+relation	116244			Nexon	8	87800	87106					
+node	11204968128	45.6793441	1.1863659	L'Atelier Sucré				bakery	16	87800	Rue Gambetta	
+way	42068876	45.6740633	1.1850537	Le Parc				park				
+way	235445521	45.6756174	1.1887871	Parc du Chateau				park				
+way	708136697	45.6699617	1.1801910	Camping municipal de la Lande				hotel	2	87800	Étang de la Lande	
+relation	116267			Nieul	8	87510	87107					
+node	9013378971	45.8925402	1.1786527	La Chapelle Saint-Martin				hotel				
+way	79216757	45.9252078	1.1729239	Château de Nieul				museum				
+way	79217074	45.9242835	1.1707290	Tentation et tradition				bakery	3	87510	Place Émile Foussat	
+relation	116272			Nouic	8	87330	87108					
+node	5176892552	46.0859567	0.9146735	Château du Fraisse				museum				
+node	10728501767	46.0609648	0.9187952	Au Paradis de la Boul'ange				bakery	5	87330	Place Sainte-Quitterie	
+relation	116280			Oradour-sur-Glane	8	87520	87110					
+node	2508750893	45.9306678	1.0329173	Boulangerie Senon				bakery	13	87520	Avenue du 10 Juin	
+way	41826129	45.9310788	1.0327323	Place Charles de Gaulle				park				
+way	109155437	45.9290687	1.0354098	Centre de la mémoire d'Oradour-sur-Glane				museum		87520	L'Auze	
+way	109158416	45.9312425	1.0329550	Hôtel de La Glane				hotel	8		Rue de la Mairie	
+way	109158522	45.9206585	1.0546835	Château de Laplaud				museum				
+relation	116288			Oradour-sur-Vayres	8	87150	87111					
+way	361150892	45.7333760	0.8647400	Boulangerie Lecomte				bakery	13	87150	Rue Louis Pasteur	
+relation	116018			Le Palais-sur-Vienne	8	87410	87113					
+node	4985184493	45.8723051	1.3285249	The Baker YMZ				bakery	23	87410	Avenue Aristide Briand	
+node	4985397935	45.8641276	1.3234314	Le Jocondiac				bakery	6	87410	Rue Jean Jaurès	
+way	340175964	45.8612303	1.3263264	Parc de Jocondiac				park				
+way	820427927	45.8669207	1.3113273	Square Bussuet				park				
+relation	117244			Panazol	8	87350	87114					
+node	2100621743	45.8363496	1.3070352	Pan a Gato				bakery	17	87350	Place du Commerce	
+node	3329903131	45.8282182	1.2948487	Cokoriko				bakery	27	87350	Avenue du Président Sadi Carnot	
+node	12842350744	45.8284926	1.2938185	Boulangerie Chez Sylvain				bakery	48	87350	Avenue du Président Sadi Carnot	
+way	71087619	45.8428132	1.3131615	Château de la Quintaine				museum				
+way	283564099	45.8378778	1.3036505	Parc de la Beausserie				park				
+way	290052426	45.8278963	1.3132762	Parc de loisirs de Morpiénas				park				
+way	749072455	45.8258901	1.3031899	Eco-paturage du bois des Biches				park				
+relation	117452			Peyrat-de-Bellac	8	87300	87116					
+way	1099935696	46.1407959	1.0419228	Parc des Bruyères				park				
+relation	116447			Peyrat-le-Château	8	87470	87117					
+node	2349982250	45.8168343	1.7724925	Musée de la Résistance				museum				
+node	2349985384	45.8139853	1.7738630	Cinéma "Bande Originale" Le Club				cinema	7	87470	Place du Champ de Foire	
+node	2432067839	45.8019573	1.8450523	Le Caravelle				hotel				
+node	2832436186	45.7999689	1.8429790	Camping Lac de Vassivière				hotel				
+node	2905610708	45.8141714	1.7728076	Boulangerie Atelin				bakery	1	87470	Rue du Lac	
+node	7809888495	45.8050446	1.8436795	Camping Les Deux Îles				hotel		87470	Auphelle	
+node	13522769946	45.8158981	1.7727672	Le Bellerive				hotel				
+relation	116452			Pierre-Buffière	8	87260	87119					
+node	12397520885	45.6949059	1.3590689	Boulangerie Chabernaud				bakery	34	87260	Avenue de la République	
+node	12539642501	45.6950495	1.3584490	Logis auberge Dupuytren				hotel	24	87260	Avenue de la République	
+way	1035795709	45.6940480	1.3611214	Place Adeline				park				
+relation	904002			La Porcherie	8	87380	87120					
+node	12069836951	45.5812498	1.5424456	Musée Arsène d'Arsonval				museum				
+relation	899202			Rancon	8	87290	87121					
+way	1362931890	46.1317052	1.1818194	Square de la Lanterne				park				
+relation	116456			Razès	8	87640	87122					
+node	4361807706	46.0324394	1.3355225	If				park				
+way	154336420	46.0306242	1.2960440	Plage de Santrop				beach				
+way	250769673	46.0324644	1.2987318	Site de Santrop				park				
+relation	116464			Rilhac-Rancon	8	87570	87125					
+node	2749306562	45.9235609	1.3418183	Le Fournil aux Gourmandises				bakery	27	87570	Avenue Émile Zola	
+node	4225318680	45.9017891	1.3182896	Le Palais Gourmand				bakery	10	87570	Avenue de la Libération	
+node	7358492129	45.9014484	1.3157643	La Boulangerie LB				bakery	3	87570	Place du 19 Mars 1962	
+relation	453792			Rochechouart	8	87600	87126					
+node	2861736187	45.8214470	0.8190893	Musée Départemental d'Art Contemporain				museum		87600	Place du Château	
+node	4974119466	45.8230778	0.8202500	Espace Météorite Paul Pellas - Maison de la réserve				museum	16	87600	Rue Jean Parvy	
+node	5790021655	45.8242865	0.8204658	Boulangerie Le Fournil de Cavardus				bakery	6	87600	Place du Docteur Octave Marquet	
+node	5790021959	45.8234883	0.8204718	Boulangerie Villeneuve				bakery	8	87600	Place de l'Église	
+node	12850799406	45.8246640	0.8205280	Hôtel de France				hotel				
+node	12855140688	45.8229325	0.8213164	Pâtisserie Maretheu				bakery	35	87600	Rue du Docteur Charles Poitevin	
+node	13955827001	45.8264888	0.8257807	Le manoir des perrieres				hotel	3	87600	Impasse Joliot Curie	
+way	307546068	45.8213158	0.8191765	Château de Rochechouart				museum				
+way	1082834204	45.8325638	0.8329489	Parc Marcel Corivaud				park				
+way	1383284226	45.8123367	0.8180407	Camping de la Météorite				hotel				
+relation	1560806			La Roche-l'Abeille	8	87800	87127					
+node	3297261995	45.5954354	1.2724284	Dolmen de la Pierre Levée				museum				
+relation	9082278			Saint-Pardoux-le-Lac	8	87140;87250	87128					
+way	154336414	46.0493158	1.2764529	Plage de Fréaudour				beach				
+way	253637077	46.0494157	1.2790770	Site de Fréaudour				park				
+way	367073338	46.0786265	1.2029025	Le Fournil paysan				bakery		87140	Rue de Laubard	
+way	1159046724	46.0492294	1.2787457	Camping du Lac de St-Pardoux				hotel		87250	Lac de Saint-Pardoux	
+relation	117752			Saint-Amand-Magnazeix	8	87290	87133					
+node	12113281303	46.1741415	1.3539688	Boulangerie les Beaux Frères				bakery	14	87290	Le Bourg	
+relation	117237			Sainte-Anne-Saint-Priest	8	87120	87134					
+way	1425385311	45.7082103	1.6865862	Espace Pierre Bezaud				park				
+relation	116581			Saint-Auvent	8	87310	87135					
+node	5176892548	45.8069541	0.9293854	Château de Saint-Auvent				museum				
+way	669750127	45.8186179	0.9566976	Le Madison				nightclub				
+relation	278139			Saint-Bonnet-de-Bellac	8	87300	87139					
+way	69733285	46.1519800	0.9701420	Château de Bagnac				museum				
+way	69734315	46.1801469	0.9572473	Château de Montagrier				museum				
+relation	116594			Saint-Brice-sur-Vienne	8	87200	87140					
+node	11406462864	45.8779959	0.9542326	Le Fournil saint-bricois				bakery	20	87200	Rue Jean Moulin	
+way	421816989	45.8801274	0.9667906	Camping municipal de Chambéry				hotel				
+relation	116616			Saint-Cyr	8	87310	87141					
+way	1416618571	45.8013533	0.9607853	Parc Gabrielle Sansonnet				park				
+relation	116618			Saint-Gence	8	87510	87143					
+node	5940551395	45.9221841	1.1398086	Boulangerie Le Fournil de St Gence				bakery	1	87510	Rue de l'Ancienne École	
+node	9986515979	45.9223758	1.1376710	Musée Archéologique Lémovice				museum	4	87510	Rue Frédéric Mistral	
+relation	116619			Saint-Genest-sur-Roselle	8	87260	87144					
+node	12397553392	45.7029805	1.4249489	La Grigne Sauvage				bakery		87260	Place du 8 Mai 1945	
+way	1410579978	45.7038493	1.4255814	Place Marcelle Bunisset				park				
+relation	2115669			Saint-Germain-les-Belles	8	87380	87146					
+node	2624841106	45.6150877	1.4953821	La Maison Des Gourmandises				bakery		87380	Rue Lamartine	
+node	12398161151	45.5909244	1.4901719	Le Pain De Pomme				bakery	1580	87380	Route de Chantecaille	
+way	256713853	45.6123691	1.5016549	Camping de Montréal				hotel			Rue du Petit Moulin	
+way	256860723	45.6106366	1.5005481	Aire de loisirs				park				
+way	258063432	45.6202533	1.4970283	Stade de Bagatelle				park				
+way	757801712	45.6108359	1.5015542	Plage de Montréal				beach				
+relation	116637			Saint-Hilaire-Bonneval	8	87260	87148					
+node	11063214923	45.7198997	1.3729791	Le Jardin de la Forge				hotel				
+node	12397553364	45.7178091	1.3760185	Boulangerie Saint-Hilaire				bakery	3	87260	Rue du Commerce	
+way	743729870	45.7453426	1.3353925	Limousine Park				museum		87260	Lanaud	
+relation	116642			Saint-Hilaire-les-Places	8	87800	87150					
+node	7643750639	45.6023843	1.1562776	Atelier Musée de la Terre de Puycheny				museum	4		Carrefour de Puycheny	
+node	12803740569	45.6431311	1.1595649	Au Pain d'Hélène				bakery	10	87800	Route du Lac	
+way	203129686	45.6344269	1.1599662	Camping L'air du Lac				hotel		87800	Impasse du Lac Plaisance	
+relation	116643			Saint-Jouvent	8	87510	87152					
+node	12436602614	45.9572420	1.2041318	Le Fournil				bakery	14	87510	Rue des Écoles	
+relation	116646			Saint-Julien-le-Petit	8	87460	87153					
+node	5176892547	45.8326698	1.7398375	Château de Tras Rieux				museum				
+way	214290995	45.8126989	1.6926657	Plage de Saint-Julien-Le-Petit				beach				
+relation	116547			Saint-Junien	8	87200	87154					
+node	2507222533	45.8879621	0.9029952	Ciné-Bourse				cinema	2	87200	Place Lénine	
+node	7080402890	45.8888596	0.9021362	Boulangerie Boulesteix				bakery	38	87200	Rue Lucien Dumas	
+node	7080407342	45.8885244	0.9018284	Pâtisserie Faure				bakery	23	87200	Rue Lucien Dumas	
+node	7424003095	45.8955636	0.9123958	Boulangerie Ange				bakery	17	87200	Avenue d'Oradour-sur-Glane	
+node	7424003097	45.8922245	0.9061764	Boulangerie Deperry				bakery	55	87200	Avenue Henri Barbusse	
+node	9053416609	45.9037345	0.9301177	Marie Blachère				bakery	30	87200	Impasse du Pavillon	
+node	9053448117	45.8888785	0.9030266	Boulangerie JSB				bakery	7	87200	Boulevard Pierre Brossolette	
+node	10687171779	45.8854567	0.8944010	Le Relais de Comodoliac				hotel				
+node	10687201311	45.8899186	0.9023468	Le Boeuf Rouge				hotel	57	87200	Boulevard Victor Hugo	
+node	10892414707	45.8873581	0.9000208	Boulangerie Le Diablotin				bakery	9	87200	Rue Jean-Jacques Rousseau	
+node	11308564068	45.8965380	0.9232103	Frans				bakery				
+node	11895498348	45.8872026	0.9027708	Marché couvert				market				
+node	11905177885	45.8877240	0.9014035	Le Cyrano				bakery	9	87200	Place Guy Môcquet	
+node	12733598081	45.8806677	0.9067877	La Cité du cuir				museum				
+node	12871082852	45.8870234	0.9027669	Frans				bakery		87200	Rue Marcel Paul	
+way	145729974	45.9022409	0.9407554	Hôtel Azur				hotel	10		Rue Évariste Galois	
+way	145732497	45.8877220	0.9002070	Au P’tit Bidule				theatre				
+way	146790726	45.8937291	0.8977876	Parc Bellevue de Glane				park				
+way	887585893	45.8867260	0.8899642	Parc de l'abbaye de Saint-Amand				park				
+way	979420285	45.8971731	0.8991104	CAMPING-CAR Park Saint-Junien (Haute Vienne)				hotel		87200	Allée des Pommiers	
+relation	2134869			Saint-Junien-les-Combes	8	87300	87155					
+way	664862246	46.0879004	1.1369594	Château de Sannat				museum				
+relation	116650			Saint-Just-le-Martel	8	87590	87156					
+way	531101798	45.8633282	1.3828723	Centre international de la caricature du dessin de presse et d'humour				museum	7		Route du Château d'Eau	
+way	552924532	45.8610240	1.3847585	Boulangerie Boutet				bakery	3	87590	Place Georges Wolinski	
+way	988072338	45.8626688	1.3828084	Espace Poulbot				park				
+relation	116655			Saint-Laurent-les-Églises	8	87240	87157					
+way	335342106	45.9423741	1.5145753	Camping Au Pont du Dognon				hotel	22	87240	Route du Pont du Dognon	
+relation	453795			Saint-Laurent-sur-Gorre	8	87310	87158					
+node	3389288414	45.7696828	0.9574464	Boulangerie Lecomte				bakery	7	87310	Rue de la République	
+relation	116660			Saint-Léger-la-Montagne	8	87340	87159					
+way	65713780	46.0152775	1.4176723	Réserve naturelle de la tourbière des Dauges				nature_reserve				
+relation	117283			Saint-Léonard-de-Noblat	8	87400	87161					
+node	1442427630	45.8391273	1.4899898	Le Relais Saint-Jacques				hotel				
+node	1479106771	45.8230856	1.4916412	Municipal de Beaufort				hotel				
+node	2226096247	45.8380585	1.4872428	Le Rex				cinema	7	87400	Boulevard Henri Barbusse	
+node	2226179770	45.8549501	1.4588731	Moulin du Got				museum				
+node	2228707257	45.8365320	1.4896040	Musée Gay-Lussac				museum				
+node	2228711115	45.8336509	1.4896419	HistoRail				museum	20bis	87400	Rue de Beaufort	
+node	5022110326	45.8377358	1.4904096	La Maison du Massepain				bakery	3	87400	Place de la République	
+node	5027267392	45.8381375	1.4908809	Patisserie Martin				bakery	12	87400	Place de la République	
+node	5199558780	45.8371072	1.4890176	Refuge Saint-Léonard des Pèlerins de Saint-Jacques de Compostelle				hotel	4		Rue Daniel Lamaziére	
+node	7825670233	45.8384656	1.4924768	Maison Coignac				bakery	16	87400	Avenue du Champ de Mars	
+node	9008661417	45.8382534	1.4928650	Les Caves de Noblat				wine_shop				
+node	12468762194	45.8366584	1.4903485	Maison Coignac				bakery	22	87400	Rue du Marechal Foch	
+node	13042517707	45.8383169	1.4905881	La maison du massepain				bakery				
+way	71037968	45.8266130	1.4572682	Manoir de Rigoulène				museum				
+way	71039881	45.8371500	1.4895857	Église Collégiale Saint-Léonard				museum				
+way	139713153	45.8304126	1.4795808	Parcours santé				park				
+relation	3619224	45.8398871	1.4902827	Place de la Révolution				park				
+way	311417552	45.8391205	1.4889762	Place des Feignants				park				
+way	311565268	45.8276792	1.4971488	Parc de Boussac				park				
+way	618739201	45.8369060	1.4893903	Place Denis Dussoubs				park				
+relation	281103			Sainte-Marie-de-Vaux	8	87420	87162					
+node	274709193	45.8504581	1.0384557	Parc Périgord-Limousin				nature_reserve				
+relation	116671			Saint-Martin-Terressus	8	87400	87167					
+way	288749491	45.9192960	1.4393479	Plage du Soleil Levant				beach				
+way	502181876	45.9190442	1.4391701	Camping municipal du Soleil Levant				hotel				
+relation	116681			Saint-Mathieu	8	87440	87168					
+node	4296522108	45.7065766	0.7585910	Boulangerie Gelly				bakery	11	87440	Rue Principale	
+node	12816528005	45.7035448	0.7604853	Papilles				bakery	6	87440	Route de Burgou	
+way	169035830	45.7133572	0.7875885	Camping de Saint-Mathieu				hotel				
+relation	163144			Saint-Maurice-les-Brousses	8	87800	87169					
+node	13713743895	45.6988584	1.2362044	Le Pain Retrouvé				bakery	12	87800	Place de l'Église	
+way	1030888227	45.7022245	1.2397679	Madeleines Bébé				bakery	6	87800	Rue des Lauriers	
+relation	116683			Saint-Méard	8	87130	87170					
+way	635796348	45.6625930	1.5542645	Tour d'Echizadour				museum				
+way	1086048801	45.6641305	1.5472584	Espace Costesti-Valsan				park				
+way	1199599883	45.6650116	1.5422071	Aire de bivouac de Saint-Méard				hotel				
+relation	116563			Saint-Paul	8	87260	87174					
+node	3523657539	45.7502618	1.4326453	Artisan Boulanger Pâtissier L'Utopie				bakery	5	87260	Rue du 11 Novembre 1918	
+node	12741646802	45.7499600	1.4324531	Le Fournil de Marie				bakery	1	87260	Avenue de Limoges	
+way	193495654	45.7783378	1.4103330	Château d'Aigueperse				museum				
+relation	117213			Saint-Priest-Ligoure	8	87800	87176					
+way	228498257	45.6477595	1.2913440	Château de Lavergne				museum				
+relation	117218			Saint-Priest-sous-Aixe	8	87700	87177					
+way	301411584	45.8175360	1.0997880	Ô Blé d’Or				bakery	21	87700	Rue du 19 Mars 1962	
+way	1312843760	45.8142284	1.0919080	Stade Albert Rozan				stadium				
+relation	117222			Saint-Priest-Taurion	8	87480	87178					
+way	467959527	45.8989712	1.4135146	Château de Salvanet				museum				
+way	715299277	45.8861556	1.4017848	Villard				bakery	14	87480	Place du 11 Novembre	
+way	1104560656	45.8865000	1.3971144	La bibliothèque des pains				bakery	21		Rue Jean Gagnant	
+way	1105004117	45.8847586	1.3825084	Parc du Mazeau				park				
+relation	956126			Saint-Sornin-Leulac	8	87290	87180					
+node	5825157586	46.1992175	1.2969057	Boulangerie Aupert				bakery	36	87290	Avenue de la Promenade	
+relation	453940			Saint-Sulpice-Laurière	8	87370	87181					
+way	200254086	46.0473135	1.4789700	A la lueur du fournil				bakery	24	87370	Avenue de la Gare	
+relation	117225			Saint-Sulpice-les-Feuilles	8	87160	87182					
+node	1937346711	46.3170367	1.3691592	Boulangerie Pâtisserie Fraigne				bakery	16	87160	Rue du Commerce	
+node	1937346714	46.3185902	1.3688488	Boulangerie Patisserie Gendet				bakery	19	87160	Rue Albert Joyeux	
+node	1937346743	46.3180489	1.3676711	Boulangerie Patisserie				bakery	6	87160	Place de l'Église	
+node	7278664772	46.3139155	1.4195444	Paul				bakery		87160	Aire de Boismandé - Est	
+relation	117226			Saint-Sylvestre	8	87240	87183					
+node	4156440654	46.0058117	1.3350786	Camping Les Roussilles				hotel	2	87240		Les Roussilles
+relation	8383370	46.0023679	1.4056635	Réserve naturelle des Sauvages				nature_reserve				
+relation	117230			Saint-Victurnien	8	87420	87185					
+node	12852578833	45.8775945	1.0130101	Boulangerie LH				bakery	10	87420	Rue Alluaud	
+relation	117231			Saint-Vitte-sur-Briance	8	87380	87186					
+node	2624919882	45.6330163	1.5331638	Château de Curzac				museum				
+relation	117249			Saint-Yrieix-la-Perche	8	87500	87187					
+node	3519533708	45.5113741	1.2069199	Boulangerie Oh !!! Délices d'antan				bakery	2	87500	Boulevard Marcel Roux	
+node	4718592839	45.4844213	1.1674401	3Bs Biking				hotel				
+node	6548910932	45.4848720	1.1914641	Bijou				bakery	38	87500	Route Louis Durand	
+node	10269339197	45.5106916	1.2015910	Lou Gabissou				bakery				
+node	10269339198	45.5108074	1.2015709	Boulangerie Maison Renard				bakery	30	87500	Place de la Nation	
+node	10269339200	45.5112392	1.2014428	Vanille & Chocolat				bakery	14	87500	Place de la Nation	
+node	11909380470	45.5190332	1.2525213	Marcognac Terre de Porcelaine				museum				
+node	12155645976	45.5157257	1.2025563	Maison du Patrimoine				museum				
+node	12857012494	45.5216122	1.2083159	Marie Blachère				bakery	44	87500	Avenue Général Charles de Gaulle	
+node	12857033886	45.5144662	1.2010793	Boulangerie Denis et Carine Gourdet				bakery	17	87500	Place du Marché	
+node	12857168504	45.5143597	1.2030169	Pâtisserie La cerise sur le gâteau				bakery	4	87500	Rue Grévy	
+node	13517064632	45.5155004	1.2029094	Musée d’Art et d’Histoire				museum				
+node	14352872101	45.5295577	1.2072888	Brit Hôtel Confort la Tour Blanche				hotel				
+way	70916735	45.5157430	1.2054687	Le Fournil Arédien				bakery	33	87500	Avenue Gambetta	
+way	70919234	45.5561455	1.1767661	Château de Douillac				museum				
+way	70920280	45.5102043	1.2016029	Les Platanes				hotel				
+way	70925033	45.5105985	1.2043782	Cinéma Arévi				cinema		87500	Avenue du Docteur Lemoyne	
+way	199801623	45.5285654	1.2017672	Camping municipal de l'Étang d'Arfeuille				hotel				
+way	1066874158	45.5047814	1.2064508	Square du 16 Février 1944				park				
+way	1144286072	45.5128394	1.2053680	Jardin du Moulinassou				park				
+relation	116029			Les Salles-Lavauguyon	8	87440	87189					
+way	691039930	45.7327286	0.6785010	Chez Rambaud				hotel				
+relation	117243			Sauviat-sur-Vige	8	87400	87190					
+node	5074303822	45.9068812	1.6068313	J.-Paul Guilbot				bakery				
+node	5074303824	45.9062642	1.6092624	Le fournil des délices				bakery	1	87400	Place du 11 Novembre 1918	
+node	12702229875	45.9067923	1.6066433	La Sauvigeoise				bakery	72	87400	Rue du Docteur Émile Dourdet	
+relation	114173			Séreilhac	8	87620	87191					
+node	7099957242	45.7783866	1.0952687	Le Relais des Tuileries				hotel			Avenue de l'Occitanie	
+node	12073026780	45.7661798	1.0796900	Le fournil de Laïka				bakery	8	87620	Avenue de l'Occitanie	
+relation	117246			Solignac	8	87110	87192					
+node	4933637738	45.7556065	1.2742686	Boulangerie Vareille				bakery	84	87110	Avenue Saint-Éloi	
+way	41722839	45.7535319	1.2727267	Route de Villebon				museum				
+way	45171677	45.7814712	1.2695768	Château de La Borie				museum				
+way	70759040	45.7552278	1.2750649	Le Saint-Éloi				hotel	66		Avenue Saint-Éloi	
+relation	117285			Sussac	8	87130	87194					
+way	411337501	45.6510588	1.6797724	Les Saules				hotel				
+relation	944628			Tersannes	8	87360	87195					
+node	5176892541	46.2917417	1.1272922	Château de la Mothe				museum				
+relation	117288			Thouron	8	87140	87197					
+node	5176892540	45.9973175	1.2187046	Château de Thouron				museum				
+relation	453793			Vayres	8	87600	87199					
+way	1082817660	45.7585867	0.8077915	Jardin Europeana				park				
+relation	2134874			Verneuil-Moustiers	8	87360	87200					
+way	117930437	46.3281350	1.1112604	Château de la Tour aux Paulmes				museum				
+relation	114170			Verneuil-sur-Vienne	8	87430	87201					
+node	5176892538	45.8476129	1.1274558	Château de Pennevayre				museum				
+node	7353905577	45.8492306	1.1265170	Boulangerie Lagueny				bakery	4	87430	Place de l'Église	
+way	1318176588	45.8381122	1.1721080	Parc Laplagne				park				
+relation	117289			Veyrac	8	87520	87202					
+way	266874769	45.8921035	1.0576775	Boulangerie Chez Many				bakery	58	87520	Route de Saint-Junien	
+way	1039416557	45.8741866	1.1281862	Château de La Cosse				museum				
+relation	2177628			Vicq-sur-Breuilh	8	87260	87203					
+node	2918257798	45.6875544	1.3957716	Château de Traslage				museum				
+node	5176892535	45.6471609	1.3855273	Château de Vicq				museum				
+node	5176892536	45.6307966	1.3518521	Château d'Etivaux				museum				
+way	385761264	45.6463942	1.3823576	Musée & jardins Cécile Sabourdy				museum	2	87260	Rue du Musée Cécile Sabourdy	
+relation	117290			Videix	8	87600	87204					
+way	39827882	45.8006372	0.7146101	Plage de la Chassagne				beach				
+relation	116023			Le Vigen	8	87110	87205					
+node	4680457345	45.7816552	1.3055683	Marie Blachère				bakery	4b	87110	Rue du Bas Faure	
+node	5043091550	45.7498941	1.2882497	Boulangerie Le Fournil du Vigen				bakery	5	87110	Place de la Briance	
+node	5176892534	45.7592393	1.2993988	Château du Reynou				museum				
+node	12837001349	45.7822795	1.2820900	Laur'entremets mains				bakery	35	87110	Chemin de Puy Méry	
+way	126556990	45.7592320	1.3026640	Parc du Reynou				park				

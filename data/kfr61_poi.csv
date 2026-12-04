@@ -1,0 +1,622 @@
+@type	@id	@lat	@lon	name	admin_level	postal_code	ref:INSEE	amenity	addr:housenumber	addr:postcode	addr:street	addr:place
+relation	553607			Alençon	8	61000	61001					
+node	1511775639	48.4307773	0.0851362	Boulangerie de la Halle au blé				bakery	16		Place de la Halle au Blé	
+node	1511784502	48.4315819	0.0834280	Musée des Beaux-Arts et de la Dentelle				museum				
+node	1511936061	48.4310270	0.0895567	La Mie Câline				bakery	6		Grande Rue	
+node	1631841112	48.4107911	0.0902439	Brit Hotel				hotel				
+node	2299699443	48.4341680	0.0937345	Monument aux Morts				museum				
+node	2345454504	48.4345908	0.0926970	NormanDélices				bakery				
+node	2346264896	48.4338623	0.0975497	Hôtel des Ducs				hotel				
+node	2346264898	48.4341800	0.0974489	Hôtel de Normandie				hotel				
+node	2346264911	48.4337712	0.0977427	Hôtel de Paris				hotel	26		Rue Denis Papin	
+node	2347099585	48.4254664	0.0892715	Au Paneton				bakery	66		Rue du Mans	
+node	2347448977	48.4317032	0.0737415	Le Chapeau Rouge				hotel				
+node	3273811823	48.4313764	0.0898727	CL Patissier Boulanger				bakery	5		Rue Saint-Blaise	
+node	3273844453	48.4308475	0.0907549	Au Palais de la Gourmandise				bakery				
+node	5098876527	48.4321609	0.0847191	Aux Délices des Ducs				bakery				
+node	5914703885	48.4356723	0.0956547	Scène Nationale 61				theatre	2	61000	Avenue de Basingstoke	
+node	8006447954	48.4324724	0.0887724	Ibis Alençon				hotel				
+node	8039384187	48.4206355	0.0891873	Du Pain & Des Mains				bakery				
+node	9243908095	48.4338387	0.0942168	Le Hussard				hotel	20	61000	Place du Général de Gaulle	
+node	9469550512	48.4326222	0.1039770	Douceurs et gourmandises				bakery				
+node	11070936756	48.4353353	0.1147819	Fouillard Didier				bakery	100-104		Rue Ernest Marchand Saillant	
+node	11076082049	48.4354968	0.1048022	Les Gourmandises du Jour - Manuéla et Mickaël				bakery	12		Place du Point du Jour	
+node	12297142260	48.4323012	0.0916676	Maison de la famille Martin				museum	50		Rue Saint-Blaise	
+node	14409332549	48.4282257	0.0858179	Le Petit Pain				bakery				
+way	55418601	48.4327512	0.1052868	Square du Poilu				park				
+way	124619958	48.4356740	0.0954600	La Pyramide				theatre				
+way	124619995	48.4385440	0.1052685	L'Instant Gourmand				bakery	2		Rue Georges Guynemer	
+way	124791696	48.4301485	0.0820615	Mairie d'Alençon				museum		61014	Place du Maréchal Ferdinand Foch	
+way	124791698	48.4295930	0.0830020	Château des ducs d'Alençon				museum				
+way	132913300	48.4288146	0.0793693	Parc des Promenades				park				
+way	132916207	48.4300570	0.0900250	Jardin d'Ozé				park				
+way	225791955	48.4335420	0.0904131	Jardins de l'Hôtel de Guise				park				
+way	225892729	48.4250215	0.0875472	Champ du Roi				park				
+way	225972515	48.4257498	0.0738043	Camping de Guéramé				hotel	65	61000	Rue de Guéramé	
+way	226086046	48.4251146	0.0813727	Parc Gustave Courbet				park				
+way	226086049	48.4244528	0.0775715	Arboretum Koutiala				park				
+way	232659927	48.4336945	0.0861857	Parc de Cerisey				park				
+way	238940304	48.4372692	0.1078852	Square des Pommiers				park				
+way	295024545	48.4286899	0.0826380	Jardin expérimental				park				
+way	451610247	48.4118241	0.0979936	Petit bois de Perseigne				park				
+way	482227127	48.4335267	0.0671473	Planet’Ciné				cinema	194	61000	Rue de Bretagne	
+way	534679440	48.4354982	0.0858206	Parc Joubert				park				
+way	623177181	48.4299376	0.0839396	Square du Jaglolay				park				
+way	623197370	48.4304072	0.0819435	Square Léon de La Sicotière				park				
+relation	8671455	48.4289960	0.0894217	Parc de la Providence				park				
+way	763075128	48.4291876	0.0830805	Parc Simone Veil				park				
+way	948190581	48.4307929	0.0877025	Square Gisèle Halimi				park				
+way	1071329916	48.4267614	0.0878174	Place du Bas de Montsort				park				
+relation	3298635			Almenêches	8	61570	61002					
+node	8911803214	48.6975589	0.1102549	Perlin Pain Pain Croustillane				bakery				
+relation	2729253			Appenai-sous-Bellême	8	61130	61005					
+node	5098719054	48.3354201	0.5891687	Château des Feugerets				museum				
+relation	398020			Argentan	8	61200	61006					
+node	1240915798	48.7417418	-0.0251924	La Normandine				bakery				
+node	1415098933	48.7374715	-0.0298420	Le Normandy				hotel				
+node	4916779919	48.7441120	-0.0208306	Maison Lemonnier				museum				
+node	6547874685	48.7516704	-0.0308756	Marie Blachère				bakery				
+node	9776680717	48.7387421	-0.0236318	Sure Hotel				hotel				
+node	10289639716	48.7414201	-0.0249891	La Désirée				bakery				
+node	10291354067	48.7502340	-0.0282275	Maison Fiquet				bakery				
+node	10292788159	48.7440644	-0.0195231	La Mie Câline				bakery				
+node	10293253405	48.7489056	-0.0149401	Les Trois Croix				bakery				
+node	10293281411	48.7485648	-0.0146658	Le Refuge du P'tit Fischer				hotel				
+node	10294694016	48.7452764	-0.0185364	Lecuyer				bakery				
+node	10294740821	48.7445647	-0.0180730	Musée Ferdinand Léger - André Mare				museum				
+node	10294740847	48.7468269	-0.0232721	La Boulangerie de Sebvb et Ursul				bakery				
+node	10302037864	48.7431408	-0.0229102	Lecointre				bakery				
+way	49131315	48.7442401	-0.0131334	Parc des Rédemptoristes				park				
+way	52069849	48.7461795	-0.0061450	Place du Point d'Argentan				park				
+way	52165527	48.7439932	-0.0181817	Le Donjon				museum				
+way	83676895	48.7455010	-0.0193672	Le Normandy				cinema	13	61200		
+way	83676940	48.7369830	-0.0237009	Le Quai des Arts				theatre				
+way	83678019	48.7323111	-0.0369321	Hôtel Ariès				hotel				
+way	83678398	48.7396545	-0.0175564	Maison des Dentelles				museum				
+way	83678511	48.7460497	-0.0209935	Tour Marguerite				museum				
+way	83681024	48.7458111	-0.0224167	Auberge de l'Ancienne Abbaye				museum				
+way	83683339	48.7431280	-0.0198369	Château des Ducs				museum				
+way	83684432	48.7445807	-0.0193881	Église Saint-Germain				museum				
+way	85278532	48.7479663	-0.0135317	Place du Marchand				park				
+way	200210963	48.7393406	-0.0173150	Camping Municipal de la Noë				hotel				
+way	506736247	48.7459131	-0.0069167	Place Guynemer				park				
+way	746261045	48.7415377	-0.0048454	Parc de la Vallée des mômes				park				
+way	1322457662	48.7394336	-0.0291464	Hostellerie de la Renaissance				hotel				
+relation	5812119			Athis-Val-de-Rouvre	8	61100;61430	61007					
+node	1411051218	48.8107875	-0.4993261	La passion gourmande				bakery				
+node	1411051409	48.8110818	-0.4994577	Boulangerie Gougeon				bakery				
+way	1016179587	48.7946405	-0.5296439	Ferme Camping de la Ribardière				hotel		61430	La Ribardière	
+relation	3044682			Aube	8	61270	61008					
+node	5044290984	48.7420007	0.5522489	Musée de la grosse Forge				museum		61270	Rue de la Vieille Forge	
+node	7676602550	48.7398734	0.5461896	Comtesse de Ségur				museum				
+node	10861948193	48.7403203	0.5456808	Boulangerie de la Forge				bakery				
+relation	2638307			Aunay-les-Bois	8	61500	61013					
+way	463209812	48.5432936	0.2782810	Château d'Aunay				museum				
+relation	1101145			Aunou-le-Faucon	8	61200	61014					
+way	251966154	48.7276388	0.0432871	Tour aux Anglais				museum				
+relation	3309892			Avoine	8	61150	61020					
+node	5098719053	48.6856382	-0.0959391	Château d'Avoine				museum				
+relation	2574693			Avrilly	8	61700	61021					
+node	3061358155	48.5328849	-0.6159867	Manoir de la Fosse				museum				
+relation	2242392			Bazoches-sur-Hoëne	8	61560	61029					
+node	2584861889	48.5530047	0.4714641	Place des Tilleuls				market				
+node	9573840470	48.5530658	0.4707601	Les Friandises du Perche				bakery				
+relation	3321997			Beaulieu	8	61190	61034					
+way	1078262494	48.6794410	0.7570668	Camping du Breuil				hotel				
+relation	1489574			Bellême	8	61130	61038					
+node	3233841361	48.3692418	0.5558061	Normandy Country Club				hotel				
+node	4754542660	48.3762804	0.5622618	Gîte d'étape communal				hotel	19		Rue Ville Close	
+node	10916173932	48.3764568	0.5604962	Place de la République				market				
+node	12652623917	48.3747575	0.5658876	Le Carré Bellêmois				bakery				
+node	13980144573	48.3762881	0.5604625	Les Délices des Remparts				bakery				
+node	13980164118	48.3752545	0.5610592	La Cave Du Perche				wine_shop				
+way	259512692	48.3750460	0.5632176	Relais Saint-Louis				hotel				
+way	259512756	48.3755349	0.5634093	Hôtel Bansard des Bois				museum				
+way	432632365	48.3745977	0.5549371	Camping du Perche Bellêmois				hotel				
+way	907276968	48.3743433	0.5628319	Parc de Bellême				park				
+way	907277487	48.3755145	0.5605402	Square Simone Veil				park				
+way	907328875	48.3746941	0.5645343	Parc Aristide Boucicaut				park				
+relation	1250338			Bellou-en-Houlme	8	61220	61040					
+node	14091712975	48.6901289	-0.4416100	Hôtel du Grand Turc				hotel				
+way	265406140	48.6626395	-0.4746625	Château de Dieufit				museum				
+relation	5812121			Cour-Maugis sur Huisne	8	61110;61340	61050					
+node	2872569847	48.4411607	0.7120333	Boulangerie Beaumet				bakery				
+relation	3294206			Bretoncelles	8	61110	61061					
+node	2255205359	48.4334372	0.8923652	Hôtel de la Gare				hotel				
+node	2255592450	48.4314933	0.8862492	La Bretoncelloise				bakery	1		Rue Garreau	
+node	14085783503	48.4311943	0.8870197	Marché				market				
+relation	901697			Briouze	8	61220	61063					
+node	10183409127	48.6998819	-0.3675839	En un Eclair				bakery				
+relation	1383623			Cahan	8	61430	61069					
+way	404579649	48.8493881	-0.4485056	Volailles				park				
+relation	3324312			Camembert	8	61120	61071					
+relation	4069315	48.8929220	0.1772242	Musée du Camembert				museum	61	61120	Route Marie Harel	
+relation	3327640			Canapville	8	61120	61072					
+node	754198835	48.9477336	0.2633915	Conservatoire naturel				nature_reserve				
+node	822681777	48.9551745	0.2651580	Réserve naturelle				nature_reserve				
+relation	3302363			Carrouges	8	61320	61074					
+node	3663146403	48.5674391	-0.1449345	La Gourman'Duis				bakery				
+way	144669882	48.5610683	-0.1538337	Châtelet				museum				
+way	257624914	48.5633617	-0.1501838	Maison du Parc et du Géoparc Normandie-Maine				museum	1	61320	Route du Château	
+way	460918384	48.5608084	-0.1525997	Château de Carrouges				museum				
+way	460918388	48.5698530	-0.1395372	Camping municipal de Carrouges				hotel	1-3		Route de Saint-Sauveur de Carrouges	
+relation	1102438			Ceaucé	8	61330	61075					
+node	4537574849	48.4976779	-0.6240808	Camping municipal la Veillotière				hotel				
+relation	553625			Cerisé	8	61000	61077					
+way	156802983	48.4481370	0.1155800	Campanile				hotel				
+relation	1102483			Ceton	8	61260	61079					
+node	5098719052	48.2430353	0.7027361	Château de Beauvais				museum				
+node	12565270047	48.2251816	0.7496776	Boulangerie A et M Lesueur				bakery				
+relation	5812120			Chailloué	8	61240;61500	61081					
+way	413071661	48.6652701	0.2051527	Château de Chailloué				museum				
+relation	3303634			Le Champ-de-la-Pierre	8	61320	61085					
+way	1363064554	48.6061196	-0.2065821	Parc du Château				park		61320	Le Château	
+relation	2574479			Champsecret	8	61700	61091					
+node	3178477558	48.5946844	-0.5292095	La Roche aux Dames				park				
+way	214800722	48.6298824	-0.5962039	Parc des Forges de Varenne				park				
+relation	1921928			Chandai	8	61300	61092					
+node	3690969085	48.7581534	0.7423879	Musée vivant de l'énergie				museum		61300		
+relation	1258694			Chanu	8	61800	61093					
+node	1784575449	48.7287388	-0.6787728	La Mie Zélie				bakery				
+relation	5815691			Rives-d'Andaine	8	61140;61410	61096					
+node	1793360929	48.5131137	-0.4148358	Au Blé Sucré				bakery				
+node	1796219764	48.5352725	-0.4132567	Château de Couterne				museum				
+node	13511934970	48.5328806	-0.4787787	Boulangerie Patisserie Boizet				bakery				
+node	13898048056	48.5123747	-0.4156445	Place de l'Abbé Garnier				market				
+way	170978030	48.5367278	-0.4017521	Camping Le Clos Normand				hotel				
+way	257099938	48.5095342	-0.4162171	Minoterie Désaffectée				museum				
+relation	2506128			La Chapelle-Montligeon	8	61400	61097					
+node	1584752737	48.4841127	0.6532414	Le Fournil de Joshua				bakery				
+node	1584752749	48.4837013	0.6534124	Le Montligeon				hotel				
+node	1589775453	48.4749436	0.6572137	Les Bruyères				hotel				
+way	186333252	48.4834990	0.6557455	Basilique Notre-Dame				museum				
+relation	2718398			La Chapelle-Souëf	8	61130	61099					
+node	5098719050	48.3355753	0.5903622	Château des Feugerets				museum				
+relation	2014459			Ciral	8	61320	61107					
+node	2408632553	48.4939425	-0.1380575	A la bonne tradition de Philippe				bakery				
+relation	391718			Cisai-Saint-Aubin	8	61230	61108					
+node	5098719049	48.7923761	0.3737068	Domaine du château des Lettiers				museum				
+way	660671782	48.7761390	0.3413755	Château de Cisai				museum				
+relation	418675			Commeaux	8	61200	61114					
+way	179658232	48.7871695	-0.1111195	Manoir de' Commeaux				museum				
+relation	5812129			Sablons sur Huisne	8	61110	61116					
+node	1936473856	48.3946311	0.8345827	Le Domaine de Villeray				hotel				
+node	13722517565	48.3800607	0.8493829	Du pain pour aujourd'hui				bakery				
+way	440588612	48.3919205	0.8331043	Château de Villeray				museum				
+way	1067990513	48.3847459	0.8365314	Square Abbé Pierre Deshayes				park				
+relation	1215496			Condé-sur-Sarthe	8	61250	61117					
+node	5849471187	48.4349663	0.0554626	Boulangerie Louise				bakery				
+node	5849951286	48.4349978	0.0624844	Marie Blachère				bakery				
+relation	2622295			Coulimer	8	61360	61121					
+way	1363825662	48.4757158	0.4682279	Square du 11 août 1944				park				
+way	1363840205	48.4747377	0.4668231	Place Jacques Chirac				park				
+relation	3329139			Courtomer	8	61390	61133					
+way	474887657	48.6348912	0.3501150	Château de Courtomer				museum				
+way	1549899300	48.6267806	0.3543232	Parc Manson				park				
+relation	3246388			Crulai	8	61300	61140					
+node	534107387	48.7066866	0.6674086	Aux P’tites Gourmandises de Crulai				bakery				
+relation	5812122			Domfront en Poiraie	8	61700	61145					
+node	1240915858	48.5918680	-0.6446848	Au Palais des Pains				bakery				
+node	1404416449	48.5886451	-0.6613068	La Campagnette				hotel				
+node	1404416529	48.5896315	-0.6600113	Hôtel de France				hotel				
+node	1411267693	48.6089972	-0.6542819	Manoir de la Guyardière				museum				
+node	4731298221	48.5830622	-0.6001395	La touche				hotel				
+node	6112704208	48.5928206	-0.6477998	A & M Boulanger Patissier				bakery				
+node	10091621134	48.5916846	-0.6461824	Prieur				bakery				
+node	14120231364	48.5842684	-0.6341149	Aux Douceurs de Saint-Front				bakery				
+way	106292354	48.5878849	-0.6515479	Camping Municipal du Champ Passais				hotel		61700	Rue du Champ Passais	
+way	247878840	48.5943119	-0.6528924	Parc Louis Blanchetière				park				
+relation	1230275			Échauffour	8	61370	61150					
+node	13943713144	48.7401464	0.3875514	Maison Pain Paul				bakery				
+relation	7866154			Écouché-les-Vallées	8	61150;61200	61153					
+node	3157502092	48.7205198	-0.0730181	Le Faisan Doré				hotel				
+node	4824817959	48.7179923	-0.1243455	La Huche à Pain				bakery				
+node	6893506498	48.7169897	-0.1259665	Aux petites gourmandises				bakery				
+node	13541182875	48.7154766	-0.1244662	Le Lion d'Or				hotel				
+way	405382294	48.7205905	-0.1361988	Atelier Balias				park		61150		
+relation	2638180			Essay	8	61500	61156					
+node	1259304733	48.5420057	0.2493460	Au Petit Fournil				bakery				
+node	14104972379	48.5368440	0.2414797	Le Moulin Foulon				hotel				
+way	24803749	48.5381553	0.2461918	Les Charmilles				hotel				
+way	24858833	48.5431179	0.2464099	Jardin Marguerite de Lorraine				park			Rue du Château	
+way	461931245	48.5543762	0.2584416	Château de Beaufossé				museum				
+way	461931249	48.5418431	0.2480449	Place Valazé				park				
+relation	1111161			La Ferrière-Bochard	8	61420	61165					
+node	1675966383	48.4154006	-0.0299622	Aux Plé'Sirs				bakery				
+way	427420227	48.4132482	-0.0317503	Square Fernand Le Royer				park				
+relation	5812123			La Ferté-en-Ouche	8	61470;61550	61167					
+node	5098719044	48.8663363	0.6009328	Château du Boële				museum				
+node	5839728756	48.8559481	0.6007867	L'Épi d'Or				bakery				
+node	7301997837	48.8406297	0.5116647	Aux Saveurs Fertoises				bakery				
+node	13527266325	48.8407428	0.5115274	Le Comptoir du Paradis				hotel				
+way	328817593	48.8395080	0.5124230	Château de La Ferté-Frênel				museum				
+relation	5875887			La Ferté-Macé	8	61410;61600	61168					
+node	3962317792	48.5898019	-0.3559362	Tresorama				museum				
+node	4528872407	48.5909818	-0.3581394	Cinéma Gérard Phillipe				cinema				
+node	12964442358	48.5905138	-0.3575724	Boulangerie Martin				bakery				
+node	13580343440	48.5919012	-0.3567634	Boulangerie Patisserie Marie				bakery				
+node	13580343473	48.5893691	-0.3566581	Au Pain Délice				bakery				
+node	13580343491	48.5891478	-0.3579545	La Saveur du Bon Pain				bakery				
+node	14105089667	48.5738108	-0.3800377	Auberge d'Andaine				hotel				
+way	124371722	48.6090856	-0.3146140	La Champ de la Vallée				hotel				
+way	172158446	48.5903995	-0.3591375	Musée du Jouet				museum				
+way	172176120	48.5742051	-0.3710250	Marie Blachère				bakery				
+way	172176485	48.5866460	-0.3650810	Boule et mie				bakery				
+way	175629436	48.5876781	-0.3615625	Parc Barré Saint				park				
+relation	304597			Flers	8	61100	61169					
+node	474634387	48.7463970	-0.5715253	Le Beverl'Inn - La suite Strass				hotel				
+node	2429953297	48.7467320	-0.5705669	Why Not Club Cabaret				nightclub	3	61100		
+node	2430001740	48.7468900	-0.5715142	Le Galion				hotel				
+node	2430056433	48.7489028	-0.5695737	Le saint-Germain				hotel				
+node	2430197473	48.7502636	-0.5636221	Agnès et Sébastien Lefèvre				bakery				
+node	2430197502	48.7498200	-0.5657120	Cordier				bakery				
+node	2430197514	48.7503326	-0.5624562	Collet Jean-Claude				bakery	78	61100	Rue de Paris	
+node	2430197527	48.7499139	-0.5663278	La Mie Câline				bakery	4	61100	Rue Blin	
+node	2786474073	48.7498182	-0.5715534	Centre Madeleine Louaintier				theatre				
+node	7906958406	48.7437761	-0.5733374	ibis Styles Flers				hotel	23	61100	Rue Jacques Durrmeyer	
+node	8928246163	48.7357827	-0.5762595	Maison Besnard				bakery				
+node	8984321398	48.7306925	-0.5790530	La Mie Câline				bakery				
+node	9865370518	48.7481512	-0.5672809	Boulangerie Mélissa et Cédric				bakery				
+node	10146891122	48.7489745	-0.5672036	Les 4 Vikings				cinema	17	61100		
+node	10147166163	48.7249323	-0.5832096	Ibis Budget				hotel				
+node	10148859724	48.7488217	-0.5590309	Forum de Flers				theatre		61100		
+node	10316490233	48.7509148	-0.5757093	Musée du Château de Flers				museum				
+node	10738857258	48.7433045	-0.5643950	Boulangerie Louise				bakery				
+node	12640427801	48.7481356	-0.5695937	Les Délices de Flers				bakery				
+node	13519387940	48.7505367	-0.5699923	Boulangerie Martin				bakery				
+node	13519387951	48.7467840	-0.5694564	Le Pétrin au Levain				bakery	27	61100		
+way	8037035	48.7471477	-0.5778408	Parc du Château				park				
+way	23739258	48.7502732	-0.5712616	Square Delaunay				park				
+way	70895020	48.7509051	-0.5756024	Château de Flers				museum				
+way	70900290	48.7481454	-0.5706659	Marché Couvert				market		61100		
+way	191252863	48.7547801	-0.5427826	Camping municipal de la Fouquerie				hotel				
+relation	3317626			Fontaine-les-Bassets	8	61160	61171					
+way	514613237	48.8566323	0.0040017	Château				museum				
+relation	391725			Gacé	8	61230	61181					
+node	613392909	48.7955796	0.2951516	Musée de la Dame aux camélias				museum				
+node	9931176109	48.7961403	0.2966939	La Tatin D'or				bakery				
+way	85592551	48.7957224	0.2952224	Château de Gacé				museum				
+way	85592854	48.7890779	0.2956760	Les Champs				hotel				
+way	121008587	48.7949182	0.3009192	Camping Le Pressoir				hotel		61230	Rue de Cisai	
+relation	7858554			Monts-sur-Orne	8	61150	61194					
+way	362520042	48.7507800	-0.1193555	Manoir de Pommereux				museum				
+relation	6838415			Belforêt-en-Perche	8	61130;61360;61400	61196					
+node	2017075972	48.3974283	0.4121236	Manoir de Soisay				museum				
+node	5098749125	48.3879656	0.5794885	Château du Tertre				museum				
+node	5098749131	48.3935607	0.4516706	Château de Morthimer				museum				
+way	941360578	48.3896934	0.4426093	Jardin botanique de La Perrière				park				
+relation	3326415			Guerquesalles	8	61120	61198					
+node	707873529	48.9069878	0.2341150	Château de Vimer				museum				
+relation	1111149			Hauterive	8	61250	61202					
+node	5098719043	48.4702412	0.2001089	Château des Loges				museum				
+relation	2804681			Igé	8	61130	61207					
+node	6314839664	48.3245112	0.5202310	Le P'tit Mitron				bakery				
+relation	3310136			Joué-du-Plain	8	61150	61210					
+node	2077378501	48.6845381	-0.1399229	Château de la Motte				museum				
+relation	5815688			Juvigny-Val-d'Andaine	8	61140;61330	61211					
+node	2547310101	48.5529025	-0.5034351	Camping Communal				hotel		61140	Passage de l’Arbre de la Liberté	
+node	3086310181	48.5520118	-0.5083837	Le Ti'Pétrin				bakery				
+node	13543096623	48.5516748	-0.5085102	La Maison d'Andaine				hotel				
+node	14091746179	48.5624925	-0.4448350	Le Manoir du Lys				hotel				
+way	186338652	48.5643338	-0.4992364	Tour de Bonvouloir				museum				
+way	303927861	48.5519395	-0.5031551	Arboretum				park				
+relation	3293436			Lalacelle	8	61320	61213					
+node	14107237841	48.4726973	-0.1282282	La Lentillère				hotel				
+relation	2043906			L'Aigle	8	61300	61214					
+node	2317731581	48.7640818	0.6259899	A la Gerbe d'Or				bakery				
+node	2317731627	48.7632900	0.6247353	La Caradélice				bakery				
+node	2317731639	48.7654313	0.6239011	La Mascotte Normande				bakery				
+node	3586456005	48.7645512	0.6282724	Au Panetier				bakery				
+node	6112703061	48.7645554	0.6249914	Marché du mardi				market				
+node	11429216160	48.7651484	0.6288613	Musée Juin 44				museum				
+node	11430098966	48.7639560	0.6260176	Jonathan Joubert - Pâtissier				bakery				
+node	11430133679	48.7638496	0.6290204	Marché du dimanche				market		61300	Place de la Halle	
+node	11499625468	48.7577576	0.6079676	Cave Saint Michel				wine_shop			Avenue du Mont Saint-Michel	
+node	11499649971	48.7637707	0.6346582	Boulangerie / Patisserie - La Madeleine				bakery	3	61300	Rue de la Madeleine	
+node	11499649974	48.7643282	0.6301870	Boulanger Banette Pâtissier				bakery				
+node	12408990042	48.7459036	0.6357992	Boulangerie Drive				bakery				
+node	14189068784	48.7635595	0.6288355	Hôtel du Dauphin				hotel				
+node	14191426581	48.7676925	0.6293954	Le Mythic Klub				nightclub				
+way	282563226	48.7645533	0.6287702	Château de L'Aigle				museum				
+way	282564113	48.7672758	0.6303977	Hôtel / Restaurant du Cygne				hotel				
+relation	3750676	48.7633768	0.6288525	Hôtel / Restaurant du Dauphin				hotel				
+way	361254344	48.7653773	0.6302140	Parc Albert 1er				park				
+way	1203930353	48.7639795	0.6233237	Complexe Culturel Risle en Scène, Cinéma L'Aiglon				cinema				
+way	1232294110	48.7626975	0.6200583	Marché du Vin				wine_shop		61300	Impasse des Jardins de la Risle	
+way	1410936115	48.7668518	0.6305641	Square Eugène Pasquis				park				
+relation	304595			La Lande-Patry	8	61100	61218					
+node	542645471	48.7628894	-0.5978780	Ifs Millénaires				museum				
+relation	1111165			Lignou	8	61220	61227					
+node	1396096095	48.6731810	-0.3363822	Château de Lignou				museum				
+relation	9085062			L'Orée-d'Écouves	8	61320;61420	61228					
+way	330386045	48.5128910	-0.0314930	Ipséité Club				nightclub				
+relation	5812125			Longny les Villages	8	61290	61230					
+node	1589507891	48.5130781	0.7391688	Monaco Parc				hotel				
+node	1589507893	48.5292838	0.7515476	Maison Deal				bakery				
+node	1589507906	48.5311275	0.7524833	Place de l'hôtel de ville Jackie  Legault				market				
+node	5098749134	48.5842125	0.8127308	Château Fort				museum				
+node	8745864988	48.5417873	0.9031574	Boulangerie Touffet				bakery				
+way	403300549	48.5150420	0.7397540	Le Monaco Parc				hotel				
+way	1432562815	48.5649028	0.7258722	Country Lodge				hotel		61290	Les Epasses	
+relation	1255159			Lonlay-l'Abbaye	8	61700	61232					
+node	9790710717	48.6455855	-0.7105322	Boulangerie - Pâtisserie du Moulin				bakery				
+way	516319315	48.6393947	-0.7278532	Ferme Bidard				ice_cream				
+relation	569723			Lonrai	8	61250	61234					
+way	156785683	48.4617725	0.0467805	Château de Lonrai				museum				
+relation	1422928			Macé	8	61500	61240					
+way	328805695	48.6348740	0.1267405	L'Île de Sées				hotel		61500	Vandel	
+relation	2937842			Le Mage	8	61290	61242					
+node	5098749136	48.5056942	0.8189133	Château du Feillet				museum				
+relation	3292780			Mahéru	8	61380	61244					
+way	509690405	48.6361843	0.4445817	Château de Falandre				museum				
+relation	2622010			Mantilly	8	61350	61248					
+way	191752459	48.5211315	-0.8471610	Le Joker				nightclub				
+relation	2522172			Mauves-sur-Huisne	8	61400	61255					
+node	1953179578	48.4469797	0.6212541	Boulangerie Hélaine				bakery				
+relation	963639			Médavy	8	61570	61256					
+way	412988362	48.6788546	0.0981189	Château de Médavy				museum				
+relation	1111129			Méhoudin	8	61410	61257					
+way	124912329	48.5110160	-0.3666415	Château de Monceaux				museum				
+relation	1773118			Le Mêle-sur-Sarthe	8	61170	61258					
+node	9573827769	48.5126107	0.3540281	Aux Saveurs Méloises				bakery				
+node	9573827776	48.5119693	0.3538114	Les friandises du Perche				bakery				
+node	9573827778	48.5118477	0.3534301	L'Epi d'Or				bakery				
+node	14008400567	48.5127057	0.3531773	Hôtel de la poste				hotel				
+way	435809833	48.5122602	0.3513815	Square Jean Martin				park				
+relation	1111709			Le Ménil-Broût	8	61250	61261					
+node	14206096260	48.4828113	0.2431049	Le Relais du Ménil Broût				hotel				
+relation	391716			Ménil-Hubert-en-Exmes	8	61230	61268					
+way	64920836	48.8130590	0.2260964	Château				museum				
+relation	1538673			Ménil-Hubert-sur-Orne	8	61430	61269					
+way	108326364	48.8440825	-0.3973068	Camping de la Rouvre				hotel				
+relation	18476636			Merlerault-le-Pin	8	61240	61275					
+node	10284565663	48.7005079	0.2866406	Boulangerie Patisserie Chocolaterie SEREE				bakery				
+relation	1245577			Messei	8	61440	61278					
+node	5098749133	48.7057178	-0.5403686	Château de Messei				museum				
+way	280737605	48.7208815	-0.5202075	Hôtel de la Gare				hotel				
+relation	3325627			Mont-Ormel	8	61160	61289					
+node	602981560	48.8373332	0.1421361	Mémorial de Coudehard-Montormel				museum				
+way	514301421	48.8370673	0.1425076	Mémorial de Montormel				museum		61160	Les Hayettes	
+relation	2468328			Mortagne-au-Perche	8	61400	61293					
+node	1589818147	48.5214297	0.5470981	Aux douceurs du Perche				bakery				
+node	1589818185	48.5206610	0.5460603	Étoile				cinema				
+node	3666110525	48.5208945	0.5406701	Le Carré du Perche				theatre	23	61400	Rue Ferdinand de Boyères	
+node	7494880713	48.5198203	0.5476994	Glace'Art				ice_cream	38	61400	Rue Sainte-Croix	
+node	7501454152	48.5199466	0.5475238	La vie en Rouge				wine_shop				
+node	8872910951	48.5223724	0.5471014	Hôtel du tribunal				hotel				
+node	8872910952	48.5220599	0.5470072	Musée Alain				museum				
+node	9898033576	48.5215931	0.5452090	Maison Doguet				bakery				
+node	10289635930	48.5210261	0.5458213	Les Friandises du Perche				bakery				
+node	12959996586	48.5212602	0.5449153	Glacier Mon Ferret				ice_cream				
+way	185174435	48.5211596	0.5446364	Le Genty Home				hotel				
+relation	9165871			Mortrée	8	61500;61570	61294					
+node	3799646085	48.6400375	0.0765148	Le Petit Paneton				bakery				
+node	3799646105	48.6396581	0.0775180	Ô Bon Pain				bakery				
+way	388752504	48.6479433	0.0874757	Château d'O				museum				
+way	535279989	48.5872040	0.0426179	Réserve naturelle géologique de Normandie-Maine				nature_reserve				
+relation	1111019			La Motte-Fouquet	8	61600	61295					
+node	5098749132	48.5644355	-0.2949169	Château de la Motte				museum				
+relation	3291826			Moulins-la-Marche	8	61380	61297					
+node	9756874495	48.6489095	0.4775355	Au Roi de la Brioche				bakery				
+node	14203417030	48.6502472	0.4761219	Le Dauphin				hotel				
+relation	2937871			Moutiers-au-Perche	8	61110	61300					
+node	14100773338	48.4765257	0.8449969	Villa Fol Avril				hotel				
+relation	5812126			Perche en Nocé	8	61340	61309					
+node	11910627491	48.3968657	0.6711306	Maison du Parc du Perche				park		61340		
+relation	405688			Occagnes	8	61200	61314					
+way	179666856	48.7718460	-0.0860645	Château de Cuy				museum				
+relation	3219232			Origny-le-Roux	8	61130	61319					
+way	377633112	48.3361126	0.4161461	Château de Chèreperrine				museum				
+relation	5815690			Passais-Villages	8	61350	61324					
+node	7841329223	48.4830744	-0.8026591	the country shack				hotel		61350	La Croix	
+node	8941954777	48.5186669	-0.7573084	Au Fournil de Passais				bakery				
+relation	3313667			Le Pin-au-Haras	8	61310	61328					
+way	494923570	48.7383356	0.1470457	Haras National du Pin				museum				
+relation	2506127			Le Pin-la-Garenne	8	61400	61329					
+node	5098749130	48.4387908	0.5383408	Château de la Pellonnière				museum				
+relation	5812127			Putanges-le-Lac	8	61210	61339					
+node	1240915845	48.7640135	-0.2455415	Quinette				bakery				
+node	1240915877	48.7639441	-0.2439523	La Pétrisane				bakery				
+node	1795388207	48.7643507	-0.2449018	Le Lion Verd				hotel				
+node	9297676840	48.8025547	-0.3544687	Le Fournil des Troglos				bakery				
+way	266312430	48.7681961	-0.3572579	Château du Repas				museum				
+way	269261618	48.8050240	-0.2905840	Château de Rabodanges				museum				
+way	269261638	48.8215045	-0.3417370	Château de la Forêt-Auvray				museum				
+relation	5812134			Écouves	8	61250	61341					
+node	7749873249	48.5031227	0.1018508	Patricia & Emmanuel Renault				bakery				
+relation	3044662			Rai	8	61270	61342					
+way	464526586	48.7556750	0.5839912	Parc de Rai				park				
+relation	1405839			Rânes	8	61150	61344					
+node	3711124680	48.6406502	-0.2120542	Musée de la Préhistoire				museum				
+node	7342464332	48.6399938	-0.2114853	Hôtel restaurant du Parc				hotel				
+way	265575454	48.6406730	-0.2117660	Château de Rânes				museum				
+way	367163403	48.6400272	-0.2145834	Parc du château				park				
+relation	5812128			Rémalard en Perche	8	61110	61345					
+node	1933852819	48.4283449	0.7722169	Aux gourmandises de Claire				bakery				
+node	1933852828	48.4285158	0.7725156	Aux Délices Rémalardais				bakery	5		Place du Général de Gaulle	
+node	5098749128	48.4449793	0.7968682	Château de Voré				museum				
+way	438286797	48.4268859	0.7665650	Camping des Bords de l'Huisne				hotel	2		Rue de L'Huisne	
+relation	3316299			Le Renouard	8	61120	61346					
+node	2074979519	48.9188654	0.0714883	Château de Corday				museum				
+relation	3297110			Rouperroux	8	61320	61357					
+node	12075017868	48.5355344	-0.0749812	Camping Le Jardin des Druides				hotel				
+relation	1247312			Saint-Bômer-les-Forges	8	61700	61369					
+node	5826884999	48.6147275	-0.6003642	Camping Manoir de la Nocherie				hotel				
+relation	108712			Saint-Céneri-le-Gérei	8	61250	61372					
+way	156604787	48.3792980	-0.0530315	Auberge des Soeurs Moisy				museum		61250	Rue de Dessous	
+relation	4440950			Boischampré	8	61570	61375					
+node	3296968455	48.6556279	0.0006316	Château de Sassy				museum				
+relation	3309832			Saint-Cyr-la-Rosière	8	61130	61379					
+node	4317391883	48.3249849	0.6549988	Écomusée du Perche				museum				
+relation	3291934			Saint-Denis-sur-Sarthon	8	61420	61382					
+node	6198786987	48.4661111	-0.0488125	Domaine de la Touche				hotel				
+node	11101108181	48.4570023	-0.0500956	Au fournil de Saint-Denis				bakery				
+relation	12861897	48.4588354	-0.0474956	Aire de Repos de l'Étansiau				park				
+relation	812631			Saint-Evroult-de-Montfort	8	61230	61385					
+node	14027133501	48.8099696	0.3009723	Camping Les Petits Champs				hotel		61230	Route du Bourg	
+relation	3080427			Saint-Evroult-Notre-Dame-du-Bois	8	61550	61386					
+way	287234702	48.7906799	0.4635427	Abbaye de Saint-Évroult				museum				
+way	493253580	48.7881761	0.4653368	Base de Loisirs				park				
+relation	2622911			Saint-Fraimbault	8	61350	61387					
+node	11052663097	48.4854644	-0.6939514	Gîte de Bellevue				hotel			Bellevue	
+way	1130709070	48.4901999	-0.6963765	Camping Municipal des Chauvières				hotel				
+relation	1230274			Sainte-Gauburge-Sainte-Colombe	8	61370	61389					
+node	1828911431	48.7142715	0.4324371	Auberge du Valburgeois				hotel				
+node	1828911453	48.7142578	0.4326294	Le Bel Epi				bakery				
+relation	304598			Saint-Georges-des-Groseillers	8	61100	61391					
+node	1842786727	48.7706728	-0.5726068	Le Fournil de St Georges				bakery				
+relation	1103910			Saint-Germain-de-la-Coudre	8	61130	61394					
+way	89137211	48.2979125	0.5601798	Manoir de la Fresnaye				museum				
+relation	553753			Saint-Germain-du-Corbéis	8	61000	61397					
+node	11070901270	48.4242417	0.0619465	Boulangerie Pâtisserie - Nicolas Chastelier				bakery				
+node	13130559785	48.4217513	0.0786277	NormanDélices				bakery				
+way	586019519	48.4213381	0.0859798	Étang des Aulnes				park				
+relation	1404311			Sainte-Honorine-la-Chardonne	8	61430	61407					
+node	1395058470	48.8325408	-0.4603373	Château de Saint-Sauveur				museum				
+way	172335857	48.8193235	-0.4535345	Théâtre de la Boderie				theatre				
+relation	1774593			Saint-Julien-sur-Sarthe	8	61170	61412					
+node	14306090349	48.5061379	0.3582998	Maison des Sapeurs-Pompiers de l'Orne				museum	18	61170	Rue de Mamers	
+relation	2032170			Les Aspres	8	61270	61422					
+node	11438198474	48.6899982	0.6011920	La Baguette des Moulins				bakery				
+relation	1111112			Saint-Ouen-le-Brisoult	8	61410	61439					
+way	243026980	48.4882520	-0.3539520	Château Vaugeois				museum				
+relation	1103428			Saint-Patrice-du-Désert	8	61600	61442					
+way	243024409	48.5339850	-0.2781325	Château du Petit-Jard				museum				
+relation	1405825			Saint-Philbert-sur-Orne	8	61430	61444					
+node	1242971296	48.8282952	-0.3814300	La Roche d'Oëtre				museum				
+relation	1268211			Saint-Pierre-d'Entremont	8	61800	61445					
+node	11254569623	48.7991309	-0.6440861	Le Moulin de l'Hydre				theatre		61800	Les Vaux	
+relation	1773356			Sainte-Scolasse-sur-Sarthe	8	61170	61454					
+node	9573846496	48.5767776	0.3934179	O Delices De Sainte Scolasse				bakery				
+relation	1919607			Saint-Sulpice-sur-Risle	8	61300	61456					
+way	1232994598	48.7615280	0.6496459	Marie Blachère				bakery				
+relation	5812130			Sap-en-Auge	8	61120;61470	61460					
+node	14180518517	48.8937485	0.3386074	Boulangerie Thomas Bignon				bakery				
+way	313010160	48.8932730	0.3413980	Ecomusée du Grand Jardin				museum				
+relation	5815689			Les Monts-d'Andaine	8	61600	61463					
+way	245642972	48.6102033	-0.3891706	Église Saint-Maurice				park				
+way	245642987	48.6095145	-0.3880935	Manoir				museum				
+relation	1226706			Sées	8	61500	61464					
+node	2798933801	48.6040860	0.1721630	Sées Sucré Salé				bakery				
+node	10610644206	48.6054307	0.1715754	La Tentation De Sées				bakery				
+node	13901677609	48.5998103	0.1709865	Maison Perreaux				bakery				
+node	13901677611	48.6028529	0.1691352	Hôtel Le Dauphin				hotel				
+way	125562860	48.5991211	0.1701377	Le Clos Normand				hotel				
+way	153277409	48.6052856	0.1727010	Cathédrale Notre-Dame de Sées				museum				
+way	153277983	48.6058640	0.1690825	Ancien Hôtel du Comte Curial				museum	13	61500	Rue des Cordeliers	
+way	153279971	48.6071775	0.1703175	Le Rex				cinema				
+way	153280338	48.6050457	0.1737003	Palais d'Argentré				museum				
+way	394866817	48.6007109	0.1671964	Square François Mitterrand				park				
+way	566283978	48.6023768	0.1778253	Abbaye Saint-Martin				park				
+way	1443524060	48.5983272	0.1747180	Place Crémel				park				
+way	1444718735	48.6068415	0.1671335	Cours des Fontaines				park				
+way	1444718767	48.6055640	0.1665858	Pré humide				park				
+relation	304599			La Selle-la-Forge	8	61100	61466					
+node	11186382037	48.7253560	-0.5538050	Aire de bivouac Le Pas'sage				hotel			L'étang de Fumeçon	
+relation	6838414			Gouffern en Auge	8	61160;61200;61310	61474					
+node	1217739284	48.7627370	0.1782523	Ancien Château Médiéval				museum				
+node	1343038322	48.8050616	0.1052927	Boulangerie Lecamus				bakery				
+node	1496492807	48.7606070	0.1793711	Chez Romali				bakery				
+node	3019734037	48.7380888	0.1022190	Le Pavillon de Gouffern				hotel				
+node	13524073762	48.8051861	0.1053629	Le Commerce				hotel				
+node	14091746181	48.7491814	0.0155548	Le Clos Fleuri				hotel				
+relation	1505174	48.8055587	0.1068435	Château de Chambois				museum				
+way	294292589	48.7664192	0.1027441	L'Orangerie				hotel				
+way	338776498	48.7675349	0.1020792	Château du Bourg-Saint-Léonard				museum				
+way	495029545	48.7192532	0.1748120	Château de la Roche				museum				
+way	497513451	48.7752727	0.1644991	Manoir d'Argentelles				museum				
+way	497513529	48.7827161	0.1595528	Château de Villebadin				museum				
+way	497767990	48.8074828	0.0794643	Château de Bas Aubry				museum				
+relation	2648237			Soligny-la-Trappe	8	61380	61475					
+node	1776119742	48.6145715	0.5353570	Mr duval				bakery				
+node	1776119743	48.6173058	0.5439292	Marché au Cadrant (bétail)				market				
+way	287373750	48.6124794	0.5364438	Parc Résidentiel du Perche				hotel				
+relation	5815687			Bagnoles-de-l'Orne-Normandie	8	61140;61600	61483					
+node	2702848581	48.5571228	-0.4145765	Biscuiterie de l'Abbaye				bakery				
+node	2708388866	48.5572961	-0.4142865	Lebaron				bakery				
+node	4067069093	48.5572213	-0.4132877	La Cave Harditine				wine_shop				
+node	13190831703	48.5573564	-0.4152024	Hôtel de la Potinière du Lac				hotel	3		Avenue de L'Hippodrome	
+node	13190831709	48.5586834	-0.4145286	C&M Hortense				bakery				
+node	13190831719	48.5495619	-0.4257632	Boulangerie de Téssé				bakery				
+node	13437755731	48.5566486	-0.4161927	Hôtel spa du Béryl				hotel				
+node	14105038885	48.5567968	-0.4123845	Le Normandie				hotel				
+node	14105038890	48.5517303	-0.4251547	L'Auberge fleurie				hotel				
+node	14105038892	48.5596731	-0.4153587	Villa Bois Joli				hotel				
+node	14105038898	48.5494433	-0.4176277	Les Camelias				hotel				
+node	14302588315	48.5573435	-0.4140373	Hôtel de la Terrasse				hotel				
+way	129769711	48.5568035	-0.4133105	Hôtel de Bagnoles - Bistrot Gourmand				hotel				
+way	129769771	48.5497850	-0.4239305	Brit Hotel				hotel				
+way	129769833	48.5468385	-0.4262470	Le Clos Joli				hotel				
+way	129769835	48.5561610	-0.4130665	Le Christol				hotel				
+way	129769874	48.5444915	-0.4285005	Hôtel de Tessé				hotel				
+way	129770088	48.5506255	-0.4211175	Pension Bellevue				hotel				
+way	129772529	48.5548875	-0.4121990	Musée des Sapeurs Pompiers (Ancienne église)				museum				
+way	171065493	48.5522919	-0.4216738	Arboretum				park				
+way	261650891	48.5583075	-0.4141358	Parvis de la Gare				market				
+way	264626733	48.5571408	-0.4113734	Place du marché				market				
+way	273321412	48.5511245	-0.4235689	Ancien Cimetière				park				
+way	384713734	48.5580042	-0.4186262	Casino du Lac				cinema				
+way	393548898	48.5564571	-0.4174395	Square Franck Jay Gould				park				
+way	395072735	48.5501268	-0.4132112	Résidence B’O Cottage				park	2A	61140	Boulevard de la Gatinière	
+way	395072736	48.5517176	-0.4042704	Place Albert 1				park				
+way	397171805	48.5566095	-0.4180724	Square Jeanne Leveillé				park				
+way	445180256	48.5537461	-0.4164271	Hôtel des Thermes				hotel				
+way	465739427	48.5472079	-0.4183442	La Vée				hotel				
+way	572430338	48.5502829	-0.4244530	Place des Anciens Combattants				market				
+way	683082232	48.5473157	-0.4241800	Le clos Joli				hotel				
+way	1337337433	48.5554164	-0.4185372	Le Roc au Chien				hotel				
+relation	5812132			Val-au-Perche	8	61130;61260;61340	61484					
+node	1205459005	48.2653645	0.6904712	Le Saint-Louis				cinema				
+node	12391562873	48.2640987	0.6896925	Les Maîtres des Pains				bakery				
+node	12391565335	48.2644629	0.6893599	Auberge de la Cloche				hotel				
+way	293595170	48.2684805	0.7431170	Château de Launay				museum				
+way	328828101	48.2819840	0.6429483	Château de l'Hermitière				museum				
+way	1375873268	48.2642649	0.6841763	Parc de la Pelzinière				park				
+relation	3328259			Ticheville	8	61120	61485					
+way	329267530	48.9196846	0.2406029	Château de Mézeray				museum				
+relation	4447400			Tinchebray-Bocage	8	61800	61486					
+node	1067446642	48.7640403	-0.7304121	Les Délices de l'Horloge				bakery				
+node	5606468110	48.7644741	-0.7290986	Ancienne Prison Royale				museum				
+node	6214449785	48.7181958	-0.7212921	Musée Du clou				museum		61800	Rue d'Yvrandes	
+node	6214449885	48.7185721	-0.7220662	Maison Du sabotier				museum		61800	Rue d'Yvrandes	
+way	91676820	48.7616063	-0.7331505	Colys'haie				theatre	7	61800	Rue des Bourreliers	
+way	389230997	48.7629714	-0.7330480	The Normandy				cinema				
+relation	5812131			Tourouvre au Perche	8	61190	61491					
+node	1776126835	48.5902967	0.6516547	Perche Hôtel Restaurant de France				hotel	19	61190	Rue du 13 Août 1944	
+node	1776126837	48.5903551	0.6524226	La Baguette d'Or				bakery				
+node	4932646613	48.5903460	0.6553656	Les Muséales de Tourouvre-au-Perche				museum				
+way	329264264	48.5907447	0.5834559	L’Inzolite				museum				
+way	470272231	48.5885123	0.6528298	Square Alphonse Allais				park				
+relation	8284135	48.6252948	0.6231463	Réserve naturelle de la clairière forestière de Bresolettes				nature_reserve				
+way	1387855035	48.6458363	0.6779049	Parc de le Beaugeardière - La Corne d'Or				park				
+way	1387855038	48.6485809	0.6715889	Square du 19 Mars 1962				park				
+relation	391720			La Trinité-des-Laitiers	8	61230	61493					
+node	1478921411	48.7943376	0.3744284	Domaine du château des Lettiers				museum				
+relation	390972			Trun	8	61160	61494					
+node	8328080781	48.8444979	0.0295807	Le Fournil de Trun				bakery				
+relation	554513			Valframbert	8	61250	61497					
+node	5098749123	48.4577615	0.1369465	Château d'Aché				museum				
+node	7086002213	48.4569996	0.1260062	Paul				bakery				
+way	156806461	48.4514799	0.0993884	B&B Hôtel				hotel		61250		
+way	156806511	48.4492295	0.0992615	Hôtel Inn Design Alençon				hotel			Rue de Gatel	
+way	156806540	48.4513135	0.1182785	Auberge Normande				hotel				
+relation	3320914			La Ventrouze	8	61190	61500					
+node	5098749122	48.6108630	0.6980081	Château de La Ventrouze				museum				
+relation	3306988			Verrières	8	61110	61501					
+node	1941148966	48.3913252	0.7626410	Le Trou Normand				hotel				
+relation	1228408			Vimoutiers	8	61120	61508					
+node	630846318	48.9236470	0.2149015	Char Tigre I				museum				
+node	745685500	48.9273148	0.1980733	Ben Toundou				bakery				
+node	746485149	48.9259572	0.1993218	Au fournil d'Anaëh				bakery				
+node	762046100	48.9279174	0.1986698	Boulangerie Bonhomme				bakery				
+node	762046158	48.9282837	0.1974546	Le Soleil d'or				hotel				
+node	8185583749	48.9265958	0.1985935	La Crousty Fondante				bakery				
+way	48001735	48.9290470	0.1947059	Square du Pilot Club International				park				
+way	53365055	48.9298756	0.1992343	Square Sœur Rebmann				park				
+way	53366534	48.9315591	0.1968190	Parc Dumeige				park				
+way	53366538	48.9322827	0.1956620	La Campière				hotel				
+way	81890885	48.9295834	0.1983729	Musée du Camembert				museum				
+relation	11976891	48.9199550	0.2033933	Parcours de santé				park				
+relation	1111694			Les Yveteaux	8	61210	61512					
+node	774524886	48.7021598	-0.2770699	Château des Yveteaux				museum				
+node	1379397599	48.7220090	-0.2547926	Château des Ostieux				museum				

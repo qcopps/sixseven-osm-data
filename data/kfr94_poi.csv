@@ -1,0 +1,1211 @@
+@type	@id	@lat	@lon	name	admin_level	postal_code	ref:INSEE	amenity	addr:housenumber	addr:postcode	addr:street	addr:place
+relation	104729			Ablon-sur-Seine	8	94480	94001					
+node	6095800840	48.7243088	2.4184587	Hôtel de la gare				hotel				
+way	198335546	48.7223297	2.4147945	Parc des Sœurs				park				
+way	200718732	48.7247474	2.4214997	Parc Dréher				park				
+way	1228596834	48.7272668	2.4183893	Square du Challoy				park				
+way	1295371536	48.7255685	2.4189805	Square Toussaint Lucas				park		94480	Avenue du Général de Gaulle	
+relation	104271			Alfortville	8	94140	94002					
+node	321287189	48.8153394	2.4116258	Chinagora				hotel				
+node	775732042	48.8053845	2.4192080	Lamet				bakery				
+node	775732083	48.8050467	2.4191777	Michel Fabre				bakery				
+node	1789752846	48.8094360	2.4174193	Le Petit Gourmet				bakery				
+node	1923608820	48.8038587	2.4243989	Boulangerie				bakery		94140		
+node	1936083730	48.8000692	2.4224912	Boulangerie				bakery				
+node	2062424316	48.8049790	2.4148062	Boulangerie L'Alfortvillaise				bakery	15	94140	Place Salvador Allende	
+node	2333853037	48.7963404	2.4250443	La Rainha				bakery				
+node	3022817003	48.8065967	2.4184930	La Merveille des Délices				bakery				
+node	3214348027	48.8102374	2.4161249	Hôtel Embarek				hotel	43	94140	Rue de Seine	
+node	3220954989	48.8134286	2.4125178	Théâtre-Studio d'Alfortville				theatre				
+node	5133233199	48.8144604	2.4154533	Mira Boulangerie				bakery	30	94140	Rue Charles de Gaulle	
+node	5772927749	48.7899246	2.4256657	O Bon Pain				bakery				
+node	6445571530	48.8100071	2.4144059	La Tradi d'or				bakery	105	94140	Rue Véron	
+node	6454259226	48.8120093	2.4142299	Hôtel Nag-Won				hotel	63	94140	Rue Véron	
+node	7352491838	48.8017041	2.4260125	La Boulang' de la Gare				bakery				
+node	8540577969	48.7858079	2.4266801	Boulangerie-Pâtisserie EL Baraka				bakery	151	94140	Rue Étienne Dolet	
+node	14322980600	48.7797153	2.4203337	Musée historique du gaz de ville				museum				
+way	62184131	48.8051612	2.4197059	Square Zéphirin Camélinat				park				
+way	62554865	48.8055162	2.4229722	POC : Pôle Culturel d'Alfortville				theatre	82	94140	Rue Marcel Bourdarias	
+way	62561821	48.8094056	2.4167604	Marché				market				
+way	62563011	48.7779562	2.4173159	Résidence de tourisme				hotel				
+way	186704052	48.8034071	2.4144400	Square René Dumont				park				
+way	195824934	48.8057760	2.4202895	Square Gabriel Meynet				park				
+way	235627380	48.8012915	2.4160552	Île au cointre				park				
+way	256844787	48.8094808	2.4134379	Square Berthelot				park				
+way	256844790	48.8095403	2.4139282	Square Véron				park				
+way	308593580	48.8017994	2.4243664	Square Joséphine Baker				park				
+way	315461228	48.8097157	2.4213900	Square Bourdarias				park				
+way	364709080	48.8086650	2.4103663	Jardin Elsa Triolet				park				
+way	488492709	48.8098810	2.4122647	Square Jean Albert				park				
+way	584218762	48.8003131	2.4267445	Square Joffrin				park				
+way	724437900	48.7854654	2.4316889	Parc Saint-Pierre				park				
+way	724437910	48.8063356	2.4112151	Square Martine Ondet				park				
+relation	103967			Arcueil	8	94110	94003					
+node	772058533	48.8069701	2.3357459	Au Bon Pain d'Arcueil				bakery	1	94110	Avenue Laplace	
+node	778108815	48.8063844	2.3261848	Résidence Chlorophylle				hotel				
+node	1301925158	48.8101415	2.3280443	Hôtel Courtyard by Marriott				hotel	6	94110	Avenue du Président Salvador Allende	
+node	1309080725	48.7995081	2.3442712	Boulangerie Pâtisserie du Soleil				bakery	53		Avenue Paul Vaillant-Couturier	
+node	2142315820	48.8101597	2.3283166	Mégarama				cinema	8	94110	Avenue du Président Salvador Allende	
+node	3032392457	48.8086275	2.3305439	Aux Délices d'Arcueil				bakery				
+node	5981404485	48.8107496	2.3293128	Paul				bakery		94110		
+node	7403207295	48.8107132	2.3307107	Maison Saunier				bakery	32-34			
+node	9146277821	48.8081462	2.3313253	Yummy Création				bakery	37	94110	Avenue Laplace	
+node	9238835877	48.8096659	2.3286036	Maison Saunier				bakery	68	94110	Avenue Laplace	
+node	9490470522	48.8075343	2.3337969	Boulangerie Laplace				bakery	19	94110	Avenue Laplace	
+node	9910230704	48.8057678	2.3259073	La Croix d'Arcueil				bakery	67/69	94110	Avenue Aristide Briand	
+node	10587851649	48.8081456	2.3312769	Maison Yasmine				bakery	37	94110	Avenue Laplace	
+node	10941658975	48.8014441	2.3313774	Boulangerie des Huats				bakery	19	94110	Rue Émile Raspail	
+node	11197112099	48.8030531	2.3386315	Boulangerie La Bièvre				bakery	17	94110	Avenue Paul Vaillant-Couturier	
+node	12186485301	48.8111776	2.3392226	Aux plaisirs d'Arcueil				bakery				
+node	13290684561	48.8060715	2.3368110	Musée du jeu vidéo				museum	10	94110	Avenue Paul Doumer	
+way	39523874	48.8029378	2.3304951	Parc Paul Vaillant-Couturier				park				
+way	61752128	48.8034854	2.3340901	Le Sympa				hotel	4			
+way	61904503	48.8011312	2.3307535	Espace Municipal Jean Vilar				cinema	1	94110	Rue Paul Signac	
+way	61995096	48.8015116	2.3243399	Hôtel Aux Pyrénées				hotel	131	94110	Avenue Aristide Briand	
+way	63841851	48.8022155	2.3369459	Square Erik Satie				park				
+way	338195958	48.8064323	2.3426117	Parc du Coteau de Bièvre				park				
+way	588059322	48.8037207	2.3365197	Square de la Libération				park				
+way	608987054	48.8111208	2.3287609	Jardin sur le toit				park				
+way	1548126180	48.8054601	2.3257997	Campanile Paris Sud				hotel				
+relation	107966			Boissy-Saint-Léger	8	94470	94004					
+node	1789920395	48.7541226	2.5019663	Le Forum				cinema		94470	Place du Forum	
+node	2661760091	48.7501052	2.5115566	La Gourmandise				bakery				
+node	2725762083	48.7529799	2.5060525	Le Point Chaud				bakery				
+node	3709158160	48.7531189	2.5219588	Le Fournil de Boissy				bakery				
+node	12424711713	48.7356159	2.5277218	Musée du Trot				museum				
+way	103514714	48.7596665	2.5012920	Première Classe				hotel				
+way	103514965	48.7354445	2.5277120	Château de Grosbois				museum				
+way	103519621	48.7561310	2.5171185	Château du Piple				museum				
+way	105490252	48.7591563	2.4952927	Square des Hautes Varennes				park				
+way	283498941	48.7460676	2.5127138	Square Maréchal Berthier				park				
+way	1058194730	48.7529890	2.5256760	Square Henri Dunant				park				
+way	1075124804	48.7478859	2.5121369	Square Lauda-Königshofen				park				
+relation	105794			Bonneuil-sur-Marne	8	94380	94011					
+node	611873892	48.7746355	2.4865965	Salle Gérard Philipe				theatre				
+node	611912940	48.7758590	2.4853160	Château du Rancy				museum				
+node	9318944617	48.7738204	2.4862558	Maison Yasin				bakery				
+way	25041728	48.7642888	2.4826118	Parc Mélinée et Missak Manouchian				park				
+way	48145993	48.7780765	2.4797926	Parc départemental du Rancy				park				
+way	106882319	48.7684670	2.4866550	Kyriad Créteil - Bonneuil sur Marne				hotel		94380	Avenue Jean Rostand	
+way	106888544	48.7705538	2.4910561	Campanile				hotel				
+way	1528097626	48.7652688	2.4875864	Parc canin Mirza				park				
+relation	108310			Bry-sur-Marne	8	94360	94015					
+node	4879411754	48.8426953	2.5169421	Artisan Boulanger				bakery				
+node	7127961384	48.8359758	2.5206622	Musée Adrien Mentienne				museum				
+node	7178348913	48.8369204	2.5207105	Maison Coyard				bakery				
+node	7660872181	48.8378309	2.5209556	Carré des rêves				bakery				
+node	8213811241	48.8368698	2.5208996	Cavavin				wine_shop				
+node	8213811247	48.8431541	2.5242309	Boulangerie BYGDADE				bakery				
+node	12501364593	48.8296340	2.5310554	Boulangerie Ange				bakery				
+way	56227660	48.8382132	2.5231920	Square du Colombier				park				
+way	56227663	48.8397918	2.5231458	Square De Lattre de Tassigny				park				
+way	120350715	48.8333375	2.5319580	Ibis Budget				hotel				
+way	253662941	48.8378553	2.5315433	Parc des Coudrais				park				
+way	285695247	48.8353996	2.5205689	Jardin Paul Berthet				park				
+way	365493096	48.8353345	2.5242824	Square du 19 mars 1962				park				
+way	696369548	48.8335025	2.5306146	Jardin des Sens				park				
+relation	48862			Cachan	8	94230	94016					
+node	276079575	48.7928715	2.3213891	Un Amour De Pâtisserie				bakery	21	94230	Avenue du Pont Royal	
+node	1635124578	48.7970795	2.3308209	La Tradition de Cachan				bakery				
+node	1635124586	48.7982449	2.3283179	Les Gourmandises d'Eu-genie				bakery	4	94230	Rue du Docteur Gosselin	
+node	1639890443	48.7942413	2.3363454	Maison Caquelin				bakery	14	94230	Rue Guichard	
+node	1640861482	48.7922411	2.3329169	Rêve de Pains				bakery	39			
+node	2431510910	48.7907030	2.3199807	L'Épi d'Or				bakery				
+node	3328624555	48.7942441	2.3213293	La Panetière				bakery				
+node	5027035634	48.8013852	2.3241670	Aux caprices de Cachan				bakery				
+node	5981745088	48.7856174	2.3313792	Pâtisserie Fleur de Jasmin				bakery				
+node	6264813300	48.7851648	2.3280153	K.S' Croûte				bakery	13	94230	Avenue de la Division Leclerc	
+node	6993814246	48.7947332	2.3355934	La Cave 2 Cachan				wine_shop	5-7		Rue Guichard	
+way	39213847	48.7908338	2.3430107	Jardin panoramique du Coteau				park				
+way	63652372	48.7961941	2.3356882	Cinéma La Pléiade				cinema	12	94230	Avenue Cousin de Méricourt	
+way	63654265	48.7957360	2.3357249	Comfort Hôtel				hotel				
+way	63655024	48.7923437	2.3360291	Théâtre Jacques Carat				theatre	21	94230	Avenue Louis Georgeon	
+way	150697498	48.7965953	2.3338809	Jardin Le Vallon				park				
+way	160198130	48.7869745	2.3402617	Jardin Courbet				park				
+way	170524032	48.7910522	2.3245137	Place de Chateaubriand				park				
+way	174939617	48.7962613	2.3284518	Marché Carnot				market	3			
+way	378994035	48.7954330	2.3334496	Jardin d'Arménie				park				
+way	433841806	48.7925084	2.3343799	Esplanade de la Fraternité				park				
+way	490069651	48.7856757	2.3323892	Square Adrienne Bolland				park				
+way	490075430	48.7848124	2.3282207	Square de la Prairie				park				
+relation	8433635	48.7953038	2.3324060	Parc Raspail				park				
+way	798763471	48.7926648	2.3261519	Promenade Esther Tyzelmann				park				
+way	801782178	48.7914355	2.3302968	Promenade Esther Tyzelman				park				
+way	1564850614	48.7941579	2.3337538	Square Général de Gaulle				park				
+relation	106735			Champigny-sur-Marne	8	94500	94017					
+node	2015257732	48.8139567	2.5583232	La Canopée				bakery				
+node	2077488476	48.8122725	2.5375054	Doce Portugal				bakery				
+node	2108132486	48.8121751	2.5259811	Boulangerie Jawara				bakery				
+node	2422095194	48.8161105	2.5386681	Maison Krims				bakery				
+node	3176466092	48.8140697	2.5116466	Ronde des Pains				bakery				
+node	7552207975	48.8155933	2.5038557	Coeur de mie				bakery	12	94500	Rue Jean Jaurès	
+node	7592969810	48.8139837	2.5090021	Les Délices de Lulu				bakery				
+node	8215065814	48.8198288	2.4855178	L’Épi de la Fourchette				bakery				
+node	8215065821	48.8176219	2.4943869	RTS Boulangerie Salengro				bakery	104	94500	Avenue Roger Salengro	
+node	8215065827	48.8233795	2.5102315	Aux Délices de Champigny				bakery	91	94500	Avenue de la République	
+node	8215065829	48.8217721	2.5114525	Pains et traditions de Champigny				bakery	6	94500	Rue Élisée Reclus	
+node	8215065834	48.8085836	2.5521179	Ronde des Pains				bakery				
+node	8217843678	48.8197179	2.5011278	Maison Valeria				bakery				
+node	8217843695	48.8276879	2.4962397	Le Fournil du Parc des Sports				bakery				
+node	8217843704	48.8132119	2.5116528	La Rose de Champigny				bakery	24	94500	Rue Louis Talamoni	
+node	8217872206	48.8180759	2.5463097	Les Petits Maitres				bakery	28	94500	Clos des Perroquets	
+node	8217876222	48.8152779	2.5060759	Vins & Alambic - La Cave de Champigny				wine_shop	33	94500	Rue Jean Jaurès	
+node	8221186196	48.8051150	2.5522473	Ronde des Pains				bakery				
+node	11773106069	48.8146510	2.4814710	La Manufacture du goût				bakery	2	94500	Rue Diderot	
+node	13050246174	48.8167159	2.5005607	Chez Katty				bakery				
+node	13084836471	48.8232388	2.4944022	Hôtel résidence du Tremblay				hotel				
+node	13084848001	48.8236815	2.4970452	Boulangerie Hamyan				bakery				
+node	13248686849	48.8273508	2.5188899	B&B Hotel				hotel	307	94500	Avenue du Général de Gaulle	
+node	14026377223	48.8196064	2.4850575	Cônexion				ice_cream	30	94500	Avenue Roger Salengro	
+node	14116718834	48.8115025	2.5054517	Musée de la Résistance Nationale				museum				
+node	14143183062	48.8120590	2.5093399	Maison Gaïa				bakery				
+way	23339799	48.8102553	2.5102108	Île de l'Abreuvoir				nature_reserve				
+way	23339878	48.8056383	2.5216221	Île de Pissevinaigre				nature_reserve				
+way	24807496	48.8089767	2.5174324	île des Gords				nature_reserve				
+way	71063019	48.8094924	2.5136848	Île de Champigny				nature_reserve				
+way	93253334	48.8301675	2.4809430	Camping Paris-Est				hotel				
+way	109510869	48.8221645	2.4972100	Marché couvert de Stalingrad				market				
+way	109515271	48.8208915	2.5295615	Comfort Hotel Champigny-sur-Marne				hotel	143	94500		
+way	109523782	48.8072675	2.5253069	Musée de la Résistance Nationale				museum			Avenue Marx Dormoy	
+way	109537515	48.8141409	2.5080621	Studio 66				cinema	66	94500	Rue Jean Jaurès	
+way	109546886	48.8128765	2.5287600	Balladins				hotel				
+way	109547988	48.8125315	2.5254980	Salle du Jeu de Paume				theatre				
+way	160128186	48.8064763	2.5509918	Place Rodin				park				
+relation	10619925	48.8134965	2.5254974	Parc Départemental du Plateau				park				
+way	539187431	48.8123523	2.5126601	Square Sœur Emmanuelle				park				
+way	539962483	48.8255515	2.5102982	Square René Desvillettes				park				
+way	540398213	48.8141280	2.5201873	Square des Vergers				park				
+way	621807232	48.8098616	2.5503076	Place de la Chanson				park				
+way	628795564	48.8206412	2.5097005	Square Gabriel Péri				park				
+way	883386951	48.8118147	2.5461939	Parc de Coeuilly				park				
+way	883924561	48.8225527	2.5001754	Square Aristide Briand				park				
+way	903433957	48.8079914	2.5530506	Square Carpeaux				park				
+way	939588737	48.8167705	2.4879861	Square Guynemer				park				
+way	940863108	48.8175497	2.5101375	Square de la Paix et de l'Amitié entre les Peuples				park				
+way	1009149117	48.8107400	2.5444531	Théâtre Gérard Philipe				theatre	54	94500	Boulevard du Château	
+way	1015865893	48.8110168	2.5034454	Square de la Plage				park				
+way	1126479253	48.8071920	2.5486452	Square Rodin				park				
+relation	1469122	48.8253740	2.4880221	Parc de Détente et de Loisirs du Tremblay				park				
+way	1419390970	48.8168805	2.5101391	Arboretum pédagogique				park				
+relation	19423004	48.8267689	2.5134941	Esplanade Alexandre Bazin				park				
+way	1499396156	48.8261461	2.5111438	Square Georges Pitoeff				park				
+way	1503878817	48.8131209	2.4917513	Square Marcel Cachin				park				
+way	1553264932	48.8215697	2.5141672	Square Léon Blum				park				
+way	1556459698	48.8072314	2.5250199	Parc Vercors				park				
+relation	21464638	48.8232019	2.4966232	Square de Bir-Hakeim				park				
+relation	21859767	48.8122256	2.5104386	Marché du Centre-Ville				market				
+relation	104868			Charenton-le-Pont	8	94220	94018					
+node	1450939218	48.8255466	2.4048607	Banette				bakery				
+node	1450939227	48.8286608	2.4022529	L’Original				bakery				
+node	1541468850	48.8246986	2.4084628	La brioche feuilletée				bakery				
+node	1541470569	48.8232056	2.4113854	Bread's Paradise				bakery	84	94220	Rue de Paris	
+node	1541521701	48.8265002	2.4051977	Novotel Paris Charenton				hotel				
+node	1541521707	48.8259322	2.4065167	FRED				bakery				
+node	1544919430	48.8224605	2.4140637	Zest				bakery	1	94220	Rue du Général Leclerc	
+node	3022147555	48.8224314	2.4144282	Boulangerie Duarte				bakery	4	94220	Rue du Général Leclerc	
+node	3099695424	48.8193659	2.4117008	Croustil Pain				bakery				
+node	3844388430	48.8233228	2.4104822	Théâtre des Deux Rives				theatre				
+node	4054750955	48.8253008	2.3939313	Ibis Budget				hotel	2	94220	Place de l'Europe	
+node	4545560004	48.8234061	2.3967982	Boulangerie de Bercy				bakery	4	94220	Rue du Nouveau Bercy	
+node	4547762275	48.8202746	2.4150227	L'atelier de Christophe				bakery				
+node	4554559956	48.8254415	2.3939084	Paul				bakery				
+node	6691709447	48.8292547	2.4012941	Aparthotel Adagio access Paris Porte de Charenton				hotel				
+node	9520198340	48.8183242	2.4194260	Boulangerie du Pont				bakery				
+node	9815388808	48.8253584	2.4074167	Temptation				bakery				
+node	10748736603	48.8243866	2.4095716	L’Original				bakery				
+node	13002685618	48.8262347	2.4053137	Temptation Halavi				bakery				
+way	132109828	48.8204463	2.4047536	Square du 11 Novembre				park				
+way	133667045	48.8200186	2.4085522	Square de la Cerisaie				park				
+way	142054673	48.8215336	2.4058266	Parc de Conflans				park				
+way	146724427	48.8190978	2.4153359	Square Jules Noël				park	47	94220	Rue de Paris	
+way	149271339	48.8188811	2.4165751	Place de Valois				park				
+way	149276228	48.8197180	2.4161270	Mairie de Charenton-le-Pont				museum			Rue de Paris	
+way	176843637	48.8186197	2.4112286	Square du 8 Mai 1945				park				
+way	547653061	48.8201568	2.4107074	Square Saint-Pierre				park				
+way	863559570	48.8198879	2.4174603	Square Marcel Montarnal				park	19	94220	Rue de Sully	
+way	863564350	48.8196763	2.4112685	Square Paul Éluard				park	2	94220	Rue Paul Éluard	
+way	1375030420	48.8199474	2.4167371	Parc de l'Hôtel de Ville				park				
+relation	108279			Chennevières-sur-Marne	8	94430	94019					
+node	1179449813	48.7954683	2.5591265	VA Vin-Affaires				wine_shop				
+node	1514149684	48.8035406	2.5338588	Fort de Champigny				museum				
+node	2758210201	48.7868961	2.5297564	Boulangerie du Moulin				bakery				
+node	5623108226	48.7959799	2.5595089	Graines du Sud				bakery				
+node	5840478025	48.7920713	2.5357104	Boulangerie				bakery	13	94430	Rue du Belvédère	
+node	8224173953	48.8016445	2.5402611	La Canaveroise				bakery				
+node	8224488349	48.7966088	2.5310753	Les Gourmandises Papillon				bakery				
+node	12690424753	48.7958191	2.5552952	Megarama				cinema	85	94430	Route de Provins	
+way	51341212	48.7876622	2.5233095	Parc du Château de Retz				park				
+way	109252983	48.7966330	2.5324910	Le Théâtre Roger Lafaille				theatre				
+way	109256359	48.7901495	2.5260165	Château des Rets				museum				
+way	121405191	48.7992785	2.5308505	Parc Corot				park				
+way	159628089	48.7971225	2.5615241	Parc départemental de la Plaine des Bordes				park				
+way	160128184	48.8038185	2.5534623	Colline du Bois l'Abbé				park				
+way	884370499	48.7924692	2.5331611	Square du Jeu de Paume				park				
+way	1051330097	48.7968460	2.5334322	Square de la 1re Armée Française Rhin et Danube				park				
+way	1051336273	48.7989546	2.5344881	Square Arthur Rimbaud				park				
+relation	34679			Chevilly-Larue	8	94550	94021					
+node	1732756888	48.7652503	2.3334728	Le Prestige				bakery				
+node	3483669994	48.7710141	2.3674971	B&B HOTEL Orly Chevilly-Larue				hotel	190	94550	Avenue de Stalingrad	
+node	5316286567	48.7704163	2.3675371	Adonis Paris Sud				hotel	196	94550	Avenue de Stalingrad	
+node	5316286569	48.7712241	2.3675183	Boulangerie AB				bakery				
+node	6652249566	48.7728703	2.3383336	La Croissanterie				bakery				
+node	7299085586	48.7636521	2.3601676	Campanile Rungis - Orly				hotel	8	94550	Rue du Séminaire	
+node	7847748802	48.7672009	2.3627432	Le Pain Gourmand				bakery				
+node	8371917283	48.7733332	2.3526682	Maison Marquise				bakery	29	94550	Rue Henri Cretté	
+way	44426450	48.7676431	2.3566106	Parc départemental du Petit-le-Roy				park		94550	Rue du Lieutenant Petit-le-Roy	
+way	155545509	48.7707050	2.3632920	Salle Léo Ferré				theatre	65	94550	Avenue Franklin Roosevelt	
+way	155548310	48.7762410	2.3669545	ibis Orly Chevilly Tram 7				hotel	72	94550	Avenue de Stalingrad	
+way	158473885	48.7728630	2.3527922	Square Dieuk				park				
+way	166818015	48.7648831	2.3618460	Square Hochdorf				park				
+way	373081209	48.7658553	2.3584786	B&B Hôtel Orly Chevilly Marché International				hotel	3	94550	Rue Jean Ferrat	
+relation	104268			Choisy-le-Roi	8	94600	94022					
+node	271952927	48.7728367	2.4147092	La Gloriette				bakery				
+node	271953782	48.7672101	2.4147960	Boulangerie du Pont				bakery				
+node	271986830	48.7685676	2.4192160	Banette				bakery				
+node	292104750	48.7710381	2.4139437	La Boule Miche				bakery		94600		
+node	315255340	48.7632262	2.4025503	Au Grillon				bakery				
+node	433950007	48.7661141	2.4072434	Marché du Centre				market				
+node	1621357112	48.7622146	2.4137391	Boulangerie du Port				bakery				
+node	1936047926	48.7620144	2.4197147	Boulangerie Pâtisserie Orientale, Occidentale				bakery				
+node	3433933736	48.7650566	2.4093279	Le Moulin à Pain				bakery				
+node	8811714632	48.7649560	2.4101888	Hôtel de la Gare				hotel				
+node	10980885108	48.7537708	2.4120516	La Boulangerie aux Caprices de Choisy				bakery				
+node	12801199813	48.7659810	2.4063294	Les quatre saisons				bakery	9	94600	Rue Louise Michel	
+way	24891924	48.7624570	2.4072465	Place Gabriel Péri				park				
+way	24951723	48.7710855	2.4152473	Square Pierre Brossolette				park				
+way	27115614	48.7653465	2.4023658	Parc Maurice Thorez				park				
+way	29330796	48.7679381	2.4100538	Square Danton				park				
+way	34127161	48.7629092	2.4089514	Parc de la Mairie				park				
+way	36779039	48.7655860	2.4116116	Square du 19 mars 1962				park				
+way	39239627	48.7632380	2.4281669	Parc Interdépartemental des Sports - Plaine Sud				park				
+way	66139259	48.7662672	2.4144500	Théâtre-Cinéma Paul Éluard				theatre	4	94600	Avenue de Villeneuve-Saint-Georges	
+way	66143799	48.7661280	2.4143916	Théâtre-Cinéma Paul Éluard				cinema	4	94600	Avenue de Villeneuve-Saint-Georges	
+way	66145581	48.7553416	2.4119115	Blonde de pain				bakery				
+way	66153095	48.7614270	2.4106328	Le Parc Hôtel				hotel				
+way	66153859	48.7684305	2.4179890	Marché des Gondoles				market				
+way	149109455	48.7615562	2.4156521	La Grande Mademoiselle				park				
+way	703206085	48.7531793	2.4066285	Hautes Bornes				park		94600	Esplanade Olympe de Gouges	
+way	914440904	48.7669007	2.4132500	Square Benjamin Moloïse				park				
+way	1243544995	48.7624012	2.4129568	All Suites Appart Hôtel				hotel	23	94600	Avenue Louis Luc	
+relation	105389			Créteil	8	94000	94028					
+node	1223938514	48.8026288	2.4602155	Samoma				bakery				
+node	1224811473	48.7963964	2.4632988	Délicieuses Gourmandises				bakery				
+node	1454697245	48.7924066	2.4631196	Chams				bakery				
+node	1454697265	48.7929197	2.4624623	Boulangerie Sécher				bakery				
+node	1552445735	48.8023739	2.4544689	Les Délices des Bordières				bakery				
+node	1709752945	48.7772184	2.4633932	L'Épi d'Or				bakery				
+node	1709991270	48.7779725	2.4717380	Les Épis d'Or				bakery				
+node	2483587487	48.7772583	2.4663889	La Lucarne				cinema	100		Rue Juliette Savar	
+node	4691277092	48.7956058	2.4527677	Résidence ALFI				hotel	18	94000	Rue du Général Sarrail	
+node	6910702555	48.7698445	2.4556205	Boulangerie patisserie de la pointe du lac				bakery				
+node	6910702556	48.7715660	2.4604464	Artisan boulanger pâtissier Dianyves				bakery				
+node	6910702557	48.7870268	2.4463975	Paul				bakery				
+node	6942734800	48.7798093	2.4568755	Paul				bakery				
+node	6942734815	48.7812983	2.4559425	Brioche Dorée				bakery				
+node	8609870337	48.7846947	2.4455847	Les Choux de Créteil				museum				
+node	9212448485	48.7752040	2.4424289	La Romainville				bakery				
+node	9691909678	48.7668455	2.4676892	Gourmandises				bakery				
+node	9735884347	48.7684998	2.4687119	Le Moulin à Pain				bakery				
+node	9921604949	48.8012616	2.4498466	Bernard Lacrée				bakery	114		Avenue du Maréchal de Lattre de Tassigny	
+node	10917923408	48.7926766	2.4630496	La cave du village				wine_shop				
+node	11107508323	48.7899243	2.4654695	Le délice de Créteil				bakery				
+node	11162837807	48.7850121	2.4369392	L'atelier des papilles				bakery				
+node	11763973371	48.7709465	2.4665447	Théâtre des Coteaux du Sud				theatre				
+node	12732197219	48.7897132	2.4497027	Boulangerie de la Lévrière				bakery				
+node	13084167658	48.7798367	2.4622384	Théâtre Casalis				theatre				
+node	13084783061	48.7803912	2.4725796	Tov'Mie				bakery				
+node	13092831338	48.7807868	2.4644788	Caprices et délices				bakery				
+node	13164833525	48.7965687	2.4488738	Boulangerie Honorine				bakery				
+node	13198281463	48.7868401	2.4458102	LB				bakery	12		Allée Parmentier	
+node	13871166119	48.7945782	2.4560210	L’Épi d’or				bakery				
+node	13911736807	48.7796564	2.4574378	La Fabrique à cookies				bakery				
+node	13911736809	48.7795733	2.4566058	Brioche Dorée				bakery				
+node	13922638321	48.7811498	2.4556616	Paul				bakery				
+node	13943930729	48.7798334	2.4557781	Amorino				ice_cream				
+node	14163422620	48.7809587	2.4656823	La Gourmandise du Coin				bakery				
+way	25042314	48.7818132	2.4482395	Île Pointe Nord				nature_reserve				
+way	30957511	48.7908363	2.4571467	Parc Dupeyroux				park				
+way	30979429	48.7851699	2.4558770	Parc de la Brèche				park				
+way	36959459	48.7807107	2.4474005	Novotel				hotel				
+way	37022562	48.7984362	2.4473273	Square Jean Esquirol				park				
+way	53279497	48.7697852	2.4668309	Parc urbain des Sarrazins				park				
+way	62413968	48.7801719	2.4587443	UGC Ciné Cité Créteil				cinema	7	94000	Avenue des Compagnons de la Libération	Centre Commercial Créteil Soleil
+way	78543149	48.7654371	2.4717416	Eurohotel Paris Créteil				hotel	12	94000	Rue Fernand Pouillon	
+way	80217966	48.7844567	2.4595559	Hôtel Campanile Créteil Centre				hotel				
+way	80821773	48.7928571	2.4654026	Marché Créteil village				market				
+way	127059135	48.7744187	2.4419329	Hôtel Ibis				hotel				
+way	132196459	48.7950747	2.4597500	Square Paul Hervy				park				
+way	132196460	48.7943600	2.4606953	Square Simonne Labadie				park				
+way	183450170	48.7925831	2.4688425	Square Daniel Jullien				park				
+relation	1721301	48.7753647	2.4504104	Île de Loisirs de Créteil				park	9	94000	Rue Jean Gabin	
+way	302762952	48.7679536	2.4616507	Stade Dominique-Duvauchelle				stadium				
+way	477940246	48.7725870	2.4512555	Île de la Roselière				nature_reserve				
+way	777351587	48.7793693	2.4602195	jeux pour enfants				park				
+way	913497411	48.7938772	2.4620181	Jardin des Mérovingiens				park				
+way	920240825	48.8022752	2.4531326	Parc des Bordières				park				
+way	922650670	48.8002725	2.4629471	Square du Buisson				park				
+way	924404357	48.7866920	2.4449207	Square Marcel Pagnol				park				
+way	1001546524	48.7680371	2.4644829	Courtyard by Marriott Paris Creteil				hotel	2	94000	Rue Daniel Costantini	
+way	1057382441	48.7861054	2.4441521	Cinéma du Palais				cinema				
+way	1148508107	48.7888496	2.4728088	Parc de l'Île des Ravageurs				park				
+way	1205112444	48.7677327	2.4645560	B&B Hotel				hotel	4	94000	Rue Daniel Costantini	
+relation	109366			Fontenay-sous-Bois	8	94120	94033					
+node	429418989	48.8528285	2.4676933	Le Kosmos				cinema				
+node	1108015899	48.8536531	2.4876092	Au Petit Duc				bakery	9		Avenue du Val de Fontenay	
+node	2855185936	48.8438468	2.4639717	Marché Moreau David				market				
+node	2855614788	48.8491487	2.4598367	La Petite Princesse				bakery				
+node	4389461924	48.8511581	2.4586609	Le Comptoir				music_venue	95	94120	Rue Roublot	
+node	4841325899	48.8529753	2.4682479	L'Ami du Moulin				bakery				
+node	4842465826	48.8533261	2.4701107	La Tradition de Fontenay				bakery				
+node	4853637322	48.8437903	2.4658643	L'épi du Bois				bakery				
+node	4854082131	48.8526391	2.4570744	Galaxia 3				bakery				
+node	4970700344	48.8469911	2.4714424	L'éclair du village				bakery				
+node	6046203688	48.8474528	2.4717728	Silax				bakery	3	94120	Place du Général Leclerc	
+node	7028447002	48.8584719	2.4807017	Pâtisserie du Coin				bakery				
+node	7439786479	48.8494050	2.4570357	Caviste				wine_shop	135	94120	Rue Dalayrac	
+node	8002571794	48.8472092	2.4683383	Éric Sanna				bakery				
+node	8002603559	48.8504343	2.4755664	Le fournil de la Redoute				bakery				
+node	8002603806	48.8516758	2.4731538	Aux Mille Douceurs				bakery				
+node	11309510488	48.8473032	2.4716590	La Boul'Ange de Ma-Mie				bakery	7		place du général leclerc	
+node	12167942946	48.8546843	2.4933222	Racines urbaines				bakery				
+node	14055809434	48.8526316	2.4491166	Emounah				bakery				
+way	36927428	48.8548423	2.4838673	Parc des Olympiades				park				
+way	36928000	48.8486916	2.4741316	Parc de l'Hôtel de Ville				park				
+way	36928270	48.8531253	2.4489729	Square des Parapluies				park				
+way	36928703	48.8507549	2.4583445	Square aux Chats				park		94120	Rue Eugène Martin	
+way	36931109	48.8467713	2.4823141	Parc des Épivans				park				
+way	105706244	48.8542640	2.4880080	Mercure				hotel				
+way	105706596	48.8494971	2.4777210	Salle Jacques Brel				theatre				
+way	105707917	48.8519211	2.4783181	Green Hotel				hotel				
+way	105727379	48.8528003	2.4869458	Ibis Styles				hotel				
+way	105731187	48.8510375	2.4587090	Théâtre Roublot				theatre				
+way	137016150	48.8535557	2.4519194	Square Maurice Daumain				park				
+way	138757345	48.8524453	2.4715396	Square Michelet				park				
+way	159360642	48.8512439	2.4677346	Écoparc des Carrières				park				
+way	166584332	48.8552044	2.4941133	Square Pierre Demont				park				
+way	225972331	48.8560722	2.4768499	Square de la Fraternité				park				
+way	263312256	48.8463426	2.4506631	Jardin du Levant				park		94300		
+way	391984348	48.8467129	2.4743630	Parc des Franciscains				park				
+way	461712671	48.8527723	2.4672945	Square du Kosmos				park				
+way	496992779	48.8550015	2.4749745	Square Anne Frank				park				
+way	507595174	48.8475518	2.4678347	Jardin Marcelle et Maurice Minkowski				park				
+way	549321104	48.8586450	2.4914403	Square Saint-Just				park				
+way	684821057	48.8492837	2.4713977	Jardin de la coulée verte				park				
+way	691724252	48.8538302	2.4840186	Fournil de Pierre				bakery				
+way	741078679	48.8465641	2.4723082	Square du Souvenir Français				park				
+way	743671459	48.8460481	2.4777327	Square du Père Thibeaut				park				
+way	744113704	48.8477412	2.4675028	Square Dalayrac				park				
+way	744556819	48.8491253	2.4778398	Square Jacques Brel				park				
+way	744558248	48.8487037	2.4851711	Talus des Grands Chemins				park				
+way	744558569	48.8520805	2.4714313	Square Roger Beaudoin				park				
+way	744559574	48.8435535	2.4653849	Square Moreau David				park				
+way	744564542	48.8564294	2.4837107	Square Jean Zay				park				
+way	744567954	48.8477875	2.4747172	Square extension de l'Hôtel de Ville				park				
+way	1075777648	48.8498589	2.4773413	Théatre Jean-François Voguet				theatre				
+way	1545935623	48.8553271	2.4955260	Parc Dulcie September				park				
+relation	103395			Fresnes	8	94260	94034					
+node	930546611	48.7592101	2.3218123	Ibis Budget Fresnes				hotel				
+node	1690262142	48.7568121	2.3150100	La Festive				bakery				
+node	1732756850	48.7600215	2.3295833	La Ruche				bakery				
+node	2456796458	48.7530903	2.3128036	L'Epicurieux				wine_shop				
+node	3992393533	48.7552003	2.3226628	Boulangerie Pâtisserie				bakery				
+node	5194161221	48.7623627	2.3272430	JAD BAKERY				bakery	2	94260	Rue du Docteur Charcot	
+node	6207246986	48.7528175	2.3276348	La Fournée d'Augustine				bakery				
+node	8121565609	48.7637686	2.3351156	Marie Blachère				bakery				
+node	8764383467	48.7544204	2.3233308	Chez Souley & Nana				bakery		94260	Rue du Docteur Maurice Ténine	
+node	11731400966	48.7585418	2.3235673	Best bread				bakery	41	94260	Rue Henri Barbusse	
+node	12994356854	48.7555557	2.3261820	Grange dîmière - Théâtre de Fresnes				theatre	41	94260	Rue du Docteur Maurice Ténine	
+way	38191837	48.7519981	2.3140621	Parc des Sports				park				
+way	79627373	48.7656592	2.3164478	Parc des Prés de la Bièvre				park				
+way	81126195	48.7605040	2.3173066	Marché de Fresnes				market				
+way	86349560	48.7555541	2.3260921	Ferme de Cottinville				museum	41	94260	Rue du Docteur Maurice Ténine	
+way	86393688	48.7534668	2.3228111	Parc André Villette				park				
+way	86396748	48.7539701	2.3367016	Euro Hôtel Orly Rungis				hotel				
+way	86398291	48.7629261	2.3304778	Marché Nord - Hélène Boucher				market				
+way	374714886	48.7498780	2.3190324	Parc des Aulnes				park				
+way	424025350	48.7598244	2.3170447	Parc du Moulin de Berny				park				
+way	1022358761	48.7602705	2.3250620	Square du Clair Vallon				park				
+relation	104479			Gentilly	8	94250	94037					
+node	1081151262	48.8171116	2.3500417	Ibis Paris Porte d'Italie (rouge)				hotel	13	94250	Rue du Val de Marne	
+node	2206035003	48.8142227	2.3495762	Boulangerie Belazi				bakery				
+node	2365370127	48.8160143	2.3511032	Marché de Gentilly				market				
+node	2365826970	48.8162139	2.3506485	Boulangerie Ben's				bakery	1	94250	Place de la Victoire du 8 Mai 1945	
+node	2365865369	48.8157633	2.3498872	Boulangerie du Marché				bakery	1bis			
+node	4783813728	48.8165262	2.3335184	Boulangerie Pâtisserie Sandwicherie				bakery				
+node	5022050368	48.8129188	2.3336961	Marché du Chaperon Vert				market		94250	Place Marcel Cachin	
+node	5145307023	48.8163505	2.3393962	Pão Quente				bakery	81			
+node	7400087256	48.8141733	2.3379282	Plateau 31 / Compagnie Mack et les gars				theatre	31			
+node	7412217415	48.8128502	2.3441146	Hôtel Marinha				hotel	38	94250	Rue d'Arcueil	
+node	7431523464	48.8129045	2.3513062	La Gentillaise				bakery	30	94250	Avenue Jean Jaurès	
+node	10587851629	48.8146304	2.3476770	Saint-Honoré				bakery	78	94250	Rue Charles Frérot	
+node	10587851639	48.8131059	2.3341961	Le Tourbillon des Pains				bakery	1	94250	Avenue du Chaperon Vert	
+node	11372425052	48.8155481	2.3442130	Festival				bakery	37	94250	Avenue Paul Vaillant-Couturier	
+node	11407434123	48.8149675	2.3537189	Aux Délices de la Bièvre				bakery	11	94250	Allée des Tanneurs	
+node	12143552354	48.8157249	2.3528523	Hife Paris Gentilly				hotel	12	94250	Avenue Raspail	
+node	14132590614	48.8163658	2.3381370	Jo & Joe				hotel	89-91		Avenue Paul Vaillant-Couturier	
+way	41856667	48.8123595	2.3456800	Jardin Pablo Picasso				park				
+way	81091490	48.8143000	2.3476025	Maison de la Photographie - Robert Doisneau				museum				
+way	86355947	48.8092418	2.3425661	Square du 19 Mars 1962				park				
+way	163755259	48.8135059	2.3422228	Square Rue de la Paix				park				
+way	163755260	48.8137637	2.3416716	Îlot Vert				park				
+way	224844048	48.8121297	2.3516714	Square Galloy				park				
+way	592796821	48.8145244	2.3314149	Jardin du Petit Bois				park				
+way	593089857	48.8129428	2.3508840	Square Croizat				park				
+way	765745222	48.8116487	2.3494618	Espace vert de la Reine-Blanche				park				
+relation	79593			L'Haÿ-les-Roses	8	94240	94038					
+node	619697732	48.7798658	2.3392863	La Tournelle				cinema		94240	Rue Dispan	
+node	619699487	48.7799890	2.3372280	Auditorium Dispan de Floran				theatre		94240	Rue des Jardins	
+node	916008791	48.7668744	2.3191451	Le Fournil				bakery				
+node	1259590837	48.7785144	2.3353275	La Grange à Pains				bakery				
+node	1593643246	48.7671358	2.3189763	Gourmandise				bakery				
+node	1804401812	48.7788833	2.3357386	Ronde des Pains				bakery				
+node	4323271690	48.7760212	2.3534122	Maison La Rosière				bakery	115	94240	Rue de Bicêtre	
+node	5050031971	48.7712094	2.3280563	Boulangerie Crousti Jasmin - les Blondeaux				bakery				
+node	5326784478	48.7780484	2.3433731	Boulangerie Copaline				bakery				
+node	6264813294	48.7799178	2.3278137	Gaëtan et Sophie				bakery				
+node	8852705914	48.7779181	2.3482767	La Gourmandise				bakery	10	94240	Rue Jules Ferry	
+node	9561311258	48.7786445	2.3411447	La Halle de Marché				market	13	94240	Rue Henri Thirard	
+way	43377615	48.7757605	2.3334029	Parc départemental de la Roseraie				park				
+way	80822899	48.7783097	2.3276069	Marché du petit Robinson				market				
+way	80838404	48.7679944	2.3181477	Parc La Fontaine				park				
+way	114592996	48.7747704	2.3242030	Parc de la Bièvre				park				
+way	156979544	48.7759083	2.3394356	Square du Centenaire de L'Haÿ-les-Roses				park				
+way	172486346	48.7715747	2.3216600	Parc de la Bièvre				park				
+way	817952420	48.7759753	2.3260950	Square de la Liberté				park				
+way	962617554	48.7765769	2.3586399	Boulangerie Kellerman				bakery	63	94240	Rue Paul Hochart	
+relation	105748			Ivry-sur-Seine	8	94200	94041					
+node	418086484	48.8177724	2.3738394	Petit Ivry Cabaret				music_venue				
+node	583318136	48.8198085	2.3761395	Comfort Hotel Paris Porte d'Ivry				hotel	1 à 11		Rue René Villars	
+node	608635341	48.8118613	2.3912706	Bon pain du coin				bakery	15	94200	Rue Saint-Just	
+node	608636411	48.8072184	2.3908911	Les Moulins d'Ivry				bakery				
+node	667281522	48.8242173	2.3882310	Pathé Quai d'Ivry				cinema	5	94200	Rue François Mitterrand	
+node	843377831	48.8153005	2.3754495	Au Soleil Levant				hotel				
+node	924688796	48.8174779	2.3948351	Salles d'activités théâtrales Les bergers en scène				theatre				
+node	939799825	48.8113886	2.3831357	Ejledi Lakhdar				bakery				
+node	1678135466	48.8106507	2.3797947	Boulangerie Alia				bakery				
+node	1678955957	48.8135086	2.3884184	Boulangerie patisserie du parc				bakery				
+node	1680804732	48.8155299	2.3934746	Boulangerie de la Gare				bakery		94200		
+node	1722685969	48.8201479	2.3951490	Hôtel Apogia Paris				hotel				
+node	2225340695	48.8119983	2.3911416	Auberge de l'Europe				hotel		94200	Rue Saint-Just	
+node	2225526230	48.8124687	2.3763161	Boulangerie de la Cité				bakery			Rue Jean Perrin	
+node	2247904338	48.8112634	2.3874881	Les 2 amis				bakery	10	94200	Rue Raspail	
+node	2435687399	48.8167294	2.3993849	Le Dulce				bakery				
+node	2435687442	48.8175765	2.3983956	Le Blé d'Or				bakery				
+node	2477815570	48.8158488	2.3678112	Le Chant du Pain				bakery				
+node	2639428044	48.8110214	2.3782777	Theâtre El Duende				theatre	23			
+node	2639428804	48.8173272	2.3823549	Aleph				theatre	30		Rue Christophe-Colomb	
+node	2639430500	48.8187399	2.3747942	Boulangerie de la place				bakery				
+node	2818007286	48.8109848	2.3846382	La Tradition				bakery				
+node	2952611276	48.8040570	2.3819524	Boulanger patissier				bakery	18bis		Rue Gaston Monmousseau	
+node	3048851404	48.8176524	2.3982943	City Residence Appart Hôtel				hotel				
+node	4277341090	48.8146815	2.3968240	Adagio Access Paris Quai d'Ivry				hotel				
+node	4553769029	48.8096438	2.3908808	Théâtre des Quartiers d'Ivry - Centre dramatique national du Val-de-marne				theatre				
+node	4678894890	48.8147823	2.3773103	Trendy Hostel				hotel	2 ter	94200	Rue Édouard Vasseur	
+node	5550110634	48.8148412	2.4015875	Gourmet d'Asie Ivry				bakery				
+node	7363286202	48.8124752	2.3721319	Maison Espoir				bakery	19	94200	Place du Général de Gaulle	
+node	7799077061	48.8112777	2.3844633	Graine d'Artiste				bakery				
+node	8860878667	48.8089338	2.3739776	Boulangerie F				bakery				
+node	9751549802	48.8170479	2.3759957	Duthy				bakery				
+node	10982001426	48.8234979	2.3882824	B&B Hotel				hotel				
+node	11321824469	48.8166245	2.3799326	Boulangerie Boukchim				bakery	90	94200	Rue Gabriel Péri	
+node	12051841922	48.8142628	2.4024466	Hôtel Gambetta				hotel				
+node	12051841923	48.8144513	2.4010391	Les Délices de Thomas				bakery				
+node	12165666866	48.8207484	2.3908541	Les Estudines				hotel				
+node	12247187722	48.8184642	2.3998662	Mercure Paris Ivry Quai de Seine				hotel				
+node	12319338101	48.8151324	2.3755327	La gourmandise				bakery				
+node	13015983666	48.8126296	2.3853076	Auditorium Antonin Artaud				theatre				
+node	13725819400	48.8152416	2.4010880	Artisan boulanger pâtissier				bakery				
+node	13725820505	48.8135407	2.4026630	Hôtel Limousin				hotel				
+node	13726787652	48.8087769	2.4034589	Hôtel Royal				hotel				
+node	13736812149	48.8146776	2.3934112	Le Figuier				hotel				
+node	14040279541	48.8238211	2.3880328	Häagen-Dazs				ice_cream				
+node	14098608162	48.8165653	2.3764402	La Romainville				bakery				
+way	69218979	48.8135030	2.3873173	Parc départemental Maurice Thorez				park				
+way	71900172	48.8143072	2.3799950	Promenade des petits bois				park				
+way	79147553	48.8106213	2.4020554	Square Prudhon				park		94200	Impasse Prudhon	
+way	79147884	48.8179315	2.3734807	moulin de la Tour				museum	8	94200	Rue Barbès	
+way	79149404	48.8105216	2.3862807	Théâtre d'Ivry - Antoine Vitez				theatre	1	94200	Rue Simon Dereure	
+way	79150182	48.8134945	2.3894556	Le Luxy				cinema	77	94200	Avenue Georges Gosnat	
+way	79152818	48.8074173	2.3923014	Orangerie du château d'Ivry				museum				
+relation	2081003	48.8155811	2.3744397	Square des Alliés				park				
+way	157460417	48.8147545	2.3976255	Square de l'Insurrection				park				
+way	157460420	48.8143709	2.3976152	Square de l'Insurrection				park				
+way	194079368	48.8100776	2.3842533	Espace vert Robespierre				park				
+way	207598649	48.8128100	2.3884092	Square Jules Coutant				park				
+way	276210118	48.8091352	2.3861241	Espace vert Marat				park				
+way	282933004	48.8049975	2.3909128	Promenade du Fort				park				
+way	291761497	48.8052921	2.3818085	Parc Monmousseau				park	15		Rue Gaston Monmousseau	
+way	292903197	48.8065687	2.3733416	Square des Acacias				park				
+way	314437192	48.8160792	2.3788975	Espace extérieurs cité Louis Bertrand				park				
+way	314441206	48.8180259	2.3923956	Jardin Westermeyer				park				
+way	314449486	48.8060778	2.3775739	Halte des peupliers				park				
+way	314452951	48.8080502	2.3888048	Square du Colombier				park				
+way	343688163	48.8077511	2.3966163	Jardin de l'hôpital Charles Foix				park				
+way	343690904	48.8055218	2.3964951	Jardin				park				
+way	372327300	48.8080372	2.3690448	Square Toussaint Louverture				park				
+relation	5676653	48.8158017	2.3871003	Parc départemental des Cormailles				park		94200	Avenue Georges Gosnat	
+way	491406145	48.8169192	2.3664907	B&B Hôtel Paris Italie Porte de Choisy				hotel	3-15		Rue Charles Leroy	
+way	724394082	48.8149132	2.4064450	Ilot 3O				park	11	94200	Rue Marcel Sallenave	
+way	849284530	48.8162871	2.3682495	Break & Home Ivry				hotel				
+way	993037718	48.8099586	2.3738671	Square des Justes Parmi les Nations				park				
+relation	19147649	48.8153329	2.4077500	Prairie des géants				park				
+way	1509538333	48.8114795	2.3908205	Place du Progrès				park				
+relation	109400			Joinville-le-Pont	8	94340	94042					
+node	1749482070	48.8199048	2.4749255	Kyriad				hotel				
+node	1749503512	48.8186332	2.4671885	Salle Jacques Prévert				cinema				
+node	1749507012	48.8198812	2.4787909	Estaëlle				bakery				
+node	2493671637	48.8182778	2.4658841	Saines Saveurs				bakery		94340	Rue de Paris	
+node	3918091257	48.8201994	2.4771408	Aux Mille Et Un Delices				bakery	21	94340	Avenue du Général Gallieni	
+node	4488872474	48.8190895	2.4650482	La Navette				bakery		94340	Rue de Paris	
+node	11763973370	48.8206244	2.4808542	Théâtre François Dyrek				theatre				
+way	70162163	48.8139385	2.4708216	Château du Parangon				museum				
+way	167797639	48.8136825	2.4696628	Parc du Parangon				park				
+way	764437306	48.8174664	2.4646834	Parc Jacques Chirac				park				
+way	1546571252	48.8300598	2.4756997	Museal				museum				
+way	1555343327	48.8278624	2.4716976	Le Spot				park				
+relation	105122			Le Kremlin-Bicêtre	8	94270	94043					
+node	237003117	48.8091747	2.3524371	Musée de l'Assistance Publique Hôpitaux de Paris				museum		94270	Avenue du Général Leclerc	
+node	812621755	48.8142090	2.3594712	La Kremlinoise				bakery				
+node	1863664616	48.8099474	2.3620136	Le Fournil de Paris				bakery		94270	Avenue de Fontainebleau	
+node	1904787335	48.8103481	2.3624914	La Rose de Tunis				bakery	83	94270	Avenue de Fontainebleau	
+node	2084076537	48.8147071	2.3611601	La Pralinoise				bakery				
+node	2191682048	48.8143073	2.3606120	Périphérique hotel				hotel				
+node	2479137114	48.8071251	2.3536965	La Folie du Pain				bakery				
+node	2532558781	48.8116376	2.3579828	Le Fournil				bakery				
+node	2532564729	48.8100129	2.3589179	Le Duc				bakery				
+node	6147316159	48.8095225	2.3612661	Marché du Kremlin-Bicêtre - Eugène Thomas				market				
+node	8857000436	48.8146770	2.3625286	Au Pain Gourmand				bakery				
+node	10147467722	48.8144262	2.3603379	Boulangerie fixme				bakery				
+node	10147471621	48.8151057	2.3615803	Hallala				bakery				
+node	10147471622	48.8146699	2.3641091	Les Trésors Sucres				bakery				
+node	10147472320	48.8148010	2.3622590	Miam's				hotel				
+node	10147503818	48.8076304	2.3653336	pâtisserie fixme				bakery				
+node	14017850401	48.8157078	2.3567373	Résidence Diderot Igesa				hotel				
+way	61100649	48.8142238	2.3634047	Square François Mitterrand				park				
+way	61102770	48.8116849	2.3554138	Parc Philippe Pinel				park				
+way	67282955	48.8158674	2.3642519	greet Hotel Paris 13 Porte d'Italie				hotel				
+way	67283244	48.8157437	2.3638326	Ibis budget Paris Porte d'Italie Est				hotel	20	94270	Rue Voltaire	
+way	67283374	48.8152285	2.3566006	Ibis budget Paris Porte d'Italie Ouest				hotel	6/15	94270	Rue Élisée Reclus	
+way	67283558	48.8152075	2.3592714	Hosho				hotel	10	94270	Rue Pierre Brossolette	
+way	312497782	48.8079828	2.3558295	Promenade Jean Moulin				park				
+way	751922878	48.8083315	2.3489492	Square Édith Piaf				park				
+way	1051801801	48.8054120	2.3456845	Parcop				park				
+relation	13369912	48.8098811	2.3580061	Parc de Bicêtre				park				
+relation	108124			Limeil-Brévannes	8	94450	94044					
+node	2496675602	48.7505600	2.4831456	Boulangerie Pâtisserie				bakery				
+node	3130959473	48.7401861	2.4890056	La Gourmandise 2				bakery	22	94450	Avenue Descartes	
+node	7429043752	48.7474998	2.4812169	Bread's				bakery	3	94450	Rue des Herbages de Sèze	
+node	13081724708	48.7609740	2.4700798	Résidence Orfea Valenton				hotel		94450	Rue des Longs Rideaux	
+way	109108309	48.7482855	2.4807790	La Boîte à Clous				theatre		94450	Rue Germaine Tillion	
+way	177025848	48.7483764	2.4917569	Parc Léon Bernard				park				
+way	558927471	48.7489554	2.4862770	Parc Hôpital Émile Roux				park				
+way	558928061	48.7463225	2.4894738	Le verger de Brévannes				park				
+way	835349159	48.7461197	2.4753302	Parc Saint-Martin				park				
+way	1413341766	48.7496116	2.4897698	Square des Alouettes				park				
+relation	105404			Maisons-Alfort	8	94700	94046					
+node	493554424	48.8149385	2.4187394	Adagio Access				hotel				
+node	1351124377	48.8035968	2.4280160	La boulangerie Caramel				bakery			Avenue du Général de Gaulle	
+node	2078918430	48.8130614	2.4295418	La Luna				bakery				
+node	2751882654	48.8127927	2.4233716	Musée Fragonard				museum				
+node	3106667267	48.8027277	2.4346329	Maison Boyer				bakery	1 bis	94700	Avenue Léon Blum	
+node	4512246390	48.8153359	2.4294390	Artisan boulanger Tayssyr				bakery			Rue du Maréchal Juin	
+node	4547831480	48.8098707	2.4433517	La Mie maisonnaise				bakery				
+node	4548037096	48.8100206	2.4372436	Aux Comtes de Champagne				bakery				
+node	5005220217	48.8034988	2.4439462	Les délices des juiliottes				bakery	33	94700	Cours des Juilliottes	
+node	5247249080	48.7890575	2.4352406	Le Pain boulanger				bakery				
+node	5657161572	48.8014771	2.4311487	Les délices de Gabriel				bakery				
+node	5739855614	48.7999520	2.4321479	Hôtel des Bains				hotel				
+node	5982149273	48.8157403	2.4203894	Le Grand Albert 1er				hotel				
+node	7086691520	48.8059101	2.4402340	Le Pain Boulanger				bakery				
+node	7252165946	48.8150709	2.4178755	Bread Paradise				bakery	24			
+node	7283503103	48.8020681	2.4325101	Aux délices de Maisons-Alfort				bakery				
+node	7448399740	48.8081654	2.4435656	Boulangerie Clemenceau				bakery				
+node	7448508451	48.8066675	2.4396776	La Brioche Feuilletée				bakery		94700		
+node	7502930802	48.8108705	2.4373610	Au plaisir de pain				bakery				
+node	7502930803	48.8135161	2.4438235	Maison Hervé				bakery				
+node	7502930805	48.8091712	2.4535034	Mme et Mr Hayek				bakery				
+node	9819985717	48.8038287	2.4450515	Twenty Campus Maisons-Alfort - Résidence Étudiante				hotel	253	94700	Avenue du Général Leclerc	
+node	11465911148	48.7980923	2.4329126	Maison des Délices				bakery				
+node	13612656201	48.8107359	2.4429941	105 Miettes				bakery	105	94700	Rue Roger François	
+way	63675363	48.8012863	2.4302216	Théâtre & cinéma Claude Debussy				theatre	116	94700	Avenue du Général de Gaulle	
+way	63675445	48.8020156	2.4321586	Hôtel Moderne				hotel				
+way	64754032	48.8031070	2.4329368	Marché du Centre				market		94700		
+way	120839814	48.8103368	2.4431734	Square René Coty				park				
+way	120856493	48.8004261	2.4356285	Château de Réghat, Musée de Maisons-Alfort				museum				
+way	120953534	48.8103053	2.4444071	Marché de Charentonneau				market				
+way	121000381	48.8107004	2.4363227	La Maison Charentonneau				hotel				
+way	157536270	48.7909685	2.4331320	Parc du Vert-de-Maisons				park				
+way	168606543	48.8025693	2.4391516	Parc des Hannetons				park				
+way	220705290	48.8157596	2.4288893	Square de l'artificier Henri François				park				
+way	402395595	48.7998343	2.4358577	Parc du château de Réghat				park				
+way	490186751	48.8019377	2.4335398	Parc de l'Alsacienne				park				
+way	490187088	48.8028808	2.4317626	Parc des arcades				park				
+way	547449326	48.8147362	2.4348246	Parc du domaine de Château Gaillard				park				
+way	547449327	48.8156975	2.4380476	Bords de Marne				park				
+way	548021585	48.8007669	2.4299875	Parc de la mairie				park				
+way	550318248	48.8159742	2.4277076	Bords de Marne				park				
+way	550318249	48.8161184	2.4220930	Bords de Marne				park				
+way	587692338	48.8013457	2.4413655	Parc des Bruyères				park				
+way	648492203	48.8027425	2.4269120	Parc Jean Moulin				park				
+way	671074714	48.8093338	2.4234785	Parc Amédée Chenal				park				
+way	673481025	48.7998189	2.4296279	Square Salanson				park				
+way	724437917	48.8082813	2.4235622	Square de la Déportation				park				
+way	793322238	48.7931593	2.4322530	Parc Liberté				park				
+relation	106765			Mandres-les-Roses	8	94520	94047					
+node	11193845636	48.7008354	2.5415657	La Mandrine				bakery				
+way	251746812	48.7049002	2.5366104	Parc des Vinots				park				
+way	1212029107	48.6995449	2.5434778	Parc Beauséjour				park				
+relation	107960			Marolles-en-Brie	8	94440	94048					
+node	12920312743	48.7371285	2.5538295	Les Décanteurs				wine_shop	10	94440	Rue des Marchands	
+way	1063525621	48.7316788	2.5521157	Square Lucien Toulouse				park				
+relation	109361			Nogent-sur-Marne	8	94130	94052					
+node	553539229	48.8389522	2.4935995	Scène Watteau				theatre		94130	Place du Théâtre	
+node	1350349401	48.8424694	2.4848096	Aux délices gourmands				bakery	126	94130	Boulevard de Strasbourg	
+node	1489806903	48.8344928	2.4732130	Laure et Yann				bakery	5	94130	Avenue de Joinville	
+node	1549445478	48.8357762	2.4736531	Marché Leclerc				market				
+node	1561690430	48.8320547	2.4901334	Nogentel				hotel				
+node	1744841760	48.8370009	2.4849217	Le Sablé d'Or				bakery				
+node	1744841765	48.8381202	2.4917264	Monoprix				bakery				
+node	1744841768	48.8371413	2.4847901	Erick Thevenot				bakery				
+node	1788374144	48.8403970	2.4849183	Musée de Nogent-sur-Marne				museum	36	94130	Boulevard Gallieni	
+node	2177185341	48.8376394	2.4871480	Le Pétrin de Nogent				bakery	3	94130	Place de l'ancien marché	
+node	2629217602	48.8415482	2.4833428	Le Façonneur				bakery	118	94130	Boulevard de Strasbourg	
+node	3772432526	48.8333951	2.4923358	Ibis				hotel				
+node	3772432527	48.8322792	2.4938378	Campanile				hotel				
+node	5558633315	48.8359411	2.4750835	Aux Blés d'Or				bakery				
+node	6430089814	48.8343211	2.4723023	Boulangerie Baltard				bakery	4bis	94130	Avenue de Joinville	
+node	7343204740	48.8377366	2.4882164	Le Fournil de Nogent				bakery				
+node	10589717990	48.8382098	2.4896226	Breads Paradise				bakery				
+node	10589832534	48.8368034	2.4832642	De la terre au verre				wine_shop				
+way	31060237	48.8314376	2.4735984	Square d'Yverdon				park				
+way	34871331	48.8347547	2.4863538	Parc des Artistes				park				
+way	120412922	48.8322875	2.4933795	Vacancéole appart'hotel Paris Quai de Marne				hotel				
+way	120415667	48.8329169	2.4752369	Pavillon Baltard				museum				
+way	120421846	48.8377854	2.4887917	Hôtel Coignard				museum				
+way	120428015	48.8385356	2.4893175	Le Royal Palace				cinema				
+way	120429101	48.8399243	2.4813383	Boulangerie Patisserie Paul Bert				bakery	50	94130	Rue Paul Bert	
+way	156975031	48.8331907	2.4744765	Square de la Francophonie				park				
+way	243405178	48.8370132	2.4891086	Parc Dagobert				park				
+way	359902649	48.8350597	2.4835702	Parc Watteau				park				
+way	405687008	48.8422735	2.4865755	Square Louis Lepage				park				
+way	652378676	48.8352031	2.4729977	Square Leclerc				park				
+relation	15472944	48.8386801	2.4917152	Square d'Estienne d'Orves				park				
+way	906931886	48.8375553	2.4888455	Jardin des Coignard				park				
+way	906945641	48.8360488	2.4837552	Jardin Mustafa Chokaï				park				
+way	1148942044	48.8360068	2.4738513	Square du Petit Vin Blanc				park				
+way	1161202427	48.8335094	2.4714496	Jardin Sarah Halimi et Mireille Knoll				park				
+way	1569180744	48.8418849	2.4902013	Clos de Plaisance				park				
+relation	55582			Orly	8	94310	94054					
+node	1882370345	48.7452116	2.4079900	Centre Culturel Aragon Triolet				cinema				
+node	1882370352	48.7452116	2.4081790	Théâtre du Centre Culturel Aragon Triolet				theatre				
+node	1882409438	48.7438258	2.4045708	L'Orlysienne				bakery				
+node	5368815921	48.7315959	2.3719215	ibis budget Paris Coeur d'Orly Airport				hotel				
+way	21502115	48.7398483	2.3983652	Parc de la Cloche				park				
+way	22900962	48.7435785	2.3923634	Parc Georges Méliès				park				
+way	143316125	48.7435355	2.3926220	Château Guérin				museum				
+way	143316928	48.7317954	2.3704158	Novotel Paris Coeur d'Orly Airport				hotel	5	91550	Rue Élise Deroche	
+way	143317057	48.7479755	2.3938795	Air plus				hotel	58	94310	Voie Nouvelle	
+way	143319947	48.7501815	2.3975630	Château de Grignon				museum				
+way	198062030	48.7426353	2.3979941	Place du Marché				market				
+way	537605587	48.7480672	2.4170361	Parc Jean Mermoz				park				
+way	700409562	48.7477789	2.4108856	Parc de l'Oiseau				park				
+way	700409563	48.7442604	2.4141465	Parc des Saules				park				
+way	700409568	48.7470852	2.4073906	Parc Miroir				park				
+way	700409569	48.7447236	2.4088418	Parc Le Balthus				park			Rue Louis Aragon	
+way	700409571	48.7461962	2.4050436	Parc du Pigeonnier				park				
+way	1022802370	48.7448806	2.3950667	Clos des Vignes				park				
+way	1068052558	48.7476075	2.4048204	Sqare Alfred de Musset				park				
+way	1164861518	48.7494681	2.4154720	Parc Jean Mermoz				park				
+relation	108147			Ormesson-sur-Marne	8	94490	94055					
+node	2756680419	48.7814392	2.5217008	Boulangerie Pâtisserie				bakery				
+node	8228559976	48.7902501	2.5348401	L'Atelier de Tia				bakery				
+node	8228559981	48.7924869	2.5494182	La Gourmandise				bakery				
+way	160703454	48.7783790	2.5268342	Parc départemental du Morbras				park				
+relation	106767			Périgny	8	94520	94056					
+way	103315337	48.6959060	2.5520250	Château de Périgny-le-Petit				museum				
+way	327059384	48.6936278	2.5489260	Closerie Falbala				museum				
+relation	108312			Le Perreux-sur-Marne	8	94170	94058					
+node	1459463533	48.8351463	2.4984155	Les délices de Fred				bakery	58	94170	Avenue Pierre Brossolette	
+node	1870150489	48.8491150	2.4963249	La Duchesse Anne				bakery	22	94170	Boulevard d'Alsace-Lorraine	
+node	2128894613	48.8488450	2.5085531	Sonia et Fabrice				bakery	157	94170	Avenue du 8 Mai 1945	
+node	2128894615	48.8522516	2.5113852	Les Mahir				bakery	174	94170	Boulevard Alsace Lorraine	
+node	3771868275	48.8350344	2.5038133	Aux Plaisirs Gourmands				bakery				
+node	3771880680	48.8377722	2.4947241	Boulangerie de la Gare				bakery	2	94170	Boulevard de la Liberté	
+node	4057178888	48.8415969	2.5048699	Marché du Perreux-sur-Marne				market				
+node	4150545468	48.8430688	2.5038392	Les merveilles de Margot				bakery	3	94170	Rue de la Station	
+node	4879411753	48.8343785	2.5148103	Les Gourmandises				bakery	201	94170	Avenue Pierre Brossolette	
+node	6935212027	48.8467691	2.5102565	Centre des bords de Marne				cinema	2	94170	Rue de la Prairie	
+node	7033624604	48.8408205	2.5049007	Moulin Doré				bakery	71bis	94170	Avenue Georges Clemenceau	
+node	7033624606	48.8407353	2.5052199	Vintage Wine				wine_shop	54ter	94170	Avenue Georges Clemenceau	
+node	7840998924	48.8422975	2.5048131	Madeleine et Marguerite				bakery	118	94170	Avenue du Général de Gaulle	
+node	9113016312	48.8426232	2.5043819	Mille et un Vins				wine_shop	124	94170	Avenue du Général de Gaulle	
+node	9505337156	48.8378181	2.4950866	Le Comptoir du Perreux				wine_shop	5	94170	Boulevard de la Liberté	
+node	13398087350	48.8423608	2.5021935	Boa Vida				bakery	68ter		Avenue Ledru-Rollin	
+way	52718433	48.8382005	2.5009821	Parc du Saut du Loup				park				
+way	52718442	48.8400510	2.5079548	Parc des Cités Unies				park				
+way	919784150	48.8334549	2.5132775	Mail Meyer				park				
+relation	108284			Le Plessis-Trévise	8	94420	94059					
+node	5301332494	48.8099475	2.5730100	La Comtesse de Trévise				bakery	7 Ter	94420	Avenue Ardouin	
+node	5446542843	48.8087938	2.5738623	Gabriel				bakery	38	94420	Avenue Ardouin	
+node	7986179510	48.8031396	2.5798888	Parc de Burladingen				park				
+node	7986191529	48.8061079	2.5838566	Arboretum Buffon				park				
+node	7986217785	48.8092829	2.5747912	La cave à malin				wine_shop	6	94420	Avenue Thérèse	
+node	7988257034	48.8080397	2.5805200	Résidence Prince de Conti				hotel				
+node	7992222617	48.8116963	2.5726079	Jardin Emile Loubet				park				
+node	7992259087	48.8083343	2.5730004	Parc d'Ourèm				park				
+node	9340510844	48.8105288	2.5728110	La pétrie				bakery	2	94420	Avenue Jean Charcot	
+node	10121932994	48.8107782	2.5715291	Marché du Plessis-Trévise				market				
+node	10121977542	48.8053197	2.5853354	Boulangerie du plessis				bakery	1	94420	Avenue Gonzalve	
+way	29001419	48.8094613	2.5782999	Parc Saint-Pierre				park				
+way	612348061	48.8079107	2.5812314	Parc François Mansart				park				
+way	856399038	48.8025727	2.5890423	Jardin des Compagnes et Compagnons d'Emmaüs				park				
+way	856813581	48.8171785	2.5601838	Les jardins de Sparte				park				
+way	858186903	48.8191496	2.5661723	Parc des Tourelles				park				
+way	858671435	48.8087608	2.5761114	Parc Saint-Jean Baptiste				park				
+relation	108146			La Queue-en-Brie	8	94510	94060					
+node	1152758321	48.7845347	2.5786336	Boulangerie Co'Pain Caudacien				bakery				
+node	1152758342	48.7905513	2.5740588	Au Cœur du Pain				bakery				
+node	1152758345	48.7897073	2.5748718	Point Chaud, Pain Chaud				bakery				
+node	1152763819	48.7804427	2.5719005	Lua Vista				nightclub				
+way	99581797	48.7673230	2.5876715	Château des Marmousets				museum				
+way	99585859	48.7822275	2.5676755	Ambiance Hotel				hotel				
+way	99593476	48.7826600	2.5677945	B&B Hôtel				hotel				
+way	1056829049	48.7906892	2.5739171	Square Jean Simon				park				
+relation	18740775	48.7809905	2.5761208	Parc des impressionnistes				park				
+way	1369593533	48.7891433	2.5740513	Parc de la mairie				park				
+relation	34684			Rungis	8	94150	94065					
+node	1399213668	48.7496287	2.3492287	Les Saveurs de Rungis				bakery	3	94150	Avenue Lucien Grelinger	
+node	1515525916	48.7435648	2.3513242	Maison Blanche				hotel				
+node	1786762156	48.7512235	2.3451861	Graines de Création				bakery	33	94150	Place Louis XIII	
+node	1824978329	48.7461335	2.3479139	Le Prestige				bakery		94150	Rue de l'Abreuvoir	
+node	9355818129	48.7470261	2.3519565	Alain & Julie				bakery	5	94150	Rue d'Orly	
+node	11378195582	48.7577227	2.3502628	La Fournée d'Augustine				bakery				
+way	84159944	48.7519190	2.3424625	Square du Regard				park				
+way	84160016	48.7506359	2.3402937	Place Claude Berthollet				park				
+way	84180898	48.7489775	2.3481756	Parc de la Mairie d’Honneur				park				
+way	126103286	48.7534050	2.3507381	Best Western Plus Paris Orly Airport				hotel				
+way	126103287	48.7547543	2.3502944	Novotel Paris Orly Rungis				hotel	1	94656	Rue du Pont des Halles	
+way	126103291	48.7569371	2.3474237	Kyriad Hotel Rungis Orly				hotel				
+way	126103311	48.7596936	2.3461200	Première Classe Orly Rungis				hotel	18	94150	Rue du Pont des Halles	
+way	126103331	48.7579625	2.3484384	Loft Métropolis				nightclub		94150	Rue du Pont des Halles	
+way	126103344	48.7563716	2.3480064	B&B Hôtel Orly Rungis Aéroport				hotel	1		Rue Mondétour	
+way	126103348	48.7572230	2.3469576	B&B Hotel Orly Rungis Aéroport				hotel	4	94150	Rue Montdétour	
+way	126103396	48.7589485	2.3465817	All Suites Appart Hôtel Aéroport Paris Orly-Rungis				hotel	16	94150	Rue du Pont des Halles	
+way	126103402	48.7561318	2.3484003	ibis budget Orly Rungis				hotel	7	94656	Rue du Pont des Halles	
+way	126103403	48.7570391	2.3462349	Hôtel Mercure Paris Orly Rungis				hotel	20	94656	Avenue Charles Lindbergh	
+way	126130094	48.7484712	2.3559232	Hilton Garden Inn Paris Orly Airport				hotel	4	94150	Place des États-Unis	
+way	126142620	48.7488553	2.3502085	Théâtre de Rungis				theatre	1	94150	Place du Général de Gaulle	
+way	130808774	48.7571116	2.3555867	Marché international de Rungis				market	1	94150	Rue de la Tour	
+way	168661798	48.7504132	2.3452154	Parc du Château				park				
+relation	2246706	48.7433621	2.3479900	Colline Cacao				park				
+way	373081214	48.7558258	2.3490815	hotelF1				hotel	7	94656	Rue du Pont des Halles	
+way	785605176	48.7599545	2.3458170	Ibis Budget				hotel				
+way	1007448515	48.7482647	2.3473125	Parc de la grange				park				
+relation	108318			Saint-Mandé	8	94160	94067					
+node	1676570195	48.8469632	2.4166417	Temptation				bakery	184	94160	Avenue Gallieni	
+node	2011444094	48.8407219	2.4176957	Oh Délices				bakery	2	94160	Rue Jeanne d'Arc	
+node	2149919130	48.8461277	2.4196705	Boulangerie Magali				bakery	117	94160	Avenue de Paris	
+node	2149919145	48.8461405	2.4194872	Maison Pailliette				bakery	121	94160	Avenue de Paris	
+node	3141296207	48.8460208	2.4181857	Les Gourmandises du Château				bakery	2	94160	Place du Général Leclerc	
+node	3142576530	48.8459377	2.4216165	Sheli pâtisserie				bakery				
+node	4806987237	48.8424485	2.4175330	Boulangerie Durey				bakery	48	94160	Avenue du Général de Gaulle	
+node	5273191521	48.8411731	2.4174982	Le Folie's				bakery	68	94160	Avenue du Général de Gaulle	
+node	5335837351	48.8481256	2.4178296	B-Baker				bakery	18	94160	Avenue Joffre	
+node	7164965586	48.8460486	2.4163022	Le Ruisseau				hotel				
+node	9570996516	48.8377516	2.4149316	Les Délices de Saint-Mandé				bakery	20	94160	Avenue Alphand	
+node	9571009517	48.8375085	2.4178914	Coté Boulange				bakery	15	94160	Rue du Commandant René Mouchotte	
+node	9589380442	48.8405278	2.4176945	L'Épicurien				wine_shop				
+node	13326908296	48.8429308	2.4171602	Gîte Relais Mosaic				hotel	7	94160	Rue Mongenot	
+node	13796613401	48.8369989	2.4185412	Boulangerie Perlimpainpain				bakery	87	94160	Avenue du Général de Gaulle	
+way	148386911	48.8374612	2.4178350	Côté Boulange				bakery				
+way	541473683	48.8454535	2.4238586	Géoroom				museum				
+relation	11989941	48.8454726	2.4228422	Jardin Alexandra David-Néel				park				
+relation	12791052	48.8463115	2.4177826	Marché de la Tourelle				market		94160	Avenue Gallieni	
+relation	50964			Saint-Maur-des-Fossés	8	94100;94210	94068					
+node	299825073	48.8044649	2.4854154	Les Éternelles				bakery	2			
+node	305771272	48.8004923	2.4961319	Boulangerie Foch				bakery				
+node	310266183	48.7934617	2.5148577	Les 4 Delta				cinema	87bis		Avenue du Bac	
+node	345544650	48.8047268	2.4875955	Boulangerie Gabrielle				bakery				
+node	473449853	48.8058232	2.4967462	Flo Gourmandise				bakery	7		Avenue du Bel Air	
+node	696003573	48.8040085	2.4853466	Le Petit Duc				bakery	10	94100	Avenue Charles de Gaulle	
+node	768054979	48.7970087	2.4857260	Les Gaulois				bakery				
+node	768054990	48.7981783	2.4863091	La Bohème				bakery				
+node	768055020	48.7986538	2.4859889	Au Petit Fournil				bakery				
+node	768055068	48.7980120	2.4861496	Chiara Serpaggi				bakery				
+node	770236081	48.8000271	2.4770465	Boulangerie Airy				bakery				
+node	770357279	48.8035925	2.4852840	Chouchou				bakery				
+node	1122127499	48.8077818	2.5087366	Les Saveurs d'Autrefois				bakery	123			
+node	1481491176	48.8073064	2.5095449	Café Croissant				bakery				
+node	1481491208	48.8061158	2.5104012	Le Fournil des Gourmands				bakery				
+node	1481491277	48.8068318	2.5096667	La Chouquette Dorée				bakery				
+node	1481532224	48.7859285	2.4951007	Le Grain Magique				hotel				
+node	1642006631	48.7888365	2.4816147	La Bohème				bakery				
+node	1642006728	48.7888555	2.4812778	Boulangerie Desjardins				bakery				
+node	1642962885	48.7968557	2.5057150	Louloute				bakery				
+node	1642962920	48.7943124	2.5116534	Bowlhème				bakery	70		avenue du Bac	
+node	1642963505	48.8064760	2.5087831	Panem				bakery				
+node	1643358139	48.7927961	2.5138777	Boulangerie St Hilaire				bakery				
+node	1805544672	48.8067556	2.4735923	Le Pain Royal				bakery				
+node	1805557576	48.8072405	2.4738972	Aux délices viennois				bakery				
+node	1805589820	48.8019338	2.4718279	Jemaï				bakery	72	94100	Rue du Pont de Créteil	
+node	1824314679	48.8074390	2.4713996	Amis De La Farine				bakery	31	94100	Rue du Pont de Créteil	
+node	1860424274	48.8023580	2.4726600	Salle d'Arsonval				theatre				
+node	2485223530	48.8117162	2.4793147	Maison				hotel	3			
+node	2903821563	48.7936311	2.5143942	Maison Landemaine				bakery				
+node	4426683350	48.7982595	2.4816644	Secrets d'Orient				bakery				
+node	5519454022	48.7941140	2.4968836	Pâtisserie du Lis				bakery	27	94100	Rue Paul Bert	
+node	6464492721	48.7937980	2.4952456	La Cerise sur le Gâteau				bakery				
+node	7969339847	48.7981274	2.5028698	Chaud et Bon				bakery				
+node	9173323242	48.8121225	2.4721753	Étoile Du Pain Chaud				bakery	30	94100	Rue du Four	
+node	9501538461	48.8112861	2.4693677	Le Pain du Moulin				bakery				
+node	9542947309	48.7935712	2.5139299	Le Petit Duc				bakery				
+node	10683766860	48.7960725	2.4998731	Inter caves				wine_shop				
+node	11763973372	48.8134600	2.4757165	Théâtre de l'Abbaye				theatre				
+node	11927970105	48.7983777	2.5129840	Boulangerie Les Gaulois				bakery	2	94210	Cours Pierre-Antoine Cluzeau	
+node	12799739402	48.7927058	2.5170530	Glaces Moustache				ice_cream				
+node	13078369827	48.7928427	2.5155015	La vie de château				wine_shop				
+node	14074608732	48.7897937	2.4898923	La Maie À Pains				bakery				
+node	14134413943	48.8061414	2.4719737	La Gourmandise				bakery				
+way	27263582	48.8013876	2.5016415	Square des Lacs				park				
+way	27263738	48.8087147	2.4867191	Square Victor Basch				park				
+way	27313573	48.8053534	2.4961144	Marché des Marronniers				market				
+way	27565553	48.7905787	2.4757779	Square Beaurepaire				park				
+way	27849472	48.8001538	2.4839272	Square Émile Zola				park				
+way	27860362	48.8003528	2.4752527	Square Bognor-Regis				park				
+way	27860363	48.8017063	2.4788495	Square Louis Braille				park				
+way	28143633	48.8008952	2.4781287	Marché Diderot				market				
+way	28143720	48.8047284	2.5080025	Square de la Convention				park				
+way	28733976	48.7891455	2.5050010	Marché des Mûriers				market				
+relation	2673507	48.8091526	2.4974577	Square de Leiria				park				
+way	29709831	48.7949906	2.5112495	Square Hameln				park				
+way	29831587	48.7953355	2.4950988	Square Gambetta				park				
+way	29976901	48.7911922	2.4816509	Square de la Pie				park				
+way	29990541	48.7972495	2.4864811	Marché d'Adamville				market				
+way	29990644	48.7977303	2.4796759	Square des Deux Lions				park				
+way	33415872	48.8050150	2.4920279	Square Émilie Tillion				park				
+way	36871884	48.7927241	2.5147931	Carré Médicis				park				
+way	36871885	48.7900291	2.5125996	Square Saint-Hilaire				park				
+way	39328751	48.8124981	2.4745514	Square de l'Abbaye				park				
+way	96566451	48.8089334	2.4716820	Square Auguste Marin				park				
+way	96762517	48.7943463	2.4772545	Place Galilée				park				
+way	96939061	48.7929217	2.5144750	Villa Médicis				museum				
+way	97764660	48.8070971	2.5112154	Place des Anciens Combattants d'AFN				park				
+way	134751851	48.8119113	2.4738895	Marché du Vieux-Saint-Maur				market		94100	Place d'Armes	
+way	134752281	48.7905782	2.4793968	Square d'Arromanches				park				
+way	134805797	48.8061669	2.5105791	Marché de Champignol				market				
+way	141822326	48.8062879	2.4709429	Square Chevreul				park				
+way	175132176	48.7891468	2.5120806	Saint-Alban				hotel				
+way	175136376	48.7920277	2.5154726	Marché de La Varenne				market				
+way	175210889	48.8006948	2.4944322	Hôtel Littré				hotel				
+way	175450775	48.7991435	2.4922165	Théâtre de Saint-Maur				theatre	20	94100	Rue de la Liberté	
+way	175560386	48.8004060	2.4882880	Le Moderne				hotel				
+way	219242782	48.7985910	2.4856580	Le Lido				cinema		94100	Place Jacques-Tati	
+way	239059371	48.7974425	2.4903871	Square Jules Ferry				park				
+way	719449937	48.8042600	2.4704093	Square de l'Ecluse				park				
+way	910490992	48.7918790	2.5207669	Jardin du Beach				park				
+way	985456406	48.7999156	2.4720825	B&B HOTEL Saint-Maur Créteil				hotel	1	94100	Boulevard de Créteil	
+way	1210975606	48.8073462	2.4802262	Square de Pforzheim				park				
+relation	16569921	48.8062879	2.4918238	Square Vie au Grand Air				park				
+way	1276350641	48.7985318	2.5139571	Parc Simone Veil				park				
+relation	109407			Saint-Maurice	8	94410	94069					
+node	1870053104	48.8158860	2.4593241	Ibis Budget Saint-Maurice				hotel	252	94410	Rue du Maréchal Leclerc	
+node	2725582670	48.8214586	2.4199750	Aux Gourmets de Saint-Maurice				bakery	40			
+node	2725582685	48.8220091	2.4200062	Montziols				bakery	52			
+node	8445751128	48.8180459	2.4257845	Théâtre du Val d’Osne				theatre				
+node	11738473704	48.8149272	2.4609170	Nicolas P				bakery	17	94410	Rue Paul Verlaine	
+way	149387303	48.8179371	2.4228576	Kyriad Paris Est - Bois de Vincennes				hotel	18			
+way	149389075	48.8212252	2.4203135	Marché Émile Bertrand				market				
+way	902416035	48.8180768	2.4356179	Square du Moulin Rouge				park				
+way	907866063	48.8233864	2.4296530	Square Denise Legrix				park				
+relation	108144			Santeny	8	94440	94070					
+node	10241741857	48.7248476	2.5732567	Le petit pain				bakery				
+way	111263146	48.7199265	2.5643830	Ibis Budget				hotel		94440	Rue du Noyer Saint-Germain	
+relation	108129			Sucy-en-Brie	8	94370	94071					
+node	1863066204	48.7626635	2.5267347	Maison Bertrand				bakery	127 bis		Rue de Boissy	
+node	5111672793	48.7717486	2.5086835	Fournil Saint Honoré				bakery	6		Place de la Gare	
+node	8237172437	48.7711789	2.5090107	Aux Gourmets Sucycien				bakery	5		Place de la Gare	
+node	8237172444	48.7756264	2.5150953	Aux Trois Petits Mitrons				bakery	2		Boulevard Louis Boon	
+node	8237172461	48.7670413	2.5332901	Au Pétrin du Fort				bakery				
+node	8237172469	48.7747020	2.5267053	Au Petit Pain				bakery			Place de la Fraternité	
+node	8237626304	48.7716041	2.5180551	Espace Jean-Marie Poirier				cinema				
+way	43329536	48.7650066	2.5372914	Parc de la Garennière				park				
+way	63496793	48.7715126	2.5215724	Château de Sucy-en-Brie				museum				
+way	63500711	48.7738302	2.4981685	Ibis Budget				hotel				
+way	63501440	48.7680275	2.5341210	Marché du Fort				market				
+way	107075154	48.7695658	2.5236532	Parc Chaumoncel				park				
+way	243337982	48.7810511	2.5111242	Robot Club 94 (RC94) Club de modélisme				park				
+way	340830364	48.7734727	2.5213592	Cité Verte				park				
+way	490837015	48.7712342	2.5165446	Parc Montaleau				park				
+way	741709028	48.7677538	2.5189898	Jardin des Senteurs				park				
+way	798749031	48.7575496	2.5498570	Rêve Gourmand				bakery	2		Rue du Faisan Doré	
+relation	11060831	48.7702033	2.5268232	Parc de la Chênaie				park				
+relation	104767			Thiais	8	94320	94073					
+node	2271218723	48.7539204	2.4049944	Au four au moulin				bakery				
+node	4621500932	48.7648216	2.3914195	Le Guillou et Fils				bakery	4	94320	Place du Marché	
+node	4874818050	48.7634530	2.3983000	Inter Caves				wine_shop	23	94320	Avenue René Panhard	
+node	9724117317	48.7667321	2.3811994	Ô Gourmandises				bakery				
+node	10942422921	48.7584200	2.3967644	Les Gaulois				bakery	51	94320	Rue Hélène Muller	
+node	11047757213	48.7633925	2.3999787	Mes Amis				bakery				
+way	25042694	48.7619009	2.3899640	Parc de l'Europe				park				
+way	32549064	48.7579310	2.4012147	Les Terrasses du Soleil				park				
+way	34127723	48.7635999	2.3910548	Parc Jean Mermoz				park				
+way	108822671	48.7666032	2.3946114	Parc André Malraux				park				
+way	143500000	48.7662030	2.3934620	Théâtre René Panhard				theatre				
+way	143502022	48.7604785	2.3690190	Relais de Thiais				hotel	291	94320	Avenue de Fontainebleau	
+way	143502797	48.7597865	2.3969685	Café-Théâtre de Thiais				theatre	98	94320	Avenue de Versailles	
+way	162847981	48.7569709	2.3733830	Pathé Belle Épine				cinema				
+way	176215515	48.7643370	2.3879433	Parc de Cluny				park				
+way	200140750	48.7579982	2.3865763	Amorino				ice_cream				
+way	272478753	48.7566302	2.3714571	Pomme de Pain				bakery				
+way	659198694	48.7615533	2.3901633	Théâtre de verdure du parc de l’Europe				theatre	77	94320	Rue Victor Basch	
+way	659287042	48.7628650	2.3905366	Square Françoise Dolto				park				
+way	1250731610	48.7676438	2.3684291	Brit Hotel Paris Orly				hotel	203	94320	Avenue de Fontainebleau	
+relation	105824			Valenton	8	94460	94074					
+node	11997971797	48.7652389	2.4475316	La Baguette Dorée				bakery				
+way	46172192	48.7498129	2.4584249	Parc départemental du Champ Saint-Julien				park				
+way	46172340	48.7545913	2.4646510	Parc départemental de la Plage Bleue				park				
+way	46262308	48.7467302	2.4651537	Parc Jacques Chirac				park				
+way	46262580	48.7434753	2.4691561	Parc de la Libération				park				
+way	85323366	48.7472931	2.4659775	Château de Valenton				museum				
+way	316665398	48.7690062	2.4470450	Tégéval / Téléval				park				
+way	1467066321	48.7385908	2.4708662	Boulangerie Louise				bakery				
+relation	106764			Villecresnes	8	94440	94075					
+node	5525362050	48.7258266	2.5350304	Boulangerie de la gare				bakery				
+node	5530285804	48.7220546	2.5347501	L'Heure Verte				wine_shop	5	94440	Rue du Réveillon	
+way	103351681	48.7218862	2.5341520	Marché				market				
+way	153228071	48.7177318	2.5429325	Club Gymnique de France				hotel	18	94440	rue  du bois d'Auteuil	
+way	576972312	48.7199665	2.5339663	Parc Municipal de la Bibliothèque				park				
+relation	105146			Villejuif	8	94800	94076					
+node	1233417704	48.7881123	2.3665597	Maison Caquelin				bakery				
+node	1233418407	48.7931084	2.3629268	Marché du centre-ville				market		94800	Place de la Paix	
+node	1233418410	48.7948181	2.3663285	Boulangerie D. Caquelin				bakery	24	94800	Rue Jean Jaurès	
+node	1354270082	48.7932344	2.3629642	Cinéma Romain Rolland				cinema	18	94800	Rue Eugène Varlin	
+node	1402278553	48.7991522	2.3552454	La Nougatine				bakery	17	94800	Rue Marcel Grosménil	
+node	2612718477	48.7848936	2.3625689	Ounissi				bakery				
+node	3325885072	48.8027074	2.3649210	Miss π				bakery				
+node	4215037811	48.8040734	2.3633945	Appart'City Paris Villejuif				hotel				
+node	4375376004	48.7932918	2.3628510	Théâtre Romain-Rolland Scène Lecoq				theatre	18	94800	Rue Eugène Varlin	
+node	4384344949	48.7883929	2.3606608	2K				bakery		94800		
+node	4616394929	48.7926357	2.3627827	Scène Eglantine - Théâtre Romain Rolland				music_venue	1	94800	Esplanade Pierre-Yves Cosnier	
+node	5285366622	48.7887737	2.3712127	Hôtel Grand Paris				hotel				
+node	5304981841	48.7940440	2.3665300	Keskongout				wine_shop	55	94800	Rue Jean Jaurès	
+node	6439647363	48.8050473	2.3702004	Les Saveurs du Pain				bakery				
+node	8856923088	48.7962271	2.3686735	Sucré salé				bakery				
+node	9488467130	48.7925882	2.3657708	Boulanger Georges				bakery				
+node	9555164627	48.8045612	2.3636028	Marché Léo-Lagrange				market				
+node	9721433518	48.7887161	2.3676370	La Fabrique				bakery				
+node	9820205517	48.8007471	2.3571485	Twenty Campus Villejuif Croizat				hotel				
+node	10857827105	48.7951798	2.3684744	Hostel Rose				hotel	60		Boulevard Maxime Gorki	
+node	10911569437	48.7918814	2.3664601	La Fleur d'Oranger				bakery				
+node	11209772037	48.7909673	2.3535456	Le Fournil				bakery	70	94800	Rue de Verdun	
+node	12126222085	48.7875279	2.3680617	Maison Y&M				bakery				
+node	13141252570	48.7875448	2.3554056	Boulangerie La fontaine				bakery	121	94800	Avenue de la République	
+node	13289552128	48.7927623	2.3474414	Adagio Aparthotel				hotel				
+node	14201594027	48.7927420	2.3474648	Hôtel Mercure				hotel				
+way	29850506	48.7912924	2.3636088	Parc Pablo Neruda				park	10	94800	Rue Paul Bert	
+way	32429632	48.7834865	2.3656695	Parc des Lilas				park				
+way	32608155	48.7863487	2.3677965	Square Normandie Niémen				park				
+way	32622250	48.7974057	2.3524449	Parc du 8 mai 1945				park				
+way	64414723	48.7983124	2.3662311	Pyramide de Cassini				museum				
+way	64418916	48.7973454	2.3478287	Campanile Villejuif				hotel				
+way	64419833	48.7847714	2.3636139	Delaune				market				
+way	64423861	48.8020690	2.3629302	La Ferme des Barmonts				hotel				
+way	64425094	48.7978047	2.3469786	Villa Bellagio Villejuif				hotel				
+way	94452182	48.7911186	2.3521076	Place des Onze Arpents				park				
+way	211971688	48.7895512	2.3492184	Parc Départemental des Hautes Bruyères				park				
+way	220949556	48.8045082	2.3671160	Square Pasteur				park				
+way	232113937	48.8049896	2.3627337	Square des Guipons				park				
+relation	9883828	48.7880817	2.3651459	Parc de Stalingrad				park	12	94800	Avenue de Stalingrad	
+way	714032736	48.8028016	2.3724429	Parc Émile Zola				park				
+way	715412828	48.7957090	2.3519560	Jardin Jeanne et Paulette Nardal				park				
+way	1035810730	48.7883555	2.3572146	Jardin Madeleine Pelletier				park		94800	Avenue de la République	
+way	1374841519	48.7926297	2.3636559	La Brioche Feuilletée				bakery				
+way	1384141099	48.8013481	2.3573307	Parc Ambroise Croizat				park				
+way	1426849256	48.7992053	2.3677367	Square Simone-Veil				park				
+relation	102242			Villeneuve-le-Roi	8	94290	94077					
+node	4621525873	48.7350832	2.4216264	Marché				market	55		Rue du Général de Gaulle	
+node	4622668533	48.7350508	2.4211851	Boulangerie-Pâtisserie Andrault				bakery	57	94290	Rue du Général de Gaulle	
+node	4622686800	48.7350846	2.4201214	Ronde des Pains				bakery	70 bis	94290	Rue du Général de Gaulle	
+node	4933919107	48.7309918	2.4189554	Boulangerie Pâtisserie Zaied				bakery				
+way	23411982	48.7421111	2.4126128	Parc intercommunal des Sports du Grand Godet				park				
+way	70866835	48.7289145	2.4358357	Ibis Budget				hotel				
+way	198945770	48.7348124	2.4170311	Parc du Bois Soupault				park				
+way	201533984	48.7347343	2.4065049	Parc de la mairie				park				
+way	201535145	48.7330335	2.3988121	Ferme du Parc des Meuniers				park				
+way	276706733	48.7395807	2.4376469	Espace Naturel de la Pierre-Fitte				park		94290	Avenue du Front de Seine	
+way	345996574	48.7350318	2.4427416	Parc Paul Bert				park				
+way	722228235	48.7404749	2.4237145	Jardin des Senteurs				park				
+way	945537239	48.7439283	2.4364710	Promenade des Mariniers				park				
+way	1067930413	48.7340096	2.4086268	Square Stourport-on-Severn				park				
+way	1157207152	48.7309584	2.4164877	Square du Pré aux Licornes				park				
+relation	105014			Villeneuve-Saint-Georges	8	94190	94078					
+node	8946233186	48.7328216	2.4506123	Feyz̃am				bakery				
+node	9207080216	48.7304134	2.4470638	Le bon grain				bakery	26		Place Pierre Semard	
+node	9207129517	48.7303037	2.4470953	Hôtel de la Gare				hotel	24		Place Pierre Semard	
+node	13386480249	48.7329298	2.4498466	La Festive de Villeneuve				bakery	32		Avenue Carnot	
+node	14408657201	48.7532584	2.4297806	Boulangerie du Triage				bakery	119		Avenue de Choisy	
+way	46172085	48.7451281	2.4568203	Parc départemental Saussaie-Pidoux				park				
+way	137173927	48.7611855	2.4445540	Campanile Villeneuve St Georges				hotel				
+way	137174099	48.7334650	2.4491390	Sud-Est Théâtre				theatre	21		Avenue Carnot	
+way	137174567	48.7613700	2.4453985	Première Classe				hotel				
+way	137180242	48.7382510	2.4471555	Costa Do Sol				nightclub				
+way	256864200	48.7282216	2.4490953	Parc Beauregard				park				
+way	256864202	48.7267519	2.4483983	Parc de la Chevrette				park				
+way	383305924	48.7305458	2.4478069	Parc Georges Brassens				park				
+way	951737469	48.7214176	2.4458928	Square de la Mare				park				
+way	1164964153	48.7499232	2.4345222	Square Ferrer				park				
+relation	108300			Villiers-sur-Marne	8	94350	94079					
+node	275414707	48.8261241	2.5425568	Le Casino				cinema				
+node	996567277	48.8238996	2.5435346	La Brioche Feuilletée				bakery				
+node	996567290	48.8237299	2.5423059	La Bien-Aimée				bakery				
+node	1007448498	48.8270558	2.5434076	Boulagerie Da Silva				bakery				
+node	3948326159	48.8262029	2.5418812	Salle George Brassens				theatre		94350		
+node	8227577194	48.8317076	2.5395564	Bakery 27				bakery				
+node	9190467473	48.8225043	2.5407802	Ronde des Pains				bakery	2	94350	Rue du Général Leclerc	
+node	10607787854	48.8272772	2.5419007	La Cave				wine_shop	35	94350	Rue Louis Lenoir	
+way	25281892	48.8311452	2.5458188	Parc du 11 Novembre 1918				park				
+way	26455422	48.8320065	2.5408660	Parc Friedberg				park				
+way	85853105	48.8219610	2.5484178	Parc Eliane et Jean-Pierre Gervaise				park				
+way	85959214	48.8252742	2.5455119	Parc du Bois Saint-Denis				park				
+way	85996423	48.8258956	2.5432621	Square des Courts-Sillons				park				
+way	87551803	48.8289000	2.5470106	Square du Cèdre				park				
+way	88361814	48.8266574	2.5427922	Musée Émile Jean				museum	31	94350	rue Lenoir	
+way	758695029	48.8223457	2.5579803	Square Mortier				park				
+way	758695036	48.8294397	2.5396852	Parcdu Dix-neuf mars1962				park				
+relation	15571039	48.8262655	2.5408150	Parc de la Mairie				park				
+relation	15571040	48.8262655	2.5408335	Parc de la Mairie				park				
+way	1132740430	48.8314379	2.5528233	Solarium Piscine l'Hippocampe				park				
+way	1134837943	48.8300783	2.5405301	Square Paul-Cézanne				park				
+way	1134837944	48.8316947	2.5375298	Square Albert Schweitzer				park				
+way	1144049518	48.8332092	2.5405215	Square Léon Bourgeois				park				
+way	1144049520	48.8330072	2.5384436	Square Frédéric Passy				park				
+way	1144049521	48.8325284	2.5388667	Square Frédéric Passy				park				
+relation	15575771	48.8322425	2.5359498	Mail				park				
+relation	108346			Vincennes	8	94300	94080					
+node	495494199	48.8452617	2.4352555	Best western - hôtel Saint louis				hotel				
+node	1586826121	48.8462853	2.4290104	Feuilles d'Automne				bakery	2	94300	Avenue de la République	
+node	1586826127	48.8461244	2.4335366	Le Home				hotel				
+node	1594980151	48.8470277	2.4381345	La Flûte Gana				bakery	31	94300	Rue Raymond du Temple	
+node	1629640206	48.8486849	2.4324457	Maison Lecorvaisier				bakery				
+node	1794946846	48.8483400	2.4345309	Aux blés d'or				bakery	27		Rue de Montreuil	
+node	1881131628	48.8458225	2.4282513	Boulangerie Pavard				bakery	1	94300	Place Bérault	
+node	2027854150	48.8482369	2.4219335	Ritaj Tata				bakery		94300	Rue Massue	
+node	2043835932	48.8439123	2.4317297	Top Sucré				bakery	38	94300	Avenue Franklin Roosevelt	
+node	2090752781	48.8502023	2.4477286	Fournil Diderot				bakery	124	94300	Rue Diderot	
+node	2329070939	48.8468693	2.4353599	Le Fournil de Franck's				bakery	34	94300	Rue Robert Giraudineau	
+node	2338056763	48.8467993	2.4351026	Vino & Compagnia				wine_shop				
+node	2365654405	48.8482653	2.4357601	Borda				wine_shop				
+node	2394097512	48.8416174	2.4347476	Service historique de la Défense				museum				
+node	2395413249	48.8472783	2.4364185	Popelini				bakery				
+node	2414859296	48.8451303	2.4350107	Hôtel du Château				hotel				
+node	2428529799	48.8455282	2.4367375	Fred				bakery	8	94300	Avenue du Château	
+node	2428529961	48.8457023	2.4364570	Patisselier				bakery				
+node	2441303827	48.8498429	2.4348294	En-cas de Campagne				bakery	72	94300	Avenue de la République	
+node	2448380851	48.8486742	2.4327852	Le Jardin de Jasmine				bakery				
+node	2615219657	48.8467682	2.4348021	Laura Todd				bakery				
+node	2625311162	48.8463227	2.4348217	MAISON COMPLICES				bakery				
+node	3142574309	48.8463374	2.4210628	Maison Levain				bakery	164	94300	Avenue de Paris	
+node	3149342937	48.8462106	2.4224928	Boulangerie Avenue de Paris				bakery	146	94300	Avenue de Paris	
+node	3508906396	48.8470285	2.4386885	Crème				bakery				
+node	3708163945	48.8452182	2.4333844	Aparthotel Adagio Paris Vincennes				hotel				
+node	4513320573	48.8463446	2.4360895	Juste un verre				wine_shop				
+node	4599981904	48.8479559	2.4413161	Grandpré				bakery				
+node	4685111890	48.8452533	2.4298074	O Délice de Cérès				bakery	39	93400	Avenue de Paris	
+node	4774206308	48.8479938	2.4460955	La Gourmandise de Vincennes				bakery	1	94300	Rue Defrance	
+node	5020483005	48.8461426	2.4380958	Cave du Château				wine_shop				
+node	5020483009	48.8462260	2.4376640	Noemie Giorno				bakery				
+node	5216091060	48.8489398	2.4229757	La Cadolle				wine_shop				
+node	5265373587	48.8470263	2.4388080	Aux Merveilleux de Fred				bakery	1	94300	Rue du Midi	
+node	5323923727	48.8465915	2.4200161	Boulangerie de la Prévoyance				bakery	56	94300	Rue de la Prévoyance	
+node	5324319625	48.8470131	2.4212095	Hôtel Trianon				hotel				
+node	5413995821	48.8482958	2.4503852	Royal Regency				hotel			Rue Defrance	
+node	5654058576	48.8450819	2.4318456	Le Vin du Moment				wine_shop				
+node	5654058581	48.8452820	2.4325950	Hôtel Daumesnil Vincennes				hotel				
+node	5894790279	48.8476142	2.4308005	Délices de Vincennes				bakery				
+node	5902565552	48.8468615	2.4536445	Boulangerie du Parc				bakery	11	94300	Avenue des Murs du Parc	
+node	6695554565	48.8434108	2.4315107	Hôtel Donjon Vincennes				hotel				
+node	6813646189	48.8478580	2.4467316	Aux Délices des Amis				bakery	4	94300	Rue Defrance	
+node	6990956751	48.8481625	2.4366237	Yann Couvreur				bakery				
+node	7419791055	48.8477922	2.4381810	Laurent Duchêne				bakery	45	94300	Rue Raymond du Temple	
+node	7419791065	48.8494678	2.4558891	Au Plaisir du Goût				bakery	151	94300	Rue Defrance	
+node	7419791070	48.8473695	2.4227238	La Boulangerie des Laitières				bakery	35	94300	Rue des Laitières	
+node	7609468698	48.8451192	2.4342965	Le Vincennes				cinema				
+node	8866331295	48.8488851	2.4551870	Premier Bonheur				bakery				
+node	9702210525	48.8457489	2.4347999	Appart Hotel Victoria				hotel				
+node	11155530731	48.8472090	2.4517701	Cannoniers				wine_shop				
+node	11176088691	48.8477979	2.4509624	Ludovic Petit				bakery				
+node	11564343176	48.8500802	2.4515638	Les Gourmandises de Diderot				bakery				
+way	23032971	48.8427637	2.4358888	Château de Vincennes				museum				
+way	41416345	48.8473806	2.4298026	Le Jardin du Couchant				park				
+way	44756560	48.8470387	2.4408405	Jardin du Midi				park				
+way	83819785	48.8423627	2.4364649	Sainte-Chapelle de Vincennes				museum				
+way	129128860	48.8500896	2.4373641	Square Daumesnil				park				
+way	159951060	48.8486345	2.4512148	Jardin exotique				park				
+way	193131723	48.8412888	2.4332771	Square André-Malraux				park				
+way	299680422	48.8467040	2.4542901	Square Robert de Cotte				park				
+way	314090787	48.8473048	2.4387189	Square des Frères Hautières				park				
+way	315611807	48.8485868	2.4235826	Square Saint-Louis				park				
+way	386849958	48.8476257	2.4469760	Square des Combattants d'Afrique du Nord				park				
+way	483022131	48.8487068	2.4393847	Jardin Cœur de Ville				park				
+way	504203922	48.8480237	2.4456320	Square du Maréchal de Lattre de Tassigny				park				
+way	623923367	48.8479538	2.4382902	Marché de la Rue de Fontenay				market				
+way	623923369	48.8499118	2.4510227	Marché de la place Diderot				market		94300	Place Diderot	
+way	623923370	48.8424620	2.4335432	Marché de la Place Carnot				market		94300	Avenue Carnot	
+way	623935833	48.8415457	2.4333305	Square Carnot - Jardin du Roy				park				
+relation	104768			Vitry-sur-Seine	8	94400	94081					
+node	1787531558	48.7998735	2.3811434	Séjours&Affaires Paris Vitry				hotel				
+node	1960485280	48.7806523	2.4023250	Boulangerie				bakery				
+node	2045901617	48.8023211	2.3854845	La Craquante d'Ivry				bakery				
+node	2045908552	48.7925300	2.3942976	Marché du Centre				market				
+node	2046123142	48.7989404	2.3819136	Le Cap				bakery				
+node	2046139096	48.7910333	2.3881983	Les 3 Cinés Robespierre				cinema	19		Avenue Maximilien Robespierre	
+node	2054762625	48.7816596	2.3943867	Vitriot				bakery				
+node	2137619595	48.7887271	2.3901768	Théâtre Jean Vilar				theatre				
+node	2137684286	48.7924032	2.3860531	Le Carmin				hotel		94400		
+node	2137720937	48.7926580	2.3955668	Carrefour City				bakery				
+node	2142858240	48.7912235	2.3968772	Aux caprices de Vitry				bakery				
+node	2316963567	48.7843466	2.4004323	Boulangerie Petit				bakery				
+node	2319533806	48.7840638	2.3968940	Boulangerie				bakery				
+node	2321883004	48.8014072	2.3789919	La Baguettine d'Or				bakery				
+node	2374863853	48.7863247	2.4027786	Le Bon Pain				bakery	2			
+node	2397501340	48.7903455	2.3972126	Pieces-montees.fr				bakery				
+node	2932293807	48.8018536	2.4031066	Le Blé d'Or				bakery				
+node	4792099979	48.7933806	2.3975804	Confort Hotel				hotel				
+node	5656873951	48.7853302	2.3879111	Viennoiserie du sud				bakery				
+node	6348232185	48.7900115	2.3914343	Aux Délices De Vitry				bakery		94400	Avenue de l'Abbé Roger Derry	
+node	8887429946	48.7829632	2.3942859	Goût et Saveurs				bakery				
+node	9178797863	48.7857928	2.3774148	Maison Melitina				bakery				
+node	11491553050	48.7823826	2.3805530	La Belle Tradition				bakery				
+node	12290575148	48.7787069	2.3960166	Arts & Saveurs				bakery				
+node	12673128285	48.7898281	2.3908547	O'Saveur				bakery				
+node	12675711671	48.8032945	2.4040159	Boulangerie Arwa				bakery				
+node	12745236454	48.7955217	2.3837756	Les Délices de Leïla				bakery				
+node	13257514764	48.7978088	2.3791916	Pâtisserie Shiba's				bakery				
+node	13265980401	48.8053904	2.3749085	La Briqueterie CDCN du Val-de-Marne				theatre				
+node	13915056723	48.7988888	2.4006445	Les délices de Vitry				bakery				
+node	13935052257	48.7975640	2.3992072	Artisan Boulanger				bakery				
+way	40121807	48.7881692	2.3951415	Parc Frédéric Joliot Curie				park				
+way	44204005	48.7914492	2.3910521	Jardin Audigeois				park				
+way	44298483	48.7796010	2.3852418	Parc départemental des Lilas				park				
+way	44377184	48.7867663	2.3980921	Parc Daniel Féry				park				
+way	44381098	48.7973595	2.4001661	Square Gabriel Péri				park				
+way	106995744	48.8031196	2.4091943	Square Charles Fourier				park				
+way	139559773	48.7931891	2.3930852	Exploradôme				museum	18			
+way	139565728	48.8080015	2.4043105	Les pains de Vitry				bakery				
+way	139582150	48.7787150	2.3758385	Ibis budget				hotel				
+way	139582790	48.7991142	2.4038236	Gare au Théâtre				theatre				
+way	200648014	48.7933380	2.3933539	Square Henri Barbusse				park				
+way	203768953	48.7895125	2.3856342	Parc du Coteau - Marcel Rosette				park				
+way	205895284	48.7935629	2.3871403	Jardin Michel Germa				park				
+way	623592040	48.7869268	2.3915240	Grande allée				park				
+way	791930774	48.7931595	2.3875245	Musée d'Art Contemporain				museum		94400	Place de la Libération	
+way	882821716	48.7940878	2.3729165	Jardins du Verger				park				
+way	882821720	48.7933682	2.3750370	Square Emmanuel Chabrier				park				
+way	883246483	48.7869665	2.3900334	Square Youri Gagarine				park				
+way	883249288	48.7865939	2.3930412	Square Perrot				park				
+way	883251170	48.7855852	2.3952957	Parc Pablo Neruda				park				
+way	916073805	48.7787944	2.4028015	Square Honoré de Balzac				park				
+way	1381443690	48.7985924	2.3808084	Square Ludwig-van-Beethoven				park				
+way	1463981041	48.7997204	2.3903436	Parc des Prairies du Fort				park				
+way	1473694911	48.7794725	2.4061772	Jardin Hortense Machu				park				
+way	1584704337	48.7828638	2.3776174	Parc Kommer				park				
