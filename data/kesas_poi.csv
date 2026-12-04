@@ -1,0 +1,2226 @@
+@type	@id	@lat	@lon	name	admin_level	postal_code	ref:INSEE	amenity	addr:housenumber	addr:postcode	addr:street	addr:place
+relation	1			A Caridá	8		ES-AS					
+node	650722718	43.5502125	-6.8275363	Museo de la Forja				museum				
+node	3105761981	43.5507086	-6.8319111	Casa Xusto				hotel				
+node	3807994761	43.5495371	-6.8258163	Albergue de Peregrinos A Caridá				hotel				
+node	3807994763	43.5587031	-6.8617702	Habitaciones Rego				hotel				
+node	4908618950	43.5508453	-6.8279015	Mesón Sayane				hotel	6	33750	Avenida de Asturias	
+node	4908638114	43.5502969	-6.8263826	Albergue La Xana				hotel	18	33750	Avenida de Asturias	
+node	4910379743	43.5507325	-6.8288216	Apartamentos Casa Josefina				hotel				
+node	5668152202	43.5471192	-6.8064755	Hostal Lombó				hotel				
+node	7966526614	43.5625642	-6.8400809	La Postoca				hotel	35	33746	Central	
+node	12641695601	43.5562011	-6.8624771	A Grandella				hotel				
+way	194400220	43.5628092	-6.8393634	La Xulaga				hotel				
+relation	4023414	43.5502048	-6.8287219	Parque María Cristina				park		33750		
+way	377429937	43.5478290	-6.8128186	Albergue de peregrinos de Arboces				hotel				
+way	639413543	43.5508953	-6.8320187	Hotel Rural Casa Xusto				hotel	8	33750	Travesía de Prendonés	
+way	740776581	43.5586966	-6.8606869	Parque de Valdepares				park		33746		
+relation	2			A Veiga / Vegadeo	8		ES-AS					
+node	1540300612	43.4645410	-7.0495719	Hotel La Bilbaína				hotel		33770	Plaza del Ayuntamiento	
+node	6265513464	43.4640302	-7.0471625	San Roque				hotel				
+node	6274908614	43.4645202	-7.0477996	Panaderia Reguera				bakery				
+node	6274912084	43.4642332	-7.0492105	La Empedrada				bakery				
+node	8592559917	43.4640094	-7.0503841	La tahona de la vega				bakery				
+node	13162594752	43.2236905	-6.9517126	Museo da Casa Campesía				museum				
+node	13858005302	43.4617708	-7.0519198	Albergue Mar y Montaña				hotel				
+way	237462646	43.4363942	-6.7598577	La Casa del Abuelo Justo				hotel		33798		
+relation	6503469	43.4646336	-7.0505451	Parque Medal				park				
+relation	3			Arbodas	8		ES-AS					
+node	3614957844	43.5553315	-6.3093006	Pension Prada				hotel				
+node	3782579677	43.5561715	-6.3088326	Prada (Reception)				hotel				
+node	6201764889	43.3276819	-6.5677464	Samblismo Albergue Peregrinos				hotel		33878		
+node	11306199049	43.3133441	-6.5920690	Alojamiento Albergue Los Hospitales				hotel	4	33878		
+node	11419976969	43.3355279	-6.5565603	Albergue La Montera				hotel				
+node	13520468901	43.0917452	-6.3361587	Núcleo de turismo Rural la Corte				hotel				
+way	427631154	43.5519798	-6.3319591	Hotel Casa Fernando III				hotel				
+way	490761675	43.5633887	-6.3096671	Playa Gueirúa / Gairúa				beach				
+way	753157074	43.3756801	-6.5574307	Casa Rural Ca Lulón				hotel				
+relation	1222922	43.1028225	-6.2293046	Parque Natural de Somiedo				nature_reserve				
+relation	4			Arnizu	8		ES-AS					
+node	12058606331	43.5442052	-6.9116965	Parque aventuras Aguaxosa				park				
+node	12732267165	43.5553349	-6.8784454	Alameda de Porcía				park				
+relation	5			Arriondas / Les Arriondes	8		ES-AS					
+node	84763168	43.3855688	-5.2693819	Palacio de Rubianes				hotel				
+node	1623576093	43.3898000	-5.1721721	Coviella Hotel Rural				hotel	53		Lugar Coviella	
+node	2398686077	43.4121568	-5.2268103	El Navarón				hotel				
+node	2398686078	43.4118251	-5.2273730	Halcon Palace				hotel				
+node	4326631041	43.3606405	-5.2434211	Casalarrionda				hotel				
+node	5667148344	43.3454954	-5.1956642	Casa Rural La Quintana de Marta				hotel				
+node	6396547752	43.4097952	-5.1984389	Hotel Posada del Valle Asturias				hotel		33549		Collía
+node	6789177874	43.3897846	-5.1875010	Panadería Confitería Mon				bakery	16		Calle del Monte del Sueve	
+node	7347041053	43.1996600	-5.2139704	Casa Rural El Sebargu				hotel		33557	Barrio la Llera	
+node	7347041056	43.2004127	-5.2119088	Casa de aldea la Pongueta				hotel		33557		
+node	7740071185	43.3873015	-5.2246050	Bodega Palacio de Nevares				wine_shop			Huexes	
+node	7920716613	43.4118791	-5.2275986	Puebloastur Eco-Resort Hotel & Spa				hotel				
+node	8917622000	43.3802239	-5.1833102	Hotel La Guindal				hotel	3		Calle Texu	
+node	8917622001	43.3996357	-5.1673744	Hotel El Quintanal				hotel				
+node	10030408517	43.3961885	-5.1703663	El Búho de la Remolina				hotel				
+node	11085688457	43.3616560	-5.2574203	La Moderna				bakery				
+node	11176197540	43.3823871	-5.1995427	El Hogarín de Arriondas				hotel		33540		
+node	11298782296	43.4338735	-5.1481808	Casa Rural La Llosica				hotel				
+node	11356785198	43.4081959	-5.1912224	Casas de los Picos				hotel				
+node	11497020596	43.3965955	-5.1488757	Casa Rural los Castaños				hotel				
+node	14081729705	43.3874780	-5.1868093	Aipol				nightclub				
+way	62164378	43.3882748	-5.1858689	Parque de la Llera				park				
+way	163748568	43.3896407	-5.1838105	Hotel Casona del Sella				hotel				
+way	284872385	43.1825037	-5.3448037	Hotel Rural la Plaza				hotel				
+way	284872387	43.1830106	-5.3452209	Suspiros del Nalón				bakery	118A	33990	Arrobio	
+way	358964165	43.1970319	-5.3270682	La Carasca				hotel				
+way	371536828	43.3618043	-5.2592961	Marcelino Álvarez de la Granda "Mino"				park				
+way	438338386	43.1987615	-5.2141341	Hotel Rural Llerau				hotel		33557		
+way	517798059	43.3860225	-5.1841085	Camping Sella				hotel				
+way	579888034	43.3793169	-5.1755027	Hotel El Texu				hotel				
+way	579888069	43.3841498	-5.1826825	Los Acebos Arriondas				hotel				
+way	692435313	43.1818810	-5.3394932	Hotel Rural Reciegos				hotel		33990	Reciegos	
+way	692435314	43.1785839	-5.3332256	Museo de la Madera y de la Madreña				museum		33990		
+way	713609166	43.3838583	-5.1726114	Hotel Vega del Sella				hotel				
+way	723868731	43.3905872	-5.1852374	Hotel La Estrada				hotel				
+way	760959525	43.3856364	-5.2694340	Palacio de Rubianes				hotel				
+way	1021736832	43.3487580	-5.4669006	El molín de Fraynoquiso				hotel				
+relation	6			Avilés	8		ES-AS					
+node	1221800360	43.5573623	-5.9167065	Cine C.C.I. Oscar Niemeyer				cinema				
+node	1330208154	43.5789773	-5.9536475	la casina				bakery				
+node	1623148427	43.5395302	-5.9490148	Panadería Artesanal Miranda				bakery				
+node	1861843239	43.5791953	-5.8255976	Casa Pradina I y II				hotel				
+node	1973058910	43.5803108	-5.9675164	Museo de las Anclas Philippe Cousteau				museum				
+node	3111132782	43.5510550	-5.9191612	Albergue de Peregrinos Pedro Solìs				hotel				
+node	3322098313	43.5527259	-6.1961706	Camping Yolimar				hotel				
+node	3677555178	43.5478731	-5.8558778	Terramar				hotel				
+node	4103606901	43.5566205	-5.9222121	Hotel Don Pedro				hotel	22		Calle La Fruta	
+node	4343924964	43.5345594	-5.8992244	Tomas y valiente				park				
+node	4359881495	43.5572930	-5.8983341	Hotel Parque Empresarial				hotel				
+node	4369535191	43.5761001	-5.9589850	Horizonte Surfcamp				hotel	4	33405	Calle La Unión	
+node	4442543950	43.5456313	-5.9061382	Artesanos del Pan				bakery				
+node	4536211990	43.5561764	-5.9224148	Hotel 40 Nudos				hotel	9	33402	Calle La Fruta	
+node	5254734316	43.5643453	-5.9275398	Prao de la Iglesia				park				
+node	5656637860	43.5539872	-5.9209712	Bombones Leonidas				bakery	39		Cai Rivero / Calle Rivero	
+node	5657565651	43.5537867	-5.9209551	Helados Los Valencianos				ice_cream	60		Cai Rivero / Calle Rivero	
+node	5663833071	43.6107942	-5.8870062	Casa de Aldea - Finca El Carbayal				hotel				
+node	5664010300	43.5772829	-5.8318345	Casa Rural María la Carbayeda				hotel				
+node	5664028869	43.5756361	-5.8350404	Casa Rural Capilla San Clemente				hotel				
+node	5664094744	43.5968701	-5.8377254	Casa rural Casona la Huerta				hotel				
+node	5694085288	43.5546924	-5.9213325	Confitería Polledo				bakery	16		Cai Rivero / Calle Rivero	
+node	6593106570	43.5773266	-5.9544378	El pez escorpión				hotel				
+node	8441010788	43.5558977	-5.9307719	Panadería Rykopan				bakery				
+node	9131647121	43.5721813	-5.9288389	Hotel Restaurante el Balcón				hotel	81	33401	Avenida de Lugo	
+node	9368563470	43.5557980	-5.9199692	Hotel Alda Palacio Valdés				hotel				
+node	9809767309	43.5507082	-5.8977359	El Horreo				hotel	8	33460	Calle de Llaranes Viejo	
+node	10250506396	43.5525219	-5.9298931	Panris				bakery			Calle Doctor Jimenez Díaz	
+node	10250563786	43.5527042	-5.9285353	Dr Maranon				bakery	10		Calle Doctor Marañón	
+node	11144004473	43.5579769	-5.9227635	Los Valencianos				ice_cream	3		Plaza Pedro Menéndez	
+node	11144097628	43.5567497	-5.9250171	La Caseria				bakery			Calle Doctor Graíño	
+node	11144097636	43.5566638	-5.9254498	Panris				bakery			Calle Doctor Graíño	
+node	11291109032	43.5738549	-5.9616082	Hostel Las Dunas				hotel				
+node	11877081269	43.5566189	-5.9223530	Hostal La Fruta				hotel				
+node	12015142626	43.5556125	-5.9225569	Los Valencianos				ice_cream	1		Cai La Cámara / Calle La Cámara	
+node	12015142661	43.5560789	-5.9230437	Yummy!!				ice_cream	12		Cai La Cámara / Calle La Cámara	
+node	12015228006	43.5579954	-5.9270464	Baker's				bakery			Calle José Cueto	
+node	12064408071	43.5590094	-5.9240452	Panadería Cervantes				bakery				
+node	12064656253	43.5553902	-5.9211314	Mesa Panadería				bakery	2		Calle Ruiz Gómez	
+node	12187786068	43.5569572	-5.9255752	Todo Pan				bakery			Calle Jardines	
+node	12187786084	43.5564575	-5.9259231	Los Valencianos				ice_cream			Calle Doctor Graíño	
+node	13159369505	43.5769475	-5.9564718	Salinas Surf Camp				hotel	38	33405	Avenida Clarín	
+node	13165025296	43.5736227	-5.9476948	Centro de interpretación del Castillo Gauzón				museum				
+node	13165025297	43.5738287	-5.9480169	Centro de interpretación del Monasterio de la Merced				museum				
+node	13691681571	43.5537806	-5.9308936	Cotton Pub				nightclub			Avenida de San Agustín	
+node	13800947314	43.5538026	-5.9192579	Las Vegas				bakery	21		Calle Palacio Valdés	
+node	13973211202	43.5591614	-5.9323887	Pastelería DeCréme By José Villarmarzo				bakery			Calle del Quirinal	
+node	14086445304	43.5591581	-5.9304459	Boutique del pan				bakery				
+node	14089795981	43.5514226	-5.9146147	Puente Azud				hotel				
+node	14090391535	43.6543308	-5.8506448	Centro de Recepción de Visitantes e Interpretación del Medio Marino de Peñas				museum				
+node	14124665161	43.5573416	-5.9259851	Cremela				ice_cream	10		Calle Cuba	
+node	14273076901	43.5584477	-5.9293306	Oca Villa de Avilés				hotel	3		Calle del Prado	
+node	14373364444	43.5577813	-5.9234588	Pestoni				bakery				
+way	13446984	43.5531120	-5.9230792	Parque de Ferrera				park				
+way	13446988	43.5586732	-5.9216596	Parque del Muelle				park				
+way	13506194	43.5567447	-5.9266982	Parque de Las Meanas				park				
+way	13506200	43.5552560	-5.9310744	Parque del Quirinal				park				
+way	13506206	43.5575145	-5.9305632	Estadio Román Suárez Puerta				stadium				
+way	13506217	43.5497249	-5.9255496	Parque de La Magdalena				park				
+way	23577095	43.5639508	-5.9286486	Parque de El Nodo (Sol Naciente)				park				
+way	23578231	43.5642055	-5.9269497	Parque de El Nodo (Ejercicio)				park				
+way	23790283	43.5576867	-5.9234286	Plaza de Abastos Hermanos Orbón				market				
+way	35951935	43.5615985	-6.0330737	Aeropuerto de Asturias				airport		33459		
+way	106115340	43.5579054	-5.9182105	Cúpula C.C.I. Oscar Niemeyer				museum				
+way	106115368	43.5568129	-5.9171386	Auditoriu C.C.I. Oscar Niemeyer				theatre				
+way	124220351	43.5437636	-5.9070709	Parque del Pozón				park				
+way	202461344	43.5574600	-5.9212172	Capilla de Santa María de los Alas				museum				
+way	202463408	43.5550195	-5.9225427	Palacio de Avilés				hotel				
+way	202466906	43.5562810	-5.9216387	Palacio de Valdecarzana				museum				
+way	210004096	43.5635779	-5.9294041	Parque de El Nodo (Zona infantil)				park				
+way	218534908	43.5425612	-5.9360187	Parque Somorrostro				park				
+way	221226665	43.5553180	-5.9200247	Teatro Armando Palacio Valdés				theatre	3	33402	Palacio Valdés	
+way	233688470	43.5571911	-5.9216474	Museo de la Historia Urbana de Avilés				museum				
+way	257701055	43.5478046	-5.9193195	Parque de La Reconquista				park				
+way	261582503	43.5890666	-5.9173333	Samalandrán				beach				
+way	274462754	43.5567792	-5.8175779	Casa Jesusa				hotel	nº4	33438	Carretera de Perán a Tabaza	
+way	382305514	43.5387315	-5.9086157	Parque de Luarca				park				
+way	478344702	43.4893061	-5.8281023	Area Recreativa de Campañones				park				
+relation	5336776	43.5574115	-5.9220727	Palacio de Camposagrado				museum				
+way	533578499	43.6219921	-5.8649785	Hotel Palacio de Fiame				hotel				
+way	543221718	43.5599489	-5.9236762	Plaza del Carbayo				park				
+way	544991927	43.5504842	-5.9151919	Parque de Puerta la Villa				park				
+way	544991929	43.5487025	-5.9151882	Parque interarbóreo				park				
+way	554998242	43.5545721	-5.9181726	Mini park de Llano Ponte				park				
+way	602778894	43.5924181	-5.9249768	Espacio Portus				museum				
+way	603165644	43.5715285	-5.9581544	Hotel Castillo de Gauzón				hotel				
+way	612672168	43.5672639	-5.9424170	Parque infantil del velodromo de San Cristobal				park				
+way	728051761	43.5512575	-5.9174605	Parque Omega				park			Avenida de Gijón	
+way	740526895	43.5511739	-5.8976438	Parque de la Piñera				park				
+way	740526896	43.5472950	-5.8986816	Parque del Río Arlós				park				
+way	745264794	43.5729946	-5.9567260	Parque de la Deva				park				
+way	745355353	43.5753903	-5.9403909	Parque Juan de Austria				park				
+way	745356192	43.5739728	-5.9402380	Parque Jacinto Benavente				park				
+relation	5336777	43.5533299	-5.9273180	Parque del Carbayedo				park				
+way	997276939	43.5437737	-5.8941158	Hotel URH Zen Balagares Hotel & Spa				hotel			Avenida de los Balagares	
+way	1018332841	43.5914377	-5.9011201	Motel Cancun Luanco				hotel				
+way	1037103024	43.5555653	-5.9243038	Parque de Cabruñana				park	3	33402	Calle Julia de la Riva	
+way	1056463218	43.5850714	-5.9192045	Playa de San Balandrán				beach				
+way	1157793818	43.5572045	-6.1909352	Los Pradones				hotel		33155		
+way	1178309643	43.5937616	-5.9309740	Playa de El Embayo				beach				
+way	1220153887	43.5601524	-6.2267826	La Reguera				hotel				
+way	1269018467	43.5481420	-5.9017438	Parque de Santa Bárbara				park				
+way	1291071240	43.5471405	-6.2169608	Apartments Rural Casona La Sierra				hotel				
+way	1336523666	43.5633761	-5.9263053	Parque de la Reconquista				park				
+way	1432266687	43.5860489	-5.9188988	Aula Interpretacion de Zeluan Naturaleza				museum				
+relation	7			Bañugues	8		ES-AS					
+node	4621823589	43.6405899	-5.8416237	Casa Carola				hotel	22	33448		Viodo
+node	5664110633	43.6369951	-5.8243524	Alojamiento rural Casa Roces				hotel				
+way	404699961	43.6286641	-5.8127828	Hotel Brisamar				hotel				
+relation	3987683	43.6306606	-5.8095150	Playa de Bañugues				beach				
+relation	8			Belmonte / Balmonte	8		ES-AS					
+node	2378523195	43.3036881	-6.1994057	Panadería Las Cruces				bakery				
+node	4139602481	43.2832092	-6.2186182	Gran Hotel Rural Cela				hotel				
+node	5615019768	43.0668763	-6.2570218	Casona de Lolo				hotel				
+node	9095305659	43.2823739	-6.2177230	Calzada Romana				hotel	6	33830	Avenida del Río Pigüeña	
+way	295392281	43.4746612	-6.2295117	Hotel Palacio Conde de Toreno				hotel				
+way	338789704	43.0261974	-6.2268063	Hotel Restaurante El Coronel				hotel				
+relation	9			Benia de Onís	8		ES-AS					
+node	1399706699	43.3350937	-4.9692932	Hotel Spa María Manuela				hotel				
+node	1399706895	43.3349562	-4.9540456	Centro de Interpretación de la Fauna Glacial				museum				
+node	2001630126	43.3744130	-4.6364533	El Otero				hotel				
+node	2320216935	43.3306458	-4.9850410	Albergue de Lindebobia				hotel				
+node	2367785590	43.3769102	-4.6109865	Puerta del Oriente				hotel				
+node	2367785591	43.3787972	-4.6110927	La Casona de Tresgrandas				hotel				
+node	2369449108	43.3742305	-4.6107219	El Molino				hotel				
+node	2371004291	43.3789430	-4.6077132	Valleoscuru				hotel				
+node	4272167891	43.3953290	-4.6651992	Hotel Sidreria				hotel				
+node	5310151725	43.3964355	-4.6676684	el caseron de vidiago				hotel				
+node	5865271136	43.3773743	-4.5933519	Molino de Gasparín				hotel				
+node	6491020685	43.3920794	-4.6169047	Albergue de Santa Marina				hotel				
+node	9362451620	43.3801435	-4.6695524	El Cerezal				hotel				
+way	129624905	43.3370849	-4.9755155	Las Montañas del Quebrantahuesos				museum				
+way	183345523	43.3996664	-4.6512577	Camping La Paz Playa de Vidiago				hotel				
+way	223039758	43.3351349	-4.9675190	Casa de Aldea Puente Conceyu				hotel				
+way	223039839	43.3225764	-4.9797531	La Corte del Rondiellu I				hotel				
+way	223039866	43.3352024	-4.9643426	Casa Nardo				hotel				
+way	223039868	43.3349123	-4.9500684	La Espriella				hotel				
+way	223039920	43.3262867	-4.9911603	Hotel Rural El Rexacu				hotel				
+way	223039929	43.3351610	-4.9516288	Casa rural el Campu				hotel				
+way	223039990	43.3350102	-4.9636164	La Corredoria				hotel				
+way	223040585	43.3348579	-4.9516799	La Corrolada				hotel				
+way	223041129	43.3271734	-4.9910638	La Caleya III				hotel				
+way	223041291	43.3267197	-4.9909950	La Caleya II				hotel				
+way	223041434	43.3339845	-4.9526933	La casa de Carolina				hotel				
+way	223041477	43.3344993	-4.9529516	Hotel rural Alda				hotel				
+way	223041572	43.3253536	-4.9890746	La Alborada				hotel				
+way	223041620	43.3185051	-4.9902570	La Casita verde				hotel				
+way	223041633	43.3411504	-4.9823233	La Torraya				hotel				
+way	223041639	43.3232805	-4.9799727	La Fuentona				hotel				
+way	234157791	43.3913585	-4.5758187	Las Hortensias				hotel				
+way	237464827	43.3961049	-4.6101363	Cobiḥeru				beach				
+way	363258720	43.3870400	-4.5768807	Albergue Renacer				hotel				
+way	439961126	43.3345178	-4.9683991	Hotel Apartamentos Peña Santa				hotel				
+way	501170041	43.3968599	-4.6378024	Casa Flor				hotel				
+way	659902504	43.3922456	-4.5761688	Mirador de La Franca				hotel				
+way	685750842	43.3338069	-4.9469232	Camping Picos de Europa				hotel				
+relation	2190763	43.3927082	-4.5771139	Playa de la Franca				beach				
+way	783662441	43.3357363	-4.9515320	Casa Flor				hotel				
+way	783662442	43.3357261	-4.9514472	La Casina - Picos de Europa				hotel				
+way	783662451	43.3355468	-4.9507856	Casa Criseva				hotel				
+way	783704998	43.3352540	-4.9530661	Albergue Casa de la Montaña				hotel		33556		
+way	987125309	43.3355806	-4.9670064	El Cotorollu				hotel				
+way	987444110	43.3366609	-4.9797614	La Tejonera				hotel				
+way	988709792	43.3226416	-4.9802592	La Corte del Rondiellu II				hotel				
+way	988709793	43.3226892	-4.9801990	Las Covachuelas				hotel				
+way	1159146265	43.4013590	-4.6505206	Playa de Bretones				beach				
+way	1159146267	43.4006512	-4.6527411	Playa de Vidiago				beach				
+way	1203471382	43.3964198	-4.6721815	Hotel Bufón de Arenillas				hotel				
+way	1488633270	43.3900901	-4.5783148	Camping Playa de la Franca				hotel				
+relation	10			Berducéu	8		ES-AS					
+way	237206685	43.2742788	-6.3711279	Casa Pipo				hotel	26	33876	Plaza del General Riego	
+relation	11			Boal / Bual	8		ES-AS					
+node	2452724843	43.4293468	-6.8176273	El Acougo de Pitasana				hotel	15	33720	Calle Everardo Villamil	
+node	2452724845	43.4296880	-6.8170209	Panadería Sanzo				bakery		33720	Calle Everardo Villamil	
+node	2452726045	43.4276144	-6.8201490	Panadería San Roque				bakery		33720	Calle Melquiades Álvarez	
+node	3223759477	43.4035995	-6.5435747	Museo del Oro de Asturias				museum				
+node	3243467125	43.4078387	-6.8062400	Palacio de Prelo				hotel				
+node	12114434941	43.4280054	-6.8196298	Panadería El Abuelo				bakery	15	33720	Avenida de Asturias	
+way	237367540	43.4207186	-6.8147602	Área Recreativa de Llaviada				park				
+way	237459100	43.4206150	-6.8226656	Centro de Interpretación de la Emigración e Instrucción Pública				museum				
+way	237461796	43.4347815	-6.7956078	Casa de la Apicultura de Boal				museum				
+way	343225999	43.4282000	-6.8188886	Parque de los Emigrantes				park				
+way	1453531887	43.4228074	-6.8161043	Hotel El Zángano				hotel		33720	A Granxa	
+relation	12			Brañamiana	8		ES-AS					
+node	2855703217	43.3963157	-6.3342318	Albergue el Texu				hotel	6	33891	Plaza de la Iglesia	
+node	2855703260	43.3947029	-6.3365688	Casa Aurelio				hotel	2	33891	Calle El Cruce	
+node	2941210902	43.3945483	-6.3364773	Albergue El Cruce				hotel	5	33891	Calle El Cruce	
+node	12095447901	43.3959019	-6.3338900	Albergue Casa Aladino				hotel				
+way	1076064633	43.4094022	-6.3143773	Posada de peregrinos Fontenonaya				hotel	18	33891	Carretera Irún - Santiago	
+relation	13			Brañaverniza	8		ES-AS					
+node	12176757807	43.4986440	-6.4315190	Panadería Geli				bakery				
+relation	14			Brañúas	8		ES-AS					
+node	12095447802	43.3899732	-6.3445541	Albergue el minero				hotel				
+node	13186035663	43.2790795	-6.7850732	Sobreiral de Boxo				nature_reserve				
+way	229699372	43.4700658	-6.6694056	Hotel Rural Yeguada de Albeitar				hotel				
+way	496782292	43.4646139	-6.6673094	Albergue de Oneta				hotel				
+way	880656671	43.4415049	-6.3306754	Los Carbayos				park				
+relation	15			Businán	8		ES-AS					
+node	3700099906	43.4248129	-6.5332708	Museo Vaqueiro de Asturias				museum				
+relation	16			Busmarzu	8		ES-AS					
+node	1955670586	43.5501928	-6.3847552	Los Campos				hotel				
+node	1957342426	43.5521048	-6.3350808	Casa Fernando				hotel				
+node	3976187948	43.5498367	-6.3838866	Casa Family Astour				hotel				
+node	4103639836	43.5525556	-6.3789484	Hotel Astur-Regal				hotel		33788	Camino de La Regalina	
+way	366919077	43.5547866	-6.3433162	Playa Río Cabo				beach				
+relation	5339315	43.5487588	-6.3838778	La Regalina				hotel				
+way	516090452	43.5514198	-6.3665715	Playa de Ribón				beach				
+way	837818755	43.5525612	-6.3471960	Playa de Ballota				beach				
+relation	17			Bárzana	8		ES-AS					
+node	2006482079	43.1653902	-5.9836918	Museo Etnográfico de Quirós				museum				
+node	2286207847	43.0805808	-6.2595347	Mirador del Parque				hotel				
+node	2926240508	43.0967346	-6.2560573	Hotel Flórez Estrada				hotel		33840		
+node	5611981201	43.0927289	-6.2551971	Cano				bakery				
+node	5612018285	43.0946578	-6.2553410	Auriz				hotel	8	33840	Calle Álvaro Florez Estrada	
+node	5612097025	43.0942619	-6.2580325	Casa Miño				hotel				
+node	5612097027	43.0954649	-6.2580774	Peñavera				hotel				
+node	5612117246	43.0945401	-6.2581091	Casa Cesáreo				hotel				
+node	5612136958	43.0934415	-6.2577751	Güérgola				hotel				
+node	13514337401	43.0449396	-6.2498628	Braña La Peral				hotel				
+way	223934171	43.1753585	-5.9932353	Albergue de Arrojo				hotel				
+way	587418666	43.0989530	-6.2587453	Hotel L'Ablana				hotel				
+way	587580050	43.0927824	-6.2569767	El Meirel				hotel		33840	Calle Fernando Álvarez	
+way	587588059	43.0919792	-6.2563826	Hotel Casa Miño				hotel				
+way	587772395	43.0926454	-6.2547529	Castillo del Alba				hotel				
+way	587772396	43.0924065	-6.2540457	La Pomarada de Somiedo				hotel				
+way	632222194	43.1163557	-6.2521872	Museo				museum				
+way	679348202	43.0931430	-6.2540920	Centro de Interpretación Somiedo y el Oso				museum		33840	Calle Álvaro Florez Estrada	
+relation	18			Cabanaquinta	8		ES-AS					
+node	13510349520	43.1614704	-5.6240343	Pan de Aller S.L.				bakery	12	33686	Calle Doctor Fleming	
+way	593041489	43.1632898	-5.6441922	Castillo de Soto de Aller				museum				
+relation	19			Cancienes	8		ES-AS					
+node	6174226486	43.5126271	-5.8693975	Panaderia La Castellana				bakery				
+node	6174226487	43.5109924	-5.8687898	Panaderia La Crujienta				bakery				
+way	1265457116	43.5114079	-5.8699320	Parque de la Güelgona				park				
+relation	20			Candás	8		ES-AS					
+node	2441243498	43.5893590	-5.7661154	Hermanos Helio				ice_cream	4	33430	Plaza de La Baragaña	
+node	2552594429	43.5894178	-5.7657039	Marañueles San Félix				bakery				
+node	2583890771	43.5887756	-5.7662366	Casa Bombita				bakery				
+node	2684511279	43.5897230	-5.7675623	Principado de Asturias 2				hotel	1	33430	Cai Reina María Cristina	
+node	4017426797	43.5903122	-5.7661292	El Forno				bakery				
+node	4881217346	43.5898141	-5.7635640	Puerto de Candás				hotel	10	33430	Calle Rufo Rendueles	
+node	7164312499	43.5921670	-5.7631854	Casa Vacacional Las Angelas				hotel	2	33430	Callejón de San Antonio	
+node	8951406510	43.5897708	-5.7637222	Hermanos Helio				ice_cream		33430	Plaza de los Hermanos Helio	
+node	11198159957	43.5870293	-5.7686070	Teatru Prendes				theatre	7	33430	Avenida del Ferrocarril	
+node	11203254645	43.5919137	-5.7666081	Los Delfines				bakery	4	33430	Cai Pardies	
+node	11294200103	43.5929349	-5.7738184	Hotel Rural La Casina				hotel				
+way	23654280	43.5882723	-5.7676553	Parque Les Conserveres				park				
+way	93684658	43.5905671	-5.7638505	Museu Anton				museum		33430	Calle El Cueto	
+way	180075314	43.5787496	-5.7584168	Hotel El Carmen				hotel				
+way	180075316	43.5783066	-5.7579725	Hotel restaurante Casona El Carmen				hotel				
+way	195413793	43.5895116	-5.7636781	Marsol				hotel				
+relation	1360729	43.5869863	-5.7681056	Parque Maestro Antuña				park				
+way	262489664	43.5868899	-5.7685007	Teatru Prendes				cinema	7	33430	Avenida del Ferrocarril	
+relation	3986642	43.6064648	-5.7726236	Playa de Los Cristales				beach				
+way	342411520	43.5801559	-5.7549480	Hotel Piedra				hotel		33491		
+way	454899027	43.5757485	-5.7446516	Camping Buenavista				hotel				
+way	454899028	43.5757490	-5.7447457	Camping Buenavista				hotel				
+way	454899029	43.5757247	-5.7444062	Camping Buenavista				hotel				
+way	454899030	43.5757028	-5.7444559	Camping Buenavista				hotel				
+way	454899031	43.5756404	-5.7445800	Camping Buenavista				hotel				
+relation	6725712	43.5811554	-5.7445207	Sablera d'Entrellusa				beach				
+relation	6726769	43.5763869	-5.7448892	Camping Buenavista				hotel				
+relation	2402619	43.5878917	-5.7615258	Sablera Palmera				beach				
+way	506127653	43.5840524	-5.7563531	Camping Perlora				hotel				
+way	506128662	43.6030266	-5.7736588	Camping El Peñoso				hotel				
+way	523858138	43.5841111	-5.7723260	Fuente Los Ángeles				park				
+way	523861897	43.5932102	-5.7645267	Parque Inglés				park				
+way	523863001	43.5905689	-5.7635711	Parque Museo Antón				park				
+way	523864959	43.5924317	-5.7620601	Prao de San Antonio				park				
+way	764354515	43.5866768	-5.7663474	Parque Santarúa				park				
+way	1081015705	43.5890878	-5.7631887	Apartamentos Turisticos Astilleros				hotel			Cai Astilleros	
+way	1096165799	43.5800495	-5.7468760	Cine de La Residencia de Perlora				cinema				
+relation	21			Cangas de Onís / Cangues d'Onís	8		ES-AS					
+node	282205721	43.3502803	-5.1309390	Hotel El Sella				hotel				
+node	282205977	43.3509246	-5.1283186	Hotel Eladia				hotel				
+node	1877181908	43.3519147	-5.1254118	Hotel Águila Real				hotel				
+node	1969407091	43.3512989	-5.1289703	Arcea Los Lagos				hotel				
+node	2421346750	43.3531349	-5.1342801	Hotel Granda				hotel				
+node	2524302098	43.3522238	-5.1303862	Santa Cruz				hotel				
+node	2524302109	43.3583672	-5.1301395	La Cepada				hotel				
+node	2840198658	43.3507517	-5.1277724	Teatro Colón				theatre				
+node	3188066317	43.3514014	-5.1269325	La Pedrera				bakery				
+node	4369970787	43.3187011	-5.0700473	La Casona de Llerices				hotel	11		Llecires	
+node	5328152513	43.3497614	-5.1306450	Peñalver				bakery				
+node	5329756579	43.3487338	-5.1299573	Virgen de Covadonga				hotel				
+node	5891334800	43.3515250	-5.1300715	Nochendi				hotel	4		Calle de Constantino González	
+node	6423708002	43.3500020	-5.1287195	Hotel Los Robles				hotel				
+node	6507788699	43.3509600	-5.1330243	Hotel Puente Romano				hotel				
+node	6996335937	43.3430745	-5.0438400	La Ercina				hotel				
+node	7779278823	43.3508049	-5.1245909	Panadería Confitería Mon				bakery				
+node	7900140668	43.3504956	-5.1329931	Imperion				hotel				
+node	7923036197	43.3134066	-5.0617049	La Llosa de Repelao				hotel				
+node	8917648148	43.3430618	-5.0434420	Casa Rural La Casina				hotel				
+node	11099703246	43.3501808	-5.1298448	Mon				bakery				
+node	12118714494	43.3489440	-5.0914010	Trasgu				hotel				
+node	12118912932	43.3515119	-5.1270616	Monte Verde				hotel				
+node	12120850714	43.3500113	-5.1302352	Cremela				ice_cream	37		Calle de San Pelayo	
+way	5075581	43.3501828	-5.1321462	Puente Romano				museum				
+way	25874559	43.3521465	-5.1310322	Piscina Municipal				park				
+way	233807476	43.3484026	-5.1269807	Antigua iglesia de Santa María				museum				
+way	236409990	43.3469528	-5.0838575	Camping Covadonga				hotel		33589	Soto de Cangas	
+way	279792830	43.3459424	-5.0850309	El Bricial				hotel				
+way	280469557	43.3663760	-5.1515534	Parador Nacional de Villanueva de Cangas				hotel				
+way	356832216	43.3486530	-5.0896232	Hotel Casa de Campo				hotel		33589	C/ Celorio, s/n	
+way	395164321	43.3488141	-5.0909175	Angliru				hotel				
+way	496658066	43.3490671	-5.1257151	Robledal de San Antonio				park				
+way	594236420	43.2955494	-5.1178757	Playa Fluvial del Dobra				beach				
+way	594385990	43.1434104	-5.1797528	Venta L'Aurora				hotel				
+way	678238334	43.3128533	-4.8093561	Casa rural el Pardo Capero				hotel				
+way	724127519	43.3270221	-4.7994694	Casa de aldea el Sotámbanu				hotel				
+way	724132337	43.3266268	-4.7994077	Casa rural la Cuerre				hotel				
+way	734486799	43.3502734	-5.1316183	Zona Verde Puente Romano				park				
+way	734486800	43.3527208	-5.1304593	Zona Verde de Santa Cruz				park				
+way	734486801	43.3586692	-5.1341613	Parque del Frontón				park				
+way	832016664	43.3597814	-5.0583449	Hotel Rural Montañas de Covadonga				hotel				
+way	1551395255	43.3463079	-5.0653135	Hotel Rural Entremontes				hotel				
+way	1551395256	43.3464850	-5.0651974	Hotel El Espino				hotel				
+relation	22			Cangas del Narcea	8		ES-AS					
+node	962452013	43.1569761	-6.5408766	Recinto Ferial de La Imera				market				
+node	2268277442	43.1688835	-6.5436853	Museo del Vino				museum	9	33800	San Tirso	
+node	2686828360	43.1492733	-6.5725444	Panadería-Confitería Penlés				bakery				
+node	5985236338	42.9414701	-6.5750437	Panadería Caneiro, C.B.				bakery				
+node	6726658732	43.1883996	-6.5559090	Apartamentos rurales Chacalín				hotel				
+node	6726658733	43.1934442	-6.5445803	Apartamentos Monasterio				hotel				
+node	6726658734	43.1958554	-6.5444295	Apartamentos Rurales Acebo				hotel				
+node	7812322766	43.1514926	-6.5362751	La Puntada de Lines (Casa de Aldea)				hotel				
+node	10969400008	43.1786410	-6.5512798	Teatro Toreno				theatre	53	33800	Calle Mayor	
+way	217442824	43.1773492	-6.5498524	Parque La Reguerala				park				
+way	217487024	43.1752509	-6.5497213	Prao el Molín				park				
+way	217503074	43.1839658	-6.5455282	Campo Municipal "El Reguerón"				stadium				
+way	217605776	43.1742529	-6.5526571	Auditorio El Fuejo				theatre				
+way	309990579	43.2182081	-6.8040950	Albergue de Peregrinos de La Mesa				hotel		33887		
+way	437884756	42.9594513	-6.6453646	Casa Rural "Quei Vitorino"				hotel		33812		
+way	445590859	43.1956918	-6.5428966	Casa del Parque Natural de las Fuentes del Narcea, Degaña e Ibias				museum				
+way	453361225	42.9570418	-6.6632477	Hotel Rural Tixileiro				hotel				
+relation	6096478	43.1947934	-6.5436791	Parador Nacional de Corias				hotel				
+relation	6517758	43.1604191	-6.5606753	Playa fluvial de Llano				beach				
+way	518559642	42.9618159	-6.6216751	Apartamentos Casa Martín				hotel				
+way	614784860	42.9554842	-6.4391619	La Collada				park				
+way	643421203	43.2183877	-6.8037274	Albergue Miguelín				hotel				
+way	835711993	43.1516574	-6.5375593	Hotel La Casilla				hotel				
+relation	23			Carreña	8		ES-AS					
+node	2139108037	43.3295052	-4.8786710	Casa Luisa				hotel				
+node	2460702750	43.3093346	-4.8782817	Jascal				hotel				
+node	4373178679	43.2991441	-4.8190032	Cueva Exposición Queso Cabrales				museum	6	33554	Carretera de Arenas de Cabrales al límite con Cantabria, por Sotres	
+node	7280701156	43.3028962	-4.8172247	Heladería la Deliciosa				ice_cream				
+node	7293121049	43.3012037	-4.8159251	Casa rural el Torrejón				hotel				
+node	7538665991	43.3168957	-4.8452946	Replica Cueva Covaciella				museum				
+node	7538665992	43.3168775	-4.8451767	Museo de Enrique Herreos en los Picos de Europa				museum				
+node	7541265590	43.3092068	-4.8669867	Palacio Rural de Inguanzo de Cabrales				hotel				
+node	7549654204	43.3201131	-4.8461096	Albergue Cabrales				hotel				
+node	7735973185	43.3860187	-4.5748047	Albergue Triskel				hotel	50	33590	Barrio Corral de Abajo	
+node	10735066739	43.3156377	-4.8465804	Hostal Cabrales				hotel				
+way	345706507	43.3365849	-4.5501081	Sauceda de Buelles				nature_reserve				
+way	439920980	43.3157711	-4.8473216	Pensión Casa Ramón				hotel				
+way	464694454	43.3056604	-4.8228962	Torrecerredo				hotel				
+way	511461481	43.3034846	-4.8186436	Hotel la Rivera				hotel				
+way	511461483	43.3033991	-4.8188886	Naranjo de Bulnes				hotel				
+way	519757191	43.3049351	-4.8162317	Casa Arenas				hotel				
+way	519757235	43.3044660	-4.8157055	Hotel rural Mestas				hotel				
+way	586134826	43.3030728	-4.8173886	Pensión la Covadonga				hotel				
+way	627721181	43.3097125	-4.8356885	Hotel Principado de Europa				hotel				
+way	659913172	43.3019309	-4.8192210	Pensión Casaño				hotel				
+way	693922118	43.3078892	-4.8167884	Hostal el Molino				hotel				
+way	696766116	43.3012615	-4.8164167	Hotel rural El Torrejón				hotel				
+way	698943511	43.3034802	-4.8140892	Maconeru				hotel				
+way	699061554	43.3033410	-4.8150889	Casa Mestas				hotel				
+way	699069961	43.3042521	-4.8150051	Casa de aldea Florentina				hotel				
+way	700193922	43.3032586	-4.8172235	Hostal El Castañéu				hotel				
+way	700342668	43.3032737	-4.8186376	Hotel Villa de Cabrales				hotel				
+way	700352959	43.3031476	-4.8179699	Monte Caoru				hotel		33554	Bº Coterin	
+way	700357981	43.3038154	-4.8167560	El Rabión				hotel				
+way	701369141	43.3027498	-4.8196629	La Casa de la Vega				hotel				
+way	701372785	43.3070344	-4.8185946	Las Tejedoras de Ríu				hotel				
+way	701391909	43.3020196	-4.8209086	Casa de aldea Moradiellos				hotel				Moradiellos
+way	701931837	43.3078360	-4.8353722	La Gesta				hotel				
+way	701934587	43.3080377	-4.8354874	Pelayo II				hotel				
+way	701934592	43.3078077	-4.8356848	Casa de Aldea El Sol				hotel		33555	Called el Sol	
+way	702078682	43.3079623	-4.8359359	Casa la Peña del Alba				hotel				
+way	702078683	43.3079240	-4.8358646	Casa rural el Camino Real II				hotel				
+way	702078688	43.3081831	-4.8357063	Casa rural la Regenta				hotel				
+way	702088912	43.3083934	-4.8374613	Pelayo				hotel				
+way	702092500	43.3084822	-4.8373365	La Indiana				hotel				
+way	702105682	43.3255964	-4.8626460	Balcón de los Picos				hotel				
+way	703975760	43.3168871	-4.8459991	Casas rurales la Bolera				hotel				
+way	703975761	43.3168916	-4.8459150	Casas rurales la Bolera				hotel				
+way	703975792	43.3172227	-4.8456121	La Bolera				hotel				
+way	704614577	43.3181798	-4.8457237	El Cuelebre del Bau				hotel				
+way	704915645	43.3211881	-4.8460547	La Llosa				hotel				
+way	704915647	43.3210134	-4.8461571	Casa de aldea las Calas				hotel				
+way	707810752	43.3070695	-4.8187533	Las Cabraliegas				hotel				
+way	707810753	43.3068687	-4.8188536	El Nieru de Río				hotel				
+way	708915552	43.3095558	-4.8654269	Casa Corcedu				hotel				
+way	730227402	43.3093126	-4.8655621	La Regoria				hotel				
+way	730227406	43.3084903	-4.8669022	Casa rural El Corral				hotel				
+way	730227446	43.3095851	-4.8672818	Cueva del Bosque				hotel				
+way	730227495	43.3090930	-4.8674732	Casa rural Ángel Inguanzo				hotel				
+way	730232153	43.3090361	-4.8671780	Madre Pepa				hotel				
+way	730232164	43.3087367	-4.8677512	Casa rural Palacio Rubiales				hotel				
+way	735289657	43.3104946	-4.8817384	Casa Flor				hotel				
+way	735289664	43.3105623	-4.8806314	Casa Usborne				hotel				
+way	735298709	43.3102000	-4.8820922	Redondiella				hotel				
+way	735306091	43.3099644	-4.8781116	Casa Nansi				hotel				
+way	745429760	43.3293585	-4.8788256	Casa Dolores				hotel				
+way	781608011	43.3248042	-4.8643038	Casa rural Pamirandi				hotel				
+way	1087782767	43.3348828	-4.5357408	Área Recreativa de Buelles				park				
+relation	24			Castropol	8		ES-AS					
+node	1424523653	43.5247072	-7.0272063	Hotel Casa Vicente				hotel		33760		
+node	1424591313	43.5382432	-7.0010616	Apartamentos El Forno				hotel			Ctra. CP-2	
+node	3802829906	43.5525823	-6.9985569	Hostal Paraje				hotel				
+node	9099160266	43.5327960	-6.9569269	Hotel Casa Cachó				hotel				
+node	13725053745	43.5424182	-6.9828979	Chiquin				hotel				
+way	42731080	43.5532822	-6.9968157	Playa de Peñarronda				beach				
+way	42734028	43.5361589	-7.0224014	Parque de Pelamio				park				
+way	42961558	43.5573705	-6.9806763	Playa del Sarello				beach				
+way	140679911	43.5501549	-7.0060110	Apartamentos Casa Cristo				hotel				
+way	383473217	43.5396017	-6.9934249	La Viña				hotel		33794	Carretera Vegadeo-Vilagarcía de Arousa	
+way	516108477	43.5560302	-6.9757847	Playa de Serantes				beach				
+way	678895598	43.5457990	-6.9946640	Camping Vegamar				hotel		33794	Carretera Pya Penarronda S/N Rubiera	
+way	827461530	43.5511170	-6.9968927	Camping Playa Penarronda				hotel				
+way	1086217889	43.5423081	-7.0304412	Playa de Figueras				beach				
+way	1490516091	43.5395199	-7.0226001	Hotel Palacete Peñalba				hotel				
+way	1528803588	43.5378921	-6.9957084	Casa Enrique				hotel				
+relation	25			Colombres	8		ES-AS					
+node	553095370	43.3856385	-4.5717273	La Parra				hotel				
+node	558629070	43.3975847	-4.5329511	Cueva el Pindal				museum				
+node	564260564	43.3765040	-4.5660218	Don Silvio				hotel				
+node	3509670806	43.3613568	-4.5503820	Casa rural Asturias la tienda de Villanueva				hotel				
+node	3509674090	43.3605260	-4.5666845	Torre de Noriega				museum				
+node	3674409176	43.3752203	-4.5373667	El Cantu				hotel		33590	Calle Lamadrid	
+node	11220658653	43.3733101	-4.5450060	Casa de Peregrinos Colombres				hotel	1		C. la Serna Vivienda	
+node	13324734503	43.3743601	-4.5367250	Vivienda rural				hotel				
+node	14178485201	43.3813518	-4.5421421	Desconocido				hotel				
+node	14193408645	43.3679084	-4.5250591	Agroturismo Muriances				hotel				
+way	202546700	43.3970614	-4.5335634	Centro de Interpretación del Entorno de San Emeterio				museum				
+way	235299173	43.3754381	-4.5630809	El Mirador de Llavandes				hotel		33590	Carretera de Noriega	
+way	328355499	43.3973934	-4.5458395	Playa de El Regolgueru				beach				
+way	409038090	43.3736728	-4.5389643	Fundación Archivo de Indianos Museo de la Emigración				museum		33590	Plaza Manuel Ibáñez	
+way	488179969	43.2591667	-4.8369459	Casa Maru				hotel				
+way	685741499	43.3802070	-4.5535618	Hotel Casa Junco				hotel				
+way	685741518	43.3806132	-4.5528745	Pensión Oyambre				hotel				
+way	754689968	43.2367316	-4.8259520	El Caleyón				hotel				
+relation	26			Colunga	8		ES-AS					
+node	2070326928	43.2545850	-5.2007756	Hotel restaurante Casa Ricardo				hotel				
+node	2367535593	43.4889766	-5.2566690	El Foyu				hotel		33320		
+node	2380353619	43.4810609	-5.2381055	Los Caspios				hotel		33320	Carretera de La Isla	
+node	2460628697	43.4796952	-5.2370170	La Labriega				hotel				
+node	2809460254	43.4858103	-5.2730167	Santa Ana				bakery				
+node	3358876013	43.5003885	-5.2551165	Yacimiento de icnitas de dinosaurio de la playa de la Griega				museum				
+node	3614923280	43.4862190	-5.2697407	Hotel Villa de Colunga				hotel	10	33320		
+node	3677252185	43.4849930	-5.2672575	Mar del Sueve				hotel				
+node	4103561247	43.4869401	-5.2681313	Hotel Entreviñes				hotel			Calle Entreviñes	
+node	4847415405	43.4410547	-4.9598809	Albergue La Llosa de Cosme				hotel				
+node	5218646422	43.4844011	-5.2729349	Hotel El Mesón				hotel				
+node	8917621995	43.4532413	-4.9668663	Hotel Palacio de Garaña				hotel				
+node	11871620428	43.4852416	-5.2722557	La Torre				bakery				
+node	13828520401	43.4444636	-4.9697081	Albergue Casa Rectoral de Pria				hotel				
+node	14089233444	43.4547107	-4.9593670	El Navariegu				hotel				
+way	25923332	43.2757788	-4.9820051	Maqueta de los Picos de Europa				museum				
+way	28817773	43.5010630	-5.2740675	Museo del Jurásico de Asturias				museum				
+way	50982470	43.5160275	-5.2885403	Hotel Palacio de Luces				hotel		33328	Carretera Colunga - Venta del Pobre por Lastres	
+way	164081959	43.4847262	-5.2708896	Jardines Tomás Montoto				park				
+way	229436632	43.4801326	-5.2345401	Palacio de Bueño				hotel				
+way	263858627	43.4534029	-4.9668623	Camping Palacio de Garaña				hotel				
+way	312852427	43.2686937	-4.9986303	Refugio de la Vega de Enol				hotel				Vega de Enol
+way	446572861	43.4966496	-5.2636018	Costa Verde				hotel				
+way	485549853	43.3903048	-4.9544337	Hotel Benzua				hotel				
+way	733335735	43.4845632	-5.2650967	Parque de Loreto				park				
+way	733335736	43.4847792	-5.2651094	Parque de Loreto				park				
+way	733335737	43.4887910	-5.2616796	Parque de San Juan				park				
+way	1000331926	43.3134850	-5.0077741	Hotel rural el Quesar de Gamoneo				hotel				
+relation	27			Coya	8		ES-AS					
+node	11298782297	43.3595540	-5.4445249	El Llagar de Zoilo				hotel				
+way	760961288	43.3685529	-5.4105395	La Casona del Viajante				hotel				La Villa Baxu
+relation	28			Cuaña	8		ES-AS					
+way	290612000	43.5088666	-6.7490029	Aula Didactica del Castro de Coaña				museum		33795		
+way	618496394	43.4600558	-6.4604121	Foces del Esva				nature_reserve				
+relation	29			Cudillero / Cuideiru	8		ES-AS					
+node	3029483143	43.5615462	-6.1480381	Sol de la Blanca				hotel				
+node	3777327896	43.5502795	-6.1599000	Apartamentos El Pradón				hotel				
+node	3777327947	43.5504174	-6.1385493	Hotel Álvaro				hotel				
+node	9025560833	43.5628691	-6.1451690	El café de Maruán				ice_cream	2	33150	Plaza de la Marina	
+node	11217778333	43.4818807	-6.4315980	Casa Ugalde				bakery		33784		Brieves
+node	11918485256	43.5546123	-6.1445252	Casona De La Paca				hotel				
+node	12182686870	43.5605871	-6.1484339	Albergue La Concha				hotel				
+node	13290539572	43.5627874	-6.1456051	El Hórreo				bakery				
+node	13290596652	43.5626657	-6.1458216	Casa Prendes				hotel				
+node	13294143090	43.5611531	-6.1481103	Pensión Campillo				hotel				
+node	13294158161	43.5617845	-6.1465752	Isabel				hotel				
+node	13294160731	43.5626992	-6.1450135	La casona de Pío				hotel				
+node	14089138040	43.5529892	-6.1318882	Apartamentos Aroncés				hotel				
+node	14408965101	43.5613514	-6.1465593	La Maresía				hotel	39	33150	Calle Suárez Inclán	
+way	298851888	43.5555765	-6.1437833	L'Amuravela				hotel				
+way	298862373	43.5521694	-6.1391833	Palacio de Selgas				museum		33154	Avenida Selgas	
+way	357036861	43.5458462	-6.1325685	Apartamientos Cudillero				hotel				
+way	357036995	43.5473969	-6.1342013	Hotel El Rosal				hotel				
+way	462563075	43.5536366	-6.1295033	WeCamp Cudillero				hotel				
+way	1220609886	43.5602655	-6.1767266	Casa Fernando				hotel				
+relation	30			El Berrón	8		ES-AS					
+node	2078187205	43.3846069	-5.7044156	Confitería La Vallina				bakery				
+node	2078187209	43.3851349	-5.7020664	El Forno				bakery				
+node	2078187216	43.3849677	-5.7018213	La Bayamesa				bakery				
+node	2297491708	43.3902799	-5.7011952	Hotel del Nora				hotel				
+node	2734084804	43.3839322	-5.7005587	Dulcinea				bakery				
+node	4579376287	43.3851997	-5.7016312	Panadería Confitería Doña Tina				bakery				
+node	5796786424	43.3852258	-5.7044222	Hotel Cruz de La Victoria				hotel			Calle Don Rodrigo Muñiz Fernández	
+way	197541888	43.3840750	-5.7045182	El Parquín				park				
+way	197548073	43.3846496	-5.6994300	Parque de Redes				park				
+way	198083655	43.3832984	-5.6996757	Panificadora de Siero				bakery				
+way	257366464	43.3830285	-5.6986979	Parque de Somiedo				park				
+way	496940626	43.3824842	-5.6964068	Futura Piscina de El Berrón				park				
+way	542314124	43.3848461	-5.6946801	Plaza de la Iglesia				park				
+relation	31			Gijón / Xixón	8		ES-AS					
+node	28978951	43.5454520	-5.6611724	Museo de las Termas Romanas de Campo Valdés / Muséu de les Termes Romanes d'El Campu Valdés				museum				
+node	29569586	43.5358014	-5.6972215	Cines Yelmo				cinema				
+node	30569847	43.5403577	-5.6826588	Hotel Valdés				hotel	1	33212	Avenida de Galicia	
+node	31729331	43.5401906	-5.6766354	La Polar				hotel		33212	Avenida de Juan Carlos I	
+node	34091542	43.5250578	-5.6150092	Teatro de la Laboral				theatre				
+node	185902401	43.5701496	-5.7019253	Parque Arqueológico Campa de Torres				museum				
+node	949020484	43.5364965	-5.6828151	Horno Costa Verde				bakery				
+node	950757307	43.5401732	-5.6877824	Luís				bakery				
+node	978073708	43.5413189	-5.6698372	Playa de Poniente				hotel				
+node	1032035320	43.5395198	-5.6625940	Sala Acapulco				nightclub				
+node	1044250249	43.5409542	-5.6668152	Albor				hotel				
+node	2760335660	43.5321902	-5.6746871	Ricopan				bakery				
+node	2799263532	43.5399988	-5.7792884	Aula del Neolítico				museum				
+node	2919371012	43.5235121	-5.5639506	Hotel Villa San Remo				hotel				
+node	2924441523	43.5521507	-5.6142511	Hotel La Colina				hotel			Camino de la Colina del Cuervo	
+node	3441941593	43.5399163	-5.6687569	Hotel Avenida				hotel	4		Calle Robustiana Armiño	
+node	3575227295	43.5319130	-5.6648751	El Buen Pan				bakery	32		C. Pérez de Ayala	
+node	3707230680	43.5398128	-5.6623582	Bombonería Gloria				bakery				
+node	4103579461	43.5433072	-5.6622835	Hospedaje Don Pelayo				hotel	22	33201	Calle San Bernardo	
+node	4163156654	43.4705454	-5.6460703	Carbayón de Lavandera				museum				
+node	4230886113	43.5430554	-5.5294544	Camping Playa España				hotel				
+node	4295719926	43.5442047	-5.6637756	Palacio de los Jove Huergo				museum				
+node	4552068123	43.5300993	-5.6665722	demasamadre				bakery				
+node	4630856172	43.5346510	-5.6579257	Monumento a los caídos del cuartel del Simancas				museum				
+node	4679848749	43.5399646	-5.6561269	Obrador de pan Sisón				bakery	39	33202	Calle Marqués de Casa Valdés	
+node	4765585520	43.5320102	-5.5655020	Apartamentos Casa Nicasia				hotel				
+node	4957190222	43.4609748	-5.5605321	Casa Capion				hotel				
+node	5041148656	43.5435112	-5.6643603	Regma				ice_cream				
+node	5041148668	43.5449787	-5.6635063	Collada				bakery				
+node	5133263571	43.5365039	-5.6651070	Pantaramundi				bakery				
+node	5133683185	43.5255889	-5.6764817	Dulce & Salado				bakery				
+node	5178924659	43.5231978	-5.6666334	Les Cuenques				bakery				
+node	5320277023	43.5438367	-5.6629081	Coalla Gourmet				wine_shop				
+node	5457589468	43.5412304	-5.6714638	Cafeteria Bics				ice_cream				
+node	5534593336	43.5463420	-5.6369957	Surf Hostel				hotel	62		Camino de Las Higueras	
+node	5607225382	43.5457173	-5.6627484	Hotel Casona de Jovellanos				hotel			Plaza de Jovellanos	
+node	5758627011	43.5458234	-5.6632882	Albergue Universitario Cimadevilla				hotel				
+node	5879655302	43.5404704	-5.6533867	Yogurissimo				ice_cream				
+node	5879655306	43.5439215	-5.6625690	Heladería Islandia				ice_cream				
+node	5879655897	43.5450950	-5.6616596	Kiosko Las Termas				ice_cream				
+node	5901608487	43.5405677	-5.6547175	Confitería Biarritz				bakery				
+node	7042144069	43.5299509	-5.6444535	Pan Musel				bakery				
+node	7105481651	43.5364262	-5.6483731	Pan de Ibias				bakery				
+node	7159121894	43.5140471	-5.6099957	Hotel Quinta Duro				hotel	384		Camín de Les Quintes	
+node	7619561487	43.5409713	-5.6630963	Panrís				bakery				
+node	7623443700	43.5402020	-5.6609534	Pandiaz				bakery				
+node	8014123663	43.5420071	-5.6670058	Hotel Môderne				hotel				
+node	8168342895	43.5334523	-5.6570100	Sabropan				bakery				
+node	8297124808	43.5360118	-5.6671146	Pan de Ibias				bakery				
+node	8572784217	43.5336598	-5.6455954	Surfhouse Gijon				hotel				
+node	8933854609	43.5398941	-5.6634964	Hotel Castilla				hotel	50		Calle Corrida	
+node	8992509548	43.5373830	-5.6663737	El Horno masymas				bakery				
+node	9130383586	43.5421809	-5.6620158	Suite 1907 Gijón				hotel	7		Calle Dominguez Gil-Hurlé	
+node	9211857640	43.5291378	-5.6667782	Pan de Ibias				bakery				
+node	9496620020	43.5265728	-5.6712026	Koleff Álvarez				bakery				
+node	9648671364	43.5380499	-5.6474768	Helados La Ibense				ice_cream				
+node	9802604619	43.5570169	-5.7297237	Lavaderu de Carrió				park		33492	Carrió	
+node	9883860912	43.5172479	-5.6649009	Albergue Palacio de San Andrés de Cornellana				hotel				
+node	9909057240	43.5405192	-5.6538028	Regma				ice_cream				
+node	10244560870	43.5299468	-5.6669266	La Ibense				ice_cream				
+node	10244584129	43.5299270	-5.6667997	Migues				bakery				
+node	10654418663	43.4538877	-5.5659401	Casa del Ferreru				hotel	25		Roces	
+node	10694469383	43.5325351	-5.6747501	Obrador Sweet Ampi				bakery				
+node	10794785966	43.5350885	-5.6702201	Sabropan				bakery	3	33207	C. Lastres	
+node	10914566352	43.5393227	-5.6600400	La lata de galletas				bakery				
+node	10925235576	43.5323017	-5.6656815	Confiteria San Antonio				bakery				
+node	10937247494	43.5303676	-5.6638127	Ana				bakery				
+node	10957626130	43.5095055	-5.6738262	Dulce de leche				bakery				
+node	10957822252	43.5099152	-5.6714657	Heladería Nuevo Roces				ice_cream				
+node	11113760763	43.5286206	-5.6639387	Las Chaponas de Gijon				bakery				
+node	11377861678	43.5177854	-5.5772800	Hotel OCA Palacio de La Llorea Golf				hotel				
+node	11419946202	43.4880628	-5.6786952	Area Recreativa de Leorio				park			Camín Real de Cagüezo	
+node	12015185869	43.4603307	-5.5579223	Albergue Peón				hotel				
+node	12050106325	43.5364408	-5.6460729	Confitería Mely				bakery				
+node	12069361141	43.5435979	-5.6643730	Ice Rolls				ice_cream				
+node	12180257590	43.5416197	-5.6662559	Goodhouse Hostel				hotel				
+node	12247852838	43.5719109	-5.7294928	Escultura Amistad				park	79	33492	C. el Viento	
+node	12397257677	43.5319476	-5.6451459	Producciones Viesqueswood				theatre	19	33204	Calle Anselmo Solar	
+node	12941273908	43.5314207	-5.6660662	Panris				bakery				
+node	12942526701	43.5420623	-5.6596289	Cafetería Ambrosía				bakery	1	33202	Calle Jovellanos	
+node	12950440086	43.5260945	-5.6768324	Espacio Escénico El Huerto				theatre	93		Calle Severo Ochoa	
+node	12976790931	43.5292776	-5.6794576	Confitería Asun				bakery	31	33211	Calle Orán	
+node	13022691105	43.5388458	-5.6610936	Kiosko La Manoleta				ice_cream				
+node	13041695702	43.5091506	-5.6538084	Disc Golf La Carbayera Gijón				park				
+node	13132744628	43.5355886	-5.6600389	Pan de Ibias				bakery				
+node	13132786043	43.5368020	-5.6604366	Manin				bakery				
+node	13645137310	43.5180480	-5.6815746	Limonge				bakery	27	33211	Avenida de Salvador Allende	
+node	13763204886	43.5329951	-5.6615646	Ocine Premium Los Fresnos				cinema	3	33209	Calle Río de Oro	
+node	13960163701	43.5395904	-5.6644763	Hostal San Félix				hotel	19	33206	Calle Donato Argüelles	
+node	13969477301	43.5384373	-5.6553467	Panris				bakery				
+node	14006027301	43.5056494	-5.6385861	El Roblón parque y roble				park				
+node	14041046115	43.5386704	-5.6553720	El Rincón de la Masa Madre				bakery				
+node	14070067611	43.5410012	-5.6585322	BGB				nightclub				
+node	14070067612	43.5410551	-5.6585553	Tizón				nightclub				
+node	14070067613	43.5410906	-5.6585663	Dilema Indie Club				nightclub				
+node	14437516899	43.5208995	-5.6647597	Espigas				bakery				
+node	14446197301	43.5419972	-5.6596693	BoOGALOW HoSTEL				hotel	1		Calle Jovellanos	
+way	4540461	43.5362780	-5.6374813	Estadio El Molinón-Enrique Castro “Quini”				stadium				
+way	4644102	43.5381691	-5.6866906	Parque de la Fábrica de Loza				park				
+way	4644112	43.5355646	-5.6852615	Patinódromo Manuel Francisco López				stadium				
+way	4647843	43.5368437	-5.6832047	Parque de Moreda				park				
+way	4710265	43.5424777	-5.6934902	Parque de L'Arbeyal				park				
+way	4828933	43.5421021	-5.6699412	Jardines de Poniente				park				
+way	5088149	43.5356166	-5.6734514	Parque del Doctor Juan Negrín				park				
+way	5088151	43.5343211	-5.6722423	Parque de Carlos Marx				park				
+way	11308436	43.5507806	-5.6382126	Camping Gijón				hotel				
+way	11542325	43.5399235	-5.7036021	Parque de Fernando VI				park				
+way	11573537	43.5378983	-5.7007954	Parque Julián Besteiro				park				
+way	12559534	43.5273268	-5.6800721	Parque Victor Fernández Suárez				park				
+way	12559576	43.5282814	-5.6770475	Parque de Perchera				park				
+way	12559577	43.5301045	-5.6797733	Parque de Cecilio Blanco Blanco				park				
+way	13038033	43.5208654	-5.6748065	Plaza Sara Suárez Solís				park				
+way	14890170	43.5455058	-5.6638507	Colegiata de San Juan Bautista				museum				
+way	14890171	43.5457114	-5.6632901	Torre del Reloj				museum				
+way	15089707	43.5390607	-5.6639145	Mercado del Sur				market				
+way	15089711	43.5428110	-5.6963211	Jardines de Lázaro Cárdenas				park				
+way	22456201	43.5345083	-5.6188423	Museo Evaristo Valle				museum	39		Camino de Cabueñes	
+way	22648325	43.5547955	-5.6193840	Parque del Cabo San Lorenzo				park				
+way	22725380	43.5516540	-5.7030692	Parque de Los Estibadores				park				
+way	38292539	43.5470507	-5.5902379	Playa de La Ñora				beach				
+way	38318915	43.5126526	-5.5973962	Camping Deva				hotel	85	33394	Camin de la Pasadiella	
+way	83093342	43.5181091	-5.6674446	Comandante Robert				park				
+way	84629197	43.5393270	-5.6610243	Teatro Jovellanos				theatre			Paseo de Begoña	
+way	84658618	43.5368984	-5.6750359	Hotel Silken Ciudad de Gijón				hotel	1	33207	Calle Bohemia	
+way	86567109	43.5359212	-5.6399810	Parador del Molino Viejo				hotel				
+way	86576610	43.5377226	-5.6333919	Museo Internacional de la gaita				museum				
+way	86576642	43.5370342	-5.6346777	Pabellón de Asturias de la Expo' 92				museum				
+way	86968378	43.5354942	-5.6454777	Plaza de Toros de El Bibio				stadium			Avenida de la Costa	
+way	87397732	43.5410009	-5.6945309	Jardines de Lázaro Cárdenas				park				
+way	88699693	43.5412718	-5.6579253	Ciudadela de Celestino Solar				museum				
+way	88914431	43.5394850	-5.6623879	Hotel Hernán Cortés				hotel	5	33201	Calle de Fernández Vallín	
+way	88914815	43.5380725	-5.6640569	Museo Nicanor Piñole				museum				
+way	90088685	43.5435592	-5.6648112	Pasaje				hotel				
+way	101106607	43.5453684	-5.6624250	Hotel Asturias				hotel				
+way	106205290	43.5416912	-5.6671848	Hotel Gijón				hotel				
+way	107864187	43.5323178	-5.6511844	Calle Feijoo				park				
+way	107921140	43.5441577	-5.6636913	Museo Barjola				museum				
+way	108002068	43.5407455	-5.6835966	Hotel Camagüey				hotel				
+way	112243782	43.5434380	-5.6647956	Don Manuel				hotel				
+way	113042087	43.5331754	-5.6158515	Parque de D. Ángel Pío Sánchez Iglesias - Párroco de Somió				park				
+way	159260381	43.5377572	-5.6925982	Hotel Arbeyal				hotel				
+relation	1141631	43.5333299	-5.6732869	Parque de Clara Ferrer				park				
+relation	1304893	43.5281463	-5.6435009	Parque del Arquero José Fernández				park				
+relation	1530411	43.5248538	-5.6664238	Parque Concejal Víctor del Busto				park				
+relation	1534159	43.5314213	-5.6506842	Fotografo Constantino Suarez				park				
+relation	1283201	43.5284566	-5.6150526	Parque de Candenal				park				
+relation	1283199	43.5355646	-5.6228316	Campu la Iglesia				park				
+relation	1586765	43.5265641	-5.6739131	Jardines de Diego Jimenez Esteban				park				
+relation	1586778	43.5296683	-5.6761005	Jardines de Samuel Gonzalez Granda				park				
+relation	1587625	43.5246189	-5.6644458	Parque de las 13 Rosas				park				
+way	173806278	43.5180072	-5.6759908	Parque de Amalio López Sánchez				park				
+way	173816029	43.5166912	-5.6753917	Hotel Villa de Gijón				hotel				
+way	174567647	43.4870957	-5.6514561	Mercau municipal				market				
+way	174862103	43.4994229	-5.6054232	Hotel Mirador de Deva				hotel				
+way	175684135	43.5090680	-5.6945210	Hotel La Boroña				hotel				
+way	176218965	43.5170507	-5.6772624	Carbayera del Poblau de Roces				park				
+way	202449500	43.4841311	-5.7536274	Villa romana de Veranes				museum				
+way	215287202	43.5405960	-5.6859673	Hotel 44				hotel				
+way	229003233	43.5428038	-5.6613657	Hotel Alcomar				hotel	24	33201	Calle Cabrales	
+way	257366174	43.5287481	-5.6728584	Parque de Severo Ochoa, "La Urgisa"				park				
+way	259578565	43.5220549	-5.6823202	Hotel AC Los Ferranes				hotel				
+way	260361694	43.5377340	-5.6621251	Hotel Robledo				hotel	2	33205	Calle Alfredo Truán	
+relation	2302972	43.5410655	-5.6922758	Parque Rafaela Lozana				park				
+relation	1277633	43.5106758	-5.6547082	La Carbayera				park				
+relation	2304362	43.4863938	-5.6506927	Parque Primero de Mayo				park				
+relation	2333665	43.5173834	-5.6720841	Parque de Vicente Ferrer				park				
+relation	2345831	43.5114301	-5.6776223	Carbayera de Roces				park				
+relation	2346733	43.5101001	-5.7063942	Parque de La Llana				park				
+relation	2347030	43.5055098	-5.7046744	Parque de La Robellada				park				
+way	264392733	43.5429367	-5.6656334	Marqués de San Esteban				hotel				
+way	267403152	43.5403189	-5.6575178	Hotel San Miguel				hotel	8		Calle Marqués de Casa Valdés	
+way	281998278	43.5388451	-5.6517335	hotel Begoña Playa				hotel	88		Calle Ezcurdia	
+way	292383052	43.5400811	-5.6499412	Príncipe de Asturias				hotel	2		Calle Manso	
+way	293483860	43.5280440	-5.6820313	Jardines de Constancia de la Mora y Maura				park				
+way	293726741	43.5411999	-5.6431768	Hotel Abba Playa Gijon				hotel				
+way	293726742	43.5406058	-5.6425686	Hotel NH Gijón				hotel				
+way	297649222	43.5172584	-5.6811181	Parque del Alcalde Gil Fernández Barcia				park				
+way	298228792	43.5433499	-5.6634883	Hotel Blue Santa Rosa				hotel	4	33201	Calle Santa Rosa	
+way	298228793	43.5429751	-5.6637041	Hotel Miramar				hotel	7			
+way	304129384	43.5159822	-5.6830615	Parque Esmeralda Maseda				park				
+way	304129424	43.5179513	-5.6828817	Parque Salvador Allende				park				
+way	304487782	43.5160638	-5.6830004	Parque Esmeralda Maseda				park				
+way	305930930	43.5469854	-5.6640749	Hotel Myro				hotel	4	33201	Calle Francisco Rodríguez Álvarez	
+way	326154204	43.5368081	-5.6607406	Hotel Begoña Centro				hotel				
+relation	3897860	43.4840413	-5.6265678	Parque del Cura Don José del Valle				park				
+relation	3905451	43.5458992	-5.6387867	Hotel Begoña Park				hotel				
+relation	3905452	43.5457301	-5.6355681	Parque de Julián Ayesta				park				
+relation	3910929	43.5398538	-5.6402995	Parque Hermanos Castro				park				
+relation	1266368	43.5386307	-5.6829940	Parque Atalía				park				
+relation	3945001	43.5404937	-5.6742964	Museo del Ferrocarril de Asturias				museum				
+relation	4504587	43.5413173	-5.7101681	Parque de Rafael Marcos Delgado «Falín»				park				
+relation	4603695	43.5298485	-5.6466328	Parque de Juan José Plans Martínez				park				
+way	341609297	43.5442276	-5.6629333	Hotel Pathos				hotel				
+way	357862856	43.5417183	-5.7001956	Gizeh				nightclub				
+way	361574427	43.5360910	-5.6435392	Rey Pelayo				hotel				
+way	365190393	43.5216836	-5.7488715	Parque de Montiana				park				
+way	366525528	43.5168860	-5.6795416	Jardines de Alicia Alonso				park				
+way	394235171	43.4852252	-5.7536791	Museu Villa romana de Veranes				museum				
+way	428960783	43.5204229	-5.5618802	Artiem Asturias				hotel				
+way	483815166	43.5330791	-5.5743224	Hotel rural Son de Mar				hotel				
+way	483815192	43.5334539	-5.5706947	Hotel Rural La Corolla				hotel				
+relation	5333200	43.5412447	-5.7003558	Plaza de Miguel Servet				park				
+relation	1287601	43.5379419	-5.6343466	Museu etnográficu Pueblu d'Asturies				museum			Paseo del Doctor Fleming	
+relation	5449814	43.5199985	-5.6722086	Parque del Comandante José Somoza				park				
+relation	5896023	43.5252837	-5.6684768	Plaza de El Ampurdán				park				
+relation	5963763	43.5308392	-5.6966387	Parque María Teresa González				park				
+relation	3902747	43.5479085	-5.6388024	Parque de El Rinconín				park				
+way	500966466	43.5459934	-5.6624812	Museo Casa Natal de Jovellanos				museum			Plaza de Jovellanos	
+way	553244224	43.5397285	-5.6895605	Parque del Doctor José Eguiburu Banciella				park				
+way	555848212	43.5180980	-5.6790990	Parque de las Palmeras				park				
+way	555856979	43.5406804	-5.6856030	Parque de Pedro Sabando Suárez				park				
+way	583363668	43.5390598	-5.6506668	Parque de la Fábrica de Gas				park				
+way	583366459	43.5402138	-5.7057464	Parque Calle Barros				park				
+way	583367630	43.5427852	-5.7037489	Parque del Lauredal				park				
+way	585764736	43.5227805	-5.6809392	Parque Sogepsa				park				
+way	678381065	43.5224602	-5.6826538	Olivo antiguo				park				
+way	723742260	43.5351387	-5.6583504	Parque Inmaculada				park				
+way	724722930	43.5314312	-5.6522912	Parque del Filántropo Carlos Sánchez García				park				
+way	729843144	43.5211051	-5.6776703	Parque Polígono Montevil Oeste				park		33211	Calle Velázquez	
+relation	9699173	43.5107114	-5.6644653	Parque del Nuevo Roces				park				
+relation	1281595	43.5323942	-5.6646063	Parque de la Fábrica de Luz				park				
+relation	2320540	43.5367658	-5.6616778	Jardines de Antonio Medio				park				
+relation	10064354	43.5176312	-5.6650914	Parque Cristino García Granda				park				
+relation	4603764	43.5199401	-5.6656176	Parque de José Luis Suárez Álvarez «Gandhi»				park				
+relation	4603763	43.5279463	-5.6672982	Parque Mánfer de la Llera				park				
+relation	1291679	43.5376216	-5.6897000	Parque Elías Méndez Menéndez				park				
+way	782129322	43.5079536	-5.6889388	Hotel Posada de Roces				hotel				
+way	889473402	43.5448289	-5.6435431	Ría de los Vagones				beach				
+way	931162635	43.5160621	-5.6849783	Zona verde en Matilde de la Torre				park				
+way	1018382136	43.5048417	-5.6040879	La Ermita de Deva				hotel				
+relation	1304894	43.5289948	-5.6402946	Jardines de la Filósofa Amelia Valcárcel				park				
+way	1086751813	43.5423849	-5.6080055	Camino de Mataoveya				park				
+way	1189130787	43.5385223	-5.6933606	Parque Julio Ramos				park				
+relation	2259903	43.5133450	-5.6090206	Carbayera de La Vega				park				
+relation	1523828	43.5183545	-5.6698772	Parque de Montevil				park				
+relation	1523782	43.5210968	-5.6672714	Parque de Les Palmeres				park				
+relation	1280785	43.5252267	-5.6593022	Parque de Los Pericones				park				
+way	1200635411	43.5387179	-5.6985695	Plaza de la Algodonera				park				
+way	1227203364	43.5405539	-5.6690555	Jardines del Tren de la Libertad (El Solarón)				park				
+way	1227355631	43.5386633	-5.7001662	Parque del cura José María Díaz Bardales				park				
+way	1227381792	43.5452911	-5.6613730	Campo Valdés				park				
+way	1229919013	43.5392868	-5.6720631	Parque de Teodoro Cuesta				park				
+way	1230218496	43.5368848	-5.6352783	Acceso al Museo del Pueblo de Asturias				park				
+way	1414920705	43.5382137	-5.6607121	Jardines del Paseo de Begoña				park				
+way	1414920715	43.5379908	-5.6607350	Cubierta quiosco de la música				theatre				
+relation	1280725	43.5227789	-5.6489864	Parque fluvial del Rio Piles				park				
+relation	4727039	43.5301755	-5.6424310	Jardín de Mireia Asenjo Fernández				park				
+relation	3922053	43.5483133	-5.6628588	Parque del Cerro				park				
+relation	5412699	43.5327719	-5.6787271	Parque Puerto de Vegarada				park				
+way	1461822493	43.5363443	-5.6724494	Parque de Carlos Marx				park				
+way	1501442414	43.5293353	-5.6373399	Estadio de atletismo Las Mestas				stadium				
+way	1508430358	43.5438415	-5.6438965	Playa verde 'Luis Enrique'				park				
+relation	19740237	43.5226727	-5.6766237	Parque Antonio Ortega				park				
+relation	5896021	43.5247342	-5.6683182	Parque del Ingeniero Orueta				park				
+relation	5450447	43.5275169	-5.6702717	Jardines de Belarmino García González				park				
+relation	1266706	43.5379947	-5.6422623	Parque de Isabel la Católica				park				
+way	1534038736	43.5447384	-5.6422509	Playa Verde 'Luis Enrique'				park				
+relation	32			Grau / Grado	8		ES-AS					
+node	824357480	43.3864265	-6.0754360	Hostal				hotel				
+node	1270698847	43.2033186	-6.0149636	Albergue de Escalada				hotel				
+node	2326501362	43.2009346	-5.9843250	Teixu de Bermiego				museum				
+node	2855703259	43.3938246	-6.0644474	El Carmen				bakery	5	33820	Calle Jove y Valdés	
+node	2941221219	43.3993078	-6.1219761	Albergue de Cabruñana				hotel		33829	Alto de Cabruñana	
+node	3044389352	43.3914932	-6.0685551	Discoteca New Spook				nightclub				
+node	3132062597	43.3902505	-6.0509125	El Lacayo de Sistiello				hotel	1	33820	Sistiello	
+node	3566031082	43.3889398	-6.0690979	Confitería Tejeiro				bakery				
+node	4380487992	43.3909860	-6.0707401	Albergue municipal de peregrinos Villa de Grado				hotel	1	33820	Calle Maestra Benicia	
+node	6201655785	43.3888629	-6.0723397	Albergue La Quintana				hotel	30	33820	Calle Eulogio Diaz Miranda	
+node	6201655786	43.3955484	-6.1447768	Ca Pacita, Chigre				hotel		33858	SL-9	
+node	8234037666	43.3873365	-6.0731160	Las Fayizas				bakery				
+node	9198311140	43.1694118	-6.0934867	Hotel La Casona de la Senda del Oso				hotel				
+node	11509506469	43.3572428	-6.0761179	Torre de Villanueva				museum				
+node	11817304114	43.3423088	-6.0259585	El Campo de Petra				hotel				
+node	12093062601	43.4108144	-6.1491786	Casa Roca Madre				hotel				
+node	13707691502	43.3862985	-6.0752066	Hotel Restaurante Auto-Bar				hotel	29	33820	Avenida Flórez Estrada	
+way	80340315	43.3911564	-6.0694369	"Parque de Arriba"				park				
+way	80340319	43.3906907	-6.0684934	"Parque de Abajo"				park				
+way	91611452	43.3828321	-6.0756493	Estadio Marqués de La Vega de Anzo (C.D. Mosconia)				stadium				
+way	307946082	43.3820583	-6.0742754	Mercado de Ganado				market				
+way	428636626	43.3917573	-6.0978153	Albergue de San Juan de Villapañada				hotel		33829		
+way	553153447	43.3841918	-6.0748174	Parque de Los Olivos				park				
+way	553257284	43.3864947	-6.0720115	Parque de Los Editores				park				
+way	553257295	43.3918446	-6.0693416	Plaza del Doctor Francisco Crego Marcos				park				
+way	553650213	43.3823169	-6.0723639	Parque Pierre de Coubertin				park				
+way	691046928	43.3931905	-6.0616853	Panadería San Pelayo				bakery	62	33820	Carretera de San Pelayo	
+relation	6584258	43.3875209	-6.0714238	Parque de La Memoria Histórica				park				
+relation	33			Grullos	8		ES-AS					
+node	1269876115	43.2084172	-5.9961499	Casa Rural El Quintanal				hotel				
+node	2353337578	43.4502782	-6.0735162	Centro de Interpretación de la Cueva Candamo				museum			Candamo	
+way	431327708	43.4502549	-6.0736061	Palacio de Valdés-Bazán				museum				
+relation	34			L'Arena	8		ES-AS					
+node	11091874727	43.5547880	-6.0847583	Carving Surf Hostel				hotel			Avenida de Fierros	
+node	11901768030	43.5527129	-6.0871678	Gran Hotel Brillante				hotel				
+node	13009678574	43.5560405	-6.0681467	Albergue Las mimosas del Nalón				hotel				
+way	543218198	43.5569752	-6.0762899	Centro de Interpretación Puerta del Mar				museum				
+way	962344732	43.5514154	-6.0778081	Playa de La Llama				beach				
+way	962640401	43.5629380	-6.0658600	Área Recreativa Playa de Los Quebrantos				park			Avenida de los Quebrantos	
+way	1222757011	43.5583798	-6.0769972	Prau de La Rula				park				
+relation	35			L'Infiestu	8		ES-AS					
+node	282236128	43.3081562	-5.0546370	Gran Hotel Pelayo				hotel				
+node	2177257934	43.3477588	-5.3632113	Museo Del Reloj				museum				
+node	2184619667	43.3469742	-5.3627226	Panadería Mon				bakery	19	33530	Calle Covadonga	
+node	3757137174	43.3814196	-5.3512549	El Gran Sueño				hotel	5	22534	Caspio la Vega	
+node	5092356321	43.3614038	-5.3028414	Hotel Restaurante Benidorm				hotel		33583	Carretera nacional N-634	
+node	7820092985	43.3130787	-5.4057383	Casa Cueto				hotel				
+node	7923036238	43.3123019	-5.0597224	Auseva				hotel				
+node	10261528977	43.3467227	-5.3626885	Confitería Calvo				bakery				
+node	10263358599	43.3462838	-5.3622723	Pastelería L'Ablana				bakery				
+node	11231259641	43.4028691	-5.3742869	Amada Carlota				hotel	16	33310	Lugar La Cotariella	
+node	11231275437	43.3459097	-5.3643741	La Benéfica				theatre				
+node	12138763302	43.3095717	-5.0510556	Casa rural Priena				hotel				
+way	24271274	43.3593089	-5.3062017	Parque D. José Vera Gómez				park				
+way	62166748	43.3495633	-5.3653778	Plaza de Abastos				market				
+way	207761455	43.3476935	-5.3631468	Exposición Cueva del Sidrón				museum	11	33530	Covadonga	
+way	207894760	43.3485471	-5.3638991	Hotel Piloñés				hotel		33530	Plaza Mayor	
+way	210780007	43.3458729	-5.3620225	Apartamentos turísticos La Pontiga				hotel	44	33530	Calle Covadonga	
+way	217406636	43.3594192	-5.3065745	Santa María de Villamayor				museum				
+way	361273601	43.3594651	-5.3068150	El Camperín				park				
+way	377976201	43.1500200	-5.2539396	Museo de La Madreña				museum				
+way	481606537	43.2906823	-5.3449283	Casa Raicéu				hotel				
+way	606414430	43.3085572	-5.0558939	Museo de Covadonga				museum				
+way	760959706	43.3379525	-5.3455886	Casa El Trébano				hotel		33539	El Trebano	
+way	760961260	43.3004740	-5.3630859	La Casita de Olivia				hotel		33537	Lugar La Villa	
+way	760961478	43.3795835	-5.3504783	Albergue de Pintueles				hotel				
+way	760962105	43.3504944	-5.3088396	Casa Escuela de Torín				hotel				
+way	760966235	43.3910057	-5.3178320	Sele				hotel				
+way	760966408	43.3909415	-5.3181539	El Raitán de Borines				hotel				
+way	760967625	43.3488777	-5.3438796	Hotel La Reboria				hotel				
+way	940807719	43.3080125	-5.0530359	Parque del Príncipe				park				
+way	1117763256	43.1526037	-5.4087789	Los Arrudos - Redes Aventura				hotel	150	33995	Camino de los Arrudos. Caleao	
+way	1318842401	43.3585109	-5.3081359	Hotel Palacete Real				hotel				
+relation	36			La Barganiza	8		ES-AS					
+node	9610486091	43.4078827	-5.4800544	El Toral Ecofarm				hotel				
+way	602691199	43.4405671	-5.7596745	Villa Birdie Asturias				hotel	5	33192	Aldea Barganiza	
+relation	37			La Bouga	8		ES-AS					
+node	3827071098	43.5766016	-6.2599869	Vallina				beach				
+way	229915259	43.5698680	-6.2920109	Playa La Barquera				beach				
+way	334459474	43.5746853	-6.2227971	Camping San Pedro				hotel				
+way	533487219	43.3826550	-6.3303139	Turbera de La Molina				nature_reserve				
+way	534490835	43.5694484	-6.2946447	Playa La Caladoria				beach				
+way	887379060	43.5771543	-6.2680654	Playa Gancedo				beach				
+way	1562774782	43.5725258	-6.2414172	La Ardilla				hotel				
+way	1562774783	43.5722466	-6.2416033	La Ardilla				hotel				
+relation	38			La Foz de Morcín	8		ES-AS					
+node	3006682148	43.2659825	-5.8692944	Casa Rural Sarka				hotel	3			
+node	13306875207	43.2591337	-5.8697663	Casas Rurales La Xiuca				hotel				
+node	13942534401	43.0420328	-5.7897726	Albergue Cascoxu				hotel				Chanos
+way	238549010	43.0248393	-5.8372390	Hotel Entreríos				hotel				
+way	653666185	43.0271027	-5.9197551	La Rectoral				hotel		33628		
+way	745696388	43.0273902	-5.9193203	El Páxaru				hotel		33628		
+relation	39			La Pola	8		ES-AS					
+node	1206740393	42.9779485	-5.7757069	Hotel Telesilla				hotel				
+node	2429270245	43.1612244	-5.8295363	Patrick's				nightclub				
+node	2429274855	43.1636984	-5.8289552	Mejor Precio				market				
+node	2429276869	43.1622631	-5.8276059	Decasa				bakery				
+node	2696196711	43.1587678	-5.8291818	Hotel Ruta de la Plata				hotel				
+node	2697113257	43.1549348	-5.8267654	Hotel Lena				hotel				
+node	3149940549	43.1052659	-5.8190967	Hospedaje Senda del Huerna				hotel				
+node	3149957149	43.1583429	-5.8305134	Albergue de Peregrinos San Martín				hotel				
+node	3433746648	43.1706651	-5.8339282	Doña Gaudiosa				hotel				
+node	4091298742	43.0873180	-6.1420351	Albergue de Saliencia				hotel				
+node	6555726976	43.1607789	-5.8274887	Panadería Los Chatos				bakery		33630	Vicente Regueral	
+node	6555768648	43.1565751	-5.8283906	Panadería Llera				bakery				
+node	13945071601	43.1057610	-5.8194097	Alojamiento Casa del Abad				hotel				
+relation	1462651	42.9744649	-5.7804162	Estación Invernal y de Montaña Valgrande-Pajares				ski_resort				
+way	219150698	43.1273215	-5.8143517	Santa Cristina de Lena				museum				
+way	251212673	43.1573117	-5.8283714	Casa Natal de Vital Aza				museum				
+way	251212696	43.1602319	-5.8291549	Teatro Vital Aza				theatre				
+relation	40			La Pola Llaviana / Pola de Laviana	8		ES-AS					
+node	3785337896	43.2541446	-5.5395261	La Casa del Monte				hotel				
+node	8874800175	43.2345629	-5.5554915	La Casona De Entralgo				hotel				
+node	9025071494	43.2446125	-5.5616350	La Hogaza				bakery				
+node	11071059128	43.4366124	-5.5073664	Albergue de Peregrinos Monasterio de Valdedios				hotel				
+way	248794212	43.1611592	-5.3135079	Casa Rural Los Riegos				hotel	24	33996	Carretera Soto - Belerda	
+way	434896086	43.2361485	-5.5649706	Hotel Canzana				hotel				
+way	480725193	43.2460669	-5.5615871	Plaza de La Reciella				park				
+way	687852991	43.2403994	-5.5582924	Parque de Solavega				park				
+way	687983322	43.2458851	-5.5643351	Parque de los Príncipes				park				
+way	1204646867	43.2367746	-5.5606241	Playa de La Coaña				beach				
+way	1459237646	43.2547847	-5.5686802	Zona verde Autocaravanas				park				
+relation	41			La Pola Siero	8		ES-AS					
+node	3445691211	43.3926224	-5.6612101	Tahona El Castañeu				bakery				
+node	4207948648	43.3863466	-5.6592674	Parque periurbano				park				
+node	4209730367	43.3899409	-5.6598454	El Trigal				bakery				
+node	6813338385	43.4058770	-5.6471020	Museo de los Títeres				museum				
+way	67218983	43.3916251	-5.6507579	Mercado Nacional de Ganado de Siero				market				
+way	198243695	43.3921504	-5.6545664	Escuela de Música de Pola de Siero				theatre				
+way	198244772	43.3921740	-5.6538720	Auditorio de Pola de Siero				theatre				
+way	252122550	43.3884333	-5.6803750	Albergue de La Carrera				hotel				
+way	259785244	43.3450301	-5.6308619	Ricopan				bakery				
+way	421596163	43.3932464	-5.6662263	Albergue de Peregrinos Casona de San Miguel				hotel				
+way	427888087	43.4121096	-5.6994629	La Casa de Orviz				hotel				
+way	451869781	43.3937923	-5.6626813	Plaza del Antroxu				park				
+way	487014141	43.3923085	-5.6597406	Alfonso X El Sabio				park				
+way	602564276	43.3919518	-5.6194539	Hotel La Curva				hotel				
+way	803281061	43.3744867	-5.6452047	Área recreativa de La Fontica				park				
+relation	1317671	43.3903550	-5.6642338	Parque de Poniente				park				
+way	1086751816	43.3660275	-5.6387979	Área Recreativa de Castiello				park				
+way	1228845220	43.3942542	-5.6587658	Parque La Rienda				park				
+relation	42			La Vega	8		ES-AS					
+node	3007183960	43.2352572	-5.8703427	Casa Rural HorreoNuevo				hotel				
+node	13346811304	43.2303530	-5.8832954	Casona Angliru				hotel				
+node	13346811332	43.2297633	-5.8816968	Casona Sariego				hotel				
+way	477508092	43.2373159	-5.8877984	L'Aldea Soñada del Angliru				hotel				
+relation	43			Llanes	8		ES-AS					
+node	410699630	43.4201408	-4.7480979	Faro de Llanes				museum				
+node	481013826	43.4214532	-4.7571103	Don Paco				hotel				
+node	489290753	43.4196721	-4.7524141	Las Rocas				hotel				
+node	504154758	43.4255544	-4.7851170	Villa Miramar				hotel				
+node	512085111	43.4221162	-4.7801783	Cuartamenteru				hotel				
+node	512317460	43.4001487	-4.7508339	Picu Castiellu				hotel				
+node	514439229	43.3994020	-4.7736605	Arpa de Hierba				hotel				
+node	516581036	43.4066768	-4.7214491	El Balcón de la Cuesta				hotel				
+node	516614577	43.4076427	-4.6877151	Bufones de Arenillas				museum				
+node	521374507	43.4132330	-4.8013579	Muséu Etnográficu del Oriente d'Asturias				museum				
+node	521603857	43.4269126	-4.8075671	Gavitu				hotel				
+node	522808648	43.4259420	-4.8115435	Morán Playa				hotel				
+node	548167159	43.4241776	-4.7597712	Albergue de la Juventudes				hotel				
+node	921329906	43.4264362	-4.8083157	Las Palmeras				hotel				
+node	921348352	43.4293397	-4.8085153	Pasteleria Confiteria Ana				bakery				
+node	1278253395	43.4188089	-4.7553783	La Galería				nightclub				
+node	1309108407	43.4202631	-4.7552529	La Estrella de Castilla				bakery				
+node	1312746862	43.4198200	-4.7548830	Gallifa&Co				bakery				
+node	1480069201	43.3564565	-5.0331830	Casa Rural La Heredad de la Cueste				hotel				
+node	1696496622	43.4282691	-4.8056275	Hotel La Encina				hotel				
+node	1704239605	43.4174728	-4.8222539	HOTEL ARREDONDO				hotel				
+node	1756313381	43.4326672	-4.8102914	El Tabanu				hotel				
+node	1784531148	43.4206380	-4.7541127	La Posada del rey				hotel				
+node	2063069619	43.4215254	-4.7601390	Albergue la Estacion Llanes				hotel				
+node	2503766061	43.4092878	-4.7975285	Apartamentos Rurales "Los Picos"				hotel				
+node	2688084990	43.4251813	-4.8121478	Casona Celorio				hotel				
+node	3625162027	43.4107256	-4.8029235	La Pena de Arriba				hotel		33509		
+node	4541062082	43.4207188	-4.7579067	Graneles				wine_shop				
+node	4541064502	43.4213063	-4.7561625	Panadería Lofer				bakery				
+node	4543009448	43.4196012	-4.7556808	Los Molinos				hotel				
+node	4912202513	43.4002465	-4.7366155	Hotel El Indiana				hotel		33596	Barrio La Concha	
+node	5020167585	43.4179025	-4.7536834	Revuelta Helados				ice_cream				
+node	5029421124	43.4204155	-4.7498390	Miraolas				hotel	18		San Antón	
+node	5590106232	43.4189058	-4.7527208	Hotel Puerto de Llanes				hotel	10	33500	Calle Gutiérrez de la Gándara	
+node	5663429968	43.3997765	-4.7357185	Hostal Europa				hotel				
+node	6421462224	43.3985016	-4.6866669	Hotel La Torre				hotel				
+node	6865835298	43.4218290	-4.7514072	Apartamentos Las Nieves Playa				hotel				
+node	7753918316	43.3931095	-5.0169121	Casa Rural la Jae				hotel				
+node	7835039944	43.4199332	-4.7540462	Regma				ice_cream				
+node	7897108186	43.4197072	-4.7546504	Confiteria Vega				bakery				
+node	7903452717	43.3422218	-5.0148070	Hotel Corru San Pumés				hotel				
+node	7935371666	43.3561849	-5.0127142	Hotel Cerro La Nina				hotel				
+node	8903866017	43.3967244	-4.6850072	El rincón de Yaxu				hotel				
+node	8917621976	43.4028030	-4.7461898	Hotel Rural La Lluriga				hotel				
+node	8917621993	43.3393423	-5.0155720	Hotel Villa de Mestas				hotel				
+node	8917622015	43.3425400	-5.0406095	Hotel Intrigado I & II				hotel				
+node	8917622016	43.3435345	-5.0165135	Hotel La Ruta de Cabrales				hotel				
+node	9397725293	43.4213660	-4.7856045	Casas Rurales Playas de Llanes				hotel				
+node	9421274025	43.4223510	-4.7589798	Delicias de llanes				bakery		33500	avenida de México	
+node	9573730724	43.4225106	-4.7577635	Pastelería bombonería artesanal				bakery				
+node	9964472111	43.4331739	-4.8128276	Borizu Playa				hotel				
+node	9964749464	43.4347223	-4.8271380	Hotel de la Playa				hotel				
+node	9964770323	43.4297185	-4.8150786	La Ardina				hotel				
+node	9975492512	43.4276101	-4.8102549	The Old Seaman				hotel				
+node	10844032306	43.3960916	-4.6374493	Albergue de Peregrinos - Aves de Paso				hotel	106	33598	Lugar Pendueles	
+node	12165568923	43.4224593	-4.7535405	Helados Revuelta				ice_cream				
+node	12172501206	43.4245518	-4.7851943	Llanes International Hostel				hotel				
+node	13860537212	43.3950298	-4.7722065	Serendipia				hotel		33509	Cuesta del caballo	
+node	13878020001	43.4200858	-4.7539922	Puerto Rico				hotel				
+node	14082412316	43.4082064	-4.7794132	La Quintana del Cuera				hotel				
+node	14112842903	43.4136416	-4.8034118	Hotel Porrúa				hotel				
+node	14114097497	43.4121724	-4.7299297	Hotel La Quinta				hotel				
+way	40521385	43.4209854	-4.7637533	Estadio Municipal de San José				stadium				
+way	40804627	43.4131468	-4.7518751	El Rinconin				park				
+way	42202282	43.4168539	-4.7434720	Playa de Toró				beach				
+way	111707349	43.4104150	-4.7543727	Alonso				hotel				
+way	111796871	43.4157183	-4.7529034	La Hacienda de Don Juan				hotel				
+way	112286209	43.4072069	-4.7590620	La Palma de Llanes				hotel				
+way	112286218	43.4121137	-4.7545381	Villa de Llanes				hotel				
+way	112286220	43.4079522	-4.7592150	Finca La Mansion				hotel				
+way	112287085	43.4221680	-4.7561118	Montemar				hotel				
+way	113155896	43.4248436	-4.7584243	Pensión Los Pinos				hotel	28		Avenida de las Gaviotas	
+way	113505935	43.4217587	-4.7597618	La Paz				hotel				
+way	113662957	43.4217347	-4.7568443	La Casona del Peregrino				hotel				
+way	113818781	43.4212836	-4.7550758	Torreón de Llanes				museum				
+way	113837417	43.4202940	-4.7498930	Mira Olas				hotel	14	33500	Paseo de San Antón	
+way	114123040	43.4189076	-4.7527117	Cantabrico				hotel				
+way	114377890	43.4188836	-4.7538843	Gran Paraiso				hotel				
+way	114378879	43.4190861	-4.7544545	EBS Bar Musical				nightclub	1	33500	Ignacio Noriega	
+way	114396501	43.4190538	-4.7551869	La Kamba				nightclub				
+way	115204475	43.4056168	-4.7588430	Hotel La Arquera				hotel				
+way	115205728	43.4219306	-4.7517062	La Moria				hotel	9		Calle la Moria	
+way	115205741	43.4222441	-4.7523342	Sablon's				hotel				
+way	115511890	43.4217175	-4.7532273	Casa del Cercáu				museum				
+way	115607731	43.4206504	-4.7551154	Pension Iberia				hotel				
+way	115744451	43.4195737	-4.7555903	Los Molinos				hotel				
+way	115744475	43.4197452	-4.7548748	Pensión La Guía				hotel				
+way	115995583	43.4206971	-4.7541225	Posada del Rey				hotel				
+way	116703331	43.4148256	-4.7592723	El Canton				hotel				
+way	116703342	43.4148304	-4.7593309	El Canton				hotel				
+way	116703344	43.4145683	-4.7596194	El Canton				hotel				
+way	116703355	43.4146938	-4.7593941	El Canton				hotel				
+way	116703365	43.4148179	-4.7593758	El Canton				hotel				
+way	116703371	43.4148103	-4.7592155	El Canton				hotel				
+way	116954126	43.4042630	-4.7622922	Prau Riu				hotel				
+way	116954128	43.4042943	-4.7627069	Prau Riu				hotel				
+way	116954133	43.4042740	-4.7616833	Prau Riu				hotel				
+way	116954134	43.4042451	-4.7631581	Prau Riu				hotel				
+way	116954136	43.4042534	-4.7619884	Prau Riu				hotel				
+way	116954137	43.4042490	-4.7613762	Prau Riu				hotel				
+way	118035289	43.4195493	-4.7540807	Helados Revuelta				ice_cream				
+way	163995479	43.4365304	-4.8230716	Playa Sorraos				beach				
+relation	1554770	43.4218080	-4.7579884	Parque Posada Herrera				park				
+way	165616898	43.4244410	-4.7840353	El Camin				hotel	As379	33509	Carretera de Ribadesella a Llanes	
+way	165616899	43.4219606	-4.7819101	El Requexu				hotel				
+way	165633660	43.4293169	-4.7833771	La Farola del Mar				hotel				
+way	165633664	43.4289090	-4.7835330	Rocamar				hotel				
+way	165633667	43.4265161	-4.7828416	Albergue de Poo				hotel				
+way	165633673	43.4265795	-4.7825600	Albergue				hotel				
+way	169010695	43.4184639	-4.7459267	Entre Playas				hotel				
+way	169011562	43.3976385	-4.7006887	Río Purón				hotel				
+way	234581928	43.4333330	-4.8141378	Camping María Elena				hotel				
+way	234581931	43.4350583	-4.8231775	Los Sorraos				hotel				
+way	234581934	43.4356462	-4.8193293	Playa de Troenzo				hotel			Carretera Celoriu-Barru	
+way	234582077	43.4250327	-4.7884918	Las Conchas				hotel				
+way	299488886	43.4143888	-4.7316029	Hotel el Migal				hotel				
+way	308936442	43.4070658	-4.7148286	La Boriza				hotel				
+way	351506654	43.4068452	-4.7141153	Hotel Rural Andrín				hotel		33500		
+way	363467722	43.4310413	-4.7921734	Playa de San Martín				beach				
+way	520613181	43.3980548	-4.7704113	La Quinta Escencia				hotel				
+way	520613183	43.3980964	-4.7706386	La Quinta Escencia				hotel				
+way	679345529	43.4354037	-4.8249356	Hotel Kaype				hotel				
+way	679345530	43.4350834	-4.8249156	Hotel Quintamar				hotel				
+way	679345538	43.4346047	-4.8248464	Hotel Miracielos				hotel				
+way	787562109	43.3424522	-5.0150906	Casa Lavin				hotel				
+way	787565993	43.3434992	-5.0140095	Alojamiento rural el Bellucu				hotel				
+way	787565995	43.3436009	-5.0139818	Casa rural Canaima				hotel				
+way	824113929	43.4260022	-4.7649466	Playa La Nao				beach				
+way	830467379	43.3942467	-5.0186183	Casa Rural la Taberna				hotel				
+way	1132256252	43.3402832	-5.0191805	Albergue Palacio de la Teyería				hotel				
+way	1423976878	43.4289908	-4.8093448	Hotel A Mares				hotel				
+relation	44			Llangréu / Langreo	8		ES-AS					
+node	2419387404	43.3062923	-5.6863117	Hotel Palacio de Las Nieves				hotel				
+node	4149792867	43.2925830	-5.6780260	El chuscu y la masera				bakery				
+node	4598690038	43.2943925	-5.6825806	Betty				bakery				
+node	4801066015	43.3271776	-5.7195721	Confitería Princesa				bakery				
+node	5651896936	43.3099361	-5.6911905	Vinoteca Tienda Bar L'antigua				wine_shop	1	33930	Calle Baldomero Alonso	
+node	7819758085	43.2095347	-5.3510311	La Seronda				hotel				
+node	9955764764	43.3340860	-5.6442562	La Solariega				hotel				
+node	12565760344	43.3096357	-5.6912791	Panrís				bakery	8	33930	Calle Alférez Arguelles	
+node	12565865658	43.3112011	-5.6911863	El Chuscu y La Masera				bakery	16	33930	Calle Alfonso Argüelles	
+way	177257357	43.2874669	-5.6687345	Casa de Los Alberti				museum				
+way	177257358	43.2885720	-5.6679664	Iglesia de San Esteban				museum				
+way	204100668	43.2886247	-5.6531105	Museo de la Minería y de la Industria de Asturias				museum		33940	Trabanquin	
+way	249082113	43.3077754	-5.6926029	Teatro José León Delestal				theatre		33930	Calle Inmobiliaria Setsa	
+way	249106127	43.3107048	-5.6935651	Hotel San Pedro				hotel	81	33930	Calle Melquiades Álvarez	
+way	253251810	43.3029025	-5.6900873	Hotel Vaqueros				hotel	7	33930	Calle Dolores Ibárruri "La Pasionaria"	
+way	255096447	43.3090601	-5.6878586	Museo de la Siderurgia				museum		33930	Calle Hornos Altos	
+way	264614014	43.2620120	-5.6733911	Ecomuseo Minero Valle de Samuño - Pozo San Luis				museum				
+way	272769676	43.1071124	-5.5183799	Hotel Rural El Fundil				hotel	16		Carretera General	
+way	275333541	43.2771174	-5.6761512	Ecomuseo Minero Valle de Samuño - El Cadaviu				museum				
+way	297284595	43.2858073	-5.6699256	Parque Maximino G. Felgueroso				park				
+way	297351967	43.2877491	-5.6688640	Parque Rosario Felgueroso				park				
+way	297549176	43.2877843	-5.6702171	parque manuel nevado				park				
+way	297917857	43.2849510	-5.6697398	salon de actos y capilla				theatre				
+way	298002191	43.2822386	-5.6697182	Parque de El Nadal				park				
+way	403193023	43.2948550	-5.6843968	Plaza de Abastos				market				
+relation	6239357	43.3017689	-5.7089754	El Parque				park				
+relation	2375237	43.2872885	-5.6480047	Estadio Nuevo Nalón				stadium				
+relation	6012268	43.3079875	-5.6908924	Parque Dolores Fernández Duro				park				
+relation	6335469	43.2612990	-5.6743629	Plaza de Carlos López Fernández				park				
+relation	6345331	43.3175302	-5.6810763	Parque de Penjamo				park				
+relation	6345329	43.3173673	-5.6797994	Área recreativa La Reguera				park				
+relation	6207235	43.3020039	-5.6897680	Estadio Nuevo Ganzábal				stadium	21	33930	Calle Jovellanos	
+way	490561826	43.3295224	-5.7261123	Palacio de Camposagrado				museum				
+way	557461841	43.2950507	-5.6811964	Parque Dorado				park				
+relation	7349868	43.2877604	-5.6460929	Parque Inglés				park				
+relation	3963486	43.2897845	-5.6692959	Parque El Pompián				park				
+relation	7204651	43.2911864	-5.6730861	Paseo Mitologico				park				
+relation	7804860	43.2935848	-5.6820890	Centro audiovisual Cine Felgueroso				cinema				
+way	583811385	43.1048259	-5.5096972	Hotel Restaurante El Parador de Felechosa				hotel		33688		
+relation	8420619	43.3102662	-5.6963844	Parque Pinín				park				
+relation	19757454	43.3057565	-5.6904212	AZZ Asturias LangreHotel & SPA				hotel	6	33930	Calle Manuel Suárez García	
+relation	45			Los Campos	8		ES-AS					
+way	329730753	43.5359287	-5.8962321	Teatru El Llar				theatre				
+relation	4617779	43.5356500	-5.8969552	Parque Europa				park				
+relation	46			Luanco / Lluanco	8		ES-AS					
+node	2429132913	43.6130172	-5.7930886	El Horno de Luanco				bakery				
+node	2429293327	43.6164379	-5.7900182	Helio Hermanos				ice_cream			Calle Ramón Pérez de Ayala	
+node	2715912257	43.6161720	-5.7912419	Pastelería Manzano				bakery				
+node	2716300236	43.6163265	-5.7909111	El Horno de Luanco				bakery				
+node	4365122814	43.6160230	-5.7902871	Apartamentos turísticos Baragaña				hotel				
+node	4365123742	43.6159045	-5.7903719	La Plaza				hotel				
+node	5664294259	43.6154292	-5.7911173	Hotel Playa de Luanco				hotel				
+node	6762905125	43.6164970	-5.7900605	Yoguríssimo				ice_cream				
+node	7729099417	43.6162380	-5.7899197	Regma				ice_cream				
+node	11503491436	43.6162990	-5.7912338	Helio Hermanos				ice_cream				
+node	11503491437	43.6142124	-5.7931751	Helio Hermanos				ice_cream				
+node	11634071100	43.6155704	-5.7943375	Plaza Municipal de Abastos				market		33440	Calle Avilés	
+node	11641365583	43.6150066	-5.7964252	La Tahona de Luanco				bakery				
+node	11730985172	43.6149320	-5.7923328	Las Delicias				bakery				
+node	13061771212	43.6158301	-5.7922647	Panadería Avendaño				bakery				
+way	79505471	43.6265707	-5.8107441	Camping El Molino				hotel				
+relation	2401135	43.6136669	-5.7917208	Playa de La Ribera				beach				
+way	195413784	43.6136108	-5.7932711	Museo Marítimo de Asturias				museum	6	33440	Calle Gijón	
+way	250814146	43.6556252	-5.8485223	Museo de Interpretación Medio Marino de Peñas				museum				
+way	299553892	43.6156187	-5.7914400	Torre del Reloj				museum				
+relation	3990135	43.6159787	-5.7937333	Parque Zapardel				park				
+relation	3990305	43.6169230	-5.7944772	Plazas de los Capitanes de la Marina Mercante				park				
+way	438863539	43.6132699	-5.7932561	La Estación de Luanco				hotel				
+way	502715270	43.6058813	-5.8233854	Albergue de la Naturaleza Cabo Peñas				hotel				
+way	593745956	43.6100333	-5.8365979	La Llosa de Fombona				hotel				
+way	593745958	43.6099781	-5.8377627	Casa El Gaitero				hotel				
+way	674306610	43.6122059	-5.7938406	Parque Cristino García				park				
+way	1060664853	43.6096563	-5.7893382	Hotel Los Laureles				hotel				
+way	1106005817	43.6183295	-5.7877015	Playa de Luanco				beach				
+way	1107387642	43.6142637	-5.7913660	Playa de la Ribera				beach				
+way	1119539056	43.6178113	-5.7891446	Hostel Once Nudos				hotel				
+way	1228509530	43.6114511	-5.7858068	Placa los Boletos				beach				
+relation	47			Luarca / Ḷḷuarca	8		ES-AS					
+node	826835262	43.3361980	-6.5253639	Albergue Casa Herminia				hotel	4	33878		Campieḷḷu
+node	1973282432	43.5115921	-6.2361360	Apartamentos alquiler teixidiello				hotel				
+node	2707512856	43.5565551	-6.4638185	La Casa de las Camelias				hotel		33789	Carretera del Faro	
+node	2855703219	43.3359686	-6.5535879	Albergue Santa María de Borres				hotel		33878		
+node	3029777618	43.5436508	-6.5344376	Aldín				bakery				
+node	3029777624	43.5435532	-6.5354347	Museo de Severo Ochoa				museum				
+node	3029827456	43.5429058	-6.5342532	Albergue de Peregrinos Villa de Luarca				hotel				
+node	3029894977	43.5427935	-6.5344265	Villa de Luarca				hotel				
+node	3566893812	43.5437028	-6.5346267	Hostal Oria				hotel				
+node	3566893813	43.5436351	-6.5346999	Oviedo				hotel	3		Calle del Crucero	
+node	3566946417	43.5435321	-6.5353479	La Colmena				hotel	2		Calle Uria	
+node	3726944725	43.3365467	-6.5251110	Albergue Casa Ricardo				hotel		33878		
+node	3777327897	43.5595500	-6.2295434	HR				hotel				
+node	3777327898	43.5597216	-6.2296413	Hostal Paulino				hotel				
+node	3782579674	43.5639764	-6.2435686	Cabo Vidio				hotel				
+node	3793526936	43.5429009	-6.5373302	El Gurugú				hotel				
+node	5227030222	43.5288036	-6.5237238	Albergue de peregrinos de Almuña				hotel				
+node	5787904643	43.3366607	-6.5260668	Albergue Casa Herminia				hotel	4	33878	Campiello	
+node	5814545296	43.5339767	-6.5259352	Hotel Zabala				hotel				
+node	5983061908	43.5450430	-6.5346961	La Fragata				wine_shop				
+node	9806200623	43.5449254	-6.5331382	Báltico				hotel				
+node	9826425748	43.5463122	-6.4663763	Albergue Playa de Cueva				hotel				
+node	10024311084	43.5366622	-6.5974852	La Casona				hotel				
+node	11062774616	43.5465492	-6.5170246	Finca Portizuelo				hotel	1	33787	Camín Portizuelo	
+node	11966331469	43.3336905	-6.5402413	Casa Pascual n°8				hotel				
+node	13164840554	43.5399439	-6.5944636	Casa Consuelo				hotel				
+node	13294160201	43.5448411	-6.5341277	El Asturiano				ice_cream				
+node	13461412518	43.5409635	-6.5388457	Museo Del Calamar Gigante				museum				
+node	13568975528	43.5448668	-6.5338890	Hotel Puerto De Luarca				hotel				
+way	39351399	43.5512514	-6.5531185	Camping Playa de Taurán				hotel				
+way	93378514	43.5496557	-6.5324149	Faro de Luarca				museum				
+way	95531723	43.5509318	-6.4692699	Playa de Cueva				beach				
+relation	1357950	43.5438463	-6.5356178	Plaza de Alfonso X el Sabio				park				
+way	195957011	43.5632966	-6.2313903	Albergue de Peregrinos				hotel				
+way	236596251	43.5496204	-6.4947282	Playa de la Polea				beach				
+way	297445082	43.5395099	-6.5089592	El Pradón				park				
+way	299039528	43.5492042	-6.5238825	Los Cantiles				hotel				
+way	299046416	43.5402824	-6.5240026	Villa Excelsior				museum				
+way	299046417	43.5423074	-6.5280315	Villa La Argentina				hotel		33700		
+way	308127241	43.5395032	-6.5041278	Casa La Fonte				hotel				
+way	309752290	43.5370301	-6.5095306	Asociación Cultural "El Horreo"				theatre				
+way	310821835	43.5393116	-6.5053190	Casa Rita				hotel				
+way	316896381	43.5540807	-6.4627994	Pastelería Cabo Busto				bakery				
+way	358570422	43.5435547	-6.5357309	Rico				hotel	6		Plaza Alfonso X El Sabio	
+way	374356342	43.5595383	-6.2295241	Hotel Rural Casa Vieja del Sastre				hotel		33156	Camino de Santiago	
+way	380632696	43.5628686	-6.2324986	Hotel Valle de las Luiñas				hotel		33150	Carretera Llovio - Canero	
+way	611928066	43.5449092	-6.5275003	Plaza de la Playa de Castiel				park				
+way	611928076	43.5450408	-6.5257905	Plaza de la Playa de Chao				park				
+way	656207504	43.5911789	-6.2429633	Playa Peñadoiro				beach				
+way	852198441	43.5685227	-6.4635813	Playa Serrón				beach				
+way	993447734	43.5462832	-6.4662622	Hotel Canero				hotel		33787	Carretera Irún - Santiago	
+way	1156157227	43.5460633	-6.6006135	Camping Playa de Otur				hotel				
+way	1272205200	43.4840821	-6.8155908	Parque de Llebredo				park				
+way	1272205201	43.4843159	-6.8197205	Parque de Lebredo (El Franco)				park				
+way	1491857923	43.5446067	-6.5416531	Museo Rural Etnográfico				museum				
+relation	48			Lugo de Llanera	8		ES-AS					
+node	4626855969	43.4272435	-5.5075166	ParaiSurural				museum				
+node	11071058823	43.4105685	-5.5579929	Albergue Municipal de Peregrinos de Sariego				hotel				
+node	14006013401	43.4421066	-5.8190394	Panadería Lugo de Llanera				bakery		33690	Calle Naranjo de Bulnes	
+way	126907933	43.4407147	-5.8176626	Parque Ovidio Libardón				park				
+way	128965508	43.4443539	-5.8172477	Parque 28J				park			Calle 28 de Junio	
+way	324236791	43.4368851	-5.8047843	Motel Cancún				hotel				
+way	361041534	43.4569644	-5.8048084	Albergue Municipal de Robledo				hotel				
+relation	49			Lugones / Llugones	8		ES-AS					
+node	5101484033	43.4018334	-5.8090381	La Molienda				bakery			Calle Leopoldo Lugones	
+node	5795441453	43.4052560	-5.8150828	Museo de La Romería				museum				
+way	20495012	43.4038020	-5.8099805	La Manzana Central				park				
+relation	4456681	43.4094053	-5.8229378	Parque de La Cebera				park				
+way	324251677	43.4169646	-5.8112091	Hotel Silvota				hotel				
+way	481223768	43.3990702	-5.8077138	Parque de Rafael Alberti				park				
+way	591681303	43.4059398	-5.7899135	Hotel restaurante B&B Oviedo				hotel				
+relation	50			Martimporra	8		ES-AS					
+node	2317042290	43.3380704	-5.5866252	Casa de Les Radios				museum				
+node	2415439974	43.4304986	-5.3109062	Centro de Interpretación del Gaiteru Lliberdón				museum				
+node	11254506870	43.5196248	-5.2971295	Salty Lobos				hotel				
+node	12388624814	43.3285059	-5.5661816	Hotel Hello Astur				hotel				
+node	13180454628	43.5460311	-5.3984815	Maqueta del pueblo				museum				
+way	194401799	43.5450171	-5.3999532	Hotel Imperial				hotel				
+way	221917480	43.3301834	-5.5673619	Casa palacio y capilla de Martimporra del Marquesado de la Estrada				museum				
+way	222206644	43.3369316	-5.5659605	Torre de San Julián				museum				
+way	319610737	43.5339334	-5.3802148	Playa de Rodiles				beach				
+way	320447445	43.5419670	-5.4070201	Apartamentos Rurales Les Mestes				hotel				
+way	320447454	43.5451575	-5.4018517	Hotel Las Terrazas				hotel				
+way	412983499	43.4285153	-5.3115546	Hotel Palacio de Libardon				hotel				
+way	642587768	43.5446810	-5.3994546	Playa de Tazones				beach				
+way	760965334	43.3721687	-5.2793532	Casa d'Aldea El Cantil				hotel				
+way	1224590175	43.3773705	-5.2761134	Palacio de Cutre				hotel				
+relation	51			Mieres del Camín	8		ES-AS					
+node	1275199595	43.2634415	-5.7797996	Albergue de Peregrinos de La Peña Mieres del Camín				hotel			Antiguas escuelas de La Peña	
+node	1849640495	43.2174954	-5.8181782	Cenera				hotel				
+node	2761386265	43.2491257	-5.7721775	H.Albar				hotel	3	33600	Calle Teodoro Cuesta	
+node	2780068548	43.2548357	-5.7794871	Confitería El Progreso				bakery				
+node	2802057830	43.2502094	-5.7757005	La Lata de Galletas				bakery	31	33600	Cai Manuel Llaneza	
+node	3045383994	43.2509053	-5.7749191	Hostal Pachin				hotel				
+node	3131175091	43.2526929	-5.7778432	Confitería Mariam				bakery	62	33600	Cai Carreño Miranda	
+node	3136056907	43.2480838	-5.7733881	El Paraninfo				bakery	25	33600	Cai La Vega	
+node	6563415184	43.2498809	-5.7750375	Su Pan				bakery	4	33600	Cai Martínez de Vega	
+node	7050404920	43.2292552	-5.8193947	Museo Etnográfico de Gallegos				museum				
+node	7139788055	43.2545422	-5.7766586	La Esquina de Chus				bakery				
+node	12090780150	43.2502219	-5.7758912	Los valencianos				ice_cream				
+node	12090800996	43.2484590	-5.7718442	Llardelguelu				bakery				
+node	12090814937	43.2532990	-5.7725838	La aurora				bakery				
+node	13115903372	43.2517344	-5.7756415	Nueva Carikal				bakery				
+node	13123596031	43.2525033	-5.7749325	Casa Antón				bakery				
+node	13138357871	43.2473051	-5.7720729	Obrador La Lata de Galletas				bakery				
+node	13204646621	43.2505848	-5.7760026	Pantrapa				bakery				
+node	13273853601	43.2532982	-5.7717534	La Ascensión				bakery				
+node	13948164701	43.2441556	-5.7765550	Albergue Residencia Universitaria de Mieres				hotel				
+node	14254411282	43.2518485	-5.7754505	El Horno Masymas				bakery				
+node	14271222731	43.2501896	-5.7754949	Demasamadre				bakery				
+way	131699818	43.2514580	-5.7742663	Plaza de abastos de Mieres				market				
+way	135514523	43.2488016	-5.7730457	Jardines del Ayuntamiento				park				
+way	238620447	43.2488312	-5.7769747	Parque Aníbal Vázquez				park				
+way	238623122	43.2441724	-5.7730372	Plaza El Carmen				park				
+way	261030695	43.2267281	-5.4732715	Torreón de Villamoréi				museum				
+way	265390530	43.2470278	-5.7748558	Plaza La Llibertá				park				
+way	285481681	43.2517558	-5.7780766	Plaza Santa Bárbara				park				
+way	285481685	43.2500718	-5.7742902	Jardines de Juan Vicario Alonso				park				
+way	285482393	43.2500863	-5.7797085	Plaza Carlos Clarín				park				
+way	297543710	43.2559672	-5.7754068	Hotel Mieres del Camino				hotel	74	33600	Calle Numa Guilhou	
+way	309781689	43.2639643	-5.7844019	Hostal Meson La Peña				hotel				
+relation	3959287	43.2565609	-5.7802584	Estadio Hermanos Antuña				stadium				
+relation	3786458	43.2540847	-5.7762449	Parque Degaña				park				
+way	423731347	43.2182749	-5.8184973	El Palacio de Arriba				hotel				
+way	562040817	43.2455942	-5.7724997	Plaza La Paraxuela				park				
+way	562557729	43.2444916	-5.7727515	Casa Duró				museum				
+way	1033590925	43.2537808	-5.7722494	Parque de la Llosa				park				
+way	1118665469	43.2224628	-5.7964333	La Bolera				park				
+way	1305643184	43.2636025	-5.7198301	Área recreativa del Carbayón				park				
+way	1347674228	43.3004984	-5.4817852	Bosque Kabania				hotel				
+way	1547190916	43.2618749	-5.7916322	Parque de Sueros				park				
+way	1547449179	43.2739651	-5.8065191	Parque de Cardeo				park				
+relation	3958526	43.2514635	-5.7764634	Parque Xovellanos				park				
+relation	52			Minas Prehistoricas de Texeo (Edad de Cobre)	8		ES-AS					
+node	4441605629	43.0719816	-6.2017728	Camping Lagos de Somiedo				hotel		33840		
+node	5613686197	43.0692104	-6.1881394	La Pinietsa				hotel				
+node	5613711297	43.0731293	-6.2001800	Hotel Somiedo				hotel				
+node	7810587986	43.0721348	-6.1987909	Valle del lago				hotel				
+way	686671542	43.2247052	-6.2203176	Dusmeiro				park				
+relation	53			Morea / Moreda	8		ES-AS					
+node	5930231702	43.1008445	-6.0434129	Hotel Casa Manolo				hotel		33111		
+node	6251533684	43.1699090	-5.7401254	Panificadora Miravalles				bakery				
+node	6342899437	43.1682777	-5.7372453	L´Artesa				bakery				
+node	7792339564	43.1015520	-6.0432617	Apartamentos Blanca				hotel				
+way	657681922	43.1659791	-5.7373363	Plaza del Barrio del Carmen				park				
+way	657688465	43.1669481	-5.7379922	Auditorio Cine Carmen				theatre				
+way	657694380	43.1687510	-5.7391065	jardines del hogar del pensionista				park				
+way	657694648	43.1687816	-5.7393840	jardines del hogar del pensionista				park				
+way	657698339	43.1692005	-5.7396328	Parque de la Fonte d´Asturies				park				
+way	657706082	43.1719111	-5.7378148	Parque de Morea Riba				park				
+way	662463889	43.1686801	-5.7392368	Parque de la Brujula				park				
+way	663446529	43.1701670	-5.7456267	Parque de Villanueva				park				
+way	692388402	43.1743873	-5.7494395	Parque de les colomines de Caborana				park				
+way	704262759	43.1432688	-5.6966211	Centro Interpretación Via de la Carisa				museum				
+relation	54			Muros	8		ES-AS					
+node	1955639671	43.5513690	-6.3951243	Torre de Villademoros				hotel				
+node	2429074886	43.5495613	-6.1010680	Globales Playa de Las Llanas				hotel	99	33138	Aldea Reborio	
+node	2442563017	43.5580831	-6.0970507	Playa de Cazonera				beach				
+node	3105749152	43.5406374	-6.0981821	Albergue Casa Carmina				hotel				
+node	4847132934	43.5442878	-6.3929303	Albergue de Peregrinos				hotel				
+node	6198817059	43.5596778	-6.1022218	Playa Mexa La Yegua / Playa de Los Chalanos				beach				
+node	9826436852	43.5421842	-6.1045743	Albergue Camino de la Costa				hotel				
+node	9826438394	43.5413931	-6.0951264	Albergue La Naranja Peregrina				hotel				
+way	189295181	43.5521692	-6.3841610	Casa rural La Coronda				hotel				
+way	222353310	43.5418848	-6.1031097	Albergue				hotel				
+way	350354282	43.5516991	-6.3951855	Torre de Villademoros				museum				
+relation	55			Nava	8		ES-AS					
+node	1726935371	43.4696428	-5.2359573	Gallu Juancho				hotel				
+node	2376180575	43.4699566	-5.2356652	Adarme				hotel				
+node	2380353621	43.4697840	-5.2257896	Ablanos de Aymar				hotel				
+node	5666991148	43.3197101	-5.2114195	Apartamentos Rurales La Xana Vieia				hotel				
+node	5667115319	43.2945649	-5.2240983	Complejo Rural de Fontecha				hotel				
+node	5812720638	43.1202528	-5.5683901	Xabú Hostel				hotel				
+node	11291757044	43.3836104	-5.5041600	El Pedrueco				hotel				
+node	12293516102	43.3585439	-5.5098217	Panadería Mon				bakery				
+way	95335965	43.3573341	-5.5049415	Museo de la Sidra				museum		33520	Plaza Príncipe de Asturias	
+way	118945498	43.4693154	-5.2322760	Santiago de Gobiendes				museum				
+way	580779733	43.3594520	-5.5091104	Hotel Prida				hotel				
+way	591439241	43.3445323	-5.5050653	Alojamiento Rural Na'Bolera				hotel				
+way	974945847	43.3574883	-5.5043268	Area recreativa Museo de la Sidra				park				
+way	974945848	43.3696585	-5.4989801	Area Recreativa de Paraes				park				
+relation	56			Navia	8		ES-AS					
+node	2353407439	43.5375502	-6.7242802	Hotel Palacio de Arias				hotel				
+node	3021285101	43.5560886	-6.7393842	Panadería de Ortiguera				bakery		33716		
+node	3614963071	43.5385691	-6.7243826	Arconavia				hotel				
+node	3699710151	43.5442897	-6.6743557	Albergue Piñera				hotel				
+node	4311862392	43.5395273	-6.7234121	Pension Cantábrico				hotel	12	33710	Calle Mariano Luiña	
+node	4918245596	43.5451583	-6.7878793	Hotel Restaurante Mayce				hotel				
+node	4918266247	43.5399499	-6.7518585	Las Camelias				hotel				
+node	5667400108	43.5486259	-6.7187767	Apartamentos Rurales Montemar				hotel				
+node	8832854591	43.5392884	-6.7203422	Albergue San Roque de Navia				hotel	3	33710	Avenida de Manuel Suárez	
+way	165233406	43.5553912	-6.7221887	Playa de Navia				beach				
+way	165235280	43.5565010	-6.7267120	Playa de Foxos				beach				
+way	230883384	43.4817252	-6.7024486	Camping La Cascada				hotel		33718	Carretera de Navia a Villayón	
+way	234629378	43.5390248	-6.7250474	Parque Ramón de Campoamor				park				
+way	235851413	43.5429665	-6.7209256	Parque de los patos				park				
+way	254406091	43.5601741	-6.7317506	Playa de Arnelles				beach				
+way	289088175	43.5392047	-6.7232577	Plaza de Las Armas				park				
+way	289088176	43.5389579	-6.7239283	Plaza de la Constitución				park				
+way	289812236	43.5415516	-6.7224140	Jardines Alfonso Iglesias				park				
+way	291686805	43.5371044	-6.7201198	Doña Isidora				park				
+way	439944257	43.5378570	-6.7249617	Cine Fantasio				cinema	16	33710	Avenida de los Emigrantes	
+way	554998207	43.5406531	-6.7218443	Parque de calero				park				
+way	567188825	43.5584514	-6.7285009	Playa de Foxos				beach				
+relation	7537592	43.5372470	-6.7079609	Hotel Blanco				hotel				
+way	984090333	43.5446248	-6.7846415	Hotel Casa de Castro				hotel				
+way	1079226437	43.5573890	-6.7395781	Parque de Ortiguera				park				
+way	1082418340	43.5531883	-6.7270093	El Doque				beach				
+way	1083002564	43.5476606	-6.7402101	Parque de Mohías				park				
+way	1202625837	43.5404406	-6.7205204	Jardínes del 8 de Marzo				park				
+way	1383492056	43.5431461	-6.7487398	Campo de Santa Ana				park				
+relation	57			Noreña	8		ES-AS					
+node	5404230825	43.3926728	-5.7064777	Carpe Diem				bakery				
+node	5404609435	43.3937310	-5.7057780	Hotel Cabeza				hotel				
+node	5404609436	43.3939206	-5.7062245	Hotel Doña Nieves				hotel				
+node	5405045984	43.3941662	-5.7065586	Rey				bakery				
+node	6907065745	43.3932717	-5.7063908	Hotel La Casona del Conde				hotel	4		Av. Flórez Estrada, 33180 Noreña, Asturias	
+way	200288797	43.4009564	-5.7046399	Hotel Cristina				hotel				
+way	217036294	43.3903917	-5.7056318	Parque de Los Riegos				park				
+relation	2875156	43.3931444	-5.7067364	Jardines del Ayuntamiento				park				
+relation	2875237	43.3952227	-5.7084079	Palacio del Rebollín				museum				
+way	542314813	43.3950955	-5.7077020	Jardines de la Torre				park				
+way	560367771	43.3940659	-5.7093678	Los Arbolinos				park				
+relation	58			Nubleo	8		ES-AS					
+node	13964596501	43.5222357	-5.8700131	Pensíon la Estacion				hotel				
+relation	59			O Chao	8		ES-AS					
+node	1420380274	43.4099374	-7.1424789	Hotel Rey				hotel		33774	Avenida de Galicia	
+node	1420380478	43.4108868	-7.1435232	Panadería San Tirso				bakery		33774	Calle General Aranda	
+way	128551026	43.4101141	-7.1417674	Plaza San Juan				park				
+way	230699194	43.3919993	-6.8297989	El Palacio de Doiras				hotel		33731		
+way	616927901	43.4081941	-7.1435069	Las escuelas				park				
+way	714427675	43.4161086	-7.1449150	Plaza del ferrocarril				park				
+way	729402991	43.4134659	-7.1420161	Camping Amaido				hotel		33774		
+way	733411303	43.4139216	-7.1473000	campo del ferrocarril				park				
+relation	60			Oviedo / Uviéu	8		ES-AS					
+node	444802438	43.3892458	-5.8044199	Cinesa				cinema			C.C. Parque Principado	
+node	493379159	43.3707806	-5.8304928	Cine Yelmo Los Prados				cinema				
+node	493408151	43.3847758	-5.8639100	Sagrado Corazón de Jesús				museum				
+node	704306358	43.3239610	-5.8697810	Hotel Castillo del Bosque la Zoreda				hotel		33170	Castillo del Bosque de La Zoreda	
+node	839099174	43.3556580	-5.8448073	Albergue de Peregrinos de El Salvador de Oviedo				hotel	20	33008	Calle Leopoldo Alas	
+node	985078481	43.3625917	-5.8590307	Hotel Nature Oviedo				hotel				
+node	999144624	43.3215707	-5.9317565	Las Viñas				hotel				
+node	1485609800	43.3629476	-5.8501257	Heladeria				ice_cream			Paseo de Los Álamos	
+node	1749895889	43.3681922	-5.8450948	Hotel Alda Centro Oviedo				hotel	3	33011	Calle Joaquina Bobela	
+node	1775248845	43.3575959	-5.8611166	Eurostars Palacio de Cristal				hotel		33006	Calle Policarpo Herrero	
+node	1811895415	43.3665556	-5.8412082	Aparthotel Campus				hotel	13	33001	Calle Fernando Vela	
+node	1879330217	43.3738646	-5.8350975	Hotel Castro Real				hotel	82	33011	Calle Bermúdez de Castro	
+node	1879330253	43.3747840	-5.8355855	Hotel El Retiro de Cardea				hotel				
+node	2167335910	43.3638394	-5.8429615	Gran Hotel Regente				hotel	31	33003	Calle Jovellanos	
+node	2167339801	43.3622477	-5.8427895	Museo Catedralicio				museum				
+node	2258342540	43.3948028	-5.9525668	Albergue de Peregrinos del Escamplero				hotel		33190	El Escamplero	
+node	2353175121	43.3705128	-5.8438953	Sala Estilo				nightclub			Calle Eugenio Tamayo	
+node	2353320687	43.3456972	-5.9713989	Teatro de Trubia				theatre				
+node	2361454066	43.3641785	-5.8472612	Hotel Santa Clara				hotel	1	33001	Calle de Santa Clara	
+node	2361454148	43.3640264	-5.8472558	Hotel Vetusta				hotel	2	33002	Calle Covadonga	
+node	2405558223	43.3833989	-5.8259619	Hotel IDH Ángel				hotel	70	33011	La Corredoria	
+node	2718996403	43.3636329	-5.8440732	Santumedé				bakery	14	33003	Calle Jovellanos	
+node	2751600806	43.3634143	-5.8452583	Camilo de Blas				bakery	7	33003	Calle Jovellanos	
+node	2941193742	43.3600883	-5.8448480	Green Hostel				hotel	3	33009	Calle Magdalena	
+node	3006494155	43.2823727	-5.9187597	El Caserón de la Piñera				hotel				
+node	3071924509	43.3679464	-5.8709193	Del&cias				bakery				
+node	3084309620	43.3664428	-5.8697771	Panadería La Florida				bakery	5	33012	Calle Bermudo I El Diácono	
+node	3359885486	43.3625545	-5.8628482	El Bollu				bakery				
+node	3425325661	43.3575499	-5.8709240	Confitería Naranjo de Bulnes				bakery				
+node	3470894199	43.3594417	-5.9189028	Panadería Fina				bakery			Ponteo - San Claudio	
+node	3672531028	43.3632882	-5.8451516	Gran Hotel España				hotel	2	33003	Calle Jovellanos	
+node	3714850927	43.3610865	-5.8556986	Pastelería Auseva				bakery				
+node	4362993474	43.3575226	-5.8529464	Hotel Ramiro I				hotel			Calle Leopoldo Calvo Sotelo	
+node	4508088455	43.3633633	-5.8591885	Masa Asturiana				bakery				
+node	4558454475	43.3587184	-5.8551831	Museo de Geología				museum				
+node	4669077927	43.3680957	-5.8680258	Panadería artesana El Calderu				bakery		33012	Plaza del Arzobispo Gabino Díaz Merchán	
+node	4944167405	43.3648780	-5.8457279	Hotel Ciudad de Oviedo				hotel		33001	Calle Gascona / Cai La Gascona	
+node	4946318309	43.3613398	-5.8626920	Confitería Auseva				bakery				
+node	4976739171	43.3644593	-5.8498296	Panadería Covadonga				bakery		47004	Calle Palacio Valdés	
+node	5040024183	43.3628928	-5.8450062	El Ovetense				hotel	6	33003	Calle de San Juan	
+node	5128949025	43.3681224	-5.8540708	Hotel Carreño				hotel	4	33012	Calle Monte Gamonal	
+node	5217881915	43.3712705	-5.8481155	Hotel Alda Estación Oviedo				hotel			Jesús Sáenz de Miera	
+node	5619872083	43.3645830	-5.8482421	AKAW				ice_cream				
+node	5628268293	43.3577464	-5.8482988	Confitería Ovetus				bakery	1	33007	Calle Santa Susana	
+node	5654952787	43.3546402	-5.8442369	Horno San Honorato				bakery				
+node	5654973736	43.3572218	-5.8521212	La Amistad				bakery				
+node	5655915750	43.3564179	-5.8503960	Alojamientos Dohve				hotel				
+node	5655949735	43.3600758	-5.8428919	Nap Hotel Carta Puebla				hotel			Calle Carta Puebla	
+node	6074718098	43.3649825	-5.8545231	Hostal Álvarez				hotel	14	33004	Calle Independencia	
+node	6133639407	43.3701169	-5.8217478	Parque de Óscar González Álvarez				park				
+node	6482195828	43.3689037	-5.8385629	Pastelería Rialto				bakery			Calle Bermúdez de Castro	
+node	6482195829	43.3607879	-5.8466725	Hotel Fruela				hotel	3	33007	Calle Fruela	
+node	6507808885	43.3641005	-5.8481600	B48 Oviedo Ópera				hotel				
+node	6569551931	43.3561097	-5.8515880	Casa Lupe				bakery				
+node	6635257434	43.3542306	-5.8690635	Residencia Juvenil Ramón Menéndez Pidal				hotel	14	33006	Calle Julián Clavería	
+node	6655491524	43.3618077	-5.8485116	Monumento a José Tartiere Lenegre				museum				
+node	7608159742	43.3597487	-5.8612655	Panadería Stadium				bakery				
+node	7878524916	43.3608872	-5.8446904	Diego Verdú				ice_cream	7	33003	Calle Cimadevilla	
+node	7882119176	43.3644993	-5.8720249	La Despensa de Lita				bakery			Calle Juan Antonio Vallejo-Nágera Botas	
+node	7884558681	43.3636176	-5.8525406	Panrís				bakery				
+node	7897427913	43.3632317	-5.8553625	Tiffany and Cake				bakery				
+node	8855283392	43.3616725	-5.8629761	Casadiella & Café				bakery				
+node	8891152634	43.3619973	-5.8486852	Heladería Kiosco Diego Verdú				ice_cream				
+node	9437748627	43.3648298	-5.8453104	Albergue La Peregrina				hotel			Calle Gascona	
+node	10087430970	43.3608699	-5.8435675	Joker Deluxe				nightclub	17	33003	Calle Mon	
+node	10087441788	43.3610793	-5.8453636	Tribeca				nightclub	10	33003	Calle El Peso	
+node	10089903754	43.3609127	-5.8429676	Nunca Jamás				nightclub	14	33003	Calle de San Isidoro	
+node	10089914368	43.3640201	-5.8510405	Confitería Ovetus				bakery	40	33003	Calle Uría / Cai Uría	
+node	10095479343	43.3656796	-5.8540678	Hotel Favila				hotel	37	33003	Calle Uría	
+node	10095621373	43.3633044	-5.8455721	Exe Hotel El Magistral				hotel	3	33003	Calle Jovellanos	
+node	10095627852	43.3651382	-5.8491261	Hotel Clarín				hotel	23	33002	Calle Caveda	
+node	10096295625	43.3623922	-5.8461966	Hotel Soho Boutique Oviedo				hotel	1	33003	Calle Mendizábal	
+node	10096360340	43.3632912	-5.8532001	Repostería Casino				bakery	9	33004	Calle Gil de Jaz	
+node	10106834833	43.3634183	-5.8492881	Diego Verdú Monerris				ice_cream	5	33003	Calle Milicias Nacionales	
+node	10119290912	43.3643015	-5.8489243	Hotel Duerming Longoria Plaza				hotel	13	33002	Calle Covadonga	
+node	10132830163	43.3644676	-5.8490565	Pastelería Asturias				bakery	24	33002	Calle Covadonga	
+node	10133132419	43.3627214	-5.8491258	Suite 1907 Oviedo				hotel	12	33003	Calle Uría	
+node	10143580328	43.3609258	-5.8434529	Metrópolis				nightclub	18	33003	Calle Mon	
+node	10143581105	43.3602797	-5.8458094	El 1 del Fontán				bakery		33009		
+node	10169278550	43.3842813	-5.8228464	Panadería Manín				bakery	27	33011	Calle Daniel Moyano	
+node	10316420481	43.3841925	-5.8147869	Panadería El Calderu				bakery	11	33011	Calle Arroyo Vaqueros	
+node	10588734889	43.3670722	-5.8761668	Ma Petite Pâtisserie				bakery				
+node	10588878670	43.3677001	-5.8730928	La Florida Bakery & Café				bakery				
+node	10595818955	43.3633508	-5.8454166	Escanda				bakery				
+node	10614326981	43.3650796	-5.8656844	Panadería Casero				bakery	78	33013	Calle de la Argañosa	
+node	10614343043	43.3655977	-5.8694177	El Bollu				bakery				
+node	10655843821	43.3585120	-5.8407676	Boutique Mi Pan				bakery	6	33009	Calle San Pedro de Mestallón	
+node	10661167805	43.3613565	-5.8542690	Fermento				bakery	3	33005	Avenida de Galicia	
+node	10671818721	43.3681495	-5.8673014	Panadería Isclo				bakery				
+node	10707871812	43.3639680	-5.8508802	Pensión Romero				hotel	38	33003	Calle Uría / Cai Uría	
+node	10768165581	43.3658627	-5.8527259	Discoteca Olympo				nightclub	19	33001	Calle Campoamor	
+node	10768235532	43.3645009	-5.8491774	Discoteca La Moncloa				nightclub	28	33002	Calle Covadonga	
+node	10797722746	43.3587968	-5.8451208	Confitería Jarama				bakery				
+node	11071757129	43.3572747	-5.8712462	El Obrador de la Trilla				bakery				
+node	11091132485	43.3611881	-5.8674059	Nicopan				bakery				
+node	11098257416	43.3626865	-5.8367053	Panadería Confitería Mon				bakery				
+node	11271511617	43.3702727	-5.8551065	El Calderu				bakery	23	33012	Calle Ricardo Montes	
+node	11271511619	43.3726607	-5.8534593	Guindas				bakery	11	33012	Calle Belarmino Cabal	
+node	11379842339	43.3654113	-5.8457006	Flow Gallery				nightclub		33002	Calle de las Huertas	
+node	11384297002	43.3716989	-5.8365730	Guindas				bakery	2	33011	Calle Puerto de San Isidro	
+node	11396299748	43.3598101	-5.8478277	Hotel Rosal				hotel				
+node	11405092962	43.3602529	-5.8710191	Museo Real Oviedo				museum		33013	Calle Isidro Lángara / Cai Isidro Lángara	
+node	11449670993	43.3629844	-5.8461645	Miga y café				bakery	11	33003	Calle Argüelles	
+node	11453795234	43.3848795	-5.7837822	Hotel Viella Asturias				hotel				
+node	11472666658	43.3686004	-5.8705300	Panadería Masa Madre				bakery	14	33012	Paseo de La Florida	
+node	11489412017	43.3557312	-5.8601326	Panadería El Cristo				bakery				
+node	11497128049	43.3641705	-5.8484527	Fermento				bakery		33002	Calle Covadonga	
+node	11502708657	43.3559169	-5.8418917	Panadería El Calderu				bakery	26	33009	Calle Fernando Alonso Díaz	
+node	11506873026	43.3668516	-5.8516768	Estrella				bakery			Calle Río San Pedro	
+node	11510487542	43.3566257	-5.8622074	Pantaramundi				bakery	20	33006	Calle Álvaro Florez Estrada	
+node	11512412174	43.3663567	-5.8537194	Pensión González				hotel				
+node	11514816722	43.3656150	-5.8460956	Hostal Foncalada				hotel	24	33002	Calle Foncalada	
+node	11527600861	43.3655037	-5.8539308	HiHome Hostel				hotel	33	33003	Calle Uría / Cai Uría	
+node	11527617966	43.3720907	-5.8314368	Hotel Carbayón				hotel				
+node	11532509178	43.3681815	-5.8251510	La Grandalesa				bakery	30	33010	Calle Río Narcea	
+node	11590021656	43.3616204	-5.8453620	Canteo				nightclub	8	33003	Calle Altamirano	
+node	11598140459	43.3700753	-5.8381395	La Panadería de Marga				bakery				
+node	11627968883	43.3851821	-5.8182466	Guindas				bakery				
+node	11670013443	43.3644371	-5.8623922	Panadería 16				bakery				
+node	11677345385	43.3649946	-5.8414842	NUVÓ Hotel Boutique				hotel		33010		
+node	11684925561	43.3519809	-5.8435809	Albergue Nocturno Cano Mata				hotel				
+node	11725368394	43.3642834	-5.8497608	va'decookies				bakery				
+node	11725368396	43.3658637	-5.8506645	Pensión Riesgo				hotel				
+node	11748657506	43.3641692	-5.8604451	Estrella				bakery				
+node	11750708998	43.3625505	-5.8429196	Cámara Santa				museum				
+node	11764344512	43.3654206	-5.8700560	Hotel Fuente La Plata				hotel	9	33013	Calle Favila / Cai Favila	
+node	11765843237	43.3647298	-5.8451546	El Vasco Rooms				hotel				
+node	11822296279	43.3380520	-5.9963251	Parque Recreative Las Cuestas				park				
+node	11844972418	43.3661667	-5.8456511	Cines Embajadores Foncalada				cinema		33001	Calle Alfonso III El Magno	
+node	11874969625	43.3708288	-5.8368819	Xana				bakery				
+node	12061980250	43.3574000	-5.8504066	Auditorio Rooms Boutique				hotel				
+node	12064923039	43.3124018	-5.9880757	Hotel Restaurante La Navaliega				hotel				
+node	12078804079	43.3633398	-5.8454555	Hostal Fidalgo				hotel				
+node	12087772187	43.3629451	-5.8441992	La Hospedería Oviedo				hotel				
+node	12126333468	43.3644413	-5.8603683	El Calderu				bakery	2	33012	Calle Arquitecto Tioda	
+node	12328612224	43.3558130	-5.8605415	Los robles				bakery				
+node	12443522697	43.3606962	-5.8457219	Summum				bakery	16	33009	Calle Jesús	
+node	12497090682	43.3529750	-5.9655652	Parque de José Suárez				park				
+node	12642851891	43.3699057	-5.8492709	Plaza Pan y Pastel				bakery				
+node	12723929777	43.3585170	-5.8456817	Casa Lupe				bakery				
+node	12762354497	43.3557533	-5.8436196	Guindas				bakery				
+node	12903270063	43.3638248	-5.8530554	Pensión Cabezas				hotel				
+node	12986483984	43.3649740	-5.8549563	Pensión Berdasco				hotel				
+node	13041753875	43.3637205	-5.8393809	Hotel Astures				hotel		33010	Calle Campo de los Patos	
+node	13070267540	43.3766930	-5.9263729	Palacete Peñanora				hotel				
+node	13143035877	43.3710815	-5.8387613	Los Caprichos de Yayita				bakery				
+node	13206661447	43.3602805	-5.8456419	El Ciarru sin gluten				bakery				
+node	13235142968	43.3666560	-5.8515259	Rosa & Pastel				bakery				
+node	13296551273	43.3652534	-5.8480872	Tuyo & Mío				nightclub				
+node	13344245082	43.3672616	-5.8450885	Beso de Queso				bakery				
+node	13436318506	43.3640329	-5.8467395	Más que copas				nightclub				
+node	13439496266	43.3703566	-5.8535689	El Horno de masymas				bakery				
+node	13439498855	43.3642646	-5.8471043	El Horno de masymas				bakery				
+node	13545364127	43.3541521	-5.8400637	Gong Galaxy Club				nightclub				
+node	13545364128	43.3541295	-5.8400099	La Selecta				bakery				
+node	13545364130	43.3543950	-5.8403850	El Fornín de Otero				bakery				
+node	13705564297	43.3631702	-5.8497054	Yogurissimo				ice_cream				
+node	13725472251	43.3602309	-5.8443469	La Masera de Vetusta				bakery				
+node	13867549453	43.3640188	-5.8334978	El Horno de masymas				bakery				
+node	13900646460	43.3586283	-5.8404925	El Calderu				bakery				
+node	13948170901	43.2991916	-5.8254114	Albergue de peregrinos Luz				hotel				
+node	14020523886	43.3612643	-5.8446130	Melt Gallery Ice Cream				ice_cream				
+node	14264744841	43.3654411	-5.8656979	5dos5				hotel				
+node	14329402728	43.3633560	-5.8605881	Demasamadre				bakery				
+way	4861944	43.3575318	-5.8436958	Campillín				park				
+way	4991677	43.3579152	-5.8670088	Antigua Plaza de Toros de Buenavista				stadium				
+way	4992653	43.3689990	-5.8477399	Plaza Eduardo Úrculo				park				
+way	4992656	43.3696935	-5.8461483	Parque Manuel Fernández Rodríguez				park				
+way	4992660	43.3673029	-5.8573233	Parque San Pedro de los Arcos				park				
+way	4992661	43.3615984	-5.8587879	Villa Magdalena				park				
+way	4992687	43.3689049	-5.8419958	Parque de Ismael Fuente				park				
+way	10610080	43.3622340	-5.8728857	Parque del Oeste				park				
+way	10896217	43.3726727	-5.8729115	Parque Purificación Tomás				park				
+way	10904904	43.3682098	-5.8362735	Santuyano				park				
+way	11128109	43.3630268	-5.8478094	Teatro Campoamor				theatre		33003	Calle Pelayo	
+way	12087876	43.3513712	-5.8487341	Parque de Invierno				park				
+way	13222433	43.3608210	-5.8702767	Estadio Municipal Carlos Tartiere				stadium		33013	Calle Isidro Lángara / Cai Isidro Lángara	
+way	14347000	43.3590450	-5.8608157	Parque Clarín				park				
+way	15213340	43.3542327	-5.8635941	Plaza Mirador del Aramo				park				
+way	15213342	43.3528924	-5.8598904	Plaza Luis Arrones				park				
+way	15213993	43.3557189	-5.8547988	Plaza de Madrid				park				
+way	16367434	43.3661278	-5.8659144	Plaza Ángel González				park				
+way	23656026	43.3665960	-5.8306647	Plaza Pierre de Coubertin				park				
+way	23670884	43.3671189	-5.8542093	AC Hotel Oviedo Forum				hotel	1	33003	Plaza de los Ferroviarios	
+way	23686768	43.3576159	-5.8457859	Jardines de la Rodriga				park				
+way	23713947	43.3690993	-5.8658244	Plaza Manuel Herrero Zumalacárregui				park				
+way	23948668	43.3571053	-5.8747613	Residencia micampus Oviedo				hotel		33006	Plaza de Occidente	
+way	35576573	43.3836621	-5.8161072	Parque Ciudad de Tampa				park				
+way	35773429	43.3642913	-5.8329326	Parque San Francisco Javier				park				
+way	35817430	43.3868909	-5.8273538	Parque de La Cabornia				park				
+way	57373755	43.3577622	-5.8509961	Auditorio Príncipe Felipe				theatre				
+way	64755289	43.3664356	-5.8610178	Hotel Ayre Alfonso II				hotel	30	33012	Calle Ramiro I	
+way	69260460	43.3601924	-5.8456433	Mercado del Fontán				market		33009	Plaza Diecinueve de Octubre	
+way	83812826	43.3316236	-5.9290849	Castillo de Priorio				museum				
+way	83891259	43.3315673	-5.9239674	Blau Gran Hotel Las Caldas				hotel		33174	Lugar Las Caldas	
+way	114104660	43.3485438	-5.8624887	Plaza Tuero Bertrand				park				
+way	114104664	43.3514276	-5.8594394	Plaza de los Hermanos Cantón				park				
+way	153881532	43.3616806	-5.8437640	Museo de Bellas Artes de Asturias				museum	1	33003	Calle de Santa Ana	
+way	155468858	43.3611394	-5.8493229	Monumento a Clarín				museum				
+relation	9870525	43.3581218	-5.8670456	Parque de la Plaza de Toros				park				
+relation	1225809	43.3603809	-5.8530399	Plaza de España				park				
+relation	1207559	43.3590450	-5.8608157	Parque Clarín				park				
+relation	1225797	43.3636991	-5.8543335	Hotel de la Reconquista				hotel		33004	Calle Gil de Jaz	
+way	195929171	43.3680789	-5.8760895	Polideportivo de La Florida				stadium				
+way	197245868	43.3656378	-5.8749527	Centro Deportivo Florida Arena				stadium				
+way	197481668	43.4287288	-5.8315420	Museo y Circuito Fernando Alonso				museum		33428		Cayés
+way	216444966	43.3460046	-5.9710583	Polideportivo Trubia				stadium				
+way	242234184	43.3607946	-5.8702198	Estadio Municipal Carlos Tartiere				stadium		33013	Calle Isidro Lángara / Cai Isidro Lángara	
+way	243569937	43.3652352	-5.8588193	Centro de Alojamiento de Menores Los Pilares				hotel		33012	Calle Francisco Reiter	
+way	253737383	43.3698684	-5.8756537	Parque del Camino de Santiago				park				
+way	253908670	43.3563920	-5.8407226	Parque Corsino Suárez Miranda				park				
+way	257136831	43.3586495	-5.8712398	Parque Juan Mata				park				
+way	257179282	43.3768963	-5.8196503	Parque Enrique Quirós Montes de Oca				park				
+way	298575986	43.3737998	-5.8502390	Hotel Ibis				hotel	6	33012	Calle Ernesto Winter Blanco	
+way	300940665	43.3622017	-5.8468136	NH Hotel Oviedo Principado				hotel	6	33003	Calle San Francisco	
+way	300940666	43.3625656	-5.8464299	Teatro Filarmónica				theatre	3	33003	Calle Mendizábal	
+way	300953708	43.3627479	-5.8470233	Hotel Campoamor Oviedo				hotel	23	33003	Calle Argüelles	
+way	300967548	43.3540203	-5.8422923	Parque Ave María				park				
+way	323540551	43.3894039	-5.8171133	Parque del Nora				park				
+way	330145278	43.3603774	-5.8491277	Hotel Santa Cruz				hotel	6	33007	Calle Marqués de Santa Cruz	
+way	333079926	43.3618930	-5.8442275	Museo de Bellas Artes de Asturias				museum		33003	Calle Rúa	
+way	337265659	43.3725309	-5.8144554	Hotel Las Lomas				hotel	634	33010	Prolong. Calle Tenderina Baja	
+way	372107538	43.3615037	-5.8618846	Nap Hotel Oviedo				hotel	6	33013	Calle José Ramón Zaragoza	
+way	387570439	43.3166492	-5.8573832	Iglesia de San Martín de Pereda				museum				
+way	400713785	43.3616806	-5.8437640	Museo de Bellas Artes de Asturias				museum		33003		
+way	430258497	43.3639157	-5.8474221	Portada antiguo convento de Santa Clara				museum				
+way	445713114	43.3585966	-5.8385211	Hotel Santo Domingo				hotel				
+way	479178566	43.3606936	-5.8802112	Parque El Casal				park				
+way	479178567	43.3605215	-5.8798834	Parque El Casal				park				
+way	481460672	43.3408063	-5.8807815	Casa de Espiritualidad Esclavas del Sagrado Corazón de Jesús				hotel				
+way	484169525	43.3611320	-5.8466635	Hotel Spa Princesa Munia				hotel	6	33007	Calle Fruela	
+relation	7060158	43.3627264	-5.8425594	Museo Arqueológico de Asturias				museum	5	33003	Calle de San Vicente	
+way	484273586	43.3624551	-5.8559481	Hotel Barceló Oviedo Cervantes				hotel	13	33004	Calle Cervantes	
+way	484983126	43.3506881	-5.8334621	Hotel Palacio de Asturias				hotel				
+way	503459536	43.3658011	-5.8544252	Pension Oviedo				hotel	43	33003	Calle Uría	
+way	503885174	43.3644943	-5.8638582	Hotel Silken Monumental Naranco				hotel	29	33012	Calle de Marcelino Suárez	
+way	508472941	43.3530035	-5.8771861	Moutas Área Gourmet				wine_shop				
+way	511457032	43.3747709	-5.8073494	Los Abedules				hotel				
+way	530103963	43.3737765	-5.8206343	Parque de Emilia García "La Pixarra"				park				
+way	532079421	43.3786740	-5.8673799	Centro de recepción e interpretación del prerrománico asturiano				museum				
+way	532780278	43.3425387	-5.9805876	Parque de Cataluña				park				
+way	551456530	43.3825516	-5.7448365	Hotel Zalle Don Fernando				hotel				
+relation	19510608	43.3842701	-5.8431821	Hotel Casa Camila				hotel				
+way	577674008	43.3565598	-5.8384563	Parque del Oso				park	9	33008	c. San Mateo	
+way	602694454	43.3838844	-5.7582983	Hostal Jarana				hotel				
+way	618497289	43.3793132	-5.9671471	Meandros del Nora				nature_reserve				
+way	662596984	43.3528608	-5.8474676	Instalaciones Deportivas Alberto Suárez Laso				stadium				
+way	684347269	43.3561633	-5.8688252	Parque del Truébano				park				
+way	744763002	43.3614066	-5.8507763	Campo de San Francisco				park		33007		
+way	938171157	43.4001928	-5.7828196	Hotel Maruja				hotel				
+way	951677307	43.3237631	-5.8760884	Parque de 'l Altu'l Caleyu				park				
+relation	11664227	43.3680532	-5.8524956	Exe Oviedo Centro				hotel	1	33001	Calle Pepe Cosme	
+way	1029576053	43.3618455	-5.8720400	Bosque Oviedista Espíritu 2003				park				
+way	1106619036	43.3444478	-5.9718279	Parque del Ferrocarril				park				
+way	1138143178	43.3730833	-5.8448785	Parque Esiderio Rodríguez Fdez.				park				
+way	1169024495	43.3761966	-5.7946459	Parque Rafael Cuartas				park				
+way	1195176114	43.3608465	-5.8403460	Parque del Desarme				park				
+way	1216075355	43.3319716	-5.9250217	Blau Hotel Las Caldas				hotel		33174	Lugar Las Caldas	
+way	1275164561	43.3145939	-6.0182031	Casa de la Veiga Hotel Rural				hotel				
+way	1322582527	43.3785848	-5.7972089	Parque Velino El Rilu				park				
+relation	61			Panes	8		ES-AS					
+node	1813454307	43.4462543	-4.9322278	Hotel Oviu				hotel				
+node	1841557516	43.4462725	-4.9305672	Apartamentos Ovio				hotel				
+node	1841580005	43.4366727	-4.9361771	Hotel San Jorge				hotel				
+node	3095899238	43.4498677	-4.9303397	Hotel Rural Casa L'Atalaya				hotel				
+node	5310297723	43.4396552	-4.8998687	Albergue Casa Rural Punta Pestana				hotel				
+node	5499460021	43.4099657	-4.9117202	La Montaña Mágica				hotel				
+node	5663467995	43.3349418	-4.5967148	Casona d'Alevia				hotel				
+node	9155414053	43.3427839	-4.9241987	El Balcón de Onís				hotel				
+node	9823633317	43.4377827	-4.9375227	El Molin				bakery				
+node	10152287226	43.3232893	-4.5836383	Hotel Covadonga				hotel		33570	Calle de Pío Virgilio Linares	
+node	11150890089	43.3790377	-4.9001794	El caserio de San Pedro				hotel				
+node	11267701708	43.4422400	-4.8931031	Hotel Villa Marrón				hotel				
+node	11291713479	43.4418943	-4.8927196	Casa Rural Grau				hotel				
+node	12782084670	43.3277209	-4.9040528	La Casona del Jou				hotel				
+node	13169338636	43.3222108	-4.5853029	Hotel Rural Villa Elena				hotel	95	33570	Travesía de Panes	
+way	223040909	43.3408042	-4.9275770	El Molín				hotel				
+way	241489631	43.3218605	-4.5836778	Muséu de los bolos d'Asturies/Museo de los bolos de Asturias				museum		33570		
+way	503746748	43.4587542	-4.9449590	Playa de Villaneuva				beach				
+way	520663412	43.4475698	-4.8859752	Playa de Gulpiyuri				beach				
+way	722315864	43.4418640	-4.8946612	Casa Rural Gulpiyuri Playa				hotel				
+way	737881905	43.3080772	-4.9130566	Casa Cusau				hotel				
+way	738335343	43.3202158	-4.9013877	Casa Balbi				hotel				
+way	738597114	43.3254066	-4.8876459	Posada Caldevilla				hotel				
+way	738597158	43.3244920	-4.8850951	Casa rural la Cortina				hotel				
+way	738633693	43.3252301	-4.8852170	El Patín de Monchu				hotel				
+way	740416431	43.3251372	-4.9015633	La Terraza de Picos				hotel				
+way	740416450	43.3259848	-4.9021614	La Gaitana de Agustín				hotel				
+way	740416458	43.3261989	-4.9029578	La Cabada III				hotel				
+way	740416459	43.3262785	-4.9031182	La Cabada I				hotel				
+way	740427859	43.3277298	-4.9047387	Refugio del Cares				hotel				
+way	742319068	43.3278712	-4.9043508	El Llagarín de Jou				hotel				
+way	742319071	43.3277625	-4.9042892	Casa rural el Cuetu I				hotel				
+way	742634205	43.3281896	-4.9040292	Casa rural el Cuetu II				hotel				
+way	742634240	43.3293041	-4.9069166	Casa Grande de Cabrales I				hotel				
+way	742983530	43.3479660	-4.9061046	Casa rural el Toral				hotel				
+way	742983540	43.3476177	-4.9050803	Valle la Fuente				hotel				
+way	809976311	43.3262247	-4.9031171	La Cabada II				hotel				
+way	810248427	43.3292490	-4.9069128	Casa Grande de Cabrales II				hotel				
+way	830496621	43.4340952	-4.9419423	Hotel rural La Llastra				hotel				
+way	937882977	43.4385199	-4.9388998	Hotel Casa de Indianos Don Tomas				hotel				
+way	938149475	43.4377853	-4.9371514	Hotel Boutique Las Indianas				hotel				
+relation	62			Piedrasblancas	8		ES-AS					
+node	4957191527	43.5702307	-5.9704779	Albergue Iglesia de san Martin de Laspra				hotel				
+node	9756540059	43.5578033	-6.2896001	Albergue Andén de Novellana				hotel				
+node	11211181100	43.5646738	-6.0091284	Alojamientos Rurales Naveces				hotel		33457		
+node	13151574670	43.5752116	-5.9797977	Escuelas del Ave María				museum				
+way	34241719	43.5712857	-6.0018031	Camping Las Gaviotas				hotel				
+way	360614347	43.5761599	-6.0034050	Camping Bahínas				hotel		33457	Camino de Bahinas	
+way	364849460	43.5625940	-6.2836582	Hotel Restaurante El Fornón				hotel		33157		
+way	552303362	43.5626599	-5.9730051	Parque La Libertad				park				
+way	627720065	43.5568246	-6.0308397	Hotel Arias Aeropuerto				hotel		33459		
+way	951824592	43.5772308	-5.9837362	Museo de la Mina de Arnao				museum				
+way	951824593	43.5771972	-5.9835833	Pozo Maestro de la mina de Arnao				museum				
+way	1019932142	43.5719912	-6.0070877	Ruralsurf				hotel				
+relation	63			Pola de Allande / La Puela	8		ES-AS					
+node	2870893317	43.2168799	-6.8751429	Hostal A Reigada				hotel	9	33730	Calle Pedro de Pedre	
+node	2870893318	43.2194085	-6.8735969	Albergue de Peregrinos El Salvador				hotel	20	33730	Avenida de la Costa	
+node	2870893326	43.2179920	-6.8757362	Hotel La Barra				hotel	4	33730	Av. de la Costa	
+node	2870961272	43.2003159	-6.9214169	Albergue Juvenil de Castro				hotel		33737		
+node	2923444043	43.2731378	-6.6057987	Albergue de Peregrinos de Pola de Allande				hotel	46	33880	Avenida de América	
+node	2941186787	43.2830601	-6.6358804	Albergue de Peñaseita				hotel		33889		
+node	2952103410	43.2715701	-6.6116131	Hotel Restaurante Lozano				hotel	5	33890	Avenida de Galicia	
+node	5724189923	43.2716346	-6.6106163	La Nueva Allandesa				hotel	3		Donato Fernández	
+node	7765369385	43.2166921	-6.8731654	Albergue Porta de Grandas				hotel				
+node	8388960524	43.2179351	-6.8762158	Hostal Occidente				hotel		33730	Antonio Machado	
+node	8587343617	43.2163920	-6.8751560	Repostería Artesana				bakery				
+node	11235749890	43.2717027	-6.6095068	Albergue Polagrino				hotel				
+node	11968862769	43.2722595	-6.6110025	La Casita de ABA				hotel				
+node	13914172001	43.2186814	-6.8747699	Panadería Casariego				bakery	11	33730	Avenida de la Costa	
+way	310152808	43.1960940	-6.9243055	Museo Castro Chao Samartín				museum		33730	Castro	
+way	375665356	43.2177975	-6.8742194	Museo Etnográfico de Grandas de Salime				museum	17	33730	Avenida de Ferreiro	
+relation	6698678	43.2183880	-6.8760078	Parque El Toural				park				
+way	497106621	43.2708576	-6.6117946	Mercado municipal				market				
+way	497106622	43.2712185	-6.6112689	Parque El Toral				park				
+way	497106625	43.2704568	-6.6033201	Área recreativa municipal				park				
+way	505417527	43.2554292	-6.8767068	Museo Etnolóxico de Pezós				museum				
+way	984058192	43.1981134	-6.9226915	Hotel Castro ChaoSaMartín				hotel				
+relation	64			Posada de Llanera	8		ES-AS					
+node	2855703232	43.4122134	-6.1580188	Hotel Cornellana				hotel	77	33850	Avenida Fernandez Pello	
+node	2855703266	43.4109451	-6.1592583	Confitería Monasterio				bakery				
+node	5820057986	43.4390458	-5.8508996	La Aldea				bakery				
+way	129639691	43.4391481	-5.8501237	Parque Cuno Corquera				park				
+way	261332666	43.4088380	-6.1573396	Albergue de peregrinos de Cornellana				hotel		33850	Monasterio de San Salvador de Cornellana	
+relation	65			Posada de Llanes	8		ES-AS					
+node	537863385	43.4386623	-4.8410222	La Portilla				hotel				
+node	4820322380	43.4406252	-4.8889573	Hotel La Fonte				hotel		33549	Plaza de Santa Ana	
+node	9048033247	43.4481033	-5.1438979	Casa Rural La Cuétara de Linares				hotel				
+node	11356780762	43.4384034	-4.8924809	Apartamentos La Pica				hotel				
+node	14121221681	43.1949458	-4.8279550	Emergency spot for 1 tent				hotel				
+way	50157286	43.4427439	-4.8518658	Torimbia				beach				
+way	144652811	43.4801925	-5.1423205	Playa de Vega				beach				
+way	333872158	43.4436909	-4.8550952	Portacos				beach				
+way	333872159	43.4443997	-4.8554661	Portaquinos				beach				
+relation	18016162	43.4410602	-4.8393769	Toranda				beach				
+relation	66			Prado	8		ES-AS					
+node	10129660059	43.4657332	-5.2068768	Albergue de Peregrinos Duesos				hotel				
+node	12193495301	43.4624540	-5.1864021	The Little Caravia				hotel	24	33344	Calle El Emigrante	
+way	175664889	43.4725023	-5.1830998	Camping Arenal de Moris				hotel			Carretera de La Playa CAR-01	
+way	785096404	43.4632017	-5.1871322	Parque María Balbín				park				
+way	788287584	43.4630190	-5.1862227	Apartamentos Rurales el Texu				hotel				
+way	851616560	43.4659070	-5.2060793	Parque El Poeta de la Mar				park				
+way	1097927179	43.4622411	-5.1509910	Surfcamp Vega Verde				hotel			El Nabar, Campo de Golf, Torre	
+relation	67			Pravia	8		ES-AS					
+node	1595467246	43.4889272	-6.1106810	Casa de la Cultura				theatre				
+node	11206100478	43.4902273	-6.1109396	Los Cabos				bakery				
+node	11206100490	43.4894996	-6.1115976	El Valle				bakery				
+node	11206154582	43.4886672	-6.1098923	Hotel Los 14				hotel				
+node	11207425995	43.4892206	-6.1124258	Confitería Rey Silo				bakery				
+node	11207426008	43.4892520	-6.1132257	Confitería Las Fuentes				bakery				
+node	13478952601	43.5049890	-6.0733923	Comercio del Naval				bakery	24	33127	Carretera Sotu'l Barcu - Corniana	
+way	148257721	43.4901744	-6.1131175	Hotel Antiguo Casino				hotel				
+relation	1980765	43.4895164	-6.1138065	Parque Sabino Moutas				park				
+relation	1992265	43.4868388	-6.1148913	Parque de Los Labradores				park				
+way	473971964	43.4904846	-6.1133638	Los 14				hotel	18	33120	Calle Jovellanos	
+way	477452334	43.5019795	-6.1003999	Museo Prerrománico de Santianes				museum				
+way	592382512	43.5065605	-6.0668132	Apartamentos Rurales Ruta del Agua				hotel				
+way	642117787	43.4949331	-6.1165451	Santa Catalina				stadium				
+way	642134833	43.4892588	-6.1106687	Hotel Pax Casona del Busto				hotel				
+way	885461971	43.2777847	-6.1092538	Parque La Reguera				park				
+way	937466881	43.4901878	-6.1134522	Hotel Rey Silo				hotel			Parque Sabino Moutas	
+way	1316797172	43.5174772	-6.1849541	Casa Rural la Casona de Faedo				hotel		33150		
+way	1410939213	43.4952150	-6.1274972	Hotel El Cándano				hotel				
+relation	68			Proaza	8		ES-AS					
+way	629301354	43.2506238	-6.0173707	Hotel Plaza La Abadia				hotel				
+way	992326631	43.2505161	-6.0169775	Hotel Torrepalacio				hotel				
+relation	69			Puerto de Vega / Veiga	8		ES-AS					
+node	5460440910	43.5632684	-6.6468765	Museo Etnográfico Juan Pérez Villamil				museum	2	33790	Avenida Juan Pérez Villamil	
+node	9058118240	43.5527459	-6.6572874	Casa Marino				hotel				
+node	13164826495	43.5651841	-6.6474223	La Masiera				bakery				
+way	39351396	43.5610183	-6.6147976	Playa de Barayu				beach				
+way	376036415	43.5443784	-6.6474881	El Pinar				hotel		33710		
+way	376036443	43.5453471	-6.6476660	Villa Auristela				hotel				
+way	429101293	43.5633364	-6.6463032	Parque Benigno Blanco				park				
+way	429101299	43.5624933	-6.6482579	Teatro Casino de Puerto de Vega				theatre				
+way	620987120	43.5617452	-6.6511691	Parque de Armón y la Paloma				park				
+way	620987737	43.5606178	-6.6507353	Camping El Ancla				hotel				
+way	1202366081	43.5663560	-6.6496791	Campo de la Atalaya				park				
+relation	70			Ribadesella / Ribeseya	8		ES-AS					
+node	459894261	43.4434463	-5.0125288	Hotel rural Amaicha				hotel				
+node	857746168	43.4478161	-4.9896496	Villalen				hotel				
+node	977637958	43.4344894	-4.9945498	Casa La Bahúa				hotel				
+node	1968280468	43.4581230	-5.0674735	Centro de Arte Rupestre de Tito Bustillo				museum		33560	Avenida Cueva de Tito Bustillo	
+node	2852504055	43.4606631	-5.0676633	Cueva de Tito Bustillo				museum				
+node	3676328244	43.4468767	-4.9884401	Casa Belen				hotel				
+node	3676811357	43.4465597	-4.9945807	Hotel Rural Aldea de Trasgu				hotel				
+node	5662241623	43.4503788	-5.1098683	La Quintana de Ribadesella - Casas Rurales				hotel				
+node	5812087743	43.4315545	-5.0625145	Hotel Restaurante Rivera				hotel				
+node	5885970938	43.4623061	-5.0581547	Bombonería La Veguina				bakery				
+node	5892656344	43.4656084	-5.0585722	Hotel Brisas del Sella				hotel				
+node	5892656353	43.4625656	-5.0592515	Panadería La Espiga de Oro				bakery				
+node	5893173270	43.4720739	-5.0821775	Hotel rural El Faro				hotel				
+node	5893173486	43.4638657	-5.0665447	Hotel Derli Sella				hotel				
+node	5893173490	43.4646978	-5.0665250	Pastelería - Confitería - Bombonería Nerian				bakery				
+node	5893435929	43.4611589	-5.0596432	Pensión Arbidel				hotel				
+node	6593067072	43.4659073	-5.0633000	Arena Hotel				hotel				
+node	6593106894	43.4649716	-5.0691995	Don Pepe				hotel				
+node	6593127309	43.4653463	-5.0662901	Hotel Ribadesella Playa				hotel	3		Calle de Ricardo Cangas	
+node	6967237822	43.4458154	-5.0325523	Apartamentos Los Cerezos				hotel				
+node	7674910969	43.4636679	-5.0568390	Hotel Argüelles				hotel				
+node	7674950619	43.4634577	-5.0569740	Hotel Covadonga				hotel				
+node	7676757781	43.4627774	-5.0589636	Regma				ice_cream				
+node	7680560671	43.4633403	-5.0580986	Panadería Maos				bakery				
+node	8380694060	43.5290239	-5.3331974	Turismo Rural El Piensu				hotel				
+node	8858009962	43.4249137	-5.0580345	Bajo los Tilos				hotel				
+node	9048006515	43.4532755	-5.1383531	Casina del naranjo				hotel				
+node	9048033198	43.4488864	-5.1430870	La Palmera				hotel				
+node	9048033200	43.4486739	-5.1433268	Casa Rural La Teyera de Linares				hotel				
+node	9727291738	43.4802700	-5.3250458	La Casona del Fraile				hotel				
+node	11294172285	43.4599301	-5.0874327	Hotel La Biesca				hotel				
+node	11298782295	43.4444142	-5.1278740	Casas Rurales El Corberu				hotel				
+node	11298782300	43.4651615	-5.0739590	Casa Rural Surf				hotel				
+node	11298782310	43.4650424	-5.0648360	Hotel Verdemar				hotel				
+node	11356785169	43.4614289	-5.0868351	Casa Rural El Nozal				hotel				
+node	11377766595	43.4612542	-5.0867668	Casa Rural El Acebo				hotel				
+node	12152469851	43.4620706	-5.0811798	Casa Cantero				hotel				
+node	12152643532	43.4576610	-5.0618897	La Casona de la Mesana				hotel				
+node	13041281010	43.4587103	-4.9798563	Bufones de Pría				museum				
+node	13089410301	43.4085437	-5.3237220	La Casona de Indias				hotel		33534		
+node	13169205020	43.4444007	-5.0267077	Amagüestu				hotel				
+node	13169205804	43.4565610	-5.0680608	Casa Julia				hotel				
+node	13169205805	43.4538164	-5.0741286	Casa de Vacaciones La Güertona				hotel				
+node	13169205806	43.4650696	-5.0633243	La Casuca				hotel				
+node	13692237702	43.4641935	-5.0663597	Heladería Hedi Alacant				ice_cream	2	33560	Calle de Avelina Cerra	
+way	36932542	43.4613240	-5.0885207	Camping Ribadesella				hotel				
+way	64502168	43.4606053	-5.0674573	Acceso cuevas de Tito Bustillo y Ardines				museum				
+relation	1563524	43.4558848	-4.9822906	Playa de Guadamía				beach				
+way	195450224	43.4611541	-5.0608566	Plaza de Abastos				market				
+way	234645536	43.4668547	-5.0889584	Camping Los Sauces				hotel				
+way	284167513	43.4613907	-5.0392382	Playa de Arra				beach				
+way	293079645	43.2327742	-4.7454940	Hotel Sotres				hotel				
+way	293103953	43.2327147	-4.7462767	Hostal Treselcorral				hotel				
+way	303173516	43.2097024	-5.0901644	Hotel Rural Puente Vidosa				hotel		33558	N-625	
+way	327592615	43.4486986	-5.0409058	Hotel la Chopera				hotel				
+way	363516722	43.4683100	-5.0892758	Panaderia Maos				bakery				
+way	366618906	43.4750028	-5.1354039	Camping Playa de Vega				hotel				
+way	429543893	43.4652186	-5.0665508	Albergue Juvenil Roberto Frassinelli				hotel	1		Calle de Ricardo Cangas	
+way	429543958	43.4650531	-5.0680091	Hotel Villa Rosario				hotel	6	33560	Calle de Dionisio Ruisánchez	
+way	500544075	43.4614802	-5.0601367	Hotel Marina				hotel	36	33560	Gran Vía de Agustín Argüelles	
+way	500835656	43.4643887	-5.0752050	Hostal Puente del Pilar				hotel				
+way	501050843	43.4534321	-5.1077606	Hotel El Carmen				hotel				
+way	501050870	43.4545242	-5.1055714	Museo del Territorio				museum				
+way	501050946	43.4645538	-5.1108678	Albergue de peregrinos de San Esteban de Leces				hotel				
+way	501280940	43.4587863	-5.0616293	El Jardín de Eugenia				hotel				
+way	502702230	43.3334414	-4.7073279	Hotel Restaurante el Vencejo				hotel		33578	Barrio Pedroso	
+way	503250989	43.4646099	-5.0697188	Don Pepe Ria				hotel				
+way	503251033	43.4645010	-5.0682484	Hotel Villa Rosario Edificio moderno				hotel	3	33560	Calle de Dionisio Ruisánchez	
+way	503251162	43.4662225	-5.0638371	Gran Hotel del Sella				hotel	17	33560	Calle de Ricardo Cangas	
+way	506282409	43.4622798	-5.1231706	Casa Roja				hotel				
+way	510282895	43.2324866	-4.7479277	Hotel rural Peña Castil				hotel				
+way	520047800	43.2326316	-4.7504564	Casa de aldea la Llambria				hotel				
+way	520047822	43.2332663	-4.7503342	La cabaña del Valleyu				hotel				
+way	520047843	43.2325280	-4.7495595	Casa de aldea El Canalizu L'Abeya				hotel				
+way	520047872	43.2328478	-4.7491760	Casa Pedro Sotres				hotel				
+way	520048123	43.2314341	-4.7486228	Albergue Peña Castil				hotel		33554		Sotres
+way	593203601	43.4517417	-5.0947359	Hotel Ribadesella				hotel				
+way	593542917	43.4632922	-5.0852581	Hotel Villadesella				hotel				
+way	593546555	43.4574015	-5.1168859	Hotel rural El Pagadín				hotel				
+way	593549057	43.4569605	-5.1165282	Hotel Foronda				hotel				
+way	593549180	43.4558274	-5.1169417	Casa Rural Aradina				hotel				
+way	613888304	43.4661973	-5.1233824	Hotel Finca Los Venancios				hotel				
+way	614446669	43.4311846	-5.0616531	Hotel Restaurante El Casin				hotel				
+way	652121614	43.4724752	-5.0966712	Hotel Tereñes Costa				hotel				
+way	663150450	43.4708366	-5.1006019	Apartamentos Rurales Los Picos de Tereñes				hotel				
+way	721917750	43.2977451	-4.7358497	Casa la Quintana				hotel				
+way	791436911	43.2329656	-4.7481378	La Cabaña de Catalina				hotel				
+way	791446450	43.2334356	-4.7487590	La Cabaña la Ardina				hotel				
+way	791515144	43.2333997	-4.7501419	La Cabaña de Bernardina				hotel				
+way	793218468	43.2324230	-4.7466065	Hotel rural casa Cipriano				hotel		33554		
+way	841513057	43.4482000	-5.0751979	Hotel Rural la Curva				hotel				
+way	841515119	43.4470668	-5.0725141	La Piconera				hotel				
+way	841968632	43.4400058	-5.0680635	Mirador del Sella				hotel				
+way	841994929	43.4537523	-5.0752432	La Llosona				hotel				
+way	928892470	43.4644763	-5.0720524	Mirador de patos				park				
+way	993498577	43.4429688	-5.0165298	El Frade				hotel				
+way	1358428667	43.4451478	-5.0254398	Hotel-Boutique Burbujas del Sella				hotel	14		Lugar Meluerda,	
+way	1549481760	43.4594078	-5.0597050	Bosque Prehistórico "Tito Bustillo"				park				
+relation	71			Salas	8		ES-AS					
+node	839158820	43.4095713	-6.2567494	Albergue de Peregrinos de Salas				hotel	8	33860	Plaza La Veiga	
+node	2855703216	43.4091675	-6.2622594	La Campa				hotel	7	33860	Plaza de la Campa	
+node	3650136667	43.4337983	-6.2267589	Hotel Quintana del Caleyo				hotel			El Caleyo, Carretera Camuño - Linares	
+node	5654537921	43.4085686	-6.2604290	Albergue Valle Nonaya				hotel	5	33860	Calle Arzobispo Valdés	
+node	6201616587	43.4089560	-6.2612619	Albergue El Rey Casto				hotel	18	33860	Plaza del Ayuntamiento	
+node	9612596536	43.4495882	-6.2210017	El Campu				park				
+node	10763427179	43.4089560	-6.2612619	El rey casto				hotel	18			
+node	10846642570	43.4105835	-6.2652850	Hotel Casa Sueño				hotel				
+node	10846642571	43.4105864	-6.2657333	Albergue Casa Sueño				hotel				
+node	10884179105	43.4034070	-6.2334270	La Figal de Xugabolos				hotel				
+node	12253305699	43.4090980	-6.2614945	Museo Prerrománico de San Martín de Salas				museum				
+way	261118428	43.4086985	-6.2584718	Parque Carmen Zulueta				park				
+way	275128625	43.4087802	-6.2593574	Carajitos del Profesor				bakery	19	33860	Avenida de Galicia	
+way	275128629	43.4090274	-6.2616514	Castillo de Valdés-Salas				hotel		33860	Plaza de la Campa	
+way	441835071	43.4084077	-6.2604283	Hotel Soto				hotel	9	33860	Calle Arzobispo Valdés	
+way	454065246	43.4000823	-6.3229594	Albergue Bodenaya				hotel	27	33891	Lugar Bodenaya	
+relation	72			Sames	8		ES-AS					
+node	530201505	43.2694804	-5.1305832	Casona de Sames				hotel	4	33558	Sames	
+node	857708347	43.5146994	-5.2701743	Palacio de Vallados				hotel				
+node	1796206192	43.4845694	-5.2277147	Albergue de Peregrinos de La Isla				hotel	85		Subida al Castro	
+node	2007037618	43.2732258	-5.1427545	Panaderia Santillan				bakery				
+node	2014323394	43.5122599	-5.2683997	Tahona Enrique				bakery				
+node	2367508792	43.4793244	-5.2254356	Hotel Bahia				hotel				
+node	2380379929	43.4804401	-5.2308255	Hotel La Isla				hotel				
+node	2435914441	43.2941237	-5.1376987	Hotel del Altosella				hotel				
+node	2477271399	43.5129491	-5.2699023	La Casona del Piquero				hotel				
+node	3827556273	43.5135429	-5.2708672	Cristina				bakery				
+node	4073909789	43.2704278	-5.1287927	C.A La Galana				hotel		33558		
+node	4125595705	43.5140742	-5.2718199	La Tahona de Enrique				bakery				
+node	5668125847	43.2037691	-5.3894692	Casa rural Los Cascayos				hotel				
+node	5749594939	43.4796034	-5.2260306	Albergue Marejada				hotel	196	33341	Pº Marítimo Enrique Hidalgo	
+node	5751450146	43.2037966	-5.3956101	Museo de la Apicultura				museum				
+node	11407797858	43.2690150	-5.1287471	Casa rural "El Chalet de Sames"				hotel				
+node	11407797859	43.2691372	-5.1285515	Apartamentos Les Vegues				hotel				
+node	14121221672	43.2135643	-4.8129620	Emergency tent place				hotel				
+node	14135520201	43.2698885	-5.1394589	Hotel & Apartments La Lonja				hotel				
+way	189284779	43.2704538	-5.1289526	La Riba				hotel				
+way	230140448	43.4821366	-5.2271784	Posada La Xunglar				hotel				
+way	230148185	43.2354328	-4.8198114	Albergue Peña Maín				hotel				
+way	303186759	43.2755206	-5.1502473	Area Recreativa Trambesagües				park				
+way	381639164	43.2624393	-4.7736976	Hostal El Duje				hotel				
+way	484325893	43.2995997	-4.8165677	Hostal la Naturaleza				hotel				
+way	486741766	43.2349875	-4.8195257	La Casa del Chiflón				hotel		33554		
+way	486741770	43.2351999	-4.8197113	La Aldea de Bulnes				hotel				
+way	519757157	43.3011875	-4.8131221	Casa el Teju				hotel				
+relation	10923112	43.2997152	-4.8030235	Camping Naranjo de Bulnes				hotel				
+way	626040143	43.2634131	-4.7754556	Hostal la Plaza				hotel				
+way	679579923	43.2977475	-4.7950721	La Casa de Juansabeli				hotel			CATRA. GENERAL, (AS-II4 KM 32.8)	
+way	686215023	43.2631638	-4.7748463	El Güelín de Cabrales				hotel				
+way	695449640	43.3014975	-4.8128706	Hotel Arenas de Cabrales				hotel				
+way	698756435	43.3027417	-4.8140234	Hotel los Angeles				hotel				
+way	698756441	43.3040581	-4.8132569	Casa de Jaces				hotel				
+way	699956949	43.3030406	-4.8142574	Casa Soberón				hotel				
+way	754879069	43.2353346	-4.8198884	Albergue Villa de Bulnes				hotel				
+way	814611554	43.2630317	-4.7760337	Casa San Antonio				hotel				
+way	814611562	43.2630805	-4.7752414	Casa rural Ruta del Cares II				hotel				
+way	814611567	43.2630179	-4.7750428	Casa rural Naranjo de Bulnes				hotel				
+way	814616598	43.2628747	-4.7750607	Casa de aldea el Colladín				hotel				
+way	814625162	43.2629358	-4.7757172	La calle del Medio				hotel				
+way	814625174	43.2628757	-4.7753988	Casa rural el Duje				hotel				
+way	1230122158	43.2694717	-5.1384536	Aguas del Sella				hotel				
+relation	73			San Antolín	8		ES-AS					
+node	6726658705	43.0466527	-6.6154505	Hotel La Pista				hotel				
+node	11425905671	43.0227476	-6.8537393	Hotel Tixileiro Cecos				hotel				
+way	128927336	43.2672608	-6.9637801	Cabeza de Villa				hotel				
+way	194708287	43.2638697	-6.9575237	Área Recreativa de San Martín de Ozcos				park				
+way	1424380814	43.0484972	-6.8709287	Panadería La Cancela				bakery				
+relation	1275463	43.0359645	-6.5775989	Parque Natural de las Fuentes del Narcea, Degaña e Ibias				nature_reserve				
+way	1473371063	43.0395930	-6.8691429	Aula de la Naturaleza y Centro Interpretación de la Palloza de Ibias				museum				
+relation	74			San Juan de Beleño / San Xuan	8		ES-AS					
+node	1576530829	43.1910915	-5.1644891	Los Belenos				hotel				
+node	2070443062	43.1878765	-5.1642016	Centro de interpretacion del Parque Natural de Ponga				museum				
+node	4018508595	43.1702175	-5.1764886	Apartamentos Rurales Casa Severa				hotel				
+node	5747992267	43.2014899	-5.4658373	Albergue Municipal El Alba				hotel				
+node	7817966786	43.2200547	-5.4531791	El secreto de Julia				hotel				
+way	483404432	43.2107295	-5.4684770	Area recreativa El Vallau				park				
+relation	2640873	43.1870495	-5.1712988	Parque Natural de Ponga				nature_reserve				
+way	1496787246	43.2152755	-5.4666787	Camping Municipal de Sobrescobio				hotel				
+relation	75			San Martín del Rey Aurelio	8		ES-AS					
+node	893576212	43.0640939	-5.3893581	Ensidesa				hotel				
+node	5802148811	43.2807906	-5.6216888	Pozo Sotón				museum				
+node	8380555980	43.0649704	-5.3880002	Albergue La Braña				hotel				
+node	8476440088	43.2877882	-5.6355935	Ricopan				bakery				
+node	11378522720	43.2749992	-5.6039828	La Pará				hotel	58	33950	Avenida de La Constitución	
+way	13424356	43.0557389	-5.3969397	Estación Invernal Fuentes de Invierno				ski_resort				
+way	222674063	43.2681484	-5.5907566	Campo La Isla				stadium				
+relation	6652781	43.2747237	-5.5953172	Parque de El Floran				park				
+relation	2952923	43.2681484	-5.5907566	Estadio de las Islas				stadium				
+way	270111042	43.3176678	-5.5992312	Campo U.D. Corbero				stadium				
+way	279668979	43.2743826	-5.6040474	Plaza de Abastos				market				
+way	426210979	43.2876607	-5.6385543	Teatru Municipal				theatre				
+relation	2375238	43.2883565	-5.6395556	Parque de La Llaguna				park				
+way	557442164	43.2872996	-5.6376579	El jardinillo				park				
+way	557448219	43.2753320	-5.6045523	Plaza Ramón y Cajal				park				
+way	557759354	43.2872842	-5.6395247	Plaza de la Iglesia				park				
+way	557770458	43.2760969	-5.5901435	Parque Campo Grande				park				
+way	557772775	43.2717891	-5.5893533	Plaza San Jose				park				
+way	604795398	43.0646324	-5.3879052	Hotel Restaurante La Braña				hotel				
+way	604795399	43.0646412	-5.3875838	La Braña				hotel				
+way	720450742	43.2747403	-5.5953110	Parque del Florán				park				
+way	1322589782	43.2817025	-5.6220000	Centro de Experiencias y Memoria de la Minería				museum				
+relation	76			Santalla	8		ES-AS					
+node	6071788852	43.2530154	-6.7306883	Tejo de Lago				museum				
+node	9156228745	43.2585071	-7.0186508	Casa Pedro				hotel				
+node	9163403914	43.2738259	-7.0308380	Casa Rodil				hotel				
+node	9168136537	43.2351244	-7.0136256	Conjunto Etnográfico de Mazonovo				museum				
+node	9168184831	43.2730990	-7.0329690	Casa Viduedo				hotel				
+way	509506861	43.2473898	-7.0114501	Casa Natal del Marqués de Sargadelos				museum				
+way	540663456	43.2616960	-7.0339051	Hotel Rural Casona Cantiga del Agüeira				hotel				
+relation	77			Santolaya	8		ES-AS					
+node	3006494162	43.2702188	-5.9100028	Aparthotel Las Vegas de Cardeo				hotel				
+node	4287834030	43.4149991	-5.3960207	La Llavona				hotel		33310	La Llavona	
+node	5722905791	43.2024712	-5.4690995	Posada Cantu L'Osu				hotel				
+node	7819719184	43.3954959	-5.3989348	Panadería de Torazo				bakery				
+node	11298782299	43.3943687	-5.4009929	Casa Rural El Rincón de Torazo				hotel				
+way	296835322	43.2811681	-5.8736415	Area Recreativa Parteayer				park				
+way	297224350	43.2798714	-5.8817036	La Casa Vieja				hotel				
+way	297240234	43.2868045	-5.8922713	Alojamientos rurales de Peñanes				hotel				
+way	303355940	43.2701282	-5.9099009	Apartohotel Las vegas de Cardeo				hotel				
+way	421711321	43.4274504	-5.4240613	Museo de la Escuela Rural de Asturias				museum		33310	AS-255	
+way	476426212	43.3943680	-5.4032151	Hostería de Torazo				hotel	1	33310	Plaza de la Sienra	
+way	543892638	43.4050587	-5.4336790	Parque de Naveda				park				
+way	602555928	43.2026932	-5.4687285	Hotel Rural Casa Lao				hotel				
+relation	2640874	43.1771769	-5.3542688	Parque Natural de Redes				nature_reserve				
+relation	78			Santolaya / Soto de Llanera	8		ES-AS					
+way	352180876	43.4428569	-5.7912475	Motel Latino				hotel				
+relation	79			Santuyanu	8		ES-AS					
+way	1016664690	43.4155983	-5.9765518	Casa Rural El Zapato				hotel		33190		
+relation	80			Soto Ribera	8		ES-AS					
+node	2323863163	43.0963125	-5.9101250	Casa natal de San Melchor de Quirós				museum				
+way	296836480	43.3174855	-5.8871338	Centro de Interpretación del Hórreo				museum	13		Calle el Lugar Cordial	
+way	454967712	43.0905111	-5.8188752	Albergue Santuario de Bendueños				hotel				
+way	860162275	43.0808579	-5.8309385	Speltastur				bakery		33629	Polígono Alimentario de Sotiello	
+relation	8549340	43.0990832	-5.9525613	Parque Natural de Las Ubiñas-La Mesa				nature_reserve				
+relation	81			Sotu	8		ES-AS					
+node	2385474693	43.5347680	-6.0734549	Hotel Palacio de La Magdalena				hotel				
+node	9937530836	43.3289699	-6.2115933	Museo Las Ayalgas De Silviella				museum		33845	Las Lleras – Silviella	
+way	230015905	43.5344821	-6.0736571	Palacio de la Magdalena				hotel				
+way	370740338	43.5311018	-6.0726752	Teatro Clarín				theatre				
+way	408443891	43.5376565	-6.0660633	Hotel Rural Foncubierta				hotel		33126		
+way	1533499095	43.3285098	-6.2114811	Museo Las Ayalgas De Silviella				museum				
+relation	82			Tapia de Casariego	8		ES-AS					
+node	1469110423	43.5688862	-6.9467757	Apartamentos Turísticos Playa de Tapia				hotel				
+node	1674619032	43.5627892	-6.9248924	Casa Agueda				hotel				
+node	1674619047	43.5645869	-6.9269319	La casa del abuelo				hotel				
+node	5100143173	43.5697146	-6.9432606	Heladería Ferrera				ice_cream				
+node	5357451871	43.3426476	-7.0633415	Casa Rural El Teixo				hotel		33775		
+node	9826519127	43.5685520	-6.9446136	Hotel La Ruta				hotel				
+node	11119561451	43.3431270	-7.0618612	Elteixorural.com				hotel		33775		
+way	42730757	43.5662800	-6.9542600	Playa De La Paloma				beach				
+way	234398521	43.5661851	-6.9101872	Playa del Figo				beach				
+way	239471960	43.3697990	-7.0662572	Casa del Agua				museum		33775		
+way	352616504	43.5716637	-6.9477550	Mirador de los Cañones				park				
+way	376904110	43.5638343	-6.9531487	Camping Playa de Tapia				hotel		33740	Reburdia	
+way	376904122	43.5698318	-6.9392518	Albergue de Peregrinos				hotel				
+way	473543587	43.5682715	-6.9442660	Hotel Puente de los Santos				hotel	31	33740	Avenida General Primo de Rivera	
+way	555262809	43.3426312	-7.0633532	Casa Rural «El Teixo»				hotel		33775	S/N	
+way	567194182	43.5714737	-6.9444506	Casa del Mar				hotel				
+way	714418602	43.3410096	-7.0793327	Conxunto Etnográfico d'Os Teixóis				museum		33775		
+way	837829622	43.5681371	-6.9477126	Playa del Murallón				beach				
+way	837829623	43.5691730	-6.9479602	Playa de Las Furadas				beach				
+relation	13931906	43.5743866	-6.9460117	Faro de Tapia de Casariego				museum				
+relation	83			Taramundi	8		ES-AS					
+node	1426417395	43.3568565	-7.1276620	Panadería Mousende				bakery		33775		
+node	1426478279	43.3602516	-7.1094395	Panadería La Nueva				bakery	16	33775	Avenida de Galicia	
+node	1713156467	43.3576305	-7.1247443	Casa Rural TAReira				hotel				
+node	5354476048	43.3609328	-7.1083493	Pantaramundi				bakery		33775	Calle Mayor	
+node	6740382295	43.3454327	-7.0911260	Museo Etnográfico de Esquíos				museum		33775		
+node	14080853941	43.3606900	-7.1083524	Taramundi				hotel				
+way	554752827	43.3576338	-7.1247459	Casa Rural TAReira				hotel				
+way	554992786	43.3607274	-7.1080487	Casa Petronila				hotel		33775	Plaza del Campo	
+way	715027587	43.3643457	-7.1173518	Museo de la Cuchillería				museum		33775		
+way	715027589	43.3624806	-7.1094348	Hotel La Rectoral				hotel		33775	Calle El Loureiro	
+way	715358406	43.3568850	-7.1064100	Museo de los Molinos de Mazonovo				museum		33775		
+relation	84			Tinéu	8		ES-AS					
+node	826805568	43.3362419	-6.4078396	Albergue Municipal Mather Christi de Tineo				hotel		33870	Calle Cabezas de San Juan	
+node	839243536	43.3355011	-6.4064855	Hotel Don Miguel				hotel	6	33870	Avenida de Oviedo	
+node	1787469888	43.5492521	-6.4104408	Apartamentos rurales Ca Xuacu				hotel				
+node	2057810848	43.3336936	-6.4171789	Sala de exposiciones Valentín Alba				museum				
+node	2057810864	43.3353006	-6.4150733	Museo de arte sacro de Tineo				museum				
+node	2852482676	43.3177784	-6.4754012	Parriila y Pensión Casa Vicente				hotel	3	33875	El Peligro	
+node	2853816186	43.3737091	-6.4715300	Helados de Granja Alvarín				ice_cream	5		Valle de Tablado	
+node	2855703245	43.3352369	-6.4153175	Panaderia Artesana San Antonio				bakery				
+node	3090961464	43.5470547	-6.3985209	Casa Carín				hotel				
+node	3123446929	43.3360806	-6.4162626	Pension la Posada				hotel	25	33870	Av González Mayo	
+node	9826450004	43.5469941	-6.4439250	Albergue Turistico La Yalga				hotel				
+node	11964314269	43.3337401	-6.4161663	Albergue La Plaza				hotel				
+node	12096623301	43.3368541	-6.4159390	Pension Bar Tineo				hotel			Avenida de Gonzalez Mayo	
+way	237213565	43.3337921	-6.4170079	Albergue Palacio de Merás				hotel	3	33870	Calle Pio Cuervo	
+way	722673745	43.3344039	-6.4135652	Parque Verdeamor				park				
+way	758720131	43.3348033	-6.4138500	Parque Cabanín				park				
+relation	85			Tresona / Trasona	8		ES-AS					
+node	10032150963	43.5515869	-5.8797394	Don Natural				bakery	7	33468	Cai La Marzaniella	
+node	11197716464	43.5459494	-5.8689810	Odeon Multicines				cinema	50	33468	El Pedréu	
+relation	3977093	43.5533542	-5.8828273	Parque de Los Ocalitos				park				
+relation	86			Turón	8		ES-AS					
+node	8441190913	43.2086603	-5.7581668	La Riquela				park				
+relation	87			Uxo	8		ES-AS					
+node	1206739419	42.9808922	-5.7736582	Hotel Toribión de Llanos				hotel				
+node	2279488925	43.1586827	-6.1015673	Hotel Rural La Posta Del Camín Real				hotel				
+node	2279488936	43.1602658	-6.0962231	La Tevergana				bakery				
+node	4351719740	43.1334824	-6.0760820	Alesga Hotel Rural				hotel				
+node	6439314278	43.2136182	-5.7834958	Hotel Río Caudal				hotel				
+node	13979979186	43.1610749	-6.0970209	Albergue Asturias Aventura				hotel		33111	Calle Nueva	
+way	196013854	43.2105855	-5.7801390	Polideportivo Figareo				stadium				
+way	218722112	43.1367818	-6.0760542	Parque de la Prehistoria				museum				
+way	265409054	43.2024332	-5.7894699	Casa Antón				bakery				
+way	277339108	43.2083181	-5.7862684	Parque Tartiere				park				
+way	448578211	43.0194635	-5.8807367	El Hotelín de la Mesa				hotel				
+way	496448223	43.1630882	-6.0956400	Hotel Balcón de Agüera				hotel	7	33111	La Favorita	
+way	544838356	43.0195614	-5.7756952	Posada Real de Pajares				hotel				
+way	765196802	43.0183380	-5.7737865	Albergue de Peregrinos de Payares				hotel				
+way	771739753	43.0199893	-5.8794167	Hostería del Huerna				hotel				
+way	1031991961	43.0187500	-5.7743782	Valle del Sol I				hotel				
+relation	88			Vega de Baxo	8		ES-AS					
+node	945896826	43.4516900	-5.3572466	La Casona de Rales				hotel				
+relation	89			Vilanova	8		ES-AS					
+way	141494664	43.3036726	-6.9920710	Ecomuseo del Pan de Vilanova de Ozcos				museum				
+way	438863444	43.0772235	-6.9405071	Casa Rural Chao de Castro				hotel				
+relation	90			Villanueva	8		ES-AS					
+node	7857253988	43.2798354	-6.0244747	Cielo Astur				hotel				
+way	223423477	43.2670186	-6.0033213	Hotel El Sabil				hotel				
+relation	91			Villaviciosa	8		ES-AS					
+node	315353828	43.4763815	-5.4039876	Casas de Aldea El Llugarón				hotel				
+node	1121289965	43.5213981	-5.3812592	Casa Rural Aldea Misiego				hotel				
+node	2428411114	43.4738364	-5.4588102	El Mirador de Cazanes				hotel				
+node	3577193199	43.4764160	-5.4035385	La Nozal de la Peña				hotel	19	33317		Llugarón
+node	3677474612	43.4814607	-5.4347408	Albergue de Villaviciosa				hotel	5	33300	Calle del Marqués de Villaviciosa	
+node	3677474619	43.4810518	-5.4327969	Albergue El Congreso				hotel	25	33300	Plaza del Ayuntamiento / Plaza del Güevu	
+node	4246566973	43.4813588	-5.4355808	Hotel Casa España				hotel		33300		
+node	4847209267	43.4655277	-5.4450507	Albergue de Peregrinos La Ferreria				hotel				
+node	5310299923	43.4850596	-5.3583282	Albergue La Rectoral de Priesca				hotel				
+node	5496070621	43.4806957	-5.4353979	Panadería La Portalina				bakery				
+node	5901624386	43.4811126	-5.4351877	Hostal Café del Sol				hotel				
+node	5901624389	43.4797140	-5.4353536	Hotel Manquin				hotel				
+node	6634479054	43.4890583	-5.3897174	Mirador de Moriyón				hotel	2	33317		
+node	7796952251	43.4784347	-5.4340726	Museo de la Semana Santa de Villaviciosa				museum				
+node	10238821911	43.4838502	-5.4334408	Heladería Yogurtería Los Valencianos				ice_cream	5		Víctor García de la Concha	
+node	12129480101	43.4810136	-5.4348845	Cremela				ice_cream	7	33300	Calle Valle, Ballina y Fernández	
+node	12132849902	43.4836103	-5.4333863	AB Murias Blancas				hotel	12	33300	Calle Víctor García de la Concha	
+node	12412593448	43.4765270	-5.4035117	El Apartamento de La Nozal				hotel	19	33317		Llugarón
+node	12941876568	43.5001157	-5.3943108	La Casina del Fresnu				hotel				
+node	13743628148	43.4477293	-5.3878671	Albergue "El Colmado"				hotel				
+node	13819246201	43.5011037	-5.4157806	Albergue La Llamarga				hotel				
+node	13819248902	43.4916565	-5.4240468	Albergue La Casa de Montse				hotel				
+node	13835572402	43.5021832	-5.3709455	Albergue de peregrinos La Oveja Negra				hotel				
+way	37419116	43.4791477	-5.4314281	Área recreativa La Ballera				park				
+way	37648338	43.4829651	-5.4350473	Asensio Martínez Cobián				park				
+way	37701014	43.4817376	-5.4324866	Parque Ballina				park				
+way	39765583	43.4869362	-5.4414090	Parque de los Tamariscos				park				
+way	39771093	43.4839644	-5.4362518	Parque Rita Caveda Solares				park				
+way	39787369	43.4807714	-5.4413586	La Barquerina				park				
+way	164536443	43.4868429	-5.4383402	Parque de los Tamariscos				park				
+way	179218764	43.4998920	-5.3797641	Albergue de Peregrinos de Sebrayu				hotel				
+way	195863179	43.5096831	-5.3378571	Camping Villaviciosa				hotel				Los Navales
+way	202519488	43.5284439	-5.3887938	Playa del Puntal Villaviciosa I Asturias Apartamento Primera Linea Playa				hotel				
+way	220364142	43.5225344	-5.3808770	Playa de Misiego				beach				
+way	234633056	43.5277388	-5.3830468	Camping Fin de Siglo				hotel				
+way	234633059	43.5282426	-5.3843650	Camping La Ensenada				hotel				
+way	234633061	43.5288980	-5.3835111	Camping Neri				hotel				
+way	252737660	43.4814794	-5.4382869	Parque Joaquín Rubio Camín				park				
+way	408439854	43.4814680	-5.4352778	Hotel Carlos I				hotel	4	33300	Plaza Carlos I	
+way	425327377	43.4817117	-5.4344949	Ateneo Obrero				theatre	2	33300	Calle del Marqués de Villaviciosa	
+way	425327381	43.4823058	-5.4364117	Hotel Neptuno				hotel				
+way	425327404	43.4813520	-5.4356054	Casa España				hotel				
+way	425411803	43.4855184	-5.4292034	La Alameda				hotel	25	33300	Calle Carlos Ciaño Canto	
+relation	6320887	43.4818971	-5.4361883	Teatro Riera				theatre			Calle del Sol	
+relation	7225062	43.5121452	-5.4043436	Reserva Natural Parcial de la Ría de Villaviciosa				nature_reserve				
+relation	7225064	43.4863774	-5.4321942	Campu municipal Les Caleyes				stadium				
+way	611531828	43.5100338	-5.4170343	Centro de Interpretación de la Ría de Villaviciosa				museum				
+way	729105674	43.5294838	-5.3849528	Playina de Rodiles				beach				
+way	896356968	43.5292412	-5.3876865	Playa del Puntal				beach				
+way	896619866	43.5174483	-5.4080708	Hotel Alavera				hotel	3	33315		
+way	896652156	43.5239333	-5.3934058	Playa de Bonhome				beach				
+way	911384732	43.4665060	-5.4458768	La Casona de Amandi				hotel				
+way	971034126	43.5078105	-5.4777503	Hotel 3 Alpacas				hotel				
+way	993431950	43.5339028	-5.4568006	Casona de Tresali				hotel		33314		
+way	1386143472	43.5201534	-5.4232363	Villa Siena				hotel				
+way	1452358580	43.4769810	-5.4386860	Parque				park				
+way	1550169817	43.4502438	-5.4269501	El Corte de Lugas				hotel				
+relation	92			Villayón	8		ES-AS					
+node	5214950127	43.2341093	-6.7671164	Albergue Camino Primitivo				hotel				
+node	5214956121	43.2346799	-6.7662849	Albergue Casa Marqués				hotel				
+way	446196909	43.2355089	-6.7657932	Albergue de Peregrinos Berducedo				hotel		33887		
+way	446433376	43.2335340	-6.7689006	Albergue Rural Camín Antiguo				hotel		33887	Plza. de la Iglesia	

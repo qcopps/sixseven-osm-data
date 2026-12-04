@@ -1,0 +1,79 @@
+@type	@id	@lat	@lon	name	admin_level	postal_code	ref:INSEE	amenity	addr:housenumber	addr:postcode	addr:street	addr:place
+relation	1			Cortina d'Ampezzo	8		IT					
+node	782137681	46.5432573	12.1286792	Columbia				hotel				
+node	1883523557	46.5387960	12.1342169	Hotel De Len				hotel	66	32043	Via Cesare Battisti	
+node	2494511110	46.5414729	12.1350730	Hotel Europa				hotel	236		Strada Statale 51 di Alemagna	
+node	2720943824	46.5387605	12.1371234	Alaska				hotel				
+node	2720943835	46.5387486	12.1358564	Astoria				hotel				
+node	2720943842	46.5378395	12.1380605	Hotel Ambra				hotel	28	32043	Via XXIX Maggio	
+node	2720943852	46.5383087	12.1361641	Hotel Royal				hotel	2		Via della Stazione	
+node	2721631626	46.5393198	12.1351194	Aquila				hotel	1	32043	Piazza Pittori Fratelli Ghedina	
+node	2721631641	46.5370513	12.1382534	Embassy				hotel				
+node	2721631645	46.5380951	12.1357961	Hotel de la Poste				hotel	14	32043	Piazza Roma	
+node	2721631646	46.5377375	12.1367942	Hotel Montana				hotel	94	32043	Corso Italia	
+node	2721631648	46.5399472	12.1344946	Hotel Regina				hotel	1	32043	Via del Castello	
+node	2721631649	46.5375900	12.1369584	Hotel Ritz Cortina				hotel	92	32043	Corso Italia	
+node	2721631666	46.5397397	12.1345721	Panificio Alverà				bakery	14	32043	Piazza Pittori Fratelli Ghedina	
+node	3694856430	46.5352736	12.1407147	Grand Hotel Savoia				hotel	62	32043	Via Roma	
+node	3757865331	46.5213800	12.1439740	Grand Hotel Miramonti Majestic				hotel	103	32043		Località Peziè
+node	4269727393	46.5296168	12.1400111	Hotel Villa Gaia				hotel	96	32043	Via Guide Alpine	
+node	4411196457	46.5422321	12.1362358	Hotel Bellaria - Cortina				hotel	266	32043	Corso Italia	
+node	4426900074	46.5387382	12.1359644	Pontejèl				hotel				
+node	4573901190	46.5427519	12.1359326	Hotel Natale				hotel	229	32043	Corso Italia	
+node	5058357618	46.5245833	12.1132942	Hotel Tofana Cortina				hotel	40		Locality Pocol	
+node	5058358102	46.5220281	12.1091700	Sport Hotel Pocol				hotel				
+node	5058358107	46.5383181	12.1351282	Hotel de la Poste				hotel				
+node	5711599640	46.5487465	12.1321878	Hotel Menardi				hotel				
+node	5711599642	46.5446153	12.1364339	Hotel Trieste				hotel				
+node	5713505427	46.5416197	12.1295831	Hotel Villa Nevada				hotel				
+node	5713505431	46.5403879	12.1314212	Museo Paleontologico Rinaldo Zardini				museum	1	32043	Via Marangoi	
+node	5713505432	46.5401397	12.1311087	Museo Etnografico Regole d'Ampezzo				museum				
+node	5713669320	46.5397806	12.1346091	Baita del Gelato				ice_cream	14	32043	Piazza Pittori Fratelli Ghedina	
+node	5713937190	46.5364465	12.1399237	Parc Hotel Victoria				hotel	1	32043	Corso Italia	
+node	5713938327	46.5368781	12.1390400	Hotel Concordia				hotel	28	32043	Corso Italia	
+node	5722932872	46.5369017	12.1375459	Lovat				bakery	65	32043	Corso Italia	
+node	5723384466	46.5372462	12.1378678	Hotel Ancora				hotel	62	32043	Corso Italia	
+node	5723384494	46.5370874	12.1366435	Enoteca Cortina				wine_shop				
+node	5730536953	46.5420267	12.1286815	Hotel Beppe Sello				hotel				
+node	5733856247	46.5419946	12.1352942	Hotel Splendid Venezia				hotel				
+node	6106598583	46.5107048	12.1517757	Panificio Ghedina				bakery	19a	32043		Località Pian da Lago
+node	8255906800	46.5147669	12.1455501	Hotel Faloria Mountain Spa Resort				hotel	46	32043		Frazione Zuel di Sopra
+node	9572964611	46.5514450	12.1343854	Vigna Major 1350 Societa' Agricola S.s.				wine_shop	38	32043		Frazione Chiave
+node	10904810662	46.5163063	12.1430518	Hotel Rosapetra Spa e Resort				hotel				
+node	11075381919	46.5325771	12.1414013	Hotel Serena				hotel	4	32043	Via Faloria	
+node	11081245020	46.5392453	12.1372258	Bar Gelateria Da Po'				ice_cream	12a	32043	Via Guglielmo Marconi	
+node	11134786505	46.5392555	12.1372150	Bar Gelateria Da Po				ice_cream				
+node	11918761286	46.5343259	12.1406436	Hotel Villa Alpina				hotel				
+node	11954889083	46.5289507	12.1406523	Hotel Fanes				hotel	136	32043	Via Roma	
+node	11954889115	46.5400451	12.1371661	Hotel Oasi				hotel	2	32043	Via Antonio Cantore	
+node	11959316537	46.5332497	12.1407428	Hotel Cristallino				hotel	89	32043	Via Roma	
+node	11972318481	46.5536462	12.1295620	Dolomiti Lodge Alverà				hotel	9	32043	Via la Vera	
+node	12137189995	46.5190782	12.1305055	Oltres B&B				hotel				
+node	14252188101	46.5163210	12.1359440	Camping Dolomiti				hotel				
+way	62805270	46.5445325	12.1331733	Stadio Olimpico del Ghiaccio				stadium				
+way	112800183	46.5403611	12.1363218	Ciasa Lorenzi				hotel				
+way	112800723	46.5385345	12.1375710	Bilbò Club				nightclub				
+way	112800942	46.5387665	12.1365782	Hotel Olimpia				hotel				
+way	112801317	46.5413713	12.1350286	Vip club				nightclub				
+way	112802096	46.5355231	12.1413889	Savoia Palace				hotel				
+way	112802357	46.5331194	12.1461564	Cristallo Resort & Spa				hotel				
+way	112802369	46.5369278	12.1371837	Museo d'Arte Moderna Mario Rimoldi				museum	69	32043	Corso Italia	
+way	112802538	46.5436198	12.1316257	Hotel Barisetti				hotel				
+way	112802612	46.5400238	12.1323645	Franceschi Park Hotel				hotel				
+way	200334610	46.5551729	12.1287700	Al Larin				hotel				
+way	200334683	46.5551342	12.1282489	Hotel Nord				hotel				
+way	200334685	46.5546316	12.1292214	Hotel des Alpes				hotel				
+way	200334872	46.5538835	12.1301089	Ciasa Lavera				hotel				
+way	200799529	46.5271738	12.1169041	Ossario di Pocol				museum				
+way	200799637	46.5250106	12.1176594	Belvedere Disco Club				nightclub				
+way	200799758	46.5352862	12.1216056	Chalet Tofane				hotel				
+way	201017364	46.5220401	12.1087944	Hotel Piccolo Pocol				hotel				
+way	201031351	46.5238428	12.1415381	Hotel Lajadira				hotel				
+way	306401430	46.5173371	12.1359789	Camping Dolomiti				hotel				
+way	306401432	46.5202539	12.1353561	Camping Cortina				hotel				
+way	306401435	46.5234270	12.1337124	Camping Rocchetta				hotel				
+way	438178523	46.5369011	12.1409874	Hotel Villa Neve				hotel				
+way	475486812	46.5549273	12.1667900	Cristallo - Faloria				ski_resort				
+way	475486813	46.5384169	12.1008125	Cortina Tofane				ski_resort				
+way	666286875	46.5710084	12.1152679	Camping Olympia				hotel		32043	Fiames	
+way	1189407053	46.5180849	12.1457421	Hotel Mirage				hotel				

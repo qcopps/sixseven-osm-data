@@ -1,0 +1,2488 @@
+@type	@id	@lat	@lon	name	admin_level	postal_code	ref:INSEE	amenity	addr:housenumber	addr:postcode	addr:street	addr:place
+relation	1			Abadía	8		ES-EX					
+node	2990676054	40.2621349	-5.9811850	Chiringuito La Abadía				cafe				
+way	815549679	40.2599120	-5.9768544	El Guía del Abad				restaurant				
+way	815549680	40.2596645	-5.9760877	Bar Alberto				pub				
+relation	2			Acebo	8		ES-EX					
+node	2435387453	40.2027497	-6.7176107	Bar Nacho				pub		10857	Calle Ramón y Cajal	
+node	2445687479	40.2033809	-6.7166317	Bar Trébedes				bar				
+node	2445698486	40.2037302	-6.7164707	El Candil				restaurant				
+node	2445790004	40.2016056	-6.7176372	Pizzeria Jálama				restaurant				
+node	2982787841	40.2026791	-6.7178417	Bar Carlos				pub				
+node	2982787844	40.2048841	-6.7163759	Casa Mauri				pub				
+node	3029684509	40.2016534	-6.7177007	Bar Cortés				bar				
+node	3029684516	40.2040093	-6.7154275	Bar Chato				pub				
+node	3040769991	40.2177702	-6.7154910	Restaurante Buenos Aires				restaurant				
+node	3132701379	40.2144053	-6.7132641	Chiringuito Careciá				restaurant				
+node	4378735364	40.2022871	-6.7175034	Hogar del pensionista Laureano				pub				
+node	4799459423	40.2015585	-6.7176702	Bar Los Arcos				pub				
+node	5076789933	40.2026240	-6.7175977	Restaurante Corvina				restaurant				
+relation	3			Acedera	8		ES-EX					
+way	1117940623	39.0771019	-5.5759148	El Acueducto				restaurant	131		Carretera Nacional 430	
+relation	4			Aceituna	8		ES-EX					
+way	696342155	40.3974258	-6.3187975	Mesón El Bodegón				bar				
+way	696350322	40.3971337	-6.3181141	La Meancera				restaurant				
+relation	5			Ahigal	8		ES-EX					
+node	10799174662	40.1890571	-6.1885042	Bar Botella				pub				
+node	10799174663	40.1891842	-6.1874012	Bar Cáceres				pub				
+node	10799174664	40.1891077	-6.1894701	Bar Galeón				pub				
+node	10799174665	40.1886195	-6.1888652	Bar Los Feos				pub				
+node	10799174666	40.1889696	-6.1924798	Bar Mercado				pub				
+node	10799174667	40.1891179	-6.1884632	Bar Oasis				pub				
+node	10799174668	40.1893652	-6.1904438	Bar Olimpia				pub				
+node	10799174669	40.1890988	-6.1891141	Bar Quinito				pub				
+node	10799174670	40.1892235	-6.1865683	La Fuente				cafe				
+node	10799174671	40.1893579	-6.1865193	Café Alba				cafe				
+node	10801128597	40.1887263	-6.1889097	Penturbia				nightclub				
+relation	6			Ahillones	8		ES-EX					
+node	4398557195	38.2645158	-5.8649973	Bar-Restaurante Los Olivos				restaurant				
+relation	7			Alange	8		ES-EX					
+node	4677420695	38.7838810	-6.2446560	Café-Bar Aquae				cafe				
+node	4677420696	38.7836621	-6.2443640	Thermae				restaurant				
+node	4685876722	38.7859480	-6.2520858	El Parador de Alange				cafe				
+node	4685907414	38.7857051	-6.2512505	Mesón Restaurante Trinidad				restaurant				
+node	4687219146	38.7857479	-6.2510309	Bar Acedo				bar				
+node	4689281356	38.7837998	-6.2418481	Bar-Restaurante El Manantial				restaurant				
+node	9834266980	38.7831030	-6.2393136	Las Palmeras				pub				
+way	469796715	38.7866475	-6.2521476	Bar El Castillo				bar				
+way	469796716	38.7861963	-6.2524134	Bar El Bodegón				bar				
+way	472814025	38.7849368	-6.2473935	Café Bar Dios				bar				
+way	473601567	38.7852165	-6.2498300	Hogar del Pensionista				bar	8	06840	Calle Descubridores	
+way	473979095	38.7861697	-6.2515785	Café Bar Berdonce				bar				
+relation	8			Alburquerque	8		ES-EX					
+node	776222092	39.2165892	-6.9989469	Hotel Machaco				restaurant	21	06510	Calle Pozo Concejo	
+node	782389274	39.2233769	-7.0088306	Restaurante El Rodeo				restaurant				
+node	2163203609	39.2191861	-6.9999326	Balanus				cafe				
+node	2163203615	39.2190998	-6.9996218	La Ermita				pub			Plaza de España	
+node	2163203616	39.2187632	-6.9997626	Macareno				pub				
+node	2189622314	39.2016955	-6.9966993	Castillo de Luna				restaurant				
+node	2281024701	39.2187139	-7.0008752	La Marquesita				bar		06510	Calle Doctor Álvarez Díaz	
+node	3041905517	39.2185916	-6.9996804	Sala de Fiestas. María Antonieta				bar		06510	Calle San Mateo	
+node	3042002091	39.2234441	-7.0137489	El Asador				restaurant				
+node	3042020515	39.2241564	-6.9988736	Bar Estación de Autobuses				cafe		06510	Avenida de los Emigrantes	
+node	3042020516	39.2248119	-6.9986435	Cafetería Tamara				cafe		06510	Avenida de los Emigrantes	
+node	3488473037	39.2187778	-6.9998310	El Cafetín				cafe				
+node	4326804570	39.2200206	-6.9989273	Taberna La Angarilla				pub	26	06510	Calle Hernán Cortés	
+node	5363117488	39.2189149	-7.0005027	El Portugues				restaurant				
+node	8041773502	39.2195239	-7.0011144	Ancora				restaurant				
+node	9286725017	39.2187630	-7.0003488	La Valeriana				pub	5	06510	El Andén	
+node	11111387244	39.2190003	-7.0006509	Cafeteria Restaurante Tegamar				restaurant	9	06510	Avenida Aurelio Cabrera	
+node	12007212146	39.2183696	-6.9999673	Quercus				bar				
+way	297710419	39.2206515	-6.9927879	El Juego de la Bola				restaurant	18	06510	Plaza Moreno Nieto	
+way	1476628781	39.2183515	-7.0025258	El Fogón de Santa María				restaurant				
+relation	9			Alcollarín	8		ES-EX					
+node	643347542	39.2444663	-5.7388340	Hogar del Pensionista				cafe				
+relation	10			Alconchel	8		ES-EX					
+node	5692783494	38.5144883	-7.0694448	Poli				restaurant				
+node	5692783503	38.5141686	-7.0693561	Lusitania				restaurant				
+node	5692783504	38.5150143	-7.0689406	La Piscina				restaurant				
+node	5693474342	38.5150998	-7.0690575	La Pachanga				bar				
+node	5693474343	38.5169729	-7.0706874	El Terrero				bar				
+node	5693474344	38.5171028	-7.0688045	Centro Social				bar				
+relation	11			Alcuéscar	8		ES-EX					
+node	1596344232	39.1811152	-6.2345554	El Rincón de Paco				bar				
+node	1596344236	39.1822296	-6.2347217	Bar Bahía - Sala Kronos				pub				
+node	1596383287	39.1799800	-6.2289764	Los Muchachos				bar				
+node	1596383291	39.1802336	-6.2284721	La Plaza				bar				
+node	1596416877	39.1800049	-6.2321038	El Peral				bar				
+node	1596416929	39.1797991	-6.2290622	El Ancla				bar				
+node	1596417052	39.1821423	-6.2345446	Bar El Cortijo				bar				
+node	1596417068	39.1789695	-6.2324901	Los Ángeles				bar				
+node	1596417116	39.1799488	-6.2295799	Chopera				bar				
+node	1596417208	39.1821173	-6.2347217	Pub Kiki				pub				
+node	1596417230	39.1799197	-6.2297596	Los Arcos				bar				
+node	1596417298	39.1817140	-6.2362827	Alta Cuesta				restaurant				
+node	1596417309	39.1796473	-6.2324096	Marqués arroces y brasas				restaurant		10160	Calle Eduardo Hernández Pacheco	
+node	7857159285	39.1797472	-6.2293358	El Bodegón				restaurant				
+relation	12			Alcántara	8		ES-EX					
+node	643036573	39.7173669	-6.8818596	Restaurante JJ				restaurant				
+node	643036583	39.7179985	-6.8815848	Bar Sevilla				bar				
+node	643036589	39.7178257	-6.8819304	Bar Lisboa				cafe				
+node	784439626	39.7136429	-6.8835688	Bar Hilario				cafe				
+node	784439656	39.7157455	-6.8813127	Bar La Psicina				cafe				
+node	784439666	39.7142777	-6.8832038	Bar Kantara Al-Saif				cafe				
+node	784439671	39.7155734	-6.8825942	Bar Buensol				cafe				
+node	784439681	39.7148420	-6.8835490	Burguer Sawn				bar				
+node	837943240	39.7145505	-6.8835309	Bar Potombo				cafe				
+node	1092865626	39.7142294	-6.8832396	Restaurante Al Saif				restaurant				
+node	1092865628	39.7156499	-6.8825358	Restaurante Gran Maestre				restaurant				
+node	11851519292	39.7204948	-6.8790927	Restaurante Hospedería Conventual de Alcántara				restaurant				
+relation	13			Aldea del Cano	8		ES-EX					
+node	11136059620	39.2871698	-6.3198941	Bar				bar				
+node	11136101285	39.2868920	-6.3209284	Café, Bar & Restaurante Las Vegas				restaurant				
+node	12297390552	39.2871619	-6.3188490	La Posada				restaurant				
+node	14264659702	39.2888392	-6.3195116	Bar La Nave				bar	23	10163	Calle Cervantes	
+relation	14			Aldeacentenera	8		ES-EX					
+node	6166781251	39.5308625	-5.6359187	Bar las Piscinas				bar				
+node	11134184144	39.5266922	-5.6305823	Bar Teatro				pub				
+node	11134184154	39.5275630	-5.6297315	Bar Nazaret				pub				
+node	11134184157	39.5272378	-5.6307191	Bar Camilo				pub				
+way	657990511	39.5273404	-5.6318302	Bar Molina				bar				
+way	657990518	39.5271762	-5.6320439	Bar Paco				bar				
+way	657990541	39.5282177	-5.6330365	Bar Lagarto				bar				
+way	733677140	39.5270636	-5.6294054	Bar Martín				bar				
+relation	15			Aldeanueva de la Vera	8		ES-EX					
+node	889454731	40.1323034	-5.6949925	El Puerto del Emperador				restaurant	86		Avenida de Extremadura	
+node	1389732890	40.1288632	-5.6989140	Cafe Bar Nika				bar	33		Avenida de Extremadura	
+node	1389732892	40.1284782	-5.6996128	Casa Rural El Yedrón				restaurant				
+node	1822059558	40.1349405	-5.6952416	Chiringuito Piscina Vieja				bar				
+node	1859456350	40.1312728	-5.6936507	Bar Piscina La Asomada				bar				
+node	1859456398	40.1315476	-5.6930596	Bar y Tapas Richard				restaurant	7		Avenida de la Asomada	
+node	1863096173	40.1280910	-5.7002498	Chiquete				restaurant				
+node	1863096179	40.1286786	-5.6992817	Mesón Rafael				restaurant	30		Avenida de Extremadura	
+node	1863096205	40.1281682	-5.7001850	El Karma La Vera				nightclub				
+node	2128268346	40.1305282	-5.6967723	La Fontanita				restaurant				
+node	2982271432	40.1267300	-5.7007721	Pub Gotham La Vera				bar	12		Avenida de España	
+node	3938029203	40.1259726	-5.7009458	Chovi				bar				
+node	5702383037	40.1293624	-5.6975452	Café Tucán				cafe				
+node	5792860423	40.1317623	-5.6961243	Mala Vida				bar				
+node	12609199908	40.1257387	-5.7025103	Paso de las Brujas				pub				
+node	12645170205	40.1263799	-5.6937025	Camping Yuste				restaurant				
+way	360292348	40.1327740	-5.6890852	La Isla				nightclub				
+relation	16			Aldeanueva del Camino	8		ES-EX					
+node	4492908525	40.2675870	-5.9102187	Restaurante Roma				restaurant				
+node	4813749318	40.2590031	-5.9299610	El Casino				restaurant	52		Plaza Del Mercado	
+node	4815922894	40.2599614	-5.9311941	Casa Sebas				restaurant	60		Avenida Gabriel y Galán	
+node	7088455385	40.2651171	-5.9170872	Área Ambroz				restaurant			Autovía Ruta de la Plata	
+node	14103559103	40.2599964	-5.9297756	El chiringuito. R3				bar				
+node	14103604201	40.2599560	-5.9304344	Bar Hogar del Pensionista				bar	77	10740	Calle Gabriel y Galán	
+way	815555275	40.2627882	-5.9210331	Restaurante Montesol				restaurant				
+way	881937880	40.2592171	-5.9299565	Churrería El Mercao				cafe				
+relation	17			Aliseda	8		ES-EX					
+node	3127933251	39.4259674	-6.6889050	La Montería				restaurant				
+way	54181143	39.4259531	-6.6889235	Restaurante La Montería				restaurant				
+way	54181146	39.4261770	-6.6911751	La Taberna del Cazador				bar				
+way	68429579	39.4241799	-6.6893171	El Cortijo				restaurant				
+relation	18			Aljucén	8		ES-EX					
+node	2318213676	39.0439034	-6.3309410	El Parque				bar				
+node	2318214492	39.0443637	-6.3309123	Bar Sergio				bar				
+relation	19			Almaraz	8		ES-EX					
+node	412290241	39.7914741	-5.6965067	Restaurante Portugal				restaurant		10350	Autovía A-5	
+relation	20			Almendral	8		ES-EX					
+node	963696321	38.6154683	-6.8183247	Hostal Restaurante Astigi				restaurant				
+relation	21			Almendralejo	8		ES-EX					
+node	2454236137	38.6828409	-6.4116112	Cachanga				bar		06200	C/ Arturo Suárez Bárcena, 48	
+node	2454236140	38.6790585	-6.4065981	Churrería Plaza del Mercado				cafe				
+node	3526169460	38.6861820	-6.4030636	Restaurante Mesón Casa Agustín				restaurant				
+node	3526169461	38.6864735	-6.4030667	Restaurante La Silera				restaurant	10		Calle Frailes	
+node	4252476977	38.7093878	-6.4005411	Don Manuel (Acosta Vetonia)				restaurant		06200	Avenida de Europa	
+node	4382632173	38.6830929	-6.4129036	Bar Casa Emilio				pub		06200	Plaza de Extremadura, 4	
+node	4382632174	38.6837441	-6.4125275	Bar Estadio				pub		06200	Calle Pilar, 84	
+node	4384390618	38.6833676	-6.4126213	Cafetería Churrería El Pilar				cafe		06200	Plaza de Extremadura, s/n	
+node	4443316414	38.6828706	-6.4071117	Bar Nuevo				cafe	12	06200	Calle Francisco Pizarro	
+node	4443511599	38.6829770	-6.4068805	Café de Manuela				cafe	21	06200	Calle Francisco Pizarro	
+node	4449379009	38.6831566	-6.4082964	Casa Pepe				cafe				
+node	5018687571	38.6826018	-6.4103803	Cervecería Chaplin				pub		06200	Calle Arturo Suárez Bárcena, s/n	
+node	5024033022	38.6831852	-6.4082553	Real Café				cafe	7	06200	Calle Real	
+node	5024033035	38.6826031	-6.4103374	Irish Tabern Dublín				bar		06200	Calle Arturo Suárez Bárcena, 4	
+node	5024033037	38.6826021	-6.4104229	Koala				pub		06200	Calle Arturo Suárez Bárcena, 8	
+node	5024033038	38.6827549	-6.4099773	D'Lucía				pub		06200	Calle Arturo Suárez Bárcena	
+node	5024033039	38.6826178	-6.4104668	Mi vida Lola				restaurant		06200	Calle Arturo Suárez Bárcena, 10	
+node	5024033041	38.6827418	-6.4116450	Horno San Marcos				cafe		06200	Calle Arturo Suárez Bárcena	
+node	5024524285	38.6828392	-6.4125945	20 D'CAÑAS				pub		06200	Avenida de La Paz	
+node	5024524289	38.6829968	-6.4121097	Cien Boca-Pizz				bar		06200	C/ Arturo Suárez Bárcena	
+node	5024524291	38.6826345	-6.4110743	Café Bar Látigo				cafe		06200	Calle Arturo Suárez Bárcena	
+node	5024524292	38.6828062	-6.4115149	Bar El Pibe				bar		06200	C/ Arturo Suárez Bárcena, 46	
+node	5024625404	38.6832632	-6.4070705	Cervantes 18				cafe		06200	Calle Cervantes	
+node	5024625410	38.6832762	-6.4075318	Bar Sofía				restaurant		06200	Calle Cervantes	
+node	5024810097	38.6834401	-6.4090922	La Jarilla				cafe		06200	Calle Reina Victoria	
+node	5024810104	38.6841745	-6.4082530	El Cafettino				cafe		06200	Calle Juan Carlos I	
+node	5024810108	38.6845843	-6.4071992	Café Roma				cafe		06200	Calle Mérida	
+node	5025877333	38.6846578	-6.4038356	Andana				restaurant		06200	Calle San Blas, 2	
+node	5026714859	38.6829277	-6.4095790	Café Bar José				cafe		06200	Calle Pilar	
+node	5026714860	38.6829318	-6.4096715	Cafetería A. Romero de Tejada				cafe		06200	Calle Pilar	
+node	5026771166	38.6807595	-6.4173031	Bar Café Mesón Los Castillos				pub		06200		
+node	5027033177	38.6839384	-6.4126642	Museo del vino				restaurant		06200	Calle Altozano	
+node	5037051818	38.6754815	-6.3967564	Cafetería Restaurante La Parada				pub		06200	Calle Santa María de Cora	
+node	5037226256	38.6782012	-6.4053697	Bar Puerta del Sol				bar		06200	Calle Santa Marta, 74	
+node	5037226258	38.6783073	-6.4051815	Bar La Peña				bar		06200	Calle Santa Marta	
+node	5037226260	38.6784982	-6.4047899	Bar Manu				cafe		06200	Calle Santa Marta	
+node	5037226262	38.6780959	-6.4042433	Café Bar Gabi				cafe		06200	Calle Juan Ramón Jiménez, 23	
+node	5037226263	38.6776087	-6.4041135	Café Bar BYBY				cafe		06200	Calle el Tercio	
+node	5041498414	38.6751735	-6.4153317	Milano				pub		06200	Avenida Rafael Alberti, 218	
+node	5041498416	38.6775569	-6.4098982	Café Bar La Tinaja				cafe		06200	Calle Gran Maestre	
+node	5041498417	38.6778234	-6.4097875	Restaurante Chino Gran Muralla				restaurant		06200	Calle Gran Maestre, 2	
+node	5041554186	38.6691959	-6.3864604	La Masía de la Silera				restaurant		06200	Avenida de Sevilla, 54	
+node	5043565327	38.6784613	-6.4117554	Jamonalia				pub		06200	Calle República de Cuba, 7 Bajo	
+node	5043565331	38.6831972	-6.4092027	De Blanco				bar		06200	Calle Reina Victoria	
+node	5043587490	38.6800840	-6.4122119	Churrería La Fuente				cafe		06200	Calle López de Ayala	
+node	5045164767	38.6818370	-6.4113457	El mirador de Francis				pub		06200	Avenida de la Paz	
+node	5045164768	38.6788118	-6.4094906	Bar América				pub		06200	Avenida de América	
+node	5045389705	38.6898050	-6.4325855	La Retama				restaurant		06200	Carretera Badajoz, 177	
+node	5049117003	38.6773337	-6.3995255	Cafetería Churrería Bar Nuevo				cafe		06200	Calle Alfonso X	
+node	5049117007	38.6775961	-6.3992094	Café Bar La Hera				pub		06200	Calle Alfonso X, 22 Local	
+node	5054556817	38.6763050	-6.3924554	Bar Restaurante El Danubio				restaurant		06200	Avenida Juan Carlos Rodríguez Ibarra	
+node	5054688213	38.6927889	-6.4110488	D'Patus Café Bar				cafe		06200		
+node	5056430080	38.6773867	-6.4201271	Cafetería Comser				cafe		06200		
+node	5056875050	38.6839680	-6.4156740	Café Girón				cafe		06200	Calle Fray Alonso Cabezas, 1	
+node	5056944768	38.6740898	-6.4031955	Mesón La Encina				pub		06200	Calle Alfonso X, 128	
+node	5058591294	38.6788165	-6.4041618	Café KEKO				cafe		06200	Calle Santa Marta, 50	
+node	5059147910	38.6844928	-6.4019403	Café Bar San Blas				cafe		06200	Calle San Blas	
+node	5079785086	38.6845518	-6.3997434	Bar Renfe				pub		06200	Plaza Matías Pérez Fernández	
+node	5089834490	38.6864232	-6.4032478	El Fogón de Miguel				restaurant	21	06200	Calle Frailes	
+node	6322584168	38.7144474	-6.3995314	Restaurante Paiva				restaurant			Ctra N-630, Km 646, 06200	
+node	6627699076	38.6811947	-6.4111167	La taberna de Fernando Campomanes				restaurant				
+way	299671572	38.6878404	-6.4034341	Bar Extremadura				pub		06200	Avenida Juan Carlos Rodríguez Ibarra	
+way	299686619	38.6947325	-6.4085670	Cafetería Restaurante Centro de Transportes				pub			C/ Construcción, s/n (Pol. Ind. Las Picadas I)	
+way	301857182	38.6873567	-6.4178740	Restaurante San Marcos				restaurant		06200	Calle Duero	
+way	440523143	38.6832270	-6.4126267	Las Palmeras				pub		06200	Plaza de Extremadura, s/n	
+way	440530282	38.6794296	-6.4193552	Cafetería Alberti				cafe		06200	Avenida Rafael Alberti, 1 B	
+way	440530283	38.6797931	-6.4197849	Los González				restaurant		06200	Avenida Miguel Hernández	
+way	516880986	38.6928171	-6.4158970	Bar Abuela Catalina				cafe		06200		
+way	521351756	38.6846076	-6.4005424	Bar El Retorno				pub		06200	Plaza Matías Pérez Fernández	
+relation	22			Alía	8		ES-EX					
+node	9332807194	39.4509551	-5.2180051	Bar Pension Restaurante El Montero				pub				
+node	9332903820	39.4506975	-5.2183848	Café Bar Extremadura				cafe				
+node	13904441701	39.4788776	-5.4784361	Restaurante Doña Tomasa				restaurant	11	10126	Calle San Miguel	
+way	558922331	39.4500237	-5.2184160	La Pirámide				nightclub				
+relation	23			Arroyo de San Serván	8		ES-EX					
+node	2550426017	38.8778195	-6.4532139	El Cruce				restaurant				
+node	5683097556	38.8731178	-6.4532701	Los Llanos				restaurant				
+node	5683097557	38.8595377	-6.4553213	Punto de Encuentro				restaurant				
+relation	24			Arroyo de la Luz	8		ES-EX					
+node	3013518574	39.4790122	-6.5766438	Bar Las Acacias				cafe			URBANIZACION LAS ACACIAS	
+node	3887509100	39.4830423	-6.5831036	Bar de copas Valkiria				bar		10900		
+node	3887509113	39.4838144	-6.5852520	Bar-cafetería Atrio				bar		10900	Plaza de la Constitución	
+way	1346925983	39.4796131	-6.5726120	Restaurante entre2				restaurant				
+relation	25			Arroyomolinos	8		ES-EX					
+node	9691995745	38.9892189	-6.1111345	Oasis				cafe				
+relation	26			Arroyomolinos de la Vera	8		ES-EX					
+node	2119785802	40.0540901	-5.8504104	La Toza				bar				
+node	2119785806	40.0529605	-5.8530923	Bar Fran				bar				
+relation	27			Azuaga	8		ES-EX					
+node	3251860211	38.2589320	-5.6765916	Bar El Loro				cafe	52		Calle Muñoz Crespo	
+node	3251860213	38.2586116	-5.6741096	Bar Aurelio				bar				
+node	3251860215	38.2603276	-5.6763614	Pub Mambrú				pub				
+node	3251860217	38.2603987	-5.6765248	Bar La Mezquita				bar				
+node	3251860218	38.2603409	-5.6765686	Pub Lennon				pub				
+node	3251860219	38.2602889	-5.6765964	Pub La Muralla				pub				
+node	3251860220	38.2599232	-5.6766187	Bar Serret				bar	54	06920	Calle del Mercado	
+node	3251860229	38.2615303	-5.6772983	Restaurante La Dehesa				restaurant				
+node	3251897485	38.2614334	-5.6830491	Bar La Copa				bar				
+node	3251917733	38.2623553	-5.6771751	Bar El Quisco				bar				
+node	3251918400	38.2620053	-5.6756821	Café-Bar La Plaza				bar				
+node	3251921788	38.2619853	-5.6764585	Bar El Calvo				bar				
+node	3251975132	38.2564322	-5.6757622	Bar Márquez				bar				
+node	3253174661	38.2601272	-5.6924055	Café-Bar 049				bar				
+node	3253349920	38.2603324	-5.6767489	Bar Tránsito				bar	17	06920	Calle Constitución	
+node	3253849423	38.2614743	-5.6771786	Bar Fernández				bar				
+node	3257096549	38.2624881	-5.6786480	Bar Betis				bar				
+node	3257106174	38.2635130	-5.6804336	Bar Sánchez				bar				
+node	3257109289	38.2642747	-5.6806695	Bar Cuchareta				bar				
+node	3257109290	38.2639707	-5.6809521	Bar Sánchez				bar				
+node	3257127470	38.2658280	-5.6823202	Bar Villa María				bar				
+node	3258604428	38.2609777	-5.6794424	Disco Bar Jade				nightclub				
+node	3262265861	38.2602381	-5.6766148	Pub Metal				pub				
+node	3266734462	38.2622378	-5.6783247	Bar Sanabria				bar				
+node	3270169962	38.2603605	-5.6740172	El Rincón de Juanito				cafe				
+node	3272771535	38.2553654	-5.6796912	Café-Bar El Cossío				bar				
+node	3272771537	38.2550602	-5.6788157	Bar La Amistad				bar				
+node	3272785238	38.2540298	-5.6796616	Bar El Cazador				bar				
+node	3447021166	38.2612258	-5.6857308	Bar La Paradita				bar				
+node	3721158009	38.2552297	-5.6791208	Cafeteria El Ventorro				cafe				
+node	3843891437	38.2612136	-5.6832417	Bar La Peña				bar				
+node	5062603252	38.2554870	-5.6812599	Complejo Vértigo				restaurant				
+node	5423087982	38.2614966	-5.6767575	Pub Ama Valentina				pub				
+node	10282041332	38.2621779	-5.6782395	Burning				restaurant				
+node	10282041336	38.2605907	-5.6769699	Ciao Pizza				bar	55	06920	Calle Muñoz Torrero	
+node	12791521405	38.2578244	-5.6742985	El Casino				restaurant				
+way	321268654	38.2618927	-5.6784505	Restaurante Las Conchas				restaurant				
+way	321289684	38.2553762	-5.6817269	Complejo Vértigo				nightclub				
+way	321350350	38.2640930	-5.6787926	Malasanta				nightclub	30		Calle Pozo Blanco	
+relation	28			Badajoz	8		ES-EX					
+node	962251185	38.8304796	-7.0227211	Mesón El Cortijo				restaurant				
+node	962251229	38.8301640	-7.0230906	D'alsara				restaurant				
+node	1018628393	38.8849052	-6.9827005	Bar Entrepuentes				bar				
+node	1223964663	38.8801421	-6.9730278	Restaurante La Girola				restaurant				
+node	1577871242	38.8905777	-7.0146070	Cafeteria 24 Horas Las Bóvedas				cafe				
+node	1592656224	38.8904668	-7.0147681	Restaurante Asador Las Bovedas				restaurant		06006	Autovía Madrid-Lisboa Km 405.7	
+node	1707984447	38.8432576	-6.9683896	El Rincón de Rubén				restaurant				
+node	1792397046	38.8746944	-6.9788499	Café Bar El Pasaje				cafe			Avenida Cristóbal Colón	
+node	2309875641	38.8757870	-6.9706736	Pin Up				bar			Calle Zurbarán	
+node	2309896157	38.8755498	-6.9707002	Juanito I				restaurant			Calle Zurbarán	
+node	2309896162	38.8756043	-6.9706941	Las Tinajas				bar			Calle Zurbarán	
+node	2309896167	38.8756965	-6.9706838	Mal de Amores				bar			Calle Zurbarán	
+node	2309896172	38.8754028	-6.9705251	Odisea				cafe			Ronda del Pilar	
+node	2309918380	38.8775323	-6.9719058	Cafetería Tristana				cafe				
+node	2310906521	38.8705962	-6.9850347	Café Bar Vera Cruz				cafe	8	06011	Avenida José María Alcaraz y Alenda	
+node	2310906523	38.8702939	-6.9847906	La Taberna del Pelícano				restaurant		06011	Avenida José María Alcaraz y Alenda	
+node	2318438494	38.8762711	-6.9727852	El Templete de la Música				cafe	1B		Paseo San Francisco	
+node	2318588753	38.8753384	-6.9713060	El Baluarte ONCE				restaurant				
+node	2324571425	38.8701540	-6.9883867	Bar Restaurante El Abuelo				restaurant				
+node	2335913317	38.8744058	-6.9683961	Café Stadium				cafe	12D	06003	Calle Stadium	
+node	2336793642	38.8740011	-6.9704742	Bar Pasaje				cafe			Calle Mercado	
+node	2336793643	38.8737365	-6.9696185	Churrería Sote				cafe			Calle Jesús Delgado Valhondo	
+node	2336806397	38.8734238	-6.9713250	HO Zone				cafe				
+node	2342167526	38.8757059	-6.9722328	El Otro Almirez				bar				
+node	2351183083	38.8694861	-6.9883395	El Loro Azul				restaurant	17		Avenida Sinforiano Madroñero	
+node	2351183085	38.8792218	-6.9698005	Blues Cafes				cafe	8		Calle San Juan	
+node	2351183086	38.8669287	-6.9731622	Forn De Campos				restaurant	18		Avenida Damián Téllez Lafuente	
+node	2351183087	38.8821025	-6.9703606	Bar Los Navegantes				bar	21		Calle Encarnación	
+node	2351273221	38.8726089	-6.9774867	Bodeguita Lo Nuestro				restaurant	7		Plaza de los Alféreces	
+node	2516188960	38.8756452	-6.9725286	El Aldeano				cafe			Calle Pedro de Valdivia	
+node	2516301944	38.8731510	-6.9714123	Mesón Ibérico				restaurant				
+node	2516520042	38.8730476	-6.9733419	Panadería Cafetería El Taller				cafe		06004	Avenida Enrique Segura Otaño	
+node	2883832901	38.8755710	-6.9706978	Mesón El Boche				restaurant	20	06002	Calle Zurbarán	
+node	3190144147	38.8754173	-6.9774381	Los Alféreces				cafe				
+node	3190150128	38.8663015	-6.9902112	El Fogón de Manuel				restaurant	17	06011	Calle Gaspar Méndez	
+node	3411151768	38.8816543	-6.9689795	Croquetería Doña Lucía				bar	6		Plaza San José	
+node	3764469705	38.8621635	-6.9857724	El Sigar				restaurant	12	06011	Avenida Luis Movilla	
+node	3796887615	38.8719321	-6.9690192	WorkShop Cafe				cafe	31	06003	Calle Fernando Sánchez Sampedro	
+node	4365895596	38.8695568	-6.9883729	Trozitos				bar				
+node	4365922895	38.8703246	-6.9913711	La Jarana				restaurant				
+node	4365923392	38.8701970	-6.9888572	Astoria				bar				
+node	4365923592	38.8697465	-6.9885081	Cervecería 100 Montaditos				bar				
+node	4365923694	38.8696812	-6.9884558	taj mahal				restaurant				
+node	4458343989	38.8803741	-6.9710249	Dada				bar				
+node	4461397189	38.8721586	-6.9775089	Ciudad del Cabo				bar	4	06005	Calle Díaz Brito	
+node	4765312123	38.8783377	-6.9709361	El Chozo Extremeno				restaurant	3	06002	Calle Muñoz Torrero	
+node	4765312124	38.8786072	-6.9702415	Cervecería Pepe Jerez				restaurant	15	06001	Plaza de España	
+node	5228260623	38.8766164	-6.9758186	Restaurante Dosca II				restaurant	3	06001	Avenida Cristóbal Colón	
+node	5381939162	38.8786751	-6.9771349	Bar Castelar				bar				
+node	5392928568	38.8798856	-6.9487828	Laguna Seca				restaurant				
+node	5520139922	38.8791900	-6.9731778	Tapería Ajonegro				restaurant				
+node	5560594893	38.8684379	-6.9908134	Restaurante-Cervecería CASA RAÚL				restaurant	26	06011	Avenida José María Alcaraz y Alenda	
+node	5560594894	38.8433650	-6.9681866	Brasería Las Vaguadas				restaurant				
+node	5630871521	38.8799564	-6.9695669	La Galería				restaurant	4		Calle Arias Montano	
+node	5649852799	38.8791692	-6.9575177	Café bar La Roca				bar				
+node	5649852802	38.8790105	-6.9585328	Café Bar Los Albatros				restaurant				
+node	5653664170	38.8784904	-6.9537054	Bar Las Encinas				restaurant				
+node	5653664171	38.8787373	-6.9539837	Gran Vía				restaurant				
+node	5653664173	38.8786630	-6.9553772	100 Montaditos				restaurant				
+node	5653664177	38.8786914	-6.9556014	El Capitol				restaurant				
+node	5653664181	38.8782551	-6.9549255	Lisbonne				restaurant	7		Calle Juan Labrado	
+node	5683295358	38.8786656	-6.9533680	Mesón La Finca				restaurant				
+node	5709082448	38.8776667	-6.9611445	Café Bar Venero				restaurant				
+node	5760082863	38.8784298	-6.9718641	Superbestia				restaurant	5	06001	Calle Hernán Cortés	
+node	6121530615	38.8790438	-6.9592221	Bar La Esquina				bar				
+node	6171685486	38.8706418	-6.9766474	El refugio				pub	9	06004	Calle Rafael Lucenqui	
+node	6238242485	38.8784670	-6.9718504	Espantaperros				cafe	14	06002	Calle Hernán Cortés	
+node	6350940394	38.8765134	-6.9692338	El Jueves				pub	44	06002	Calle Arco Agüero	
+node	6430186945	38.8669711	-6.9736054	M&A				restaurant		06010	Plaza Virgen de la Victoria	
+node	6430186946	38.8670591	-6.9732977	Roma				restaurant				
+node	6430186947	38.8665952	-6.9735544	Sanvi				restaurant				
+node	6524155885	38.8710445	-6.9895204	Gladys				restaurant	31		Avenida Sinforiano Madroñero	
+node	6588244062	38.8779795	-6.9703290	100 Montaditos				restaurant				
+node	6588244063	38.8783741	-6.9704282	Pub Atenea				pub	14	06002		Plaza de España
+node	6588244064	38.8790392	-6.9699863	Carmen				restaurant				
+node	6588244065	38.8768932	-6.9702560	Pan Frito				restaurant		06002	Calle Martín Cansado	
+node	6680882686	38.8774844	-6.9804268	Venero				cafe				
+node	6680882687	38.8774829	-6.9800054	Rocío				cafe				
+node	6680983698	38.8779492	-6.9800996	Doscar				cafe				
+node	6711929587	38.9386209	-6.8332389	Café Bar España				bar			Calle Calzada	
+node	6787655373	38.8490025	-6.9389474	Mesón Los Cotos				restaurant				
+node	6982798614	38.8729446	-6.9758164	Restaurante Galaxia				restaurant				
+node	6982798615	38.8909222	-6.9718970	Restaurante Marchivirito				restaurant				
+node	7026823017	38.8830662	-6.9899500	Churrería tan agustito				pub	1	06006	Camino Madre Vieja	
+node	7054322061	38.8778273	-6.9682920	Calle Abajo				pub		06002	Calle San Blas	
+node	7114586093	38.8700184	-6.9731739	Vistabella				bar			Avenida Fernando Calzadilla	
+node	7114741287	38.8665998	-6.9743471	La parada				restaurant			Calle de José Rebollo López	
+node	7114761785	38.8673463	-6.9744971	Rebai				cafe			Calle Jacobo Rodríguez Pereira	
+node	7114761789	38.8696585	-6.9727982	La marisma				bar				
+node	7114769885	38.8686443	-6.9735834	La clave				bar				
+node	7114770085	38.8689714	-6.9735870	Venta El Alma				restaurant				
+node	7646099892	38.8989635	-6.9912878	Marisquería Badamar				restaurant				
+node	7646099900	38.9003432	-6.9937018	Café Bar Élite				pub				
+node	9141272854	38.8762425	-6.9741817	El Taller				cafe				
+node	9141273888	38.8769061	-6.9754242	Durán Cacho				cafe				
+node	9384000947	38.8823748	-6.9948453	Bar La caloja				restaurant	5	06006	Calle Julio Cienfuegos Linares	
+node	9384007214	38.8825117	-6.9951065	Café Bar El Velador				cafe	10	06006	Calle Julio Cienfuegos Linares	
+node	9384034340	38.8822189	-6.9943508	Restaurante "El Chupi"				restaurant	3	06006	Calle Antonio de Nebrija	
+node	9511820344	38.8677305	-6.9856351	La Ballutería				pub	52	06011	Calle Godofredo Ortega y Muñoz	
+node	9525074569	38.8652431	-6.9866011	La Ballutería Gastro				restaurant	8	06011	Calle Antonio Martínez Virel	
+node	9981259207	38.8714472	-6.9749611	Miniatura				restaurant				
+node	9981293027	38.8800073	-6.9713097	Abuela Justa				pub				
+node	9981321060	38.8869376	-6.9830289	Gastrobar Casa Javi				restaurant				
+node	9981321061	38.8868495	-6.9829535	Mesón San Fernando				restaurant				
+node	9993746732	38.8662639	-6.9791195	Pizzeria Carlos				restaurant	13		Paseo Condes de Barcelona	
+node	10301087281	38.8668433	-6.9901409	Rebai				restaurant				
+node	10660744048	38.8801498	-6.9729035	La Croque 3.7.8				restaurant	2	06001	Calle Santa Lucía	
+node	11212430417	38.9162675	-6.9592513	La Cantina				restaurant				
+node	11501483030	38.8802324	-6.9487254	Corte y sabor				restaurant				
+node	11565750964	38.8728495	-6.9784444	Asador Los Canchales				restaurant	15	06005	Calle Adelardo Covarsí	
+node	11815216615	38.9199328	-6.9419386	El Rincon de María				restaurant				
+node	11959908848	38.8809524	-6.9696672	Rincon Nazari				bar	39	06001	Calle Soto Mancera	
+node	11961726933	38.8779046	-6.9546690	Churrería				restaurant			Calle Diego Hurtado de Mendoza	
+node	11961726943	38.8772563	-6.9585290	Los Pardales				restaurant				
+node	11961746398	38.8768537	-6.9588216	Esquinita JJ				restaurant				
+node	11961746407	38.8772259	-6.9537404	Asociación de vecinos de San Roque				restaurant				
+node	11985353231	38.8657653	-6.9830895	Tanuki San				restaurant			Avenida María Auxiliadora	
+node	12370413570	38.8667079	-6.9866773	Gambrinus Badajoz				restaurant				
+node	12949582124	38.8645303	-6.9769767	PaneCafé				cafe				
+node	13372388632	38.8872122	-6.9801619	Bar Cafeteria Dali				bar	4	06007	Calle Pintor Baroja	
+node	13372401016	38.8772212	-6.9734543	Bar Cafetería Altay				bar	14	06001	Paseo San Francisco	
+node	13410185623	38.8713214	-6.9875661	Restaurante Puerto Seco				restaurant				
+node	13472249101	38.8784756	-6.9715454	Casa Rosendo				restaurant	22	06001	Calle Felipe Checa	
+node	13472264001	38.8676242	-6.9842065	Taquería del Sur				restaurant	4	06011	Calle Jacinta García Hernández	
+node	13952547765	38.8751415	-6.9789855	Café-Bar Veracruz (Santa Marina)				cafe	23	06005	Avenida Santa Marina	
+node	13952648701	38.8725850	-6.9771804	Sushi Ran				restaurant			Plaza de los Alféreces	
+node	14178633726	38.8666717	-6.9796706	Bar Tajamar				cafe	51	06010	C. Jesús Rincón Jiménez	
+node	14254629237	38.8924977	-6.9866533	Tropicana				nightclub				
+node	14254629238	38.8810228	-6.9748673	Kinza				nightclub				
+node	14381493301	38.8797495	-6.9595371	Braseria La Mara				restaurant	13	06008	Calle Dos de Mayo	
+node	14409330101	38.8844172	-7.0224383	Sushi&Grill				restaurant			Avenida de Elvas	
+node	14409507037	38.8784280	-6.9710000	La Cascada				bar				
+node	14409507039	38.8792210	-6.9585660	Forn de Campos				bar				
+node	14409507040	38.8791980	-6.9575060	Bar Ven Acá Pacá				bar				
+node	14409507041	38.8791430	-6.9698180	Siente La Dehesa				bar				
+node	14409507042	38.8785310	-6.9516840	Mesón Los Gemelos Mundi				restaurant				
+node	14409507043	38.8833920	-6.9948310	Cervecería Cruz Blanca				bar				
+node	14409507044	38.8834290	-6.9946550	La Sureña y 100 Montaditos				bar				
+node	14409507045	38.8791560	-6.9579110	Bar El Rincón Tapas				bar				
+node	14409507046	38.8813490	-6.9686320	La Cacharreria Badajoz				restaurant				
+node	14409507047	38.8735100	-6.9689560	Cerveceria Iberikos				restaurant				
+node	14409507048	38.8766600	-6.9559980	El Rincón				bar				
+node	14409507049	38.8736220	-6.9691250	El Rincon de Figueira				bar				
+node	14409507050	38.8785000	-6.9510830	Bar Los Poetas				bar				
+node	14409507051	38.8835160	-6.9942560	Acro Tapería				restaurant				
+node	14409507052	38.8870660	-6.9832200	Pipi				bar				
+node	14409507053	38.8875560	-6.9783820	Bar Los Pozos				bar				
+node	14409507054	38.8803310	-6.9593730	Calle XIII				bar				
+node	14409507055	38.8763370	-6.9726840	Café Bar La Marina				cafe				
+node	14409507056	38.8866770	-6.9827500	La Chefa				bar				
+node	14409507057	38.8809990	-6.9682040	Taberna La Casona Alta				bar				
+node	14409507058	38.8722970	-6.9769150	Café y Tartas La Galería				cafe				
+way	372884041	38.8596034	-7.0348339	Jaraque				restaurant				
+way	421617080	38.8576997	-7.0019678	Complejo Alcántara				restaurant				
+way	551282200	38.8839897	-6.9876576	Lugaris				restaurant				
+way	564742759	38.8842235	-6.9778528	El muelle del Guadiana				biergarten				
+way	566029373	38.8697863	-6.9814257	Cafetería Restaurante Club Familiar Don Bosco				restaurant				
+way	570762641	38.8763631	-6.9708888	Sobre la marcha				cafe				
+way	572854567	38.8766555	-6.9736364	Kiosco Silva				cafe				
+way	572854568	38.8762820	-6.9731222	Kiosco San Francisco				cafe				
+way	575314002	38.8382624	-6.9638834	Venta El Caballo				restaurant				
+way	577192255	38.9007038	-6.9896325	Restaurante Área de Servicio San Martín				restaurant				
+way	577783806	38.8498807	-6.9666335	El Candil				restaurant				
+way	660365240	38.8855155	-6.8624360	Café Bar Tu Casa				bar	2		Calle Badajoz	
+way	723328186	38.8272834	-6.9640004	Complejo Sancha Brava				restaurant				
+way	1094777222	38.8520082	-6.6794145	Hogar del Pensionista				bar		06187	Calle Mercedes	
+way	1240886316	38.8809459	-6.9686408	Churrería aAaaa				restaurant	23	06002	Calle Moreno Zancudo	
+relation	29			Baterno	8		ES-EX					
+node	5703015767	38.9564832	-4.9110444	Bar Cera				bar				
+node	5703015768	38.9564411	-4.9116344	El Perdigón				bar				
+relation	30			Baños de Montemayor	8		ES-EX					
+node	4643599961	40.3171426	-5.8588767	Restaurante Alegría				restaurant	40	10750	Avenida las Termas	
+node	4815929574	40.3183415	-5.8589631	Casa Perdigon				bar				
+way	432367758	40.3237624	-5.8602710	El Solitario				restaurant				
+way	470145777	40.3230490	-5.8571686	Restaurante La Glorieta				restaurant				
+relation	31			Belvís de Monroy	8		ES-EX					
+node	7079888509	39.8160856	-5.5992430	Bar Restaurante Piscina Belvis de Monroy-Las casas				restaurant				
+relation	32			Berlanga	8		ES-EX					
+node	11492397416	38.2823002	-5.8300977	Café-Bar La Campana				pub				
+node	11492397422	38.2826170	-5.8307277	Los Galgos				pub				
+node	11492397428	38.2828955	-5.8303283	Bar Comino				pub				
+way	1125610049	38.2753285	-5.8176653	Restautante Las Quinientas				restaurant		06930		
+way	1125610053	38.2754258	-5.8183327	Bar Las Quinientas				cafe		06930		
+relation	33			Berzocana	8		ES-EX					
+node	4195256648	39.4371943	-5.4609661	El Brezo Rojo				restaurant				
+node	4195340412	39.4371080	-5.4602214	El Rincón de Maris				bar				
+node	4195340415	39.4372732	-5.4602769	Los Álamos				bar				
+relation	34			Bohonal de Ibor	8		ES-EX					
+node	416385746	39.7845964	-5.4814017	Disco Bar Saxo's				pub				
+node	416385778	39.7845950	-5.4859213	Bar Tropel & Simpson				pub				
+node	416385782	39.7846861	-5.4805221	Bar Cafetería i Punto				cafe				
+node	416385831	39.7841977	-5.4789382	Bar Mahon				pub				
+node	416385853	39.7843342	-5.4779754	Los Ibores				restaurant				
+node	416385856	39.7831238	-5.4814563	Bar Las Eras				pub				
+node	416385902	39.7827713	-5.4761650	Bar La Piscina				pub				
+relation	35			Brozas	8		ES-EX					
+node	3350774366	39.6161807	-6.7759227	Lujoki				restaurant				
+node	8402222426	39.6138489	-6.7771549	Restaurante Cafe-Bar Las Viñas				restaurant				
+relation	36			Burguillos del Cerro	8		ES-EX					
+node	4815812664	38.3810097	-6.5891513	Pepete				bar				
+node	4815813728	38.3811789	-6.5903168	El Muro				bar				
+node	5709437878	38.3749714	-6.5904101	El Camionero				restaurant				
+node	5709486863	38.3750786	-6.5924047	La Estación				restaurant				
+node	5709504184	38.3833372	-6.5941511	Jerman				bar				
+relation	37			Cabañas del Castillo	8		ES-EX					
+node	11181160956	39.5485696	-5.5121467	Bar Ceres				pub				
+relation	38			Cabeza del Buey	8		ES-EX					
+node	11449388261	38.7183535	-5.2258222	Los Olmos				pub				
+node	11449388265	38.7169691	-5.2307223	La Piscina				pub				
+node	11449388284	38.7161545	-5.2312564	Copacabana				pub				
+node	11449432167	38.7211528	-5.2192778	Mindolo				pub				
+node	11452123273	38.7210575	-5.2202017	Los 4 Ases				pub				
+node	11452123280	38.7209532	-5.2205437	La Marina				pub				
+node	11452123290	38.7207901	-5.2211227	The Pub				bar				
+node	11452123296	38.7204462	-5.2223568	Cafetería Gante				cafe				
+node	11452123308	38.7199205	-5.2224028	Bocapzería				restaurant				
+node	11452123309	38.7195574	-5.2232887	La Cuña				pub				
+node	11452123310	38.7190061	-5.2260998	Manila				pub				
+node	11452123312	38.7194611	-5.2249211	Al-Alba				pub				
+node	11452123313	38.7195066	-5.2248021	Mirasierra				pub				
+node	11452123316	38.7196628	-5.2244028	Pacífico				pub				
+node	11455451477	38.7212025	-5.2191734	Noche y Día				pub				
+node	11455451478	38.7223640	-5.2172204	Mesón El Tropezón				pub				
+node	11455451488	38.7193228	-5.2252569	Hello Cocktail				bar				
+node	11455451489	38.7190651	-5.2242029	Bar-Terraza Chirri				pub				
+way	1122152222	38.7279154	-5.2235834	La Flamenka				restaurant				
+way	1234277030	38.7197915	-5.2300534	Sala Yaitama				bar				
+relation	39			Cabeza la Vaca	8		ES-EX					
+node	5320213588	38.0867152	-6.4211171	Las Tres Encinas				restaurant				
+node	5320213589	38.0866436	-6.4210138	Bar Matito				bar				
+node	5321850820	38.0865543	-6.4154079	San Benito				bar				
+node	5321851424	38.0866838	-6.4210635	Bar Nieto				bar				
+node	5321851425	38.0869986	-6.4212653	Las Tinajas				bar				
+node	5321851426	38.0871295	-6.4215449	Bar Ramón				bar				
+node	5321851428	38.0871156	-6.4220952	Bar Alejo				bar				
+node	5321851450	38.0867507	-6.4213343	La Parada				bar				
+node	5321851451	38.0867409	-6.4216634	Bar Taurino José María				bar				
+relation	40			Cabezabellosa	8		ES-EX					
+way	692087914	40.1398351	-6.0008647	Bar de la Piscina				bar				
+relation	41			Cabezuela del Valle	8		ES-EX					
+node	1737005725	40.1930054	-5.8070093	Restaurante Tío Pio				restaurant				
+node	6485394280	40.2071349	-5.7822475	El Castillo				restaurant				
+node	9064295932	40.1989101	-5.8024821	El Torcas				restaurant				
+node	11787336283	40.1943338	-5.8074667	La Plaza				bar				
+node	11787361933	40.1944619	-5.8073030	El Encuentro				bar				
+node	11787518785	40.1902293	-5.8069690	Mavi				restaurant	16	10610	Parque San Antonio	
+way	691675719	40.1902183	-5.8098570	Chringuito El Vao				bar				
+relation	42			Cabrero	8		ES-EX					
+node	6873024925	40.1137337	-5.8911977	Polideportivo				cafe			Calle las Eras	
+relation	43			Cachorrilla	8		ES-EX					
+node	9188366263	39.9155543	-6.4094001	Pub La Abadía - Espacio Utopía				bar		10839	Plasencia	
+node	9188378133	39.9155460	-6.4095182	La Abadía				restaurant		10839	Plasencia	
+relation	44			Cadalso	8		ES-EX					
+node	5829876186	40.2338475	-6.5354008	Bar Los Cachones				bar		10865		
+node	6080070086	40.2376561	-6.5411265	Restaurante La Canal				restaurant	4	10865	Calle Mariega	
+node	6080099432	40.2359291	-6.5352764	Restaurante Casa Piri				restaurant	2	10865	Calle Cachones	
+relation	45			Calera de León	8		ES-EX					
+node	5322628137	38.1059128	-6.3380219	Sierra de Tentudía				restaurant				
+node	5322628138	38.1060253	-6.3380545	Bar Central				bar				
+node	5322628139	38.1064157	-6.3389047	Mesón Extremadura				restaurant				
+node	5322628140	38.1064073	-6.3380424	Hermanos Garrón				bar				
+node	5322628141	38.1062690	-6.3374563	San Marcos				bar				
+node	5322628142	38.1059197	-6.3367804	Bar Rafael				bar				
+node	5322628143	38.1061941	-6.3373249	El Lío				pub				
+node	5322628144	38.1059968	-6.3367992	El Sotano				pub				
+node	5322628145	38.1066415	-6.3383401	Churrería Noelia				cafe				
+relation	46			Calzadilla	8		ES-EX					
+node	1617967652	40.0612952	-6.5315803	Bar Lao				bar				
+way	505878199	40.0577552	-6.5356696	Bar las Piscinas				bar				
+relation	47			Calzadilla de los Barros	8		ES-EX					
+node	1662706029	38.3007428	-6.3115010	Los Rodríguez				restaurant				
+node	5714112427	38.2998744	-6.3180278	La Castaña				bar				
+node	5714112428	38.2991450	-6.3157839	Dioni				bar				
+relation	48			Caminomorisco	8		ES-EX					
+node	11142339802	40.3260067	-6.2898800	El Rincón Hurdano				restaurant				
+relation	49			Campanario	8		ES-EX					
+node	5412997463	38.8533964	-5.6413928	La Estación de Campanario				restaurant				
+node	5412997464	38.8590619	-5.6287272	La Piscina				restaurant				
+way	522938271	38.8728623	-5.6281530	Discoteca Quattro				nightclub		06460		
+way	539511416	38.8736240	-5.6267981	Restaurante Ana María				restaurant		06460		
+way	539515556	38.8594770	-5.6242453	Séneca				restaurant		06460	Carretera de Villanueva de la Serena a límite de provincia de Córdoba por Castuera	
+relation	50			Campillo de Llerena	8		ES-EX					
+node	4837050429	38.5014332	-5.8261743	Maldonado				restaurant				
+relation	51			Campo Lugar	8		ES-EX					
+way	1239216785	39.2159395	-5.7866080	Restaurante After				restaurant		10134	CARRETERA EX-102 KM. 12200	
+relation	52			Carcaboso	8		ES-EX					
+node	792381411	40.0488434	-6.2141041	Casa Elena				pub	27	10670	Avenida de Plasencia	
+node	4807679832	40.0495486	-6.2140380	Zapp 2.0				bar		10670	Avenida Santa Jovita	
+way	52582303	40.0992013	-5.9628746	Regino				restaurant				
+way	686126027	40.0984746	-5.9654550	Mesón Tío Antonio				restaurant				
+relation	53			Carmonita	8		ES-EX					
+node	6812331590	39.1545571	-6.3412116	Bar El Pensionista				bar		06488	Avenida de Extremadura	
+way	726872061	39.1538025	-6.3400255	Bar Mesón de Mari				bar		06488	Luis Chamizo	
+way	730667172	39.1500902	-6.3493822	Bar La Piscina				bar		06488	Carretera de la Nava de Santiago a límite de provincia de Cáceres	
+way	755609469	39.1542072	-6.3384072	El Quiosco				bar		06488	Plaza de España	
+relation	54			Casar de Cáceres	8		ES-EX					
+node	710745584	39.5588499	-6.4163404	Mesón Lelo				bar	84	10190	Calle Larga Alta	
+node	710745612	39.5616182	-6.4171418	Café Bar El Siglo				bar		10190	Calle Larga Baja	
+node	8898456410	39.5575375	-6.4159975	La Ronda				pub				
+node	12023205670	39.5580667	-6.4195746	RONCO TOVAR				cafe				
+way	255087246	39.5576272	-6.4025445	Restaurante El Gallo				restaurant				
+way	314899268	39.5527981	-6.4405884	Restaurante El Gallo				restaurant				
+relation	55			Casar de Palomero	8		ES-EX					
+node	7937024985	40.2941175	-6.2581791	Bar Tuco				restaurant			Calle Variante	
+relation	56			Casares de las Hurdes	8		ES-EX					
+node	5133290961	40.4399007	-6.2874443	Hostal Restaurante Montesol				restaurant				
+relation	57			Casas de Don Gómez	8		ES-EX					
+way	127004427	40.0193877	-6.5843146	Brasería El Cuco				restaurant				
+relation	58			Casas de Don Pedro	8		ES-EX					
+way	366515111	38.9089327	-5.4265096	Bar - Recepción El Caserón				cafe				
+way	366515114	38.9085022	-5.4268207	Bar - Terraza "El Pez Gato"				cafe				
+relation	59			Casas de Millán	8		ES-EX					
+node	1938280167	39.8162065	-6.3286379	Café Bar Cervantes				cafe		10592	Avenida Félix Rodríguez de la Fuente	
+node	2281965381	39.8394965	-6.3489656	Bar El Refugio de Grimaldo				bar				
+relation	60			Casas de Miravete	8		ES-EX					
+node	828801488	39.7255474	-5.7429138	Café Bar El Cazador				bar				
+node	8526100941	39.7273176	-5.7435769	Bar El Vasco				restaurant				
+relation	61			Casas de Reina	8		ES-EX					
+node	8243005217	38.2023569	-5.9703471	Mesón Los Palacios				restaurant				
+relation	62			Casas del Castañar	8		ES-EX					
+node	5351419021	40.1072010	-5.9046542	Asperilla				bar				
+node	5351423621	40.1074641	-5.9024356	Mirador de las Casas				bar				
+node	5351545724	40.1073176	-5.9051632	Tío Carlos				bar				
+node	5352260921	40.1072072	-5.9044151	Capri				bar				
+relation	63			Casas del Monte	8		ES-EX					
+node	5133289518	40.2030667	-5.9611833	Batán				restaurant				
+way	525461067	40.2012788	-5.9551922	Chiringuito				bar				
+way	525461081	40.2009442	-5.9562804	Chringuito				bar				
+relation	64			Casatejada	8		ES-EX					
+node	5863255527	39.8866098	-5.6837024	Bar la Fragua				bar				
+node	7715674185	39.9020330	-5.6852637	El Nogal de Casatejada				restaurant				
+relation	65			Casillas de Coria	8		ES-EX					
+node	5923011416	40.1815148	-6.6615806	Somos Silvestres				restaurant				
+node	8787067995	39.9653494	-6.6331559	Pub Maber				pub				
+node	8787239082	39.9653776	-6.6335443	Hogar Social				pub				
+relation	66			Castañar de Ibor	8		ES-EX					
+node	459998183	39.6244725	-5.4143327	Solaire				restaurant				
+node	855167828	39.6284914	-5.4174535	Bar Avenidas				bar				
+node	855167845	39.6282678	-5.4172191	Bar Carol				bar				
+node	855168012	39.6283117	-5.4178761	Bar El Paraíso				bar				
+way	459340463	39.6289592	-5.4191659	Bar de Alfredito				cafe		10340		
+way	785130323	39.6200257	-5.4447421	el Chiringuito				restaurant				
+relation	67			Castilblanco	8		ES-EX					
+node	9221114942	39.2810049	-5.0918685	Bar-Restaurante Newton				restaurant		06680	Avenida de Carlos V	
+node	9221114943	39.2808116	-5.0917261	Bar Ahá				pub	34	06680	Avenida de Carlos V	
+node	9221114944	39.2808889	-5.0917853	Pub Budha				pub		06680	Avenida de Carlos V	
+node	9221114945	39.2834745	-5.0918326	Pub Queen				pub		06680	Plaza del Doctor Rico	
+node	9221114946	39.2834593	-5.0910200	El Miajón de los Castúos				restaurant		06680	Calle García de Paredes	
+node	9221114960	39.2841941	-5.0901678	Churrería Niko				bar		06680	Avenida de la Constitución	
+node	9221114970	39.2855616	-5.0894396	Bar La Parada				bar		06680	Calle Capellanía	
+node	9274182652	39.2869737	-5.0898650	Bar Siglo XXI				bar		06680	Calle Antonio Galán Aceituno	
+node	9274182654	39.2827287	-5.0918885	Bar-Restaurante Luis				restaurant		06680	Calle Reyes de España	
+relation	68			Castuera	8		ES-EX					
+node	3307389662	38.7297332	-5.5493921	La Parrilla				restaurant				
+node	3307398910	38.7319598	-5.5493863	Paraíso				restaurant				
+node	5302337725	38.7301385	-5.5493376	La Piscina				restaurant				
+node	5302337732	38.7181069	-5.5408784	Los Naranjos				restaurant				
+node	5305128578	38.7292967	-5.5439238	Mesón El Coto				restaurant				
+node	9481421926	38.7289448	-5.5399302	Bar Calero				cafe				
+node	13871464801	38.7200739	-5.5462389	Bar Plaza				bar				
+node	13871464802	38.7200593	-5.5461683	Restaurant Plaza				restaurant				
+node	13875284101	38.7252069	-5.5481988	La Luna India				bar				
+way	1028784467	38.9131948	-5.4816955	Chiringuito piscina natural rio Zújar				cafe				
+relation	69			Cañamero	8		ES-EX					
+node	4195062151	39.3800512	-5.3885750	El Fresno				bar				
+node	4195062156	39.3801313	-5.3887740	Solano				bar				
+node	4195075912	39.3811361	-5.3888067	Tap's				bar				
+node	4195075914	39.3809079	-5.3884255	Morano				cafe				
+node	4195075917	39.3812066	-5.3888385	Ximenez				restaurant				
+node	4195078417	39.3814170	-5.3888317	Café Vaiven				cafe				
+relation	70			Cañaveral	8		ES-EX					
+node	6953905604	39.7901981	-6.3944304	Bar Bodeguilla La Campana				bar				
+node	8898464382	39.7846421	-6.3950344	Bar Restaurante El Bodegon				restaurant	156			
+node	13279158316	39.7923695	-6.3906588	Restaurante asador Villa De Cañaveral				restaurant			Av. Dr. Boticario	
+node	13279186960	39.7927588	-6.3905659	Churrería Vaquero				bar				
+relation	71			Ceclavín	8		ES-EX					
+way	1507862833	39.8210604	-6.7756666	Café Bar Casa CAPUCHO				bar	9	10870	Avenida Virgen del Encinar	
+relation	72			Cedillo	8		ES-EX					
+way	655102665	39.6500725	-7.4969700	Restaurante Casa Manolo				restaurant	28		Calle Antonio Moreno	
+way	716611022	39.6508644	-7.4981650	Café bar Suizo				cafe	3	10513	Calle Antonio Moreno	
+way	716646874	39.6504590	-7.4988011	Café-Bar La Rubia				cafe	6	10513	Carretera del Salto	
+relation	73			Cheles	8		ES-EX					
+way	482547175	38.5243083	-7.2989387	Balcon de Alqueva				cafe				
+way	612334138	38.7353343	-7.2301015	Restaurante Marina Villarreal				restaurant				
+relation	74			Cilleros	8		ES-EX					
+node	10752530688	40.1153470	-6.7927656	Bar Avenida				pub				
+node	12749748337	40.1143660	-6.7925296	Bar Gloria				restaurant				
+node	12749756273	40.1148192	-6.7926631	Bar Sonia				restaurant				
+relation	75			Collado de la Vera	8		ES-EX					
+way	434237583	40.0681325	-5.7110289	Las Pilas				restaurant				
+relation	76			Coria	8		ES-EX					
+node	643078661	39.9852541	-6.5369754	Cafetería Toscano				cafe				
+node	643082118	39.9845226	-6.5368511	Cervecería Al Karika				pub				
+node	751088796	39.9838985	-6.5340855	Restaurante Chino				restaurant				
+node	757389255	39.9891225	-6.5362110	Venecia				bar				
+node	1378784166	39.9836258	-6.5348793	Restaurante Casa Campana				restaurant				
+node	2163058736	39.9903321	-6.5375818	Bar Cáceres				pub				
+node	2163058740	39.9865585	-6.5376567	Cafetería Burbujas				cafe				
+node	2163058762	39.9859216	-6.5363264	Medieval				bar				
+node	2163058832	39.9852742	-6.5345756	San Juan				restaurant				
+node	2988228733	39.9777468	-6.5280781	Percor				restaurant				
+node	4278275290	39.9850769	-6.5348681	Grana y Oro				pub		10800	Almanzor	
+node	4278329689	39.9872874	-6.5380857	Los Kekes				cafe	19	10800	Avenida Sierra de Gata	
+node	4278995698	39.9838167	-6.5346582	Casa Maxi				bar				
+node	4281151794	39.9883732	-6.5331687	Churrería Sama				cafe			Calle Guijo de Coria	
+node	4296152651	39.9846899	-6.5372154	Pub Elisa				pub			Calle de las Parras	
+node	4296365648	39.9846594	-6.5347227	Bar Benavente				pub				
+node	4306242693	39.9650121	-6.4906147	La Piscina				bar				
+node	4340269990	39.9853965	-6.5347789	El Bodegón				pub		10800	Calle Alcalde Francisco Lomo	
+node	4350885494	39.9843670	-6.5332494	El Molino				bar				
+node	4350891492	39.9903558	-6.5345934	Miami				pub				
+node	4350891494	39.9799625	-6.5274010	Montesol				pub				
+node	4350891495	39.9794853	-6.5402377	Higuera				bar				
+node	4350936590	39.9843237	-6.5370441	Tito				bar				
+node	4350964689	39.9820445	-6.5303133	Bar Restaurante Paquino				restaurant				
+node	4356565091	39.9849429	-6.5271603	Las Lagunillas				pub				
+node	4395998191	39.9847710	-6.5349182	La Oportunidad				pub				
+node	4484513290	39.9848666	-6.5366782	La Posada				restaurant		10800	Pza Mentidero	
+node	5059139622	39.9929301	-6.5426138	Mixtura				restaurant				
+node	5059185121	39.9844816	-6.5372472	El Rollo				restaurant				
+node	5089741624	39.9849930	-6.5349396	NicoBar				bar				
+node	6049494952	39.9892375	-6.5331166	La Estación de Autobuses				cafe				
+node	6080328110	39.9888131	-6.5367550	Algaba				cafe				
+node	6080328139	39.9900153	-6.5347525	Churrería Julimar				cafe				
+node	6313002288	39.9910852	-6.5383413	Alfonso VII				pub		10800	Avenida Alfonso VII	
+node	8820954017	39.9914043	-6.5411248	Candilejas				pub				
+node	8822229301	39.9890774	-6.5391219	Balcón				pub		10800	Avenida Virgen de Argeme	
+node	12006228199	39.9842717	-6.5369765	ArleGin				bar				
+way	642633574	39.9823665	-6.5365497	Restaurante Huumm				restaurant				
+way	642633581	39.9818236	-6.5380088	Palacio de los Duques de Alba				restaurant		10800	Plazuela del Duque	
+way	644946092	39.9915912	-6.5275109	Izarra				restaurant				
+way	644959617	39.9800494	-6.5319480	La Piscina				bar				
+way	644959627	39.9790163	-6.5358633	El Campirri				restaurant				
+way	646938752	39.9789203	-6.5355501	Macondo				restaurant				
+way	647451324	39.9800949	-6.5272638	Montesol				restaurant				
+relation	77			Cuacos de Yuste	8		ES-EX					
+node	3098833786	40.1062308	-5.7245524	Restaurante Abadía de Yuste				restaurant	73		Avenida de la Constitución	
+node	3610654608	40.1052568	-5.7227700	El Rincón de los Perdonaos				cafe				
+node	3610654609	40.1052177	-5.7228414	La Posada				cafe				
+node	3698882609	40.1022396	-5.7200922	Bar Piscina				bar				
+node	3937986508	40.1053236	-5.7228474	Villaflor				restaurant				
+node	9048872345	40.1065011	-5.7243281	Moregón				restaurant	77		Avenida de la Constitución	
+node	11795143428	40.1065833	-5.7242810	Moregonas				cafe	77		Avenida de la Constitución	
+relation	78			Cáceres	8		ES-EX					
+node	324077836	39.4702107	-6.3799563	La Malinche				restaurant			Calle Santa Joaquina de Vedruna	
+node	343715488	39.4679574	-6.3888299	Lizarrán				restaurant		10005	Calle Londres	
+node	360663682	39.3873682	-6.4359415	Restaurante La Cabaña				restaurant				
+node	368309520	39.4887121	-6.4130287	Restaurante Sierrilla				restaurant		10005	Carretera N-630	
+node	380545474	39.4671495	-6.3857099	Pastafiore				restaurant	8	10005	Calle Dionisio Acedo	
+node	420090745	39.4757106	-6.3710530	Berlín				nightclub				
+node	420137317	39.4624969	-6.3677019	Globo				restaurant			Avenida de la Hispanidad	
+node	443653456	39.4881431	-6.3686996	Bar-Restaurante Montesol				bar	6	10004	Calle Ribera de Cáceres	
+node	447854965	39.4625247	-6.3826727	El Brocense				cafe				
+node	448017516	39.4877065	-6.3707147	Ossadia				bar		10004	Calle Arsenio Gallego Hernández	
+node	450674139	39.4655223	-6.3808927	Mas Cachito II				restaurant				
+node	451024384	39.4855127	-6.3685410	Gastrobar Ohana				bar		10004	Calle Corvilla	
+node	598260194	39.4694940	-6.3844913	Orellana				restaurant				
+node	603087025	39.4709011	-6.3867466	Singapur				restaurant	12	10001	Avenida Ruta de la Plata	
+node	675984982	39.4688955	-6.3871786	Casa Ferrer				bar		10005	Avenida de París	
+node	676867824	39.4687763	-6.3893514	Mesón Lancelod				bar		10005	Calle Londres	
+node	702742959	39.4611681	-6.3814843	Le Boutique Bike				cafe	1	10005	Plaza de Islandia	
+node	710822854	39.4739114	-6.3919925	The Blue Corner				pub				
+node	713695369	39.4960284	-6.3578508	Bar				bar		10004		
+node	713695461	39.4735054	-6.3937378	Restaurante Big House				restaurant				
+node	713695483	39.4966291	-6.3583399	Bar				bar		10004		
+node	726730853	39.4578305	-6.3789682	Cervecería Baco				bar		10005	Calle Jerusalén	
+node	726730865	39.4571704	-6.3805370	La Espiga Cervecera				biergarten			Calle Évora	
+node	726730870	39.4589455	-6.3804892	Restaurante Capricho Habanero				restaurant	9	10005	Calle Marrakech	
+node	726730919	39.4564725	-6.3785978	Churrería Farinelli				cafe			Avenida Pierre de Coubertin	
+node	729132330	39.4795190	-6.3688296	Churrería San Blas				cafe			Calle José Reveriego Pedrazo	
+node	729600018	39.4559714	-6.3794155	Café Bar Más Cañas				bar				
+node	757083251	39.4610728	-6.3691798	Café Bar Ornella				bar			Calle Río Miño	
+node	757277980	39.4526498	-6.3659750	Café Bar Romero				bar			Calle Océano Atlántico	
+node	757278003	39.4538472	-6.3667915	El Último Café				restaurant				
+node	772848497	39.4498852	-6.3888219	Mesón La Dehesa				cafe				
+node	777365156	39.4732564	-6.3713818	Tore de Sande				restaurant				
+node	1235187554	39.4794751	-6.3547887	GoodCMC				restaurant			Avenida de la Universidad	
+node	1292154582	39.4751654	-6.3718265	Cáceres				restaurant				
+node	1292154591	39.4749977	-6.3720491	el puchero				restaurant				
+node	1292154594	39.4753828	-6.3716200	El pato blanco				restaurant				
+node	1292157205	39.4754387	-6.3715609	yoyogurt				cafe				
+node	1292158822	39.4757658	-6.3710835	Rockbar Berlin				bar				
+node	1292158824	39.4756913	-6.3711989	Mesón Los Arcos				restaurant				
+node	1292158827	39.4756437	-6.3712552	100 Montaditos				restaurant				
+node	1292168310	39.4757286	-6.3709226	farmacie de guardia				bar				
+node	1292168322	39.4758342	-6.3708180	Moanin				pub				
+node	1292168328	39.4758901	-6.3706919	Konros				bar				
+node	1292213688	39.4754076	-6.3707188	Mesón Torre de Bujaco				restaurant				
+node	1293339308	39.4729935	-6.3713982	Atrio				restaurant	1	10003	Plaza de San Mateo	
+node	1293350828	39.4733222	-6.3721083	Los Golfines				restaurant				
+node	1293387517	39.4736882	-6.3737454	Centro				restaurant	34		Calle Pintores	
+node	1293387522	39.4734099	-6.3739057	La Fusa				restaurant				
+node	1293388396	39.4733530	-6.3730472	Tapería Yuste				restaurant			Plaza de San Juan	
+node	1293388397	39.4736827	-6.3727066	Mesón San Juan				restaurant	3		Plaza de San Juan	
+node	1293388518	39.4738261	-6.3731378	El Figón de Eustaquio				restaurant				
+node	1293963380	39.4757364	-6.3711422	Apolo				bar				
+node	1403524165	39.4745896	-6.3713110	Puerta de la Estrella				restaurant				
+node	1403524173	39.4747159	-6.3713191	Mesón El Encinas				restaurant				
+node	1543149501	39.4705226	-6.3924472	Bar El Lago				bar			Calle Monfragüe	
+node	1543149515	39.4713577	-6.3914605	Bar Flores				bar	3		Calle Gredos	
+node	1543149520	39.4709227	-6.3922958	Café Bar Sibaris				bar			Calle Monfragüe	
+node	1549541579	39.4708028	-6.3795602	Cervecería 100 Montaditos				bar				
+node	1685895868	39.4693841	-6.3696591	Café Bar Miche				cafe			Ronda de San Francisco	
+node	2323994986	39.4747630	-6.3886356	Singapur				restaurant	12	10001	Avenida Ruta de la Plata	
+node	2340755850	39.4641806	-6.3732642	Café Bar José Luis				cafe				
+node	2453194611	39.4794589	-6.3697017	San Blas				bar		10004	Avenida Ceclavín	
+node	2453759692	39.4793343	-6.3692088	El Paso				bar		10004	Avenida de San Blas	
+node	2465034211	39.4792414	-6.3692089	Asador San Blas				restaurant		10004	Avenida de San Blas	
+node	2498659066	39.4715503	-6.3409522	Consejería de Agricultura				cafe				
+node	2530719331	39.4691207	-6.3857025	charlotte				bar			Amberes	
+node	2684550526	39.4566896	-6.3790368	Café Bar Zona				bar	1	10005	Calle Segovia	
+node	2684559127	39.4697032	-6.3849178	Zrrcus				nightclub				
+node	2707226668	39.4740809	-6.3720254	Bouquet				restaurant	1		Plaza de Publio Hurtado	
+node	2717302276	39.4762783	-6.3702132	Madruelo				restaurant	2	10003	Calle Camberos	
+node	2883844703	39.4756500	-6.3720800	Punto Pelota				restaurant	8	10003	Calle General Ezponda	
+node	2883847201	39.4719402	-6.3796166	Mesón del Jamón				restaurant	5	10001	Avenida Virgen de Guadalupe	
+node	2883847301	39.4714355	-6.3788196	Orense				restaurant	9	10001	Calle Obispo Ciriaco Benavente	
+node	2999990680	39.4698027	-6.3833953	Eustaquio Blanco				restaurant		10001		
+node	3042763945	39.4631185	-6.3791366	La Ventana				bar				
+node	3166312497	39.4736397	-6.3713820	La Cacharrería				restaurant	1	10003	Calle Orellana	
+node	3166313111	39.4742505	-6.3709851	El corral de las cigüeñas				bar				
+node	3170470139	39.4727211	-6.3733980	María Mandiles				bar				
+node	3170501290	39.4715520	-6.3724083	Mastropiero				bar	4	10003	Calle Fuente Nueva	
+node	3170501293	39.4726664	-6.3735330	La Traviata				bar			Calle Sergio Sánchez	
+node	3170501294	39.4739853	-6.3726380	Chiara				restaurant				
+node	3170501295	39.4719695	-6.3794142	El rincón de la hamburguesa				restaurant				
+node	3170501296	39.4729139	-6.3812859	La Fontana				bar				
+node	3170501297	39.4722593	-6.3733778	La Habana				bar				
+node	3178925735	39.4895037	-6.3588963	Los Siete Robles				restaurant				
+node	3413078223	39.4654162	-6.3783952	El Bocadito de Héctor				bar		10005	Calle Cuauhtémoc	
+node	3822586205	39.4701103	-6.3844196	Restaurante Albalat				restaurant			Avenida Ruta de la Plata	
+node	3882466720	39.4738094	-6.3732108	Ibérico				restaurant				
+node	3882469590	39.4751392	-6.3750152	Las Cazuelitas de Buri				pub				
+node	3882475189	39.4732917	-6.3730905	Arandel				restaurant	15			Plaza de San Juan
+node	3882475789	39.4723295	-6.3724926	Calendas				restaurant				
+node	3882478721	39.4756747	-6.3723088	8º Arte				restaurant	7		Calle General Ezponda	
+node	3883819533	39.4720267	-6.3751914	Perhaps				restaurant	7			Plaza Marrón
+node	4233909302	39.4848524	-6.3670881	Bar "La Tertulia"				bar				
+node	4233909307	39.4850817	-6.3668506	Café - Bar Moreno				bar				
+node	4233909312	39.4860436	-6.3658098	El Mesón de Diego				bar				
+node	4305062866	39.4742206	-6.3992968	Mesón Los Olivos				bar				
+node	4317443617	39.4663374	-6.3836158	Budda Tapas				pub				
+node	4498041401	39.4676128	-6.3785327	Horno Sainte Eualia				cafe				
+node	4498041403	39.4676589	-6.3789357	Cafe America				cafe				
+node	4830382121	39.4655819	-6.3809997	Bodega Neptuno				bar				
+node	4830392521	39.4737999	-6.3700771	Jardín de Ulloa				restaurant				
+node	4831642722	39.4755049	-6.3713708	El Requeté				restaurant				
+node	5013678825	39.4721902	-6.3750103	Brotes verdes				restaurant				
+node	5198761991	39.4700812	-6.3793386	Camelot Café y Tapas				restaurant	3	10001	Calle Motril	
+node	5198761992	39.4726224	-6.3734864	Restaurante de Felisa				restaurant	10		Calle Sergio Sánchez	
+node	5198761993	39.4740843	-6.3725895	La Tapería				restaurant	1		Calle Maestro Sánchez Garrido	
+node	5198761994	39.4718551	-6.3727320	Trinidad 21				restaurant	21		Calle Pizarro	
+node	5198782687	39.4702187	-6.3793500	Restaurante Chino Palacio Imperial				restaurant	2	10001	Calle Motril	
+node	5198782688	39.4729441	-6.3755006	El 13 de San Antón				restaurant	13		Calle San Antón	
+node	5199951322	39.4734288	-6.3694838	Los Siete Jardines				cafe	9		Calle Rincón de la Monja	
+node	5224999623	39.4700079	-6.3743986	Restaurante La Tagliatella				restaurant	23		Avenida Virgen de la Montaña	
+node	5225046327	39.4738966	-6.3727940	Restaurante La Morocha				restaurant			Plaza de San Juan	
+node	5226118121	39.4740461	-6.3725715	Chocolats				cafe			Calle Gran Vía	
+node	5226520721	39.4749614	-6.3721058	Restaurante Esencia				restaurant			Plaza Mayor	
+node	5856038385	39.4763742	-6.3769623	Bar La Plazi				bar			Plaza Antonio Canales	
+node	6085173417	39.4591635	-6.3793451	Pasadena				restaurant	8	10005	Avenida Pierre de Coubertin	
+node	6085176785	39.4610609	-6.3673987	Bar Los Jardines				restaurant		10002	Ronda de San Francisco	
+node	6097066764	39.4561368	-6.3790598	Big House				restaurant	14	10005	Calle Juan Solano Pedrero	
+node	6099238301	39.4649953	-6.3671377	Bar El Montadito				cafe			Ronda de San Francisco	
+node	6099238302	39.4633349	-6.3667858	Bar Jose Luis				restaurant			Ronda de San Francisco	
+node	6099351927	39.4625178	-6.3671363	Hugore				bar				
+node	6111177415	39.4557677	-6.3814959	Más Cachito				restaurant		10005	Calle Juan Solano Pedrero	
+node	6111177416	39.4554487	-6.3806805	Javier Martín				restaurant	12	10005	Calle Juan Solano Pedrero	
+node	6145748665	39.4631797	-6.3833305	Pizza móvil				restaurant				
+node	6145748674	39.4661139	-6.3811070	Taquería los Plebes				restaurant	22	10005	Avenida de Alemania	
+node	6145748675	39.4655321	-6.3794843	Oriente				restaurant	2	10005	Avenida Isabel de Moctezuma	
+node	6179065116	39.4721201	-6.3731923	Capitán Haddock				bar	7	10003	Calle Pizarro	
+node	6179065118	39.4720456	-6.3746434	Tapería La Tía Tula				restaurant	4	10002	Calle Camino Llano	
+node	6179065119	39.4720994	-6.3750135	Brotes Verdes				restaurant	5	10002	Plaza Marrón	
+node	6179065122	39.4713623	-6.3761883	Zeppelin				bar	1	10002	Avenida Virgen de la Montaña	
+node	6309056394	39.4649039	-6.3840342	Churrería Mariano				cafe				
+node	6309056401	39.4678717	-6.3826717	Bar "Jona"				restaurant				
+node	6309056402	39.4682549	-6.3829934	El Rincon de Europa				cafe				
+node	6404092154	39.4780713	-6.3701246	El Regreso de las Canterias				pub				
+node	6404092158	39.4791839	-6.3694901	El Refugio				restaurant				
+node	6404092159	39.4789598	-6.3695100	Bar Salas				restaurant				
+node	6708322711	39.4692356	-6.3740848	Don Pancho				cafe				
+node	7115341086	39.4856210	-6.3662328	La cantina de Javier				bar			Calle Pedro Romero Mendoza	
+node	9221131808	39.4896257	-6.3587512	Churrería Los 7 Robles				restaurant		10004	Avenida Héroes de Baler	
+node	9287655305	39.4754945	-6.3718924	La casa del goloso				cafe				
+node	9287681273	39.4756705	-6.3708249	María bonita				cafe				
+node	9287693864	39.4750328	-6.3729780	Los ibéricos				restaurant				
+node	9287705836	39.4758551	-6.3704602	Alquimia				pub				
+node	9287712416	39.4758380	-6.3706290	Abadía de Cluny				pub				
+node	9288120449	39.4761139	-6.3727619	Poppy				bar				
+node	9288882240	39.4750070	-6.3733333	La esencia Extremeña				restaurant				
+node	9420268801	39.4713246	-6.3798939	Sibuya Urban Sushi Bar Cáceres				restaurant	16		Avenida San Pedro de Alcántara	
+node	9826077518	39.4964075	-6.3681506	Bar El Tapeo				restaurant	6	10004	Calle del Arenal	
+node	9826077519	39.4961835	-6.3674068	Restaurante Vilches				restaurant	1	10004	Avenida los Narros	
+node	10114872044	39.4708818	-6.3928954	Tapería Libelula Green				cafe	15	10005	Calle Gredos	
+node	10189106686	39.4759150	-6.3741360	El Mirador de Galarza				restaurant		10004	Plaza Obispo Galarza	
+node	10275992447	39.4729372	-6.3700931	Restaurante-Tapería Alma del Sabor				restaurant	4	10003	Plaza de las Veletas	
+node	10552592130	39.4673323	-6.3965040	Dory's				cafe				
+node	10552592131	39.4672863	-6.3961249	Asian & Sushi				restaurant				
+node	11135805172	39.4755778	-6.3749783	Café Bar Las cancelas				bar				
+node	11234516723	39.4765823	-6.3689103	La Chicha de Belona				pub	16		Plaza de Santiago	
+node	11780439418	39.4754566	-6.3718632	Almagesto				restaurant				
+node	11841230169	39.4801006	-6.3764322	Come y caña				restaurant				
+node	11935545269	39.4741572	-6.3726068	BOS Taperia restaurante				restaurant				
+node	11940316969	39.4717491	-6.3729708	Caballerizas				pub				
+node	12156222926	39.4566213	-6.3689771	Restaurante Maltravieso				restaurant		10005	Avenida de Maltravieso	
+node	12160461792	39.4745299	-6.3916729	Tápara				restaurant				
+node	12554739195	39.4731936	-6.3739020	La Vieja				restaurant	3	10003	Roso de Luna	
+node	12820785063	39.4756344	-6.3722695	Aram Yemen				restaurant				
+node	13185895279	39.4644948	-6.3737062	El Rodeo				cafe			Avenida Pablo Naranjo Porras	
+node	13269601655	39.3778517	-6.3468534	Bar Solar				restaurant				
+node	13481970148	39.4693654	-6.3700354	Bar Tapería Nilo				restaurant				
+node	13481970149	39.4692709	-6.3701136	Bar En Cá Rosi				restaurant				
+node	13481970150	39.4700507	-6.3709980	Bar San Francisco				cafe				
+node	13509640202	39.4686079	-6.3813484	Zeri's Coffee Roaster				cafe	7	10001	Calle Gil Cordero	
+node	13722828295	39.4644873	-6.3669716	Mishi Mishi				restaurant				
+node	13722893344	39.4694917	-6.3697805	La Pepa				pub				
+node	13723074146	39.4733202	-6.3741148	Monte Bianco				cafe				
+node	13723268741	39.4693718	-6.3725783	La Crème				cafe				
+node	13799697657	39.4745490	-6.3722119	La Tula				restaurant				
+node	14136925801	39.4754972	-6.3706716	Taberna El Rincón				restaurant				
+way	366211050	39.4947824	-6.4184182	Montebola				restaurant				
+way	373239245	39.4946735	-6.4185763	Montebola				restaurant				
+way	381580252	39.4815246	-6.3634574	Restaurante "Temis 2.0"				restaurant				
+way	381580254	39.4815806	-6.3632704	Temis 2.0				restaurant				
+way	570769566	39.4647315	-6.2959848	Casa Luciano				restaurant				
+way	590540346	39.4753015	-6.3809375	Piscina Parque del Príncipe (Cafetería y Terraza)				restaurant		10001	José Luis Cotallo	
+way	590540347	39.4746101	-6.3825364	La Terraza del Príncipe				restaurant		10001	Calle José Luis Cotallos	
+way	590548512	39.4762863	-6.3905946	Asociación de Vecinos "El Arco"				restaurant	16	10001	Calle Islas Filipinas	
+way	590570800	39.4703408	-6.3781953	Kiosko de la Música				restaurant		10001	Avenida de España	
+way	775713214	39.4726075	-6.3764146	Cafetería Colón				restaurant				
+way	1193323063	39.3547334	-6.1982495	Tapería Cáceres Kart				restaurant			Carretera de Cáceres a Villanueva de la Serena	
+relation	79			Deleitosa	8		ES-EX					
+node	1254124990	39.6388776	-5.6147449	El Majano				bar				
+relation	80			Descargamaría	8		ES-EX					
+node	1952708302	40.3030856	-6.4861525	Restaurante Molino de las Ánimas				restaurant				
+relation	81			Don Benito	8		ES-EX					
+node	1495428515	38.9568683	-5.8607573	Diamante				cafe				
+node	3051606237	38.9602259	-5.8763094	Café Bar Los Amigos				cafe			Leonardo da Vinci	
+node	4557148090	38.9586742	-5.8599882	Santa Maria				restaurant				
+node	4586013388	38.9545770	-5.8652404	Cadillac				nightclub	1	06400	Avenida del Pilar	
+node	4586014096	38.9542612	-5.8632324	Restaurante El Museo				restaurant				
+node	6012563677	38.9617987	-5.8648821	Bar Deportivo				bar		06400	Calle Eusebio Parejo Seco	
+node	9388495677	38.9544331	-5.8635452	DosPuñados				restaurant				
+node	9511957820	38.9548593	-5.8695713	Madisan Forever Now				bar	72		Avenida del Pilar	
+node	10073235921	38.9551837	-5.8635466	Play Hookah Snack Bar				bar	2	06400	Calle Don Pedro Alfonso	
+node	11811669513	38.9576222	-5.8702961	Restaurante Baslo				restaurant	15	06400	Plaza Albercas	
+node	13204637993	38.9698665	-5.8731241	García Camacho				cafe				
+relation	82			Don Álvaro	8		ES-EX					
+node	5661455052	38.8478222	-6.2747002	María José				bar				
+node	5661455053	38.8482655	-6.2748730	Candy				bar				
+node	5661455054	38.8461264	-6.2741983	Mesón La Bodega				restaurant				
+relation	83			El Torno	8		ES-EX					
+way	52582314	40.1121847	-5.9418461	Petro				restaurant				
+way	685598598	40.1123307	-5.9441958	Nuevo Benidorm				restaurant				
+way	686126091	40.1112562	-5.9469077	Chilingito Alameda del Pino				bar				
+relation	84			Eljas	8		ES-EX					
+node	8907087620	40.2172575	-6.8470354	U Barruquiñu				restaurant				
+node	12232684502	40.2168947	-6.8468830	Café Bar Soraya				bar				
+node	12232692401	40.2170362	-6.8464414	Café Bar Papillón				bar	1	10891	Calli As Parras	
+node	12232864401	40.2153082	-6.8460065	Disco-Bar Flipper				bar	58	10891	Calli As Parras	
+node	12232869701	40.2145708	-6.8456839	Pub Rolling				nightclub	72	10891	Calli As Parras	
+node	12241114601	40.2173523	-6.8466809	Cafe Bar Calilis				bar				
+relation	85			Escurial	8		ES-EX					
+node	366945534	39.1724458	-5.8970058	Restaurante Romera				restaurant				
+relation	86			Esparragosa de Lares	8		ES-EX					
+node	5308822833	38.9755178	-5.2682407	Bar Casa de la Cultura				cafe	29	06620	Plaza de España	
+node	5308822834	38.9756965	-5.2688444	Bar Nuevo				bar				
+node	11816525331	38.9750073	-5.2664794	Disco Pub Mamangú				nightclub				
+way	549567654	38.9750430	-5.2665451	Restaurante El Paraiso				restaurant	4	06620	Avenida de Lares	
+way	549567655	38.9750430	-5.2662330	Disco Pub Wood				nightclub	6	06620	Avenida de Lares	
+way	549597042	38.9758510	-5.2719432	Hogar del Pensionista				cafe				
+way	549597103	38.9561055	-5.2555190	Mirador de Los Llanos				restaurant		06620		
+way	891848837	38.9751357	-5.2645488	Disco lares				nightclub				
+relation	87			Esparragosa de la Serena	8		ES-EX					
+node	5308400411	38.6471725	-5.5997001	La Piscina				restaurant				
+node	5308401049	38.6494572	-5.6063634	El Bala				bar				
+node	5308401050	38.6493885	-5.6063937	Cotton				pub				
+node	5308401051	38.6491992	-5.6090569	La Verbena				cafe				
+node	5308401066	38.6494335	-5.6068113	Churrería La Torreta				cafe				
+relation	88			Feria	8		ES-EX					
+node	4367751395	38.5180949	-6.5321615	VISTA HERMOSA				restaurant				
+relation	89			Fregenal de la Sierra	8		ES-EX					
+node	5310113825	38.1664378	-6.6384537	Complejo Mallorca				restaurant		06340		
+node	5351629560	38.1636557	-6.6544624	Hotel "Cristina"				restaurant				
+node	5351629561	38.1665226	-6.6502835	Fregenal				restaurant				
+node	5351629562	38.1633769	-6.6574390	Mesón Pedro Carloto				restaurant				
+node	5351629563	38.1697718	-6.6531831	La Montanera				bar				
+node	5351629564	38.1680379	-6.6525020	Cachera				bar				
+node	5351629565	38.1687872	-6.6536282	Nuestra Señora de los Remedios				cafe				
+node	5351629566	38.1642613	-6.6489654	Bar Carloto				bar				
+node	5351629567	38.1689147	-6.6534130	El Cisne				bar				
+node	5351629569	38.1697772	-6.6533500	Freiduría Lara				bar				
+node	5351629570	38.1641405	-6.6507886	La Bodeguilla				bar				
+node	5351629571	38.1733750	-6.6565456	La Jarrita				bar				
+node	5351629572	38.1685298	-6.6538676	La Montaña				bar				
+node	5351629573	38.1648653	-6.6513179	La Sierra				bar				
+node	5351629574	38.1646645	-6.6512248	Los Galgos				bar				
+node	5351629575	38.1702792	-6.6528608	Nito				bar				
+node	5351629576	38.1689190	-6.6506120	El Parador "Casa Pirula"				bar				
+node	5849394050	38.1697042	-6.6543254	Risco				cafe				
+node	5861299862	38.1727154	-6.6545678	Hotel Rural "La Fontanilla"				restaurant				
+node	5882466245	38.1686388	-6.6493310	Bar Stop				bar				
+relation	90			Fuenlabrada de los Montes	8		ES-EX					
+node	5749099853	39.1309697	-4.9337800	Jurado				bar				
+node	5749099854	39.1311299	-4.9339047	Austria				bar				
+node	5749099855	39.1341623	-4.9350004	El Manchego				bar				
+node	5749099856	39.1318772	-4.9388226	Capry				bar				
+node	5749099857	39.1347516	-4.9370597	El Torero				bar				
+node	5749099858	39.1336595	-4.9336436	Felipe				bar				
+node	5749099859	39.1314425	-4.9337627	La Piedra				bar				
+relation	91			Fuente de Cantos	8		ES-EX					
+node	2883905404	38.2517180	-6.3031086	La Fábrica				restaurant				
+node	5539701823	38.2468412	-6.3096226	Bar Picaó				bar				
+node	5539715522	38.2474115	-6.3038968	K-rnero's				bar				
+node	12157989719	38.2495988	-6.3014551	Vía de la Plata				cafe				
+node	13264836847	38.2470087	-6.3089053	Baobab				restaurant	1		C. Pizarro, 06240 Fuente de Cantos, Badajoz, Spanje	
+node	13264840776	38.2470087	-6.3089053	Baobab				restaurant	1		C. Pizarro, 06240 Fuente de Cantos, Badajoz, Spanje	
+way	224118619	38.2486383	-6.3004753	Venta el Gato				restaurant				
+way	1497497474	38.2481397	-6.3009408	Cafe Bar El Gato				cafe	41	06240	Calle Real	
+relation	92			Fuente del Arco	8		ES-EX					
+node	4325698729	38.1491016	-5.8933426	Hospedería La Verea				restaurant	76	06980	Calle Real	
+node	6707701082	38.1551052	-5.8960135	Bar de la piscina				bar				
+node	7917200433	38.1523430	-5.8973368	Bar Cooperativa				restaurant				
+node	7917480117	38.1535147	-5.9017416	Valjara				pub				
+node	11140982899	38.1114693	-6.1515785	Bar casa Luis				bar				
+node	11140983377	38.1111331	-6.1524337	Bar El chiringuito				bar				
+way	847230810	38.1524589	-5.8974165	Mesón La Fuente				restaurant	7	06980	Calle Constitución	
+way	847230814	38.1522760	-5.8970090	El zaguán				restaurant	2	06980	Calle Toledillo	
+way	847230815	38.1520771	-5.8971163	Terraza-Rubio				bar	3	06980	Calle Constitución	
+way	849462758	38.1544525	-5.8996872	Café-Bar Santos				restaurant	63	06980	Calle Constitución	
+relation	93			Fuente del Maestre	8		ES-EX					
+node	12108862693	38.5262779	-6.4457945	Café Bar Restaurant				cafe				
+way	451771536	38.5294549	-6.4344025	Restaurante La Sierra				restaurant		06360	Carretera de Villafranca a Fuente del Maestre	
+relation	94			Fuentes de León	8		ES-EX					
+node	3760082334	38.0667379	-6.5404951	La golondrina				bar				
+node	3783176557	38.0678548	-6.5376182	Bar Avenida				bar				
+node	3783202557	38.0675159	-6.5387376	Pub Carrero				pub				
+node	3785143766	38.0665643	-6.5415185	Bar Acuario				restaurant				
+node	3846958362	38.0663420	-6.5404796	El Banderín				cafe				
+node	4473073034	38.0697756	-6.5387313	Bar El Nidal				restaurant	12		Calle Santa Lucía	
+node	4928350964	38.0662660	-6.5420578	Bar El Jamonero				restaurant	1		Calle Cascabel	
+way	372274404	38.0637148	-6.5441342	Bar chiringo La Piscina				restaurant				
+way	402791659	38.0669335	-6.5406541	Bar Café El 10				restaurant				
+way	408702501	38.0665840	-6.5402312	Piter Pab				bar				
+way	500398622	38.0675007	-6.5431678	Mesón Casa Pedro				restaurant	14	06280	Iglesia	
+relation	95			Galisteo	8		ES-EX					
+node	792365381	39.9759986	-6.2668847	Bar Emigrante				pub				
+node	1874529095	39.9730809	-6.2464758	Bar San Gil				bar				
+node	11955546480	39.9731257	-6.2637603	Bar La Piscina				bar	32	10691	Carretera de Plasencia	
+way	297889414	39.9741156	-6.2429941	Las Pizarras				restaurant	65	10690	EX-108	
+way	299067220	39.9726701	-6.2439475	Chiringuito				bar				
+way	979834677	39.9730736	-6.2464446	Bar Social				cafe		10690	Calle San Fermín	
+relation	96			Garganta la Olla	8		ES-EX					
+node	1890121279	40.1164057	-5.7774324	Chiringuito Las Piletillas				bar				
+node	3102965902	40.1108052	-5.7752165	La Cueva				restaurant				
+node	3102965903	40.1111641	-5.7767335	La Vera				restaurant				
+node	3102965904	40.1117153	-5.7762722	Los Leones				restaurant			Calle Rincón Llana	
+node	3646720221	40.1106726	-5.7771554	La Fuente				restaurant				
+node	3646720222	40.1111396	-5.7760746	La Pilanza				bar				
+node	3646720223	40.1108058	-5.7752775	Las Gemelas				restaurant	18		Calle del Rodeo	
+node	3646720225	40.1111879	-5.7760397	Tsunami				bar				
+node	3801166506	40.1105541	-5.7776129	A la Verita Tuya				bar				
+node	3801166507	40.1112767	-5.7765330	La Fragua				restaurant	4		Calle del Toril	
+relation	97			Gargantilla	8		ES-EX					
+node	9038489718	40.2481302	-5.9200039	Bar Submarino				bar				
+relation	98			Gargüera de la Vera	8		ES-EX					
+node	1412985690	40.0616987	-5.9287277	Hogar del pensionista				bar				
+node	5631054593	40.0028404	-5.6768570	Mesillas				bar				
+relation	99			Garlitos	8		ES-EX					
+node	5763699060	38.8797555	-5.0474670	Bar Manolo				bar				
+node	5763699061	38.8814171	-5.0483268	Los 3 Hermanos				bar				
+node	5763699062	38.8756062	-5.0445379	Bar Piscina				pub				
+relation	100			Garrovillas de Alconétar	8		ES-EX					
+node	2999366114	39.7091945	-6.5451794	Alconétar				cafe		10940	Ex-302	
+node	8781035922	39.7132864	-6.5497827	BBT Otra				pub				
+node	8781035923	39.7131161	-6.5498875	Bar Restaurante La Plaza				pub				
+node	10084955171	39.7088150	-6.5432772	Mesón El Morisco				restaurant				
+node	11834859429	39.7099990	-6.5497075	Bar Flores				restaurant				
+node	11834897355	39.7096144	-6.5500110	Bar Miam´s				restaurant				
+node	11834902026	39.7097130	-6.5494351	Bar Kiosco Colon				restaurant				
+node	12442455269	39.7096560	-6.5491280	Churreria Cordero				cafe				
+relation	101			Gata	8		ES-EX					
+node	4375756847	40.2381598	-6.5993215	Manomar Gata				nightclub				
+node	4380602920	40.2377894	-6.5966827	Gastrobar Los Portales				restaurant				
+node	4380602921	40.2375183	-6.5965909	Bar Restaurante Manolete				restaurant				
+node	4380602971	40.2378959	-6.5965934	Bar Luna				bar				
+node	4380603098	40.2380501	-6.5988516	Cafetería La Residencia				cafe				
+node	6151862487	40.2381586	-6.5960384	El Secreto del Bodegón				restaurant				
+node	12126420044	40.2372668	-6.5949883	Restaurante El Lagar				restaurant				
+relation	102			Granja de Torrehermosa	8		ES-EX					
+node	11462707659	38.3053269	-5.5921867	Kiosco El Parque				pub				
+node	11463454702	38.3097356	-5.5975558	Los Amigos				pub				
+node	11463454703	38.3099940	-5.5977575	Pimpollo				pub				
+node	11463454705	38.3094902	-5.5980969	Al Alba				bar				
+node	11463550285	38.3105599	-5.5949442	El rincón de Sara				pub				
+relation	103			Guadalupe	8		ES-EX					
+node	4192001152	39.4519917	-5.3275962	Meson Extremeño				restaurant				
+node	4192027688	39.4517561	-5.3277354	Mesón Cerezo				restaurant	33	10140	Plaza Santa María de Guadalupe	
+node	4192028189	39.4515722	-5.3277172	Mesón Altamira				restaurant				
+node	4192028192	39.4515292	-5.3277490	Guadalupe				restaurant				
+node	4192127754	39.4513265	-5.3270151	Churrería Asador El Abuelo				restaurant	18	10140	Calle de Gregorio López	
+node	4193413528	39.4516981	-5.3276111	El Mesón de Juan José				restaurant				
+node	4193808966	39.4532062	-5.3285251	Las Ánimas del Tiempo				restaurant				
+node	4193808967	39.4531030	-5.3285026	Casamalia				bar				
+node	4193808968	39.4533392	-5.3285162	El Duende				bar				
+node	4193808970	39.4534408	-5.3288556	La Notte				bar				
+node	11345982173	39.4519196	-5.3282206	Altamira				restaurant	4	10140	Calle de la Cruz	
+node	12546458147	39.4522682	-5.3283235	Chipi				pub				
+node	12650011217	39.4527671	-5.3303549	El Zaguán				restaurant				
+way	1365991047	39.4523435	-5.3298917	Mesón de Paredes				restaurant				
+way	1365991050	39.4523751	-5.3281640	Atrium - El Convento				cafe				
+relation	104			Guadiana	8		ES-EX					
+node	6039763846	38.9280066	-6.6895664	Bar Caseta				bar				
+node	6039763851	38.9287542	-6.6909074	Bar Le Suit				bar				
+node	6039763869	38.9262547	-6.6899618	Bar				bar				
+node	6039763870	38.9263228	-6.6899759	Bar Velasco				bar				
+way	641290396	38.9279662	-6.6863218	Restaurante Portu				restaurant				
+way	641290430	38.9249080	-6.6886217	Flippy				nightclub				
+way	641290512	38.9289930	-6.6913822	Factoria Joven				bar				
+way	641300856	38.9309816	-6.6901649	Restaurante Cristofer				restaurant				
+way	641317343	38.9464162	-6.6781159	Cantinaa				bar				
+way	649556403	38.9286870	-6.6901836	Bar La Esquina				bar	7	06186	Calle Nuestra Señora de la Soledad	
+way	649556405	38.9287226	-6.6900536	Bar La Encima				bar	8	06186	Calle Nuestra Señora de la Soledad	
+way	649556409	38.9287374	-6.6896827	Bar Deportivo				bar	11	06186	Calle Nuestra Señora de la Soledad	
+way	650057735	38.9263684	-6.6893982	Bar Centro Mayores				bar				
+relation	105			Guareña	8		ES-EX					
+node	1902387384	38.8605506	-6.1030771	La Tasquita				bar				
+node	1902387450	38.8641324	-6.1030449	Tabú				pub				
+node	1902387457	38.8637063	-6.1051450	El Parque				bar				
+node	1902387487	38.8615405	-6.0944725	Cuzco				bar				
+node	1902387499	38.8640593	-6.1031119	Bar JM				bar				
+node	1902387514	38.8632343	-6.1019747	Dubai				pub				
+node	1902387535	38.8625159	-6.1048876	El K@sera				bar				
+node	1902387545	38.8633745	-6.1021171	Ecuador				bar				
+node	1902387547	38.8585894	-6.1005504	La Bóveda				bar				
+node	6131287110	38.8561405	-6.0980144	Bar Kas				bar				
+node	6131287141	38.8632756	-6.1062656	Café/Bar El Parque				bar				
+node	6131287142	38.8633968	-6.1061878	Café/Bar El Duende				bar				
+node	6131287148	38.8606023	-6.0978018	Cafetería Churrería El Palomar				cafe				
+node	6146185151	38.8592236	-6.1024191	Café Bar Nilo				bar				
+node	6146185159	38.8594909	-6.1034585	Café Bar El Globo				cafe				
+node	6183746557	38.8593330	-6.1003974	Cafetería - Bar Parras				bar				
+relation	106			Guijo de Granadilla	8		ES-EX					
+node	6468161572	40.4268656	-6.1496369	Chiringuito La Olla				bar				
+node	11049954217	40.4258418	-6.1436555	Alfonso XIII				restaurant			Calle Factoría	
+node	11057909067	40.4261302	-6.1458298	Casa Cirilo				restaurant				
+way	696114094	40.4040214	-6.2081408	BAR CANO				bar				
+way	696114095	40.4039396	-6.2083906	BAR ROSA. SEDIACO				bar				
+relation	107			Guijo de Santa Bárbara	8		ES-EX					
+node	3292870902	40.1573649	-5.6550430	El Trabuquete				restaurant				
+node	3292870905	40.1544020	-5.6544032	Nakoba				cafe				
+node	12593407199	40.1546346	-5.6543037	Conquistadores				bar				
+node	12593407283	40.1531391	-5.6551446	El Monje				bar				
+way	359965873	40.1579540	-5.6566149	Chiringuito El Cachapo				restaurant		10459	Ctra. a Guijo de Santa BÁrbara	
+relation	108			Helechosa de los Montes	8		ES-EX					
+node	5773910034	39.3100777	-4.9078461	Bar Alicia				bar				
+node	5773910035	39.3105379	-4.9080720	Bar Lola				bar				
+relation	109			Herguijuela	8		ES-EX					
+node	10782744892	39.3735793	-5.7611716	Café bar La lista				cafe				
+relation	110			Herrera del Duque	8		ES-EX					
+node	5777176843	39.1672719	-5.0485538	Disco Jardín				nightclub				
+node	5777176844	39.1675194	-5.0485941	H2				nightclub				
+node	5777176845	39.1679228	-5.0486933	Ancá Fede				nightclub				
+node	5777176846	39.1684884	-5.0490742	PK2				nightclub				
+node	5777176847	39.1691247	-5.0485914	T.A.C.				nightclub				
+node	5777176848	39.1687005	-5.0491546	La Cabaña del Tucán				nightclub				
+node	5777176849	39.1667936	-5.0486879	Britania				cafe				
+node	5777176850	39.1680892	-5.0505333	La Baraka				pub				
+node	5777176851	39.1683429	-5.0506969	Salones Ismael				restaurant				
+node	5777176852	39.1669309	-5.0482400	La Posada				restaurant				
+node	5777177256	39.1663278	-5.0488140	Calle				bar				
+node	5777177257	39.1715214	-5.0490955	El Control				bar				
+node	5777177258	39.1721822	-5.0529646	El Cortijo				bar				
+node	5777177259	39.1685725	-5.0517107	Avenida				bar				
+node	5777177260	39.1686775	-5.0516967	Los Arcos				bar				
+node	5777177261	39.1658534	-5.0484137	Asador La Cueva				bar				
+node	5777177262	39.1693310	-5.0501299	Los Pastores				bar				
+node	5777177263	39.1688531	-5.0512881	Marina				bar				
+node	5777177265	39.1687318	-5.0514609	Villanueva				bar				
+relation	111			Herreruela	8		ES-EX					
+node	9124009350	39.4603141	-6.9063142	Los Tomillos				pub				
+node	9124009351	39.4606087	-6.9060160	Bar Segundo				pub				
+node	9124009352	39.4600679	-6.9058498	Rivero				pub				
+node	9124009375	39.4630454	-6.9049432	Sierra de San Pedro				restaurant				
+relation	112			Hervás	8		ES-EX					
+node	2445987664	40.2744979	-5.8594937	Mesón El 60				restaurant	60	10700	Calle Collado	
+node	2445987665	40.2743213	-5.8592871	El Almirez				restaurant	19	10700	Calle Collado	
+node	2447353883	40.2721484	-5.8613621	Bar Nacar				cafe				
+node	2447353886	40.2723910	-5.8614623	Mesón La Brasa				bar				
+node	2447371184	40.2731537	-5.8578874	El Picaporte				bar				
+node	2447371187	40.2731435	-5.8579496	Coyote				bar				
+node	2447371190	40.2731196	-5.8580858	La Habana Nueva				bar				
+node	2447371194	40.2739613	-5.8578170	La Cueva de Tejero				bar				
+node	2447371197	40.2739578	-5.8576070	El Túnel				bar				
+node	2447371200	40.2734361	-5.8589577	BB Otra				pub				
+node	2447371205	40.2730959	-5.8596712	Nardi				restaurant	19		Calle Braulio Navas	
+node	2447371208	40.2741153	-5.8591593	La Vaca Brava				restaurant		10700	Rincón de La Vaca Brava	
+node	2447371219	40.2731829	-5.8581471	Bar Paco				bar				
+node	2447371223	40.2734431	-5.8583595	Más Que Parrilla				restaurant	7	10700	Calle Ramón Pérez Marcos	
+node	3292241852	40.2740911	-5.8578471	La Bodeguita				bar				
+node	3475327622	40.2745518	-5.8573351	Taberna El Patio				bar	5	10700	Abajo	
+node	3475329561	40.2748355	-5.8565819	Taberna Callejilla				restaurant				
+node	3475762238	40.2735611	-5.8583324	A fuego lento				restaurant	6	10700	Calle Vedelejos	
+node	3494743449	40.2723714	-5.8616619	El Mirador				cafe				
+node	3494743476	40.2719295	-5.8626866	Goro's				bar	5		Avenida de la Constitución	
+node	3494743644	40.2726525	-5.8617963	Transilvania				bar				
+node	3494743917	40.2705035	-5.8656620	Mesón Hervás				restaurant	12	10700	Avenida Francisco Sanz López	
+node	3494743920	40.2730882	-5.8600644	Di Vino				bar				
+node	3494744398	40.2708604	-5.8655011	La Comercial				bar	2	10700	Avenida Francisco Sanz López	
+node	5820232389	40.2737593	-5.8567400	Sésamo Casa de Comidas				restaurant	4	10700	La Cuestecilla	
+node	6584372280	40.2739915	-5.8583560	Casa Chino				pub				
+node	7120174086	40.2736670	-5.8592568	Azacán Hervas				restaurant	1	10700	Calle Asensio Neila	
+node	7617721635	40.2852699	-5.8819178	Restaurante Las Cañadas				restaurant				
+node	7817807118	40.2724286	-5.8614760	Mesón La Brasa				restaurant				
+relation	113			Higuera de Vargas	8		ES-EX					
+node	4805930053	38.4431483	-6.9760472	La parada				cafe				
+node	4805930067	38.4415597	-6.9735971	Cuatro Caminos				bar				
+node	4805935967	38.4405672	-6.9693043	La Cabaña				restaurant				
+node	8281597577	38.4416390	-6.9738036	El Abanico				bar				
+node	8281924345	38.4382718	-6.9749395	Bar la Laguna				bar				
+way	891041493	38.4406022	-6.9731939	Quiosco Trejo				bar				
+relation	114			Higuera de la Serena	8		ES-EX					
+node	3830584727	38.6424372	-5.7394960	Papa				bar				
+node	3830584728	38.6432410	-5.7389537	Isaias				bar				
+way	610749340	38.6394120	-5.7383543	La Laguna				bar				
+relation	115			Higuera la Real	8		ES-EX					
+node	4810183741	38.3500090	-6.6831871	La Plaza				pub				
+node	5315102222	38.1400635	-6.6870844	Mesón El Rubio				restaurant	58	06350	Calle Sabio	
+node	5357494216	38.1450190	-6.6890850	Avenida				bar				
+node	5357494217	38.1438336	-6.6899114	Mira Park				bar				
+node	5357494218	38.1430461	-6.6911586	El Chiquinino				restaurant				
+node	5357494219	38.1409648	-6.6924658	Hernández				restaurant				
+node	5357494220	38.1353543	-6.6940079	Las Cúpulas				restaurant				
+node	5357497021	38.1345199	-6.6941803	Chácara				restaurant				
+node	5357497022	38.1425587	-6.6892038	Mesón El Espejo				restaurant				
+node	5357497023	38.1424770	-6.6889961	Círculo de Recreo				bar				
+node	5357497031	38.1417865	-6.6894041	Saxo				pub				
+node	5357497032	38.1444396	-6.6892768	Garden Park				pub				
+node	5357497033	38.1418796	-6.6890852	Halley				pub				
+node	6842920684	38.3486949	-6.6848990	Bar Papa				pub				
+relation	116			Hinojal	8		ES-EX					
+node	2901262231	39.7081642	-6.3577204	Bar Mesón Fragua				restaurant				
+node	2901262232	39.7062802	-6.3561311	Bar Yeni				cafe				
+node	4229625059	39.7061867	-6.3585608	El Bigotes Churrero				bar				
+node	13839568678	39.7067200	-6.3557206	Géminis				restaurant				
+node	13839587052	39.7063802	-6.3578625	Hogar Pensionista Santo Toribio				restaurant				
+node	13839628793	39.7067082	-6.3553599	Bar Lopi				restaurant				
+relation	117			Hinojosa del Valle	8		ES-EX					
+node	5786803446	38.4828970	-6.1851712	Casino				bar				
+relation	118			Hoyos	8		ES-EX					
+node	2982808728	40.1721502	-6.7203454	Churrería Hoyos				cafe				
+node	5868854295	40.1723427	-6.7199136	Bar Avenida				pub				
+node	6216439172	40.1709888	-6.7204331	Cafetería La Cultura				cafe				
+relation	119			Huélaga	8		ES-EX					
+node	10748686666	40.0560837	-6.6171576	Café-Bar Jenny				pub				
+node	10748686667	40.0559011	-6.6156662	Café-Bar Lobato				pub				
+relation	120			Jaraicejo	8		ES-EX					
+node	412285774	39.6882864	-5.7206780	La Ventilla del Camionero				restaurant		10380	Autovía A-5	
+node	829480877	39.6641536	-5.8125385	Café Bar Almont				cafe				
+node	829480884	39.6617792	-5.8151113	Mont Blanc				restaurant		10380		
+node	2471198326	39.6674193	-5.8125155	Bar La Fragua				bar				
+node	10278940939	39.6671040	-5.8138625	Restaurante Montefragoso				restaurant				
+relation	121			Jarandilla de la Vera	8		ES-EX					
+node	1389606060	40.1365349	-5.6686880	San Valentín				restaurant				
+node	1859457373	40.1353451	-5.6681136	Chiringuito Carlos II				bar				
+node	3609456755	40.1283701	-5.6625045	Laurel				restaurant				
+node	3609456758	40.1282968	-5.6613925	La Plazoleta				bar				
+node	3609456760	40.1289498	-5.6628454	Marbella				bar				
+node	3643289491	40.1265388	-5.6606618	Puta Parió II				restaurant				
+node	4289857389	40.1335884	-5.6623411	jarandilla de la vera				bar				
+node	5320373679	40.1267589	-5.6558847	D'vinos, cañas y tapas K'Leti. Restaurante				restaurant				
+node	5952499889	40.1254519	-5.6593312	La Palmera				bar				
+node	5961539774	40.1303538	-5.6633199	Al Norte				restaurant				
+node	5961539784	40.1307182	-5.6633848	El Labrador				restaurant				
+node	5961675525	40.1284492	-5.6625847	El Tejadillo				bar				
+node	5961675527	40.1286898	-5.6627715	La Chata				bar				
+node	5961675723	40.1297645	-5.6620441	Lounge Club La Aliseda				bar				
+node	5962569438	40.1266464	-5.6608195	El Parralejo de Puta Parió				restaurant				
+node	5962569776	40.1262700	-5.6606020	Patio de la Posada				restaurant				
+node	5962569777	40.1256330	-5.6606795	Tapas Bar La Bola				bar				
+node	5964407427	40.1262641	-5.6602939	Mesón La Botica				restaurant				
+node	7054529644	40.1269641	-5.6587107	Mesala				cafe				
+node	7093922108	40.1337477	-5.6629078	Robles				restaurant	104		Avenida de Soledad Vega Ortiz	
+node	7093922118	40.1334442	-5.6634678	Qué Sabor				nightclub				
+node	9080828136	40.1239159	-5.6385518	Caballos La Vera				restaurant				
+way	366045054	40.1261247	-5.6682496	Veratus				restaurant		10450	Finca los Parrales	
+way	755187643	40.1257938	-5.6582511	Bar Sopetrán				bar				
+relation	122			Jaraíz de la Vera	8		ES-EX					
+node	3151788227	40.0800938	-5.7502534	El Lago				restaurant				
+node	3151788228	40.0820040	-5.7454966	Mesón Los Molinos				restaurant				
+node	3151795981	40.0793414	-5.7483067	El Lago				restaurant				
+node	3929623012	40.0587185	-5.7536704	Avenida				cafe				
+node	3929623014	40.0584930	-5.7541368	Carlos				bar				
+node	6611120891	40.0602793	-5.7523407	El Hogar del Pensionista				bar	21		Avenida de la Constitución	
+node	6611120988	40.0603830	-5.7520472	Cerrado				bar				
+node	6611120989	40.0605327	-5.7521293	Cerrado				bar				
+node	9233267397	40.0693217	-5.7531465	San Marcos				restaurant				
+node	10153088121	40.0601150	-5.7530180	Carlos V				bar				
+node	10153088242	40.0606159	-5.7525696	Nuevo Santa Ana				bar				
+node	11223309708	40.0629044	-5.7527763	Los Bolos				bar				
+node	11223309710	40.0631736	-5.7533814	La Boite				nightclub				
+node	11223381123	40.0611370	-5.7517309	Café Mesón Luna				restaurant				
+way	1359391567	40.0540618	-5.7574558	Bar-Restaurante La Estación				restaurant				
+relation	123			Jarilla	8		ES-EX					
+node	620133707	40.1867424	-6.0078035	Hostal Asturias				restaurant				
+relation	124			Jerez de los Caballeros	8		ES-EX					
+node	7089429085	38.3215224	-6.7767414	Pichita				restaurant				
+node	7089452386	38.3199569	-6.7714047	Bar Kapi				pub	8		Plaza de España	
+node	7089452387	38.3200133	-6.7712792	Cervecería Jerez				pub	10		Plaza de España	
+node	7089453599	38.3202405	-6.7708810	Centro Jerez				cafe				
+node	7089453600	38.3203632	-6.7705425	El pantano				bar			Calle Vasco Núñez de Balboa	
+node	7089487685	38.3228770	-6.7708619	Oasis				bar				
+node	7089487785	38.3232393	-6.7706246	Convenencia				bar				
+node	7089528386	38.3271455	-6.7688662	Mijina				bar				
+node	13205233386	38.3195493	-6.7714694	Restaurante La Ermita				restaurant				
+way	488382517	38.3346614	-6.7750196	Maxi Diver				pub		06380	Polígono Industrial	
+way	546307473	38.3303982	-6.7584051	Sala Ventorillo				nightclub				
+way	546307475	38.3217030	-6.7656833	Bar Villa Romana				restaurant		06380	Barrieada el Pomar	
+way	547028874	38.3185886	-6.7719020	Restaurante Santa María				restaurant				
+way	899162501	38.3166372	-6.7727065	Cafetería Bar Florida				cafe				
+relation	125			Jerte	8		ES-EX					
+node	1239878251	40.2095390	-5.7749660	Los Arenales				restaurant				
+node	9053001229	40.2224720	-5.7522666	Mesón El Conde				restaurant			Avenida Ramón y Cajal	
+node	9062859578	40.2203819	-5.7502184	Chiringuito El Nogalón				bar				
+node	9924586138	40.2220425	-5.7525083	El Siglo				restaurant				
+node	9924586139	40.2221308	-5.7528690	La Cabaña del Jerte				restaurant				
+node	12706004552	40.2231577	-5.7478077	Restaurante La Teneria				restaurant				
+way	345043313	40.2061839	-5.7719344	El Refugio				restaurant				
+relation	126			La Albuera	8		ES-EX					
+node	13206794000	38.7139439	-6.8216431	El Quijote				restaurant		06170	Calle Real	
+node	13206801840	38.7174942	-6.8271905	Las Migas del Barri				restaurant		06170	Carretera de La Albuera a Valverde de Leganés	
+relation	127			La Aldea del Obispo	8		ES-EX					
+node	2501385422	39.5667005	-5.8952543	El Chozo				restaurant				
+relation	128			La Codosera	8		ES-EX					
+node	11795844508	39.2084274	-7.1708370	Churrería Fareo				cafe	26	06518	Calle Ramón y Cajal	
+node	13986146534	39.2082070	-7.1714554	Cerezo				pub				
+node	13986146535	39.2082573	-7.1710373	Américo				cafe				
+relation	129			La Coronada	8		ES-EX					
+node	5418827955	38.9186343	-5.6772709	La Fama				restaurant				
+relation	130			La Granja	8		ES-EX					
+node	2447354318	40.2334008	-5.9750136	El Dominguín				restaurant				
+node	11129853716	40.2360700	-5.9870905	chiringuito				bar				
+relation	131			La Haba	8		ES-EX					
+node	5773704035	38.9158802	-5.7986686	La Parrilla				bar				
+node	5773704036	38.9216371	-5.8031194	Tentamax				nightclub				
+node	5773704037	38.9194437	-5.8013563	Casado				bar				
+way	609571211	38.9225993	-5.8011894	Asador Donoso				restaurant				
+relation	132			La Parra	8		ES-EX					
+node	1888629404	38.5236023	-6.6214361	Bar El Mirador				bar				
+node	1888634877	38.5206602	-6.6210981	Bar Antoñito				bar				
+node	1888634878	38.5205469	-6.6212269	La botica de Luky				bar				
+node	1888634881	38.5220158	-6.6136416	Bar Bigote				bar				
+node	1888634887	38.5208491	-6.6200413	Bar del Pensionista				bar				
+node	1888634890	38.5205007	-6.6219779	Bareto de Chus				bar				
+relation	133			La Roca de la Sierra	8		ES-EX					
+node	961209628	39.1084239	-6.6999502	Restaurante El Polígono				restaurant				
+node	4702404121	39.1107375	-6.6896436	Bar Darling				bar				
+node	4702404124	39.1107841	-6.6902112	Bar Isidoro				bar				
+node	4702404126	39.1109534	-6.6897378	Churrería Amanecer				cafe				
+node	4702404127	39.1109252	-6.6894394	Los Arcos				bar				
+node	4702404128	39.1067083	-6.6911286	Eclipse				bar				
+node	4702404129	39.1054701	-6.6869480	Paraíso				bar				
+way	1312814229	39.1167241	-6.6853907	Mali				restaurant				
+way	1312814235	39.1160315	-6.6854860	Restaurante Los Sauces				restaurant				
+relation	134			La Zarza	8		ES-EX					
+node	5659182091	38.8239326	-6.2170204	La Piscina				bar				
+node	5659210327	38.8261095	-6.2156379	El Pensaero				restaurant				
+node	5659210328	38.8259731	-6.2141219	Punto y coma				restaurant				
+node	5659210329	38.8260077	-6.2140688	Manhattan				pub				
+node	5659210334	38.8216617	-6.2161075	El Arriero				restaurant				
+node	5659210335	38.8208657	-6.2221903	Entre Montaditos				bar				
+node	5659249186	38.8204838	-6.2219348	El Romeral				restaurant				
+node	5659249189	38.8199337	-6.2227063	Mesón Casa López				restaurant				
+node	5659249190	38.8198932	-6.2219263	La Noche Negra				pub				
+node	5659249194	38.8168754	-6.2222425	Los Pajares				restaurant				
+node	5659249932	38.8187552	-6.2188041	Zarza				bar				
+node	5659249933	38.8185116	-6.2184998	Olimpo				bar				
+node	5659249934	38.8185625	-6.2182826	Saturio				bar				
+node	5659249935	38.8186153	-6.2180491	Café-Bar Centro				restaurant				
+node	5659249936	38.8186007	-6.2179230	La Parada				bar				
+node	5659249939	38.8184699	-6.2154306	Corbacho				bar				
+node	5659249940	38.8164884	-6.2135307	San Martín				bar				
+node	5659249969	38.8160283	-6.2133709	La Peña				bar				
+relation	135			Llera	8		ES-EX					
+node	5798328290	38.4464879	-6.0584664	La Carrera				bar				
+node	5798328291	38.4470782	-6.0551807	Mesón Los Gabrieles				bar				
+node	5798328296	38.4447810	-6.0564738	El Cruce				bar				
+node	5798328297	38.4449403	-6.0597678	La Nave				bar				
+relation	136			Llerena	8		ES-EX					
+node	1315556900	38.2430212	-6.0148104	Puerta Valencia				restaurant				
+node	2698543938	38.2377229	-6.0146506	Café-Bar Los Claveles				pub				
+node	3025485739	38.2381080	-6.0150988	Cafe Bar La Casineta				cafe				
+node	3025485740	38.2390017	-6.0122333	Cafe Heladeria La Galeria				cafe	3A		Calle Puerta Aurora	
+node	3025485743	38.2387655	-6.0209164	La Barita				restaurant				
+node	3025485744	38.2377772	-6.0210630	La Granada				cafe				
+node	3032307849	38.2374987	-6.0154537	Bar Deporte				pub				
+node	3032307850	38.2346465	-6.0138034	Café-Bar Soga				cafe				
+node	3032307851	38.2529917	-6.0284141	El Gallego				restaurant				
+node	3032307853	38.2369209	-6.0105224	Estación de Autobuses de Llerena				cafe				
+node	3032307860	38.2392972	-6.0169682	Pub La Fuente				bar				
+node	3320400189	38.2428828	-6.0146159	La Encina				restaurant				
+node	3320523237	38.2377964	-6.0200971	Cafe-Bar San Antón				cafe				
+node	4296262080	38.2433378	-6.0102580	Café-Bar El Polígono				bar				
+node	4296326277	38.2388070	-6.0160800	Pub Pachanga				bar	2	06900	Calle Fuente	
+node	4296326279	38.2389890	-6.0183741	Bar Tomatito				pub				
+node	4302354992	38.2387943	-6.0158338	Alquitara Gastro Lounge				restaurant			Travesía de la Soledad	
+node	4302354993	38.2383635	-6.0173068	El Gato Negro				bar				
+node	4315490057	38.2364592	-6.0248139	Bar La Piscina				restaurant				
+node	4323527703	38.2347953	-6.0116660	Hogar del Pensionista				restaurant			Parque de la Constitución	
+node	4323527705	38.2386721	-6.0128133	Churrería Mundo Churros				cafe				
+node	4414967247	38.2400179	-6.0143387	La Muralla				cafe			Avenida Jesús de Nazaret	
+node	5852265086	38.2381877	-6.0124574	Magnet				bar				
+node	6272322057	38.2379261	-6.0145365	Zurbarán				restaurant				
+node	9368022717	38.2374985	-6.0138505	La Guayabera				bar	1	06900	Calle Posito	
+node	9825621907	38.2370553	-6.0149767	Posada de Llerena				restaurant	4	06900	Calle Cristo de la Palma	
+node	9825697563	38.2378901	-6.0134821	Peña Flamenca				restaurant	9	06900	Calle Posito	
+node	11111398110	38.2379437	-6.0163655	Restaurante El Bodegón				restaurant	13	06900	Calle Bodegones	
+node	11111398111	38.2384856	-6.0207882	Las Palmeras				cafe				
+relation	137			Lobón	8		ES-EX					
+node	5801087194	38.8468144	-6.6266440	Hogar del Pensionista				bar				
+way	1122342247	38.8493275	-6.6241095	Bar Martín				bar	A3	06498	Calle Nueva	
+relation	138			Logrosán	8		ES-EX					
+node	2093328973	39.3371091	-5.4926410	Jalama				bar				
+node	2290061153	39.3328433	-5.4773871	El Cortijo del Jamón				restaurant				
+node	3080004259	39.3370783	-5.4881310	El Cazador				bar				
+node	3080004260	39.3372064	-5.4879852	Fuentes				bar				
+node	11025087596	39.3354742	-5.5010548	Discoteca Wellcome				bar				
+node	11291972385	39.3363769	-5.4972341	Berilo				cafe				
+way	138357851	39.1121279	-5.4960290	Hostal El Olivo				restaurant				
+relation	139			Los Santos de Maimona	8		ES-EX					
+node	5508807233	38.4401317	-6.3750736	La Tolva Mirador				restaurant				
+node	5884598861	38.4488230	-6.3845841	Restaurante Las Barandas				restaurant				
+node	5884598862	38.4481991	-6.3841695	Asociación de Agricultores				bar				
+node	5884598863	38.4493006	-6.3838074	Círculo de la Amistad-Casino				bar				
+node	5884598864	38.4494304	-6.3831490	Plaza Chica				cafe				
+node	5884598865	38.4502904	-6.3598907	Mesón El Fontanés				restaurant				
+node	5884602310	38.4389838	-6.3684574	Venta La Guadaña				restaurant				
+node	5884602315	38.4483022	-6.3775158	Drink's				bar				
+node	5884602316	38.4454413	-6.3776907	OBI				bar				
+node	5884602317	38.4468406	-6.3789439	Índalo				cafe				
+node	5884602318	38.4478061	-6.3788326	Los Arcos				bar				
+node	5884602319	38.4466290	-6.3789734	Venecor				cafe				
+node	5884602331	38.4486532	-6.3764243	El Parque				bar				
+node	5884602332	38.4502683	-6.3845961	Tacita&Dulce				cafe				
+node	5884602333	38.4475637	-6.3799462	Kabi				bar				
+node	5884602334	38.4464646	-6.3786080	La Bodeguita Vistahermosa				bar				
+node	5884602335	38.4510420	-6.3840939	La Bodega				bar				
+node	5884602336	38.4512030	-6.3850228	La Alegría				bar				
+node	5884602337	38.4484192	-6.3739973	Gorri				bar		06230	Calle Mérida	
+node	5884602338	38.4470516	-6.3773622	La Parada				bar				
+node	5884602339	38.4507108	-6.3799236	El Paso				bar				
+node	5884602340	38.4477365	-6.3717847	Isidoro				bar				
+node	5884602341	38.4500561	-6.3883147	Fernandín				bar				
+node	9062266238	38.4501618	-6.3608620	El agatxao				restaurant				
+node	9899754807	38.4496924	-6.3861045	Bar Plaza de Abastos				cafe		06320	Calle Doctor Fernández Santana	
+node	9901139534	38.4519335	-6.3803279	Churrería Guarrocano				cafe		06230	Calle Valmoreno	
+way	569417162	38.4378387	-6.3781992	Salones Tele				restaurant				
+relation	140			Losar de la Vera	8		ES-EX					
+node	5249323708	40.1213282	-5.6017094	La Cabra Mocha Restaurante				restaurant	111	10460	Avenida de Extremadura	
+node	6085170412	40.1206945	-5.6081915	Pub Malibú				pub	138	10460	Ronda Sur	
+node	6085170413	40.1204156	-5.6071910	Cabra Mocha				bar			Ronda Sur	
+node	6161951192	40.1214971	-5.6068562	El Pilón				bar				
+node	6161951193	40.1217072	-5.6066535	Bar Paulina				pub	2	10460	Plaza de la Viñuela	
+node	6161951195	40.1222041	-5.6064472	Recreativos Losar				pub	2	10460	Avenida de Extremadura	
+node	6161951197	40.1224317	-5.6064257	Bar Colón				bar				
+node	6161951199	40.1225158	-5.6053325	Café Bar Moruchero				bar	26	10460	Avenida de Extremadura	
+node	6161951201	40.1224385	-5.6048830	Restaurante El Niño				restaurant	34	10460	Avenida de Extremadura	
+node	6161951203	40.1217359	-5.6024129	Las Brasas				restaurant	101	10460	Avenida de Extremadura	
+node	6161951205	40.1203655	-5.6000950	El Brezo				restaurant	114	10460	Avenida de Extremadura	
+node	6161951220	40.1197367	-5.6076730	Bar La Pecera				bar				
+node	6761590907	40.1225982	-5.6048900	Restaurante Carlos V				restaurant	45	10460	Avenida de Extremadura	
+node	10711838709	40.1222760	-5.6061376	Bar La Cueva				pub		10460	Calle de la Santa María	
+node	13512738583	40.1214302	-5.6065269	Gallo de Indias				restaurant	13	10460	Plaza la Viñuela	
+way	368623576	40.1110390	-5.5823779	Restaurante La Parrilla				restaurant		10460	Puente de Caurtos	
+way	389964840	40.1112022	-5.5822876	Restaurante Puente de Cuartos				restaurant		10460	Puente de Caurtos	
+way	435204911	40.1261956	-5.6050987	Bar Piscina Vadillo				bar				
+way	978204468	40.1215998	-5.6085132	Hogar del Pensionista				pub	5	10460	Avenida de Carlos V	
+way	1151436224	40.1215140	-5.6098558	La Jungla Terraza				restaurant	1X	10460	Avenida Campo Arañuelo	
+relation	141			Madrigal de la Vera	8		ES-EX					
+node	3926106850	40.1510411	-5.3565685	Restaurante Puente Romano				restaurant		10480		
+node	4205452189	40.1525865	-5.3590655	El Cardenillo				restaurant	35	10480	Calle Garganta de Alardos	
+node	4875016120	40.1560705	-5.3606935	La Paloma				bar				
+node	12875048056	40.1467060	-5.3677384	Restaurante Alhambra				restaurant	9	10480	Carretera Plasencia	
+node	12964010147	40.1479873	-5.3579058	La Parada				restaurant				
+relation	142			Madrigalejo	8		ES-EX					
+node	13686570279	39.1449518	-5.6284828	Restaurante El Cazador				restaurant				
+way	1118789302	39.1378915	-5.6274831	Bar San Juan				cafe				
+relation	143			Madroñera	8		ES-EX					
+node	6131314621	39.4285916	-5.7585725	Bar Caza y Pesca				bar				
+node	6140004565	39.4257803	-5.7597912	Bar las Piscinas				bar				
+node	6142953960	39.4245244	-5.7572094	BB+				bar				
+node	6146168836	39.4241097	-5.7580536	Café Bar El Madroño				bar				
+node	6146168843	39.4243355	-5.7585928	Barroso				bar				
+node	6146168853	39.4249188	-5.7583219	Cafetería Restaurante San Andrés				restaurant				
+node	6146168854	39.4247851	-5.7584962	Scorpio				nightclub				
+node	6146168855	39.4247406	-5.7586491	Zona 2 Margaro				bar				
+node	6147963553	39.4192583	-5.7622965	Casa Juarma				bar				
+relation	144			Magacela	8		ES-EX					
+node	5807599579	38.8934678	-5.7276185	La Piscina				bar				
+node	5807599580	38.8970339	-5.7361399	Tacones				bar				
+node	5807599587	38.8968229	-5.7348312	Roydi				bar				
+relation	145			Majadas	8		ES-EX					
+node	588648363	39.9199649	-5.7589977	Portal de Monfragüe				bar				
+relation	146			Malpartida de Cáceres	8		ES-EX					
+node	666453701	39.4491392	-6.5061204	Mesón El Yantar				restaurant				
+node	666453728	39.4494950	-6.5064973	Hotel Peñacruz				cafe			Ctra. N-521	
+node	679223633	39.4506506	-6.5031564	El Condado				restaurant			Ctra. N-521	
+node	968081900	39.4456012	-6.5074450	El Mesoncito de Andrés				bar				
+node	968081903	39.4459830	-6.5072478	Café Bar Más que cañas 2.0				bar				
+node	968081904	39.4464782	-6.5066892	Café Bar				bar				
+node	968081912	39.4458000	-6.5072517	El César				bar				
+node	968081913	39.4459099	-6.5069611	Marakel				bar				
+node	2313638450	39.4456941	-6.5079613	El Casino				bar				
+node	2313638685	39.4455452	-6.5077523	Bar Casa Suárez				bar				
+node	2313640583	39.4456363	-6.5081651	Los Puris				bar				
+node	2313640584	39.4454996	-6.5079347	Vinilo Café Bar				bar				
+node	3687892771	39.4407548	-6.5087848	Bar de la Piscina				restaurant				
+node	3687892772	39.4424576	-6.5073494	De Cine				restaurant				
+node	3687892773	39.4432119	-6.5080426	Los Girasoles				bar				
+node	3687892783	39.4458270	-6.5074815	La posada de María				bar				
+node	3687892824	39.4477878	-6.5054450	Tapería La Clave				restaurant				
+node	4317412194	39.4514445	-6.4930274	Vargas				restaurant				
+node	4552104655	39.4454007	-6.5094903	Píper				bar				
+way	1288935036	39.6507025	-6.3920899	Alto de Santiago				restaurant			Carretera de A-66 a Santiago del Campo	
+relation	147			Malpartida de Plasencia	8		ES-EX					
+node	361576879	39.8830548	-6.2759689	Venta El Caldero				restaurant		10680	Autovía A-66	
+node	446262967	39.9767422	-6.0433505	El Ejido				bar				
+node	455459585	39.9780944	-6.0466478	Las Palmeras				bar				
+node	456988241	39.9764420	-6.0456292	Lord Byron				bar				
+node	727589896	39.9463706	-6.0865034	Restaurante Monfragüe				restaurant			Ctra. EX-208	
+node	882493424	39.9806992	-6.0438317	Tapería Mary				bar		10680	C/ Alamo	
+way	652871028	39.9768370	-6.0404460	Bar Las Piscinas				bar				
+way	653206082	39.9766319	-6.0406245	Bar El Parque				bar				
+way	1555338303	39.9773431	-6.0403556	Los Rosales				restaurant				
+relation	148			Manchita	8		ES-EX					
+node	5812159449	38.8169851	-6.0250745	La Reserva				restaurant				
+node	5812159450	38.8132871	-6.0203922	Bar Rubio				bar				
+node	5812159451	38.8128887	-6.0191658	El Rincón de Julia				bar				
+node	6711807284	39.0261691	-5.9308624	Bar Va Ser Que No				bar	7		Plaza de la Hispanidad	
+relation	149			Medellín	8		ES-EX					
+node	6186326754	38.9629394	-5.9595495	Bar Yuma				bar				
+node	6186326755	38.9630113	-5.9597064	Bar "La Besana"				bar				
+node	6186326756	38.9630363	-5.9590197	Bar Yuma 2				bar				
+node	6186326757	38.9630968	-5.9593188	Anka la Mati				nightclub				
+node	6186362982	38.9627149	-5.9537427	Bar "La Cabaña"				bar				
+way	660754629	38.9655473	-5.9616393	Restaurante Río				restaurant				
+way	660754630	38.9641735	-5.9656928	Restaurante "La Palapa"				restaurant				
+way	660754631	38.9642611	-5.9654343	Discoteca "La Palapa"				nightclub				
+relation	150			Mesas de Ibor	8		ES-EX					
+node	416713219	39.7695510	-5.5193868	Bar Río Ibor				pub				
+relation	151			Miajadas	8		ES-EX					
+node	2199503535	39.1465298	-5.9146359	Bar la Estación				bar				
+node	2199505688	39.1463808	-5.9134211	Bar Centro Social				bar				
+node	2199519061	39.1448580	-5.9134863	Restaurante El Sitio				restaurant				
+node	3178887425	39.1515937	-5.9068182	Casablanca				restaurant				
+node	3178887426	39.1515805	-5.9063711	Bogart				bar				
+node	3178887427	39.1515416	-5.9064368	Amadeus				bar				
+node	3178887428	39.1522881	-5.9062967	Ágatha				cafe				
+node	5279380620	39.1511732	-5.9065553	The Mad Wolves Studio				pub				
+way	1264726728	39.1410726	-5.9314882	Restaurante La Desa				restaurant		10100		
+relation	152			Millanes	8		ES-EX					
+way	956960459	39.8485702	-5.5826024	Bar de la Piscina				cafe				
+way	1328750521	39.8485980	-5.5810077	Bar de Paco				cafe				
+relation	153			Mohedas de Granadilla	8		ES-EX					
+node	11147039385	40.3108957	-6.4384768	Bar Julia				bar				
+node	11147039386	40.3108842	-6.4387041	Mesón Joselo				restaurant				
+relation	154			Monesterio	8		ES-EX					
+node	965800058	38.0830891	-6.2580564	Restaurante La Ponderosa				restaurant				
+node	5105267121	38.0827034	-6.2665647	Sierra de Monesterio				bar	318		Paseo de Extremadura	
+node	5312316668	38.0883231	-6.2748883	Hogar de Mayores				bar				
+node	5312433157	38.0875770	-6.2706052	Casa del Pueblo				bar				
+node	5312433158	38.0866126	-6.2713551	D.P.				cafe				
+node	5312433159	38.0842503	-6.2683840	Mallorca				restaurant				
+node	5312433160	38.0914237	-6.2732340	Don Fadrique				restaurant				
+node	5312433161	38.0914662	-6.2732618	El Rinconcillo				restaurant				
+node	5312433162	38.0912843	-6.2736022	Puerta de Sol				restaurant				
+node	5312433163	38.0913364	-6.2706814	Los 4 Caminos				bar				
+node	5312433164	38.0881811	-6.2724734	El Cono				bar				
+node	5312433165	38.0877778	-6.2718626	El Mesón				bar				
+node	5312433166	38.0934420	-6.2754725	Super Doner Kebab				restaurant				
+node	5312433167	38.0864273	-6.2734586	El Túnel				bar				
+node	5312433168	38.0872627	-6.2713187	Honky Tonk				bar	9	06260	Calle Templarios	
+node	5312433169	38.0905490	-6.2732768	La Ponderosa				bar				
+node	5312433170	38.0852525	-6.2690633	Naranjo				bar				
+node	5312433171	38.0854285	-6.2688133	La Penúltima				bar				
+node	5312433172	38.0855947	-6.2736350	Las Tablas				bar				
+node	5312433174	38.0857861	-6.2755994	Bar Leo				bar	120	06260	Calle Libertad	
+node	5312433175	38.0878687	-6.2719618	Los Templarios				bar				
+node	5312433176	38.0884255	-6.2761584	Mesón Casa Juan				bar				
+node	5312433177	38.0895805	-6.2733521	Mesón La Rambla				bar				
+node	5312433178	38.0880661	-6.2702045	Milano Copas				pub				
+node	5312433179	38.0848241	-6.2695298	Moya				restaurant				
+node	5312433180	38.0880698	-6.2741513	Bar Nuevo				bar				
+node	5313520127	38.0876838	-6.2722565	Joker				bar				
+node	5313520128	38.0910069	-6.2734765	Triana				bar				
+node	12517997607	38.0884305	-6.2733969	Abarka				restaurant				
+relation	155			Monroy	8		ES-EX					
+node	3002152790	39.6363590	-6.2099796	Bar Hogar Cultural				cafe				
+node	3002152791	39.6387346	-6.2123716	Cristina				cafe				
+node	3744020656	39.6371482	-6.2084109	Más que Copas				bar				
+relation	156			Montehermoso	8		ES-EX					
+node	4003981318	40.0873898	-6.3527793	Truk				bar				
+node	10716326808	40.0894527	-6.3488682	Picaraza Escala				restaurant				
+node	10716326809	40.0890464	-6.3488717	Le Gourmet				restaurant				
+node	10716326810	40.0872679	-6.3511253	Ruano				restaurant				
+node	14105162301	40.0874046	-6.3527259	El rincon de Buda				bar				
+way	678798728	39.8832315	-6.2760228	Venta el Caldero				restaurant				
+relation	157			Monterrubio de la Serena	8		ES-EX					
+node	5079924094	38.5900634	-5.4439019	Cafe Bar Trébol				restaurant				
+node	5079924095	38.5899575	-5.4436068	Bar Cuatro Esquinas				restaurant				
+node	5163852783	38.5868497	-5.4465944	Pub Callejas				pub				
+node	5163852784	38.5873948	-5.4463745	Bar Cinema				bar				
+node	13865563001	38.5878779	-5.4464726	Café Bar Restaurante Vaticano				restaurant				
+way	551708370	38.5898493	-5.4408898	Pub Manhatan				restaurant				
+way	551708372	38.5901527	-5.4410450	Pub Oliver				pub				
+way	551713042	38.5928344	-5.4528359	Discoteca El Olivar				nightclub				
+way	551732513	38.5856929	-5.4495791	Restaurante Bar La Piscina				restaurant				
+way	1228294809	38.5945915	-5.4470616	Tienda - Bar Zujar Oil				cafe		06427	CARRETERA POLIGONO INDUSTRIAL PARCELAS 13,14,15 KM. 18	
+way	1571949477	38.5896511	-5.4399181	Restaurante Casa Víctor				restaurant				
+relation	158			Montijo	8		ES-EX					
+node	4795801456	38.9084771	-6.6168114	Chicago				cafe		06480	Plaza de España	
+node	5715781006	38.8750880	-6.5855076	Bar Juvenil				bar				
+node	5715781538	38.8746750	-6.5857862	Corral del Rey				restaurant				
+node	5976759637	38.9094847	-6.6191751	Silos 5				cafe	6	06840	Calle José Alarcón	
+node	6150295112	38.9043912	-6.6205128	La Fontana				bar		06840	Plaza de la Libertad	
+node	6151599756	38.9077464	-6.6168381	La Habana				bar		06480	Calle Doctor Fleming	
+node	6151599757	38.9081372	-6.6165146	El Cisne				bar		06480	Plaza de España	
+node	6151599758	38.9081060	-6.6176885	El Hoyo				bar		06480	Calle Clavijo	
+node	6151639177	38.9077038	-6.6165786	Silos				cafe		06480	Calle Alonso Rodríguez	
+node	6151639178	38.9070015	-6.6141224	Vélez				cafe		06480	Calle Jovellanos	
+node	6151639181	38.9081582	-6.6152868	Álvarez				cafe		06480	Calle Ramón y Cajal	
+node	6151646896	38.9084556	-6.6168653	Cafetería Montijo				cafe		06480	Plaza de España	
+node	6156504931	38.9118995	-6.6066018	Bar 5				bar		06480	Avenida de la Nava	
+node	6156531845	38.9103134	-6.6089461	Ranieri				restaurant		06480	Calle Sagunto	
+node	6156531846	38.9104553	-6.6095040	Bar Español				bar		06480	Calle López Ayala	
+node	6156551557	38.9071442	-6.6114046	Bar el Galgo				bar		06480	Calle Reyes Huertas	
+node	6159250752	38.9076412	-6.6170953	Pravia café copas				bar		06480	Calle Doctor Fleming	
+node	6159252572	38.9113805	-6.6185617	Freiduría				restaurant		06480		
+node	6159257897	38.9105847	-6.6264306	Bar el Castillo				bar		06480	Calle Panamá	
+node	6159257898	38.9107773	-6.6254313	Bar México				bar		06480	Calle Almagro	
+node	6159267444	38.9121436	-6.6170346	Bar El Molino				bar		06480	Calle Reyes Católicos	
+node	6159319049	38.9107045	-6.6048729	Bar Las Cumbres				bar		06480	Ctra. Estación	
+node	6159331795	38.9111770	-6.6071839	Bar Stadium				bar		06480	Ctra. Estación	
+node	6159346756	38.9079279	-6.6176337	Morocco				bar		06480	Calle Gómez Ulla	
+node	11483890127	38.8762686	-6.5879737	El Corral del Rey				restaurant				
+way	656723323	38.9026995	-6.6200840	Pizzastar				restaurant		06480	Calle Hernando de Soto	
+way	656723324	38.9019201	-6.6203114	Correcaminos				restaurant		06480	Calle Orense	
+relation	159			Montánchez	8		ES-EX					
+node	1005286653	39.2307871	-6.1627573	Parador de Padrino				restaurant				
+node	10762098654	39.2249867	-6.1523122	Pitogordo				bar				
+node	10762098656	39.2250503	-6.1526397	La Taberna				bar				
+node	10762098657	39.2250455	-6.1525385	Meson Asador El Escudo				restaurant				
+node	10766759298	39.2244687	-6.1526398	El Rincon Flamenco				restaurant				
+node	11756423334	39.2249974	-6.1520695	Bar La Mora Cantana				bar				
+node	11756423337	39.2249573	-6.1522268	Gastrobar Monte Calabria				restaurant				
+relation	160			Moraleja	8		ES-EX					
+node	1406470834	40.0669647	-6.6553853	Café Bar Turismo				bar		10840	C/ Muñoz Grande	
+node	5039907162	40.0658149	-6.6564989	Plaza de Tapas				restaurant	26	10840	Avenida Lusitania	
+node	5040802388	40.0661059	-6.6560853	La Pizarra				restaurant				
+node	6039637287	40.0681463	-6.6615902	Degustación				cafe				
+node	6049309776	40.0688527	-6.6619691	La Posada				bar				
+node	13831955373	40.0681022	-6.6557931	El Volante				restaurant				
+way	640362793	40.0682135	-6.6646430	La Alameda				bar				
+way	641302689	40.0478444	-6.6732734	Restaurante Mallorca				restaurant				
+way	641304901	40.0547466	-6.6683992	Los Charcones				bar				
+way	642626786	40.0702819	-6.6547539	La Churrería				cafe				
+relation	161			Morcillo	8		ES-EX					
+way	963455515	40.0168617	-6.3971218	Bar las Piscinas				bar				
+way	998727839	40.0173934	-6.3974056	Hogar del Pensionista				bar				
+way	1005175150	40.0179567	-6.3971124	Marbo				bar				
+relation	162			Mérida	8		ES-EX					
+node	444483760	38.9051226	-6.3623033	Restaurante Pomodoro				restaurant				
+node	1595324224	38.9167814	-6.3428160	Casa Paca				bar				
+node	1672334203	38.9176871	-6.3593105	Escuela de Hostelería				restaurant				
+node	2222745440	38.9354348	-6.3051179	Camping Mérida (closed!!!)				restaurant				
+node	2222785013	38.9168328	-6.3397792	Brasería Augusta				restaurant	50			
+node	2222785015	38.9174281	-6.3416886	Umami				restaurant	37		Calle Sagasta	
+node	2232687967	38.9172370	-6.3444917	Casa Benito				restaurant				
+node	2232694748	38.9155284	-6.3459849	Jijona				cafe				
+node	2232697609	38.9105599	-6.3421610	El Puente				restaurant				
+node	2883832101	38.9407595	-6.3537271	Mesón del Labrador				restaurant			Carretera de Proserpina	
+node	3005907939	38.9169394	-6.3399483	Vía de la Tapa				restaurant			Calle José Ramón Mélida	
+node	3005929287	38.9168901	-6.3398658	La Dehesa del Castúo				restaurant			Calle José Ramón Mélida	
+node	3234795698	38.9270777	-6.3366707	Parrilla Nirri				restaurant	2	06800	Calle Mirandilla	
+node	3882455256	38.9170118	-6.3400656	SerendiPity				restaurant	46	06800		Calle José Ramón Mélida
+node	3882462342	38.9178902	-6.3463420	A de Arco				restaurant	8	06800		Calle Trajano
+node	3882466412	38.9181490	-6.3461167	Jaleo				restaurant				
+node	3883835500	38.9262938	-6.3514359	El Pestorejo				restaurant	13	06800		Ronda de los Eméritos
+node	3897100110	38.9140675	-6.3326052	Alcazaba				restaurant				
+node	4457620294	38.9120249	-6.3651424	AYRE				restaurant				
+node	4457651690	38.9118149	-6.3641065	La Freiduría				restaurant				
+node	4460205607	38.9168915	-6.3389321	Las 7 Sillas				restaurant			Plaza Margarita Xirgu	
+node	4795571421	38.9164054	-6.3397312	El Pescaíto				cafe				
+node	4795620121	38.9161518	-6.3396983	El Yantar				bar				
+node	4936705623	38.9274991	-6.3419522	Wok				restaurant				
+node	5112545539	38.9182968	-6.3512215	María Castaña				restaurant				
+node	5112545543	38.9158196	-6.3471888	Restaurante Rex Numitor				restaurant				
+node	5112545544	38.9161864	-6.3458400	Callejón				cafe				
+node	5197877522	38.9166450	-6.3438153	Restaurante Diana				restaurant			Calle Berzocana	
+node	5198782686	38.9149199	-6.3453572	La Iliada				restaurant	13	06800	Calle John Lennon	
+node	5198799521	38.9114128	-6.3341960	Restaurante Chamorro				restaurant	3		Calle Juan Antonio de Vera y Figueroa	
+node	5230336921	38.9186455	-6.3461948	Restaurante La Carbonería				restaurant			Plaza de la Constitución	
+node	5230891222	38.9160623	-6.3466958	WyCo Restaurants				restaurant	13		Plaza de España	
+node	5231396721	38.9154006	-6.3459420	Mesón El Lebrel				restaurant	4		Calle John Lennon	
+node	5378227422	38.9217693	-6.3756189	Via de La Plata				restaurant				
+node	5496660981	38.9094128	-6.3379513	La piel del oso				cafe				
+node	5553035319	38.9145075	-6.3396655	La Lonja				restaurant				
+node	5553175813	38.9147711	-6.3455672	Suetano				restaurant				
+node	5553176039	38.9138162	-6.3447967	Mama Rous bar				bar				
+node	5553195144	38.9163663	-6.3456765	La catedral				restaurant				
+node	5615387300	38.9081542	-6.3373147	LU&CE Bocatería-Cafetería				pub		06800	Camino del Peral	
+node	5659047933	38.9166444	-6.3431721	Tapas y Raciones				restaurant	9	06800	Calle Sagasta	
+node	5659067021	38.9178112	-6.3471143	La Tahona				restaurant	5	06800	Calle Alvarado	
+node	5659074521	38.9171721	-6.3421960	Shangri-La: El vegetariano				restaurant	21	06800	Calle Sagasta	
+node	6991109453	38.9154450	-6.3579785	La Milanesa				restaurant	51		Avenida de la Libertad	
+node	7839260985	38.9134747	-6.3422168	Cafetería Parque Pizarrin				bar	16		Calle Calderón de la Barca	
+node	7840449787	38.9162011	-6.3468518	Mesón El Pestorejo				pub	14	06800	Plaza de España	
+node	7841474485	38.9156818	-6.3458707	Joplin				bar	3		Calle Romero Leal	
+node	7841474585	38.9177458	-6.3459905	Sybarit				restaurant	1	06800	Calle de la Concepción	
+node	7842767188	38.9139805	-6.3428485	Carlos				bar			Calle Calderón de la Barca	
+node	7921444567	38.9211003	-6.3330590	La Encina				cafe		06800	Avenida Juan Carlos I	
+node	7921444571	38.9209181	-6.3328483	Restaurante Novas				restaurant	12	06800	Avenida Juan Carlos I	
+node	8762046429	38.9276432	-6.3477594	Amantes de la Comida Portuguesa				restaurant				
+node	8889909572	38.9194995	-6.3407465	35 Burger				restaurant	3		Calle Santa Lucía	
+node	9054314484	38.9177221	-6.3421908	El puchero de la nieta				restaurant				
+node	9054649718	38.9149183	-6.3331546	Cervecería El Faro				pub				
+node	9059237851	38.9137728	-6.3409675	Bar Pizarro				cafe				
+node	9511671748	38.9166144	-6.3479004	Mitreo				pub				
+node	10112221208	38.9116936	-6.3377329	Restaurante Mitreo				restaurant				
+node	10295534587	38.9066508	-6.3513815	The Kontainer				bar				
+node	10295577516	38.9055379	-6.3535783	Foster's Hollywood				restaurant				
+node	10295603813	38.9056408	-6.3601459	El Rinón de Esther				cafe				
+node	10298105530	38.9164679	-6.3458174	La Moett				bar				
+node	10298105581	38.9161569	-6.3458902	Barra Rossa				bar				
+node	10298105611	38.9160337	-6.3461808	Arcade				bar				
+node	10298158681	38.9193408	-6.3444016	Bar Morales				bar				
+node	10298158683	38.9195966	-6.3441601	Ararat				bar				
+node	10778216395	38.9168958	-6.3437713	Restaurante La Extremeña				restaurant				
+node	10778300543	38.9170864	-6.3457783	O melho croissant da minha rua				cafe				
+node	10778520421	38.9144472	-6.3409756	Restaurante Las Extremañas				restaurant				
+node	11138706626	38.9187889	-6.3467156	Bar Cafe La buhardilla				bar				
+node	11181160953	38.9049803	-6.3626947	Restaurante Capriccio Italiano				restaurant				
+node	11181160954	38.9058444	-6.3653675	Restaurante El Yate				restaurant				
+node	11646361669	38.9116607	-6.3412162	San Albĺn				restaurant		06800	Calle Vía de Ensanche	
+node	11813706698	38.9159258	-6.3451092	Tabula Calda				restaurant	11	06800	Calle Romero Leal	
+node	11966342900	38.9180322	-6.3463863	Jazz Bar				pub	6		Calle Alvarado	
+node	12077961821	38.9053801	-6.3622873	Restaurante Crónicas Carnívoras				restaurant				
+node	12077961822	38.9053225	-6.3629757	Restaurante El Pestorejo				restaurant				
+node	12077961823	38.9053455	-6.3627670	Restaurante chino Familia Chen II				restaurant				
+node	12080204969	38.9385325	-6.3612370	Abades Mérida				restaurant				
+node	12290681820	38.9139511	-6.3441643	Agallas				bar				
+node	12290683062	38.9136710	-6.3454585	Bar Sala				bar				
+node	12290683388	38.9139511	-6.3441643	Agallas				bar				
+node	12554622580	38.9180550	-6.3432844	Cerveceria La Sureña				restaurant				
+node	12554652874	38.9179090	-6.3431610	Floco Original Coffee				cafe				
+node	12666563901	38.9163856	-6.3456524	Malcriao				restaurant	1		Calle Santa Eulalia	
+node	13027949401	38.9173057	-6.3418916	El Alfarero				restaurant	29		Calle Sagasta	
+node	13027952702	38.9177475	-6.3418482	Restaurante Casa María				restaurant	17	06800	Calle José Ramón Mélida	
+node	13045979601	38.8597515	-6.3647316	Restaurante Romero Mérida				restaurant				
+node	13241421929	38.9052255	-6.3622695	IKIXAI				restaurant				
+node	13357991718	38.9163373	-6.3455503	Higourmet				cafe				
+node	13359139623	38.9134135	-6.3416145	Bar Sánchez churrería				cafe				
+node	13876192401	38.9162692	-6.3439419	Mucho Morro				restaurant				
+node	13877911201	38.9177553	-6.3426243	Braseria Restaurante Las Delicias Del Iberico				restaurant				
+node	13877993301	38.9202170	-6.3436408	Restaurante Chino Pekin				restaurant				
+node	13878531202	38.9177243	-6.3446428	Bar Restaurante Volterra				restaurant				
+node	13884592602	38.9173387	-6.3457099	100 Montaditos Cerveceria				bar				
+node	13907627203	38.9251076	-6.3389672	Alaudae				cafe	41	06800	Calle José Martínez Ruiz "Azorín"	
+node	14057911891	38.9136953	-6.3416486	The Kraft Bar				restaurant				
+node	14072046701	38.9133597	-6.3421756	Bar Brasería El Patio				restaurant	20		Calle Calderón de la Barca	
+way	212072546	38.9385485	-6.3656853	Cruce Carija				restaurant				
+way	541624107	38.9164179	-6.3460572	Malabar				bar	1 T		Plaza de España	
+way	541624108	38.9163907	-6.3467370	Chatino				bar	1 D		Plaza de España	
+way	541624109	38.9166468	-6.3462587	La Burlona				bar	1 D		Plaza de España	
+way	770857609	38.9161618	-6.3465350	Tun Hortons				bar	1 C		Plaza de España	
+way	1362827317	38.9765450	-6.3613450	Chiringuito Lago Pinar				restaurant				
+relation	163			Navaconcejo	8		ES-EX					
+node	9064004786	40.1816654	-5.8257103	Chiringuito La Ruta				pub				
+node	13796370068	40.1749030	-5.8337531	The Corner Taberna				bar				
+relation	164			Navalmoral de la Mata	8		ES-EX					
+node	5469847018	39.8914182	-5.5433192	La Giralda				restaurant				
+node	9214015461	39.8909591	-5.5236708	La Bamba				restaurant		10300	Carretera N-V	
+node	9859323824	39.8939699	-5.5332380	El Fogón				restaurant				
+node	9859323825	39.8924483	-5.5514521	El Asador de Iván				restaurant				
+node	9859323846	39.8923436	-5.5461304	Casa do Bacalhau				restaurant				
+node	9859323847	39.8906659	-5.5389059	Mesón Extremadura				restaurant				
+node	12293538884	39.8891595	-5.5386419	Cafe El Duende				cafe				
+node	12293538885	39.8891636	-5.5379646	La Bodega del Jamón				cafe				
+node	12293538886	39.8891595	-5.5384555	La Vera Pizza				restaurant				
+node	12965878418	39.8920635	-5.5387628	La Peña				pub				
+node	13416003310	39.8929578	-5.5461056	Casa Candy				bar				
+node	13855978535	39.8885929	-5.4677166	Los Cerrillos				restaurant				
+node	14095396364	39.8915268	-5.5438072	Kebab El Barrio				restaurant				
+node	14095396365	39.8915441	-5.5439034	Morales				bar			Calle Urbano González Serrano	
+node	14095601039	39.8913395	-5.5421865	100 Montaditos				bar	2		Plaza Jardincillo	
+node	14095601046	39.8916675	-5.5424436	Café bar BDN				cafe	3		Plaza Jardincillo	
+node	14095634684	39.8907286	-5.5427818	La Escapada				bar				
+node	14095693953	39.8928089	-5.5506872	A FUEGO LENTO				restaurant				
+node	14095693957	39.8925115	-5.5507097	Los Robles				cafe				
+node	14334859801	39.8927410	-5.5396872	La Tasca de Amancio				restaurant				
+way	451783088	39.8972504	-5.5392541	Mesón El Burladero				restaurant				
+way	693971200	39.8989622	-5.5449718	La Huerta Extremeña				restaurant				
+way	710675387	39.8923260	-5.5289108	La Terrazita				restaurant				
+way	997905649	39.8905976	-5.5231034	Baram				restaurant				
+relation	165			Navalvillar de Ibor	8		ES-EX					
+node	7708057485	39.5832587	-5.4135125	Peña				pub				
+relation	166			Navalvillar de Pela	8		ES-EX					
+node	1517076284	39.1039783	-5.4663111	Las Dehesas				restaurant				
+relation	167			Navas del Madroño	8		ES-EX					
+node	1282076596	39.6208141	-6.6578438	La Venta				restaurant				
+relation	168			Navezuelas	8		ES-EX					
+way	1175462680	39.5097770	-5.4394046	Hostal JB				restaurant				
+relation	169			Nuñomoral	8		ES-EX					
+way	695661743	40.4066117	-6.2479411	La Antigua Tahona de Mari Carmen				restaurant		10626	Avenida Castilla Y León	
+relation	170			Oliva de Mérida	8		ES-EX					
+node	13130795487	38.7926216	-6.1262500	Bar Las Cancelas				pub				
+relation	171			Oliva de Plasencia	8		ES-EX					
+node	4811785807	40.1104528	-6.0853632	Bar Caparra				bar			Avenida Guardia Civil	
+node	11874864669	40.1127553	-6.0847007	La Moncloa				bar				
+relation	172			Oliva de la Frontera	8		ES-EX					
+node	5368678378	38.2764687	-6.9181090	Luis Avellí Dulcería-Pastelería				cafe				
+node	5368678384	38.2757580	-6.9193903	El Tropezón				restaurant				
+node	8189038059	38.2834163	-6.9153713	Don Retinto				restaurant				
+node	8189038060	38.2832339	-6.9150989	Restaurante El Dorado				restaurant				
+node	8189038061	38.2832823	-6.9154564	Bar La Parrilla				restaurant				
+node	8189038080	38.2793676	-6.9192997	Bar Robert				cafe				
+node	8189038081	38.2737694	-6.9204737	Bar Plaza				cafe				
+node	8189038220	38.2778716	-6.9141313	Café-Concierto El Paso				bar				
+node	8189038222	38.2772533	-6.9177801	La Taberna				bar				
+node	8189038223	38.2761292	-6.9137759	Bar Martín Las Madronas				restaurant				
+node	8189038224	38.2745183	-6.9157508	Bar Charri				restaurant				
+node	8189038225	38.2766754	-6.9184725	Bohemia				bar				
+node	8189038226	38.2756386	-6.9191873	Bar Bravo				cafe				
+node	8189038227	38.2754870	-6.9199128	Bar La Fuente				pub				
+node	8189038229	38.2762974	-6.9184781	Casa Satu				cafe				
+node	8189038230	38.2760609	-6.9188909	Macori				pub				
+node	8189038231	38.2766575	-6.9198345	Bar El Cordobés				bar				
+node	8189038232	38.2763895	-6.9193908	Bar Central				pub				
+node	8189038233	38.2763124	-6.9193739	Bar Colón				restaurant				
+node	8189038234	38.2751353	-6.9199842	Bar Los Pinchitos				cafe				
+node	8192443233	38.2789627	-6.9238036	Salón Nora				restaurant				
+node	8304500393	38.2808773	-6.9019586	Complejo La Encina				restaurant				
+node	8304500394	38.2760737	-6.9125588	Bailando con Lobos				pub				
+node	8309571806	38.2827028	-6.9156338	Bar Los Caballos				cafe				
+node	8309571809	38.2777191	-6.9123628	Bar El Prado				cafe				
+node	8309571811	38.2701561	-6.9189968	Bar La Piscina				restaurant				
+node	8309571812	38.2735339	-6.9168349	Bar Rufino				pub				
+node	10958230510	38.2755007	-6.9195387	Restaurante El Portugués				restaurant				
+node	10958230511	38.2768256	-6.9187266	Mamakoxa				restaurant				
+relation	173			Olivenza	8		ES-EX					
+node	5511107015	38.6856904	-7.0950455	Restaurante Terraza la Piscina				restaurant				
+node	9514512190	38.6850092	-7.0998366	Café-Bar Santa María				cafe				
+node	12398649304	38.6850521	-7.1016628	Churrería El Paso				cafe				
+way	762640017	38.6885283	-7.0819190	Churrasco de San Pedro				restaurant				
+relation	174			Orellana de la Sierra	8		ES-EX					
+node	8398189148	39.0137622	-5.5029296	Chiringuito Oasis del Pescador				pub				
+relation	175			Orellana la Vieja	8		ES-EX					
+node	1162072012	39.0070950	-5.5331144	Millennium				bar				
+node	1162072015	39.0075040	-5.5330477	El Pilar				pub				
+node	1162072047	38.9843311	-5.5331799	Caseta de la Dolores				bar				
+node	1162072069	39.0072325	-5.5330769	Menfis				pub				
+node	1162072072	39.0050774	-5.5330876	El Túnel				pub				
+node	4196923881	39.0029463	-5.5446865	Altamirano				restaurant				
+node	4238738089	38.9958471	-5.5235700	El Velero				restaurant				
+node	7786877913	38.9844694	-5.5309269	Chiringuito Costa Alegre				pub				
+way	690303856	38.9937929	-5.5275425	Chiringuito El Burgo				restaurant				
+way	690303858	38.9940838	-5.5266695	Costa Dulce				restaurant				
+way	690580179	38.9945595	-5.5262043	Kiosco Los Melly'				bar				
+relation	176			Palomero	8		ES-EX					
+node	10787153430	40.2473399	-6.2758661	Los Arcos				pub				
+node	10787153431	40.2484584	-6.2778123	Solarium				pub				
+node	10787153432	40.2456980	-6.2764357	Toma +				pub				
+relation	177			Pasarón de la Vera	8		ES-EX					
+node	3807594141	40.0514572	-5.8201709	Rosmar				bar				
+relation	178			Pedroso de Acim	8		ES-EX					
+node	9238354517	39.8223459	-6.4012836	Restaurante El Palancar				restaurant				
+relation	179			Peraleda de San Román	8		ES-EX					
+node	9135988402	39.7406775	-5.3870432	Hogar del Pensionista				pub				
+relation	180			Peraleda del Zaucejo	8		ES-EX					
+node	4842537196	38.4729825	-5.5664028	Casa Rural Gabriel				cafe				
+node	5322105153	38.4721684	-5.5609692	La Piscina				restaurant				
+relation	181			Perales del Puerto	8		ES-EX					
+way	664438233	40.1691582	-6.6796406	Bar La Rivera				bar				
+way	664444782	40.1731598	-6.6923612	Bar-Chiringuito				bar				
+relation	182			Peñalsordo	8		ES-EX					
+node	6222655608	38.8304135	-5.1098557	El Embarcadero de Peñalsordo				restaurant				
+relation	183			Piedras Albas	8		ES-EX					
+node	4993207322	39.7841512	-6.9244299	Bar Carreto				cafe		10991	Carretera de N-521 a EX-108 por Alcántara	
+node	6107951267	39.7849425	-6.9265710	Bar Potere				bar	13	10991	Calle Alcázar de Toledo	
+relation	184			Pinofranqueado	8		ES-EX					
+node	9054634585	40.3018754	-6.3333292	Boreal				cafe				
+node	9054642332	40.3019408	-6.3342072	Lola				pub				
+node	9054642346	40.3017865	-6.3342143	Mayte				cafe				
+node	9054642753	40.3021637	-6.3341108	Wembley				bar				
+node	9054642765	40.3017042	-6.3345250	Al Quinto Pino				pub				
+node	9054670493	40.2994681	-6.3326643	Mamá Africa				restaurant				
+node	11132731764	40.4047218	-6.0850329	Mesón El Labrador				restaurant				
+node	11132753235	40.4043845	-6.0846525	El Mulero				restaurant	1		Carretera de Coria a Las Hurdes	
+node	11144807350	40.3000435	-6.3341917	Castúo				restaurant				
+node	11144807360	40.2999309	-6.3338201	El Puente				restaurant				
+way	1575838868	40.2975717	-6.3002377	Café-Bar La Aceitera				pub		10649	Carretera de Pinofranqueado (EX-204) a CC-130 por Azabal	
+relation	185			Piornal	8		ES-EX					
+node	5349934326	40.1173838	-5.8494029	Casa de Cultura				bar				
+node	5350937222	40.1177577	-5.8490929	Bar Los Piornos				bar				
+node	5351085428	40.1175894	-5.8469556	Oasis				pub				
+node	5351085429	40.1177641	-5.8465888	Tardón				pub				
+node	5351098323	40.1173403	-5.8460896	Bar Zeus				bar				
+node	5351099421	40.1171920	-5.8468560	Sala Panorámix				pub				
+node	5351143422	40.1174501	-5.8459451	Tarántula				pub				
+node	5351324021	40.1178895	-5.8510712	Tormantos				restaurant				
+node	7030050972	40.1175583	-5.8477777	Café La Picota				cafe				
+node	11587673202	40.1181244	-5.8506910	Los Truenas				pub				
+relation	186			Plasencia	8		ES-EX					
+node	732776524	40.0166741	-6.1032479	Bar Hotel Los Álamos				bar		10600	Avda. Martín Palomino	
+node	733050540	40.0254156	-6.0951812	Florida 2				restaurant		10600	Avda. de España	
+node	798687362	40.0361833	-6.0912544	El Hostal Real				cafe				
+node	798687484	40.0330496	-6.0748564	Restaurante La Rotonda				restaurant				
+node	1016816555	40.0429931	-6.0710700	Café-Bar D'Cano				cafe		10600	Avda. Dolores Ibarruri	
+node	1410246595	40.0320893	-6.0820732	Café Bar El Puente				bar		10600	Avda. de la Vera	
+node	3314476238	40.0294972	-6.0903414	La Pitarra del Gordo				pub				
+node	3474634276	40.0171809	-6.1018732	Las Cigüeñas				bar				
+node	4809796287	40.0291474	-6.0917848	Ansano				bar				
+node	4810358644	40.0296792	-6.0912525	La Terracita				bar				
+node	4810359033	40.0298981	-6.0905159	La Central				cafe	32		Plaza Mayor	
+node	4810359219	40.0284314	-6.0889290	Cafe El Parking Bar				bar				
+node	4811800639	40.0331415	-6.0869697	Cafeteria Bocateria Corral				restaurant			Avenida de Juan Carlosi	
+node	5262637979	40.0383109	-6.0797113	Brasería Pitas Pitas				restaurant		10600	Calle Juana Jugan	
+node	5592981109	40.0383172	-6.0813153	Sirimiri				bar				
+node	5592981114	40.0384619	-6.0812122	Bar Bulevar				bar				
+node	5592981118	40.0385841	-6.0818098	Café Leo Bar				bar				
+node	5863677994	40.0326687	-6.0804363	Bistró Parada de la Reina				restaurant	2	10600	Calle Tornavacas	
+node	5863705559	40.0296117	-6.0922109	Restaurante Casa Juan				restaurant	2	10600	Calle de las Arenillas	
+node	6095913931	40.0297220	-6.0899371	Gredos				restaurant				
+node	6095913981	40.0298486	-6.0906151	La Plaza				cafe				
+node	6095913984	40.0299585	-6.0903956	Albero-Las Catedrales Peña Athletic Club Bilbao				bar				
+node	6095913989	40.0301024	-6.0901457	El Español				cafe				
+node	6095943070	40.0301990	-6.0879238	Café del sol				cafe				
+node	6100299202	40.0143879	-6.1005703	Asador Barrio				restaurant				
+node	6103905406	40.0429176	-6.0924641	La Parrilla de Plasencia				restaurant				
+node	6106557809	40.0331554	-6.0803584	Ainara				cafe				
+node	6158995540	40.0279012	-6.0971643	La Chimenea				bar				
+node	6166011785	40.0302534	-6.0904906	Restaurante Succo				restaurant	7		Calle de las Vidireras	
+node	6992391462	40.0366314	-6.0870925	Restaurante Casa Tomás				restaurant	12	10600	Avenida de Salamanca	
+node	7152181085	40.0302971	-6.0904969	El Rinconcito				restaurant	8	10600	Calle de las Vidireras	
+node	7716636985	40.0323882	-6.0878366	Arome Bar Restaurante				bar				
+node	7847648261	40.0400590	-6.0926046	Macadamia				restaurant				
+node	9289756693	40.0370145	-6.0861248	Los arcos				bar				
+node	9289976823	40.0288984	-6.0929103	Cafetería Restaurante Bari				restaurant				
+node	9289996000	40.0297293	-6.0907900	Torero				cafe				
+node	12151560321	40.0290440	-6.0862032	La Resistencia Cosa Nostra				restaurant				
+way	51194859	40.0127938	-6.1070794	La Despensa de Extremadura				restaurant	40	10600	Avda. Martín Palomino	
+way	52588458	40.0401215	-6.0638359	La Caleta				restaurant				
+way	439174791	40.0285677	-6.0840224	Bar La Isla				bar				
+way	458689108	40.2215318	-6.1260999	Bar de la Presa				bar	18			
+way	458715601	40.0357450	-6.0831676	Cafetería Universitaria				cafe	2	10600	Avenida Virgen del Puerto	
+way	651183110	40.0537215	-6.0464341	Restaurante K4-Ciudad del Jerte				restaurant				
+way	651185333	40.0379217	-6.0838029	Pájaro Verde				bar				
+way	652854512	40.0335329	-6.0730785	Restaurante Jardín del Pensador				restaurant				
+way	653212556	40.0313465	-6.0810074	Islabar				bar				
+way	653246350	40.0417245	-6.0797833	Churrería La Data				cafe				
+way	655244828	40.0291219	-6.0904912	El Rincón de Amador				restaurant				
+way	656731449	40.0366542	-6.0842541	Bar Coronación				bar				
+way	662403856	40.0408162	-6.0812497	Bar Pulido				cafe				
+way	662403859	40.0407727	-6.0814060	Bar Valcorchero				bar				
+relation	187			Portezuelo	8		ES-EX					
+node	6458480648	39.8130483	-6.4762554	Bar El parador				pub				
+relation	188			Pozuelo de Zarzón	8		ES-EX					
+node	10726545832	40.1467862	-6.4151430	La Piscina				pub				
+node	10726610335	40.1483616	-6.4146025	Café-Bar Paz				pub				
+node	10726610336	40.1489701	-6.4148589	Arizona				pub				
+node	10726610389	40.1487152	-6.4148421	Acuario				bar				
+node	10726610390	40.1487616	-6.4149483	Los Trébedes				pub				
+relation	189			Puebla de Alcocer	8		ES-EX					
+node	5841592145	38.9933778	-5.2523960	El Anafre				restaurant				
+node	5841592157	38.9893915	-5.2598009	La Huerta				restaurant				
+node	5841592160	38.9859555	-5.2571336	Codines				bar				
+node	5841592161	38.9852846	-5.2580687	Hega				bar				
+node	5841592162	38.9896777	-5.2533367	El Capricho				bar	16	06630	Avenida de Extremadura	
+node	5841592163	38.9861045	-5.2577604	Café-Pub Marín				cafe				
+node	5841592173	38.9913497	-5.2535682	Strenia				pub				
+node	6825067230	39.1991643	-5.1663282	La Barca del Tío Vito				restaurant		06679	Calle Ctra. Puerto Peña	
+way	571636859	38.9713052	-5.2461893	Bar Campo de fútbol municipal Julian Vigara				cafe				
+relation	190			Puebla de Obando	8		ES-EX					
+node	5454031567	39.1740223	-6.6234699	Restaurante Hermanos Méndez				restaurant	1	06191	Calle Sevilla	
+node	5454031575	39.1761017	-6.6204775	El Valle				restaurant		06191	Calle Pilar	
+node	5851328882	39.1758845	-6.6251740	Hogar del Pensionista				bar				
+relation	191			Puebla de Sancho Pérez	8		ES-EX					
+node	13252042118	38.3961629	-6.4017610	Bar Las Barancas				bar				
+relation	192			Puebla de la Reina	8		ES-EX					
+node	5844483897	38.6643533	-6.1031652	Los Remedios				bar				
+node	5844483899	38.6633115	-6.1033722	Bar Agustín				bar				
+node	10112221207	38.6640059	-6.1034917	Bar Elías				pub				
+relation	193			Puebla del Maestre	8		ES-EX					
+node	4948319523	38.0838011	-6.0809801	Punto de encuentro				pub				
+node	4948324221	38.0839898	-6.0810755	La Bodega				cafe				
+node	6244365955	38.0843939	-6.0784570	Bar Bareta				bar				
+way	666917912	38.0840408	-6.0801903	Bar La Pista				bar				
+way	666917914	38.0840234	-6.0809923	La Bodega				cafe				
+way	666917915	38.0837922	-6.0810252	Pub Punto de Encuentro				pub				
+relation	194			Puebla del Prior	8		ES-EX					
+node	5852037887	38.5698629	-6.1985709	Hogar del Pensionista				bar				
+relation	195			Quintana de la Serena	8		ES-EX					
+node	5401215987	38.7462310	-5.6721698	El Hogar				bar				
+relation	196			Rebollar	8		ES-EX					
+way	689093201	40.1335752	-5.9073329	Asador Hotel Balneario Valle del Jerte				restaurant				
+relation	197			Ribera del Fresno	8		ES-EX					
+way	566195221	38.5508535	-6.2401052	Bar de la Piru				cafe				
+relation	198			Riolobos	8		ES-EX					
+node	11133631084	39.9199726	-6.3014260	Café La dehesa				cafe				
+node	11133645895	39.9202449	-6.3025563	Discoteca pub				bar				
+node	11133662962	39.9207762	-6.3032955	Café La espuela				cafe				
+node	11133671648	39.9209612	-6.3045866	Café Bar de melza				bar				
+relation	199			Risco	8		ES-EX					
+way	969308971	39.1309713	-5.1801596	Bar Restaurante Meson EL Pantano				restaurant		06640	Calle Puerto Peña	
+relation	200			Robledillo de Gata	8		ES-EX					
+node	11381671299	40.3243989	-6.4704872	La Bodega del Marqués				restaurant		10867	Calle Rua	
+node	11800347864	40.3231398	-6.4703785	Casa Manadero				cafe	2	10867	Manaderos	
+node	11800347865	40.3232486	-6.4701103	Nuevo Manadero				restaurant	27	10867	Manaderos	
+relation	201			Romangordo	8		ES-EX					
+node	3745246879	39.7423182	-5.7011918	Bar Romagordo				bar				
+relation	202			Salorino	8		ES-EX					
+node	5040612938	39.2691124	-7.2347674	Brasería Portugal				restaurant				
+node	5040612939	39.2688559	-7.2351805	Bar Felipe				bar				
+way	54298652	39.3423495	-7.2910256	Mesón Casa Luis				restaurant				
+way	649129006	39.3502523	-7.2730957	Asador Los Carballos				restaurant				
+way	708136181	39.4782214	-7.0097330	La taberna de Carlos				pub				
+way	719946480	39.4757295	-7.0073540	Bar piscina municipal				pub				
+way	719946491	39.4757532	-7.0067573	Café Bar An Ca' Juli				pub	1		Avenida de Mirasierra	
+way	720016523	39.4776631	-7.0089745	Restaurante El Duende				restaurant	9		Calle Palacio	
+way	720020667	39.4781750	-7.0087725	Hogar del Mayor de Salorino				bar				
+way	721302396	39.4794072	-7.0076560	Bar Los Olivos				pub				
+relation	203			Salvatierra de Santiago	8		ES-EX					
+node	11916108469	39.3027729	-6.0320136	Salvatierra de Santiago				bar			Place Generale Franco	
+relation	204			San Martín de Trevejo	8		ES-EX					
+node	11371029020	40.2128634	-6.8004829	Cafetería Enigma				cafe				
+relation	205			San Pedro de Mérida	8		ES-EX					
+node	4532458445	38.9475135	-6.1861152	Hostal Viñuela Restaurante				restaurant				
+node	4532458446	38.9476591	-6.1874156	Cafeteria Ruta 5				restaurant				
+node	4532458448	38.9475421	-6.1864417	La Parada				cafe				
+node	13857091174	38.9476776	-6.1885522	Kavanna				restaurant				
+relation	206			San Vicente de Alcántara	8		ES-EX					
+way	230850968	39.3623281	-7.1321735	La Báscula				bar				
+way	1286540501	39.3613241	-7.1371593	El Rincón de Dani				bar	1	06500	Calle Ercilla	
+way	1310761710	39.3628046	-7.1387839	Los Arcos				restaurant	29	06500	Avenida Juan Carlos I	
+way	1310761717	39.3635511	-7.1366005	La Fragua				restaurant	50	06500	Avenida Nuesta Señora de Guadalupe	
+way	1313570097	39.3564280	-7.1354552	Kiosko La Nora				restaurant				
+way	1313593217	39.3610120	-7.1377406	Churrería A La Porra				cafe	45	06500	Avenida de Extremadura	
+way	1313593233	39.3616669	-7.1371939	Café-Bar Gordillo				bar				
+way	1314028281	39.3629790	-7.1327481	El Corchino Gastrobar				bar	91	06500	Avenida de Badajoz	
+way	1314028363	39.3636495	-7.1341029	Bar La Gasolinera				bar				
+way	1314151425	39.3632511	-7.1345274	La Cerveceria				bar	66	06500	Avenida de Badajoz	
+way	1314151437	39.3632726	-7.1347383	Bar Pechuga				bar	64	06500	Avenida de Badajoz	
+way	1314247264	39.3640810	-7.1374802	Bar Buho´s				bar				
+way	1314247290	39.3640928	-7.1382954	AL TURC DONER KEBAB				restaurant				
+way	1315216543	39.3614774	-7.1403603	Bar "El Litri"				bar	6	06500	Plaza del Cristo	
+way	1316543967	39.3618968	-7.1375242	El Patio de Pepe				bar				
+way	1316715016	39.3628679	-7.1375886	El Valenciano				bar				
+way	1317294583	39.3630519	-7.1353783	BB+				pub	10	06500	Calle Zurbarán	
+way	1446717401	39.3639335	-7.1351813	La Piscina				restaurant	77	06500	Avenida de Badajoz	
+way	1446805588	39.3613731	-7.1377058	La Tasquina de Ana				bar	8	06500	Plaza de la Constitución	
+way	1449482317	39.3613469	-7.1376520	Pan Frito de la Abuela				bar	9	06500	Plaza de la Constitución	
+relation	207			Sancti-Spíritus	8		ES-EX					
+way	969308975	39.1455719	-5.1779712	Restaurante Centro de Ocio Puerto Peña				restaurant		06640		
+relation	208			Santa Cruz de Paniagua	8		ES-EX					
+node	1539638960	40.1909154	-6.3409278	Martín 2.0				bar	10	10661	Plaza España	
+node	3191542060	40.1912253	-6.3413101	Mesón El Rincón de Estrella				pub	6	10661	Plaza España	
+node	10928896824	39.9710922	-6.3788894	Taurus				nightclub				
+node	10928896826	39.9714877	-6.3788765	Cherokee				bar				
+way	434390144	40.2118260	-6.6431177	Restaurante Bar La Chopera				restaurant				
+way	434390151	40.2127064	-6.6423941	Restaurante El Camping				restaurant				
+way	1176247556	39.9739989	-6.3803034	Siglo XXI				restaurant				
+relation	209			Santa Marta de Magasca	8		ES-EX					
+node	925638790	39.5108113	-6.0998355	Kowax				pub				
+way	476941319	39.5656600	-5.8328790	El Cruce				restaurant				
+way	690889847	39.5253780	-5.8326828	La Brasería de la Viña				restaurant				
+relation	210			Santa Marta de los Barros	8		ES-EX					
+node	5871913364	38.6172033	-6.6412498	Hostal Restaurante Palacio de Rita				restaurant				
+node	10198332062	38.6263269	-6.3703953	La Gran Familia				restaurant				
+relation	211			Santiago del Campo	8		ES-EX					
+node	2281965375	39.8393510	-6.3496695	Asador de Grimaldo				restaurant				
+relation	212			Santibáñez el Alto	8		ES-EX					
+node	11037505311	40.1853173	-6.5478960	Bar La Portuguesa				pub				
+node	11415747790	40.2103838	-6.5360661	Asador Peña del Fraile				restaurant				
+relation	213			Santibáñez el Bajo	8		ES-EX					
+node	2853416571	40.1774289	-6.2246214	Bar Mi Ranchito				bar				
+node	2853424597	40.1765289	-6.2233059	Bar Ca´Luisa				bar				
+node	2853429640	40.1761242	-6.2217338	Bar el Teide				bar				
+node	2853435162	40.1754708	-6.2233953	Bar Big-Ban				bar				
+node	2853438492	40.1751552	-6.2263903	Bar El Dolar				bar				
+relation	214			Segura de León	8		ES-EX					
+node	5340857159	38.1222101	-6.5316796	El Comendador				restaurant				
+node	5340857192	38.1194314	-6.5310209	Mesón Dorado				restaurant				
+node	5340857193	38.1253220	-6.5332040	La Piscina				bar				
+node	5340857195	38.1222190	-6.5347736	El Tropezón				bar				
+node	5340857196	38.1197409	-6.5333049	Laureano				bar				
+node	5340857197	38.1177397	-6.5325261	Fuente el Caño				bar				
+node	5340857198	38.1213883	-6.5306821	El Retorno				bar				
+node	5340857199	38.1207247	-6.5302692	Casa Manolo Garduño				bar				
+node	5340857200	38.1214049	-6.5311596	San Roque				bar				
+node	5340857201	38.1211146	-6.5299279	Puerta del Sol				bar				
+node	5340857202	38.1208069	-6.5303587	Canela				pub				
+node	5340857204	38.1212726	-6.5304169	Marina				pub				
+way	553271246	38.1156326	-6.5282535	Cafetería Hervas				restaurant				
+way	553271247	38.1154535	-6.5291104	El Pasay				restaurant				
+way	553271249	38.1162516	-6.5272210	La Teja				restaurant				
+relation	215			Segura de Toro	8		ES-EX					
+node	2989652037	40.2246752	-5.9433110	Chiringuito El Puente				cafe				
+node	2989652266	40.2245273	-5.9431687	Mesón Los Vettones				restaurant				
+relation	216			Serradilla	8		ES-EX					
+node	2313472117	39.8277869	-6.1427900	Bar Nora				cafe	25	10530	Calle Paijuan	
+relation	217			Sierra de Fuentes	8		ES-EX					
+node	2533718460	39.4415824	-6.2745124	Café Bar Paleta				cafe				
+node	3652989219	39.4415994	-6.2729338	La Tapita				restaurant				
+node	3700859547	39.4410819	-6.2741436	Ambigú				restaurant				
+node	3700859548	39.4372026	-6.2728497	Churrería Mojaíto				cafe				
+node	3700859550	39.4417376	-6.2746064	La Pista				restaurant				
+relation	218			Siruela	8		ES-EX					
+node	5891426001	38.9761546	-5.0486624	Mesón Alejandro				bar				
+node	5891426003	38.9767164	-5.0453062	Salones Luján				restaurant				
+node	5891426004	38.9773317	-5.0450182	Maicar				bar				
+node	5891426005	38.9763925	-5.0481059	La Parada				bar				
+node	5891426006	38.9784355	-5.0444998	El Paso				bar				
+node	5891426007	38.9762398	-5.0491255	Churrería Regino's				cafe				
+way	1300054830	39.1914169	-5.1302896	Restaurante Tierra & Agua				restaurant		06679	Camino del Espolón	
+relation	219			Solana de los Barros	8		ES-EX					
+node	5678323766	38.7247534	-6.5377476	Bar Garrido				bar				
+node	5678323767	38.7267333	-6.5368949	Bar-Churrería Villar				bar				
+relation	220			Talarrubias	8		ES-EX					
+node	4874991122	39.0347104	-5.2357520	Mesón Carlos				restaurant				
+node	5896032762	39.0403977	-5.2337724	El Aperitivo				bar				
+node	5896032763	39.0403863	-5.2344684	Arbolillo Plaza				bar				
+node	5896032764	39.0369248	-5.2351792	Avenida				bar				
+node	5896032765	39.0405949	-5.2338101	España				bar				
+node	5896032766	39.0408258	-5.2346348	Faroles				pub				
+node	5896032767	39.0371851	-5.2350600	Los Naranjos				bar				
+node	5896032768	39.0392122	-5.2346416	El Patio de Cruci				bar				
+node	5896032769	39.0405017	-5.2345477	Rivera				restaurant				
+node	5896032772	39.0407030	-5.2352301	La Torre				bar				
+node	5896032774	39.0359761	-5.2354457	Vicentillo				bar				
+node	7646036445	39.0320293	-5.2370375	Las Tapitas de Tala				bar				
+node	9028989192	39.0290891	-5.2329425	Hotel Siberia				restaurant		06640	Carretera Puebla de Alcocer	
+node	9476828157	39.0382358	-5.2326627	Churrería Las Llares				cafe	25	06640	Calle Colón	
+way	1310614580	39.0384108	-5.2388424	Sotobosque Gastrobar & Catering				restaurant		06640	Calle La Charca	
+relation	221			Talaván	8		ES-EX					
+node	2184659799	39.7145078	-6.2817430	Mesón El Loro				restaurant	1	10193	Calle Sol	
+relation	222			Talayuela	8		ES-EX					
+node	6611120987	39.9838646	-5.6098892	Talayuela				bar				
+node	10766958188	39.9883737	-5.6080278	Restaurante Palomas				restaurant	27		Avenida de Santa María de las Lomas	
+relation	223			Tejeda de Tiétar	8		ES-EX					
+node	444055770	40.0176093	-5.8704864	Hostal-Restaurante Los Rosales				restaurant				
+relation	224			Tiétar	8		ES-EX					
+node	12965847126	40.0312638	-5.4842594	La Oficina				restaurant				
+node	12965847128	40.0300169	-5.4835314	Hogar del Pensionista				pub				
+node	12965847132	40.0287420	-5.4828311	Bar Ñoño				pub				
+relation	225			Toril	8		ES-EX					
+node	387756969	39.8472582	-6.0296732	Casa Paqui				restaurant				
+node	389636510	39.8603232	-5.9399443	Restaurante Puerta de Monfragüe				restaurant		10591	Ctra. La Bazagona-Saltos de Torrejón	
+node	10069442135	39.8474499	-6.0307387	Al Mofrag				restaurant				
+relation	226			Tornavacas	8		ES-EX					
+node	6612128886	40.2538179	-5.6922756	Vielleicht				pub				
+way	52174638	40.2637748	-5.6788286	Puerto de Tornavacas				restaurant				
+relation	227			Torre de Don Miguel	8		ES-EX					
+node	4352558390	40.2144841	-6.5687816	El Molino de Don Domingo				restaurant				
+node	5817676591	40.2239608	-6.5772243	Carpe Diem				bar				
+node	7496983707	40.2234202	-6.5770729	Bar Silvia				pub				
+node	7496983708	40.2233885	-6.5769681	La Plazuela				pub				
+relation	228			Torre de Santa María	8		ES-EX					
+node	2406784524	39.2612215	-6.1064323	Restaurante Tropical				restaurant				
+node	2406985495	39.2606606	-6.1058812	El Encinar				restaurant				
+node	2406986332	39.2608143	-6.1060771	La Estrella				restaurant				
+relation	229			Torrejón el Rubio	8		ES-EX					
+node	370183301	39.7680571	-6.0109806	Hotel Carvajal				restaurant	54	10694	Paseo Pizarro	
+relation	230			Torremejía	8		ES-EX					
+node	11139088113	38.7890281	-6.3783738	Bar Restaurante Almeda				restaurant				
+relation	231			Torremenga	8		ES-EX					
+node	3802035869	40.0461659	-5.7749929	Bar Avenida				bar				
+relation	232			Torreorgaz	8		ES-EX					
+node	1530864835	39.3839755	-6.2478758	Bar Extremadura				bar				
+node	1530864838	39.3834821	-6.2481655	Hostal Bar Leon				bar				
+node	1530864846	39.3839090	-6.2476183	Parador de Los Llanos				restaurant				
+node	1530864847	39.3837475	-6.2481226	Bar León				bar				
+node	1530864852	39.3838924	-6.2479563	Mesón Pepe				bar				
+node	2601302919	39.3832378	-6.2484319	Cafetería Rayma				cafe				
+relation	233			Torrequemada	8		ES-EX					
+node	11136351643	39.1643605	-6.2637339	Café Bar Los olivos				cafe				
+node	13711480714	39.3663496	-6.2184602	Donde Manuel				pub				
+relation	234			Trujillo	8		ES-EX					
+node	828606438	39.4536567	-5.8839991	Restaurante Bizcocho				restaurant				
+node	828606499	39.4569444	-5.8831861	Cafeteria y Restaurante Sandra				cafe				
+node	1333662880	39.4607098	-5.8822463	Cervecería el Burladero				bar				
+node	1333662924	39.4607848	-5.8820100	Mesón La Cadena				restaurant				
+node	1333674538	39.4608252	-5.8818464	La Troya				restaurant	10		Plaza Mayor	
+node	1516924611	39.4577406	-5.8723831	Ruedo				restaurant		10200	Avda. Virgen de Guadalupe	
+node	2222929712	39.4601889	-5.8813265	Nuria				restaurant				
+node	2222929715	39.4601790	-5.8811851	Hermanos Marcelo				restaurant				
+node	2293065816	39.4606777	-5.8835414	Cafe Bar El Escudo				cafe	2	10200		Plaza de Santiago
+node	2293065817	39.4607584	-5.8833569	El Mirador de las Monjas				restaurant				
+node	2293065819	39.4605785	-5.8808697	La Victoria				restaurant				
+node	2634539958	39.4598488	-5.8819093	Hostal Hueso				restaurant	4	10200	Calle d'Arquillo	
+node	2634568980	39.4603375	-5.8839450	Alberca				restaurant				
+node	2640094008	39.4604547	-5.8809166	Polete				restaurant				
+node	3455972287	39.4567183	-5.8816637	Los Arcos				restaurant	1	10200	Avenida de Miajadas	
+node	3462346344	39.4541024	-5.8863091	Sport				bar				
+node	3883741539	39.4610154	-5.8824360	La Sonata				restaurant				
+node	3883758283	39.4606842	-5.8808626	Plaza Mayor				restaurant	22	10200	Plaza Mayor	
+node	3883766225	39.4604937	-5.8808932	Medievo				restaurant				
+node	5553197312	39.4599120	-5.8812058	El Café de Trujillo				cafe	7	10200	Calle de las Tiendas	
+node	5801320653	39.4112487	-5.8908089	Restaurante La Majada				restaurant		10200		
+node	6191052975	39.4624714	-5.8797065	La Abadia				nightclub				
+node	8067361349	39.4574329	-5.8803926	Blan'ka				cafe				
+node	8071208300	39.4611757	-5.8820495	Cafetería				cafe				
+node	10782687693	39.4583488	-5.8759958	Restaurante Julio				restaurant				
+node	10782687696	39.4606970	-5.8798026	El grifo de Belona				bar				
+node	10782691445	39.4603310	-5.8807781	Fundy				pub				
+node	10782748186	39.4602741	-5.8804874	Mike's				bar	3	10200	Calle de las Sillerias	
+node	10782771038	39.4586570	-5.8775057	Restaurante El refectorio				restaurant				
+node	11779917056	39.4591688	-5.8729129	Anticuario				bar				
+node	12170073542	39.4606332	-5.8808823	Cerveceria Origen				restaurant	22	10200	Plaza Mayor	
+node	13724828647	39.4595052	-5.8717756	Ronda de la Piedad				pub				
+way	385021166	39.4572558	-5.8822934	El Paseo				cafe				
+relation	235			Valdebótoa	8		ES-EX					
+node	2258482050	39.1835148	-7.0319014	La Chicharra				restaurant				
+relation	236			Valdecaballeros	8		ES-EX					
+node	614882555	39.2249510	-5.1705450	La Vaguada Hostal Restaurante Bar				restaurant		06689	Carretera Puerto Peña	
+node	6825067224	39.2477173	-5.1920180	El Tejar				restaurant				
+node	6825067225	39.2428933	-5.1901134	El Templao				bar				
+node	6825067226	39.2428101	-5.1901064	La Zitara				bar				
+node	6825067227	39.2450797	-5.1923323	El Templao				restaurant				
+node	6825067228	39.2412360	-5.1843221	La Carpa				restaurant				
+node	11352514969	39.2432950	-5.1906092	El Callejón				restaurant	1	06689	Calle Rosales	
+node	11352514970	39.2426324	-5.1906551	Pub Bambú				pub	2		Calle Mesones	
+node	11352525469	39.2426306	-5.1898506	Bar Mirasol-Fátima				bar	2	06689	Plaza de España	
+node	11352535971	39.2431806	-5.1902268	Churrería Peña				cafe	5	06689	Calle San Isidro	
+node	11352553369	39.2429500	-5.1886705	La Parada				bar	1	06689	Carretera de Badajoz	
+node	11352569069	39.2432347	-5.1899540	Los Lagos				cafe	5	06689	Calle Constitución	
+node	11352580769	39.2449208	-5.1918566	Bar Cortijo				bar	54	06689	Calle Venero	
+way	640096873	39.2493118	-5.1919368	Piscina municipal				restaurant				
+relation	237			Valdelacalzada	8		ES-EX					
+node	11245452840	38.8902348	-6.7003075	Café-Bar España				pub				
+node	11245452841	38.8896294	-6.7003922	Café-Bar Fonda				pub				
+node	11247757803	38.8888013	-6.7039059	El Rincón de Donaire				pub				
+node	11247757804	38.8878443	-6.7005435	El Mirador				pub				
+relation	238			Valdeobispo	8		ES-EX					
+node	4371673089	40.0837055	-6.2520411	La Noche				pub				
+node	9706299315	40.0814408	-6.2491676	Mor-Blanc				restaurant				
+node	9706299316	40.0835652	-6.2478711	Antonio Café Bar				pub				
+relation	239			Valencia de Alcántara	8		ES-EX					
+node	683626035	39.4085373	-7.2475789	Hostal Nairobi				bar				
+node	683626078	39.4108019	-7.2433881	Ibérica				restaurant		10500	Paseo de San Francisco	
+node	1487358327	39.3697859	-7.2949633	El Convento				restaurant				
+node	2870308183	39.4107350	-7.2462653	La Taberna de Pedro				bar				
+node	2870308184	39.4103590	-7.2462214	Marlop				bar				
+node	4221612019	39.4115560	-7.2430688	Tapería Tokio				bar	3,bajo	10500	Calle San Bartolomé	
+node	4601939989	39.4061095	-7.2491220	Bar restaurante Tabú				restaurant				
+node	5035070122	39.4112430	-7.2427520	El Cofre				bar				
+way	1279193081	39.4142980	-7.2307501	Cafetería Restaurante San Blas				restaurant				
+relation	240			Valencia de las Torres	8		ES-EX					
+node	3726403306	38.3995341	-6.0063868	Campo Abierto				restaurant				
+node	4375946178	38.4048595	-6.0057159	Bar Lagartino				bar				
+relation	241			Valencia del Ventoso	8		ES-EX					
+node	6473957139	38.2678517	-6.4714850	Fuentenueva				restaurant				
+node	13064983261	38.2774403	-6.4650601	El Mirador				restaurant				
+relation	242			Valle de la Serena	8		ES-EX					
+way	531028534	38.6391768	-5.5386087	Bar Sabino				bar				
+relation	243			Valverde de Leganés	8		ES-EX					
+node	6071152153	38.6708946	-6.9835083	Aquí te espero				bar				
+node	6071152154	38.6715065	-6.9814752	Baracaldo				bar				
+node	6071152155	38.6667117	-6.9780555	Federico				bar				
+node	6071152156	38.6706798	-6.9836624	Mari Carmen				bar				
+node	6071152157	38.6670472	-6.9794091	Tanco				bar				
+node	6071152158	38.6672898	-6.9839291	Cervecería Pajita				bar				
+node	6071152159	38.6671771	-6.9834270	El Rincón de los Potros				bar				
+node	6071200527	38.6722483	-6.9833333	La Cascada				pub				
+node	6071200528	38.6711070	-6.9820727	Los Chancales				pub				
+node	6071200529	38.6711319	-6.9818805	Lío				nightclub				
+node	6071200530	38.6711167	-6.9819778	Angelo				nightclub				
+node	6071200531	38.6714933	-6.9823042	Morocco				nightclub				
+node	6071200532	38.6713092	-6.9824424	Plataforma				nightclub				
+relation	244			Valverde de Llerena	8		ES-EX					
+node	13141452601	38.2137543	-5.8223183	Kiosco-bar La Plaza				bar			Plaza de la Constitución	
+way	543772684	38.2122537	-5.8228368	Mahua				bar				
+way	543772685	38.2123744	-5.8228324	El Lechuga				bar				
+way	543772687	38.2128072	-5.8224355	Nico				bar				
+way	661437811	38.2148898	-5.8198010	Bar de la piscina				bar				
+relation	245			Valverde de la Vera	8		ES-EX					
+node	2023232662	40.1226924	-5.4958773	El Abuelo				pub				
+node	2023232663	40.1223656	-5.4942160	España Bar				pub				
+node	2023338375	40.1226085	-5.4942745	Bar de la 3ª Edad				pub				
+relation	246			Valverde del Fresno	8		ES-EX					
+node	2982808732	40.2229667	-6.8785043	Bar U Metru				pub				
+node	4856534782	40.2245102	-6.8801723	Inocencio				restaurant	32	10890	Francisco Pizarro	
+node	6178339187	40.2248150	-6.8795216	U Callejón				bar		10890		
+node	8442495948	40.2186020	-6.8777616	Bar El Retiro				cafe				
+node	10793698995	40.2243869	-6.8792479	Bar U Forti				bar				
+node	10793698997	40.2229173	-6.8788003	Restaurante La Palmera				restaurant				
+node	10793698998	40.2243736	-6.8769663	A Croi				cafe				
+node	12752695444	40.2230971	-6.8796652	Bar Us Jubilaus				restaurant				
+node	12753154019	40.2199166	-6.8795284	Casa Laura				restaurant				
+node	12755392140	40.2247583	-6.8789084	Bar Angus				bar				
+node	12768950320	40.2246914	-6.8790353	A Taska				bar				
+node	14081009743	40.2236769	-6.8785498	El Terraza				restaurant				
+way	682515660	40.2164870	-6.8752629	Mesón el Quijote				restaurant	1	10890	Calli du Carballu	
+way	862517393	40.2239371	-6.8862481	U Petril				bar				
+way	1164624480	40.2224265	-6.8789853	U Kiosku				bar	5	10890	Calli Ponti Vellu	
+way	1416144841	40.2159740	-6.8708850	A Velha Fabrica				restaurant				
+relation	247			Vegaviana	8		ES-EX					
+node	6742489587	39.8418766	-6.8087763	Restaurante Assador				restaurant				
+node	7088578642	39.8418489	-6.8090331	La Cabaña				restaurant				
+relation	248			Viandar de la Vera	8		ES-EX					
+node	9071322595	40.1211879	-5.5358165	Bar Avenida				bar				
+relation	249			Villa del Campo	8		ES-EX					
+node	10719799099	40.1402947	-6.4268743	Pub Decibelios				bar				
+node	10719799100	40.1397626	-6.4265048	Bar Knopfler				bar				
+node	10719864471	40.1418747	-6.4264668	Bar Turro				pub				
+way	1152518045	40.1389197	-6.4261775	El Parque				pub				
+relation	250			Villafranca de los Barros	8		ES-EX					
+node	2270942353	38.5605207	-6.3401772	Jero				restaurant		06220	Calle Larga	
+node	2818527376	38.5657369	-6.3388762	Bar el Recreo				bar		06220	Calle Lope de Vega	
+node	2818527377	38.5645359	-6.3370641	Delcampo				bar		06220	Calle Carretero Romo	
+node	2818532798	38.5657978	-6.3407237	Bar Límite				bar		06220	Calle Méndez Núñez	
+node	2818534479	38.5643034	-6.3390602	Bar Morán				bar		06220	Calle Florida Blanca	
+node	2818546766	38.5633053	-6.3370658	Bar abuelo				bar		06220	Calle Calvario	
+node	2818551444	38.5652323	-6.3417544	Bar Bardot				bar		06220	Calle Mártires	
+node	2818554088	38.5625030	-6.3377681	Bar Rayuela				bar		06220	Plaza Corazón de Jesús	
+node	2818595167	38.5624204	-6.3432808	Café-Pub Darling				pub		06220	Avenida de La Constitución	
+node	2818602354	38.5689736	-6.3480762	Big Family Room (Talego)				nightclub		06220		
+node	2818606030	38.5623270	-6.3429353	Doner Kebab Kashmir				restaurant		06220	Calle Príncipe Felipe	
+node	2818611092	38.5621538	-6.3435260	Café-Bar-Restaurante Montealba				restaurant		06220	Calle Monsalud	
+node	2818611338	38.5617631	-6.3429656	La tabenna				pub		06220	Avenida de La Constitución	
+node	2818612896	38.5620315	-6.3433532	Alambique				bar		06220	Calle Monsalud	
+node	2818615703	38.5617083	-6.3428815	Zen				pub		06220	Avenida de La Constitución	
+node	2818616528	38.5616499	-6.3427998	Blues				pub		06220	Avenida de La Constitución	
+node	2818618939	38.5618745	-6.3427834	Piccolo				pub		06220	Avenida de La Constitución	
+node	2818621597	38.5613925	-6.3424542	Café-bar Diana				cafe			Calle Carrera Chica	
+node	2818626571	38.5606228	-6.3407077	Granero				restaurant		06220	Calle Francisco Pizarro	
+node	2818643362	38.5608703	-6.3406422	Restaurante La Peña				restaurant		06220	Calle Hernán Cortés	
+node	4663794189	38.5562744	-6.3348279	Tía Isabel				cafe				
+node	5461700884	38.5629657	-6.3350023	Bar Manzano				bar		06220	Calle Carrillo Arenas	
+node	5461930284	38.5620614	-6.3294669	JeroPool				bar		06220	Avenida Cantón de Guichén	
+node	5461930286	38.5627272	-6.3295567	Sagasta 88				bar		06220	Calle Sagasta	
+node	5461930302	38.5626109	-6.3373767	Copacavana				bar		06220	Plaza Corazón de Jesús	
+node	5461930421	38.5648881	-6.3492973	Peña Flamenca Solera Extremeña				restaurant				
+node	5461930454	38.5621138	-6.3264401	La Fatela				restaurant			Carretera de Ribera del Fresno	
+node	5461930470	38.5597479	-6.3291430	Cafetería Europa				cafe				
+node	5461965804	38.5657640	-6.3396339	La Pulcra				bar				
+node	5461991644	38.5605229	-6.3363646	La Alhambra				bar				
+node	5462014602	38.5638426	-6.3434438	Restaurante Monterrey				restaurant				
+node	5462014603	38.5643488	-6.3445747	Carpe Diem				cafe				
+node	5477778404	38.5599260	-6.3313022	Bar Los Amigos				bar				
+node	5477832095	38.5576831	-6.3350751	Bar Los Manolos				bar			Calle San Antonio	
+node	5477872779	38.5607408	-6.3498144	La Marina				restaurant				
+node	5477915303	38.5633210	-6.3327880	Bar Los Ramos				bar				
+node	12787725758	38.5601625	-6.3398085	Café Bar Andy's				cafe	10		Calle Larga	
+way	309799885	38.5592789	-6.3587972	Catering La Gran Familia				restaurant				
+way	309831611	38.5621412	-6.3567751	El Figón				restaurant				
+way	567879740	38.5630581	-6.3509578	Restaurante Maxi				restaurant				
+relation	251			Villagarcía de la Torre	8		ES-EX					
+node	1069957260	38.2888375	-6.0791565	La Tuna				bar				
+node	4290104496	38.2937092	-6.0795262	Casa Carlos				bar				
+node	4325779444	38.2931036	-6.0861125	Bar Restaurante Quique				restaurant				
+node	4325779445	38.2907788	-6.0811051	Bar Ancal Gato				bar	71	06950	Calle Cardenal Siliceo	
+way	615762871	38.3829474	-6.3229681	Balneario El Raposo				bar				
+relation	252			Villagonzalo	8		ES-EX					
+way	474416141	38.8603344	-6.1987930	Disco Pub Ohana				nightclub				
+relation	253			Villamesías	8		ES-EX					
+node	6711807283	39.0281611	-5.9303903	Bar El Cano				bar	11		Ronda del Caribe	
+node	13334791113	39.2466380	-5.8723820	Mesón El Lobo				restaurant	2		Alameda	
+relation	254			Villamiel	8		ES-EX					
+node	7483100672	40.1736119	-6.7786660	El Buen Avío de Trevejo				pub				
+way	194824996	40.1865545	-6.7848707	La Azuela				restaurant	37	10893	Calle Soledad	
+relation	255			Villanueva de la Serena	8		ES-EX					
+node	5737565602	38.9729359	-5.7938532	Te ï luna				cafe				
+node	5737565603	38.9732254	-5.7944167	Cafetería San Francisco				cafe				
+node	5737565605	38.9720761	-5.7900721	Traviata				cafe				
+node	5737565606	38.9723520	-5.7903619	Unicornio				bar				
+node	5737565607	38.9721246	-5.7902512	Desigual				bar				
+node	5737565608	38.9721425	-5.7903260	Kebab				restaurant				
+node	5737565609	38.9721636	-5.7903951	Pizza Italia				restaurant				
+node	5737565610	38.9723222	-5.7908677	Soho				restaurant				
+node	5737565613	38.9742750	-5.7989182	La dehesa				bar				
+node	5749766622	38.9734465	-5.7982239	Abako				restaurant				
+node	9511946678	38.9724227	-5.7983417	Sevebrau Tavern				pub	2		Calle Antonio Maura	
+node	9966021621	38.9740969	-5.8005596	Tsuna Asia Fusión				restaurant	2	06700	Plaza de España	
+way	604558972	38.9723084	-5.7811742	Tenis Club				restaurant				
+way	604575950	38.9693939	-5.7833258	Casablanca				restaurant				
+way	998236633	38.9691940	-5.8071396	Pomodoro				restaurant				
+way	1064388496	38.9877238	-5.7955963	Wok Man				restaurant				
+relation	256			Villanueva de la Sierra	8		ES-EX					
+node	3011760594	40.2031155	-6.4088824	Bar El Cruce				cafe				
+node	3011760595	40.2038480	-6.4082241	Bar Casablanca				cafe				
+relation	257			Villanueva de la Vera	8		ES-EX					
+node	1958316124	40.1301214	-5.4597087	Hogar del Pensionista				bar				
+node	1958316142	40.1300042	-5.4596027	Kiosco La Corona				bar				
+node	1965396347	40.1285744	-5.4629187	Cafetería La Flor				bar				
+node	1965396351	40.1287382	-5.4629720	Ringurrango				bar				
+node	1965396354	40.1286577	-5.4627143	Ambigú				bar				
+node	3073089295	40.1335368	-5.4470029	Gualtaminos				restaurant				
+node	4961122428	40.1301109	-5.4591062	Viva La Pepa				cafe				
+node	4961122430	40.1292684	-5.4620736	En K'Busi				bar				
+node	4961162379	40.1365646	-5.4461603	Restaurante La Solana				restaurant				
+relation	258			Villanueva del Fresno	8		ES-EX					
+node	6100486658	38.3789427	-7.1634299	La Esquina				cafe				
+node	6100519636	38.3805308	-7.1588746	Cafetería-Restaurante 2001				restaurant				
+node	6100672493	38.3792069	-7.1673808	El Chiringuito				restaurant				
+relation	259			Villar de Plasencia	8		ES-EX					
+node	12706000946	40.1376535	-6.0281842	Bar Golden Girls				bar			Calle Laurel	
+way	38151545	39.9444769	-6.0850107	Camping Monfragüe				restaurant				
+relation	260			Villar del Rey	8		ES-EX					
+way	1348322647	39.1367242	-6.8519881	Mirador Bar La Piscina				restaurant				
+relation	261			Villasbuenas de Gata	8		ES-EX					
+node	11782392841	40.1802829	-6.6266797	Como en casa de Elda				bar				
+node	11782392843	40.1802818	-6.6256753	Restaurante Estilo				restaurant				
+relation	262			Zafra	8		ES-EX					
+node	2317621587	38.4259580	-6.4200984	Rebotica				restaurant				
+node	4167856293	38.4235832	-6.4094081	Cafetería J. María				cafe				
+node	4379358094	38.4216793	-6.4154536	Puerta Grande				bar				
+node	4379361106	38.4223927	-6.4165138	Mesón Alambique				bar				
+node	4379398925	38.4215174	-6.4145438	Rogelio				restaurant	9		Avenida de la Estación	
+node	4379401466	38.4209473	-6.4143987	El comeero				restaurant				
+node	4379410689	38.4210032	-6.4156720	Canela en Rama				restaurant				
+node	4379419596	38.4222486	-6.4163472	What's up				bar				
+node	4379421792	38.4217962	-6.4161745	Hernández				bar				
+node	4379421793	38.4221854	-6.4143351	Restaurante Chino Oriental				restaurant	8		Avenida Adolfo Díaz Ambrona	
+node	4379432693	38.4220784	-6.4139024	Döner Kebab DOLI				restaurant				
+node	4379440790	38.4226839	-6.4133559	a fuego lento				bar				
+node	4379443290	38.4234803	-6.4142136	Taberna La Esquinita				bar				
+node	4379463992	38.4226535	-6.4167326	La Chamba				cafe			Plaza de España	
+node	4568445691	38.4251574	-6.4196081	La Vara				bar		06300	Plaza Grande	
+node	4816655896	38.4242793	-6.4185127	Sevilla				cafe				
+node	5443582521	38.4244900	-6.4125900	Croissantaria Paris				cafe				
+node	5443587321	38.4255897	-6.4192554	La Argentina Plaza				cafe				
+node	5540315121	38.4196865	-6.4123825	La Barca				bar				
+node	6190849460	38.4229070	-6.4139951	Metro				cafe				
+node	6196863269	38.4231165	-6.4179941	Salón Romero				restaurant	26	06300	Plaza de España	
+node	6196863274	38.4232694	-6.4179458	Heladeria				restaurant		06300	Calle Sevilla	
+node	6196863275	38.4223285	-6.4161004	Pekin				restaurant				
+node	6196863511	38.4245433	-6.4124339	Cafeteria Avenida				cafe				
+node	6196917798	38.4201982	-6.4134779	100 Montaditos				restaurant				
+node	6196917800	38.4198972	-6.4116292	Trastevere				restaurant				
+node	6358615072	38.4260526	-6.4170107	Taberna El Tamboril				restaurant				
+node	6358616356	38.4252031	-6.4149421	El Encinar				cafe				
+node	6612993198	38.4191643	-6.4075398	Bar Restaurante La Cancha				pub				
+node	6612993199	38.4367305	-6.4240059	La Cañería				restaurant				
+node	9532030787	38.4255246	-6.4193163	La Chamba				cafe				
+node	9532030788	38.4252035	-6.4199784	La Bendita				restaurant	14		Plaza Grande	
+node	9809678850	38.4236808	-6.4155070	Bar Las Palomas				bar				
+node	10293822147	38.4336500	-6.4215416	Cafè Bar				bar				
+node	10692881805	38.4253968	-6.4100860	María Marín				restaurant				
+node	11594939402	38.4254874	-6.4204066	La Tertulia				restaurant			Plaza Chica	
+node	11835758669	38.4268748	-6.4175955	La Otra Bodeguita				restaurant	6	06300	Calle López Asme	
+node	13228408052	38.4312021	-6.4222662	Bar 54				pub				
+node	13787327859	38.4252652	-6.4203593	Dulcebella Cafe Bar				cafe	6a		Plaza Chica	
+node	13801414984	38.4272269	-6.4154022	Restaurante Ramirez				restaurant	18		Avenida de San Miguel	
+node	13805908096	38.4277590	-6.4214490	Pikend Pizza				restaurant	31		Calle Tetuán	
+node	13805908097	38.4253868	-6.4198390	Meraki				restaurant	17		Plaza Grande	
+node	13805908098	38.4237424	-6.4176797	La Cabaña Creperia				restaurant	3		Calle Santa Marina	
+way	489823375	38.4232396	-6.4170073	Gabi				cafe				
+way	497251113	38.4349784	-6.4326184	Restaurante El Campito				restaurant				
+way	661881664	38.4270103	-6.4218886	El Castellar				restaurant				
+way	678443254	38.4141082	-6.4067717	Complejo restaurante Rogelio				restaurant				
+way	679059387	38.4281030	-6.4212344	La Muralla				cafe				
+way	1303833435	38.4178338	-6.4062928	Miliki				restaurant				
+way	1472066470	38.4300925	-6.4134414	Delatorre				restaurant	3	06300	Calle Canarias	
+relation	263			Zahínos	8		ES-EX					
+node	8596193805	38.3268408	-6.9513980	Bar La Terraza				pub				
+way	547016361	38.3289077	-6.9539383	L&B				pub				
+way	547016362	38.3274898	-6.9555252	Los Arcos				pub				
+way	547016364	38.3272076	-6.9567506	El Límite				pub				
+way	547016372	38.3342719	-6.9559264	Mi Bar				pub				
+way	547027692	38.3309106	-6.9534867	Club de Pensionistas				bar				
+way	926312582	38.3340565	-6.9555944	La Taberna				pub				
+way	926320738	38.3324327	-6.9548607	Bar Guerrero				pub				
+way	926320740	38.3314746	-6.9556146	Bar El Largo				pub				
+way	926320758	38.3278060	-6.9544644	Pub Plan B				bar				
+way	926328200	38.3308742	-6.9545777	Bar El Llano				pub				
+way	926386432	38.3327729	-6.9543152	Bar Transi				pub				
+way	926386437	38.3272460	-6.9615070	Restaurante La Jara				restaurant				
+relation	264			Zarza de Granadilla	8		ES-EX					
+node	669377603	40.2316847	-6.0441264	El Junco Fresco				bar				
+node	11131983505	40.2350317	-6.0498695	el cordel				restaurant				
+node	11131983506	40.2372159	-6.0477590	Versátil				restaurant				
+node	11132669405	40.2354992	-6.0494102	restaurante El cordel				restaurant				
+relation	265			Zarza de Montánchez	8		ES-EX					
+node	6092992349	39.2572733	-6.0331739	Café Bar Casablanca				cafe				
+node	6092992350	39.2575770	-6.0330894	Discoteca Bar Florida				pub				
+way	646393367	39.2588597	-6.0322806	Café Bar Encina Terrona				pub				
+way	647400527	39.2589627	-6.0328077	Café Bar San Miguel				cafe				
+relation	266			Zarza la Mayor	8		ES-EX					
+way	1571585396	39.8635370	-6.8518593	Complejo Valle Grande				restaurant				
+relation	267			Zarza-Capilla	8		ES-EX					
+node	6111353595	38.8076462	-5.1550534	Bar Fernández				bar				
+node	6111353596	38.8079911	-5.1554235	Bar El Valle				bar				
+node	6111603757	38.8006011	-5.1701586	Bar Plaza				bar				
+relation	268			Zorita	8		ES-EX					
+node	993572076	39.2910401	-5.6949359	Restaurante El Parador				restaurant				
