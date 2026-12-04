@@ -109,7 +109,11 @@ def main():
     if not only or 'artiste' in only:
         bands = run(SELECT % ('?item wdt:P31 ?cls . VALUES ?cls { %s }' % ' '.join('wd:' + c for c in ART_BANDS), 25, '', date_clause('wdt:P571'), 3000))
         time.sleep(5)
-        people = run(SELECT % ('?item wdt:P31 wd:Q5 ; wdt:P106 ?job . VALUES ?job { %s }' % ' '.join('wd:' + c for c in ART_JOBS), 40, '', '', 4000))
+        # performers: a music occupation AND a record label (keeps out Goethe, Luther, Pelé…)
+        people = run(SELECT % ('?item wdt:P31 wd:Q5 ; wdt:P106 ?job ; wdt:P264 ?lab . VALUES ?job { %s }' % ' '.join('wd:' + c for c in ART_JOBS), 30, '', '', 4000))
+        time.sleep(5)
+        # classical composers (concerts of their works)
+        people += run(SELECT % ('?item wdt:P31 wd:Q5 ; wdt:P106 wd:Q36834 ; wdt:P136 ?g . VALUES ?g { wd:Q9730 wd:Q1344 wd:Q207338 }', 60, '', '', 400))
         seen, both = set(), []
         for b in sorted(bands + people, key=lambda b: -int(v(b, 'sl') or 0)):
             if v(b, 'item') not in seen:
