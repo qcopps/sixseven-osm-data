@@ -10,3 +10,5 @@ Bars, pubs, cafés and restaurants of France, one set of files per département,
 - `area/extract_country.py` + `.github/workflows/build-countries.yml` do the same for whole countries (Kenya, DR Congo, Congo-Brazzaville), each venue attached to its town; `area/extract_area.py` + `build-area.yml` for a single area (Dubai, an airport).
 
 Data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the Open Database License (ODbL).
+
+- `data/airports_world.tsv`: the world's airports with scheduled flights (large and medium airports with an IATA code), from [OurAirports](https://ourairports.com/data/) (public domain).
