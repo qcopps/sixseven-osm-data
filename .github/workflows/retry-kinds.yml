@@ -28,11 +28,8 @@ jobs:
       max-parallel: 2
       matrix:
         include:
-          # the Geofabrik region extract is exactly the region: keep every venue of the file (the region boundary is not in it)
-          - { name: es-madrid, extract: europe/spain/madrid, iso: ES-M, codes: "esmd kesmd", args: "--no-country" }
-          - { name: es-navarra, extract: europe/spain/navarra, iso: ES-NA, codes: "esnc kesnc", args: "--no-country" }
-          - { name: austria-ski, extract: europe/austria, iso: AT, codes: "atski katski", args: "--no-country --bboxes=12.34,47.42,12.45,47.48;10.22,47.11,10.32,47.15;10.25,46.99,10.33,47.04" }
-          - { name: stockholm, extract: europe/sweden, iso: SE, codes: "ksto", args: "--no-country --bboxes=17.85,59.25,18.20,59.40" }
+          # Madrid from the whole Spain file, which holds the Community of Madrid boundary (Geofabrik refuses the runners; the mirror has no Madrid file)
+          - { name: es-madrid, extract: europe/spain, iso: ES-MD, codes: "esmd kesmd", args: "" }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
