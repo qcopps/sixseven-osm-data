@@ -1,1 +1,5 @@
-FAILED: corse
+pass A: 1404 venues, 360 communes
+kinds: {'hotel': 693, 'museum': 93, 'bakery': 178, 'ice_cream': 51, 'wine_shop': 36, 'nightclub': 12, 'cinema': 16, 'market': 14, 'theatre': 17, 'music_venue': 1, 'beach': 205, 'park': 51, 'nature_reserve': 23, 'stadium': 4, 'airport': 6, 'ski_resort': 4}
+venues in target départements: 1276 (outside any commune: 128)
+kfr2a: 630 venues in 73 communes, 565 addresses, 1439 roads
+kfr2b: 646 venues in 111 communes, 597 addresses, 2122 roads

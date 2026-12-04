@@ -1,0 +1,704 @@
+@type	@id	@lat	@lon	name	admin_level	postal_code	ref:INSEE	amenity	addr:housenumber	addr:postcode	addr:street	addr:place
+relation	134045			Afa	8	20167	2A001					
+way	65969579	41.9829292	8.8002359	Fornaccia				bakery				
+relation	73283			Ajaccio	8	20000;20167;20090	2A004					
+node	1438522399	41.9249375	8.7387256	Le Sampiero				bakery				
+node	1802540407	41.9200851	8.7359647	Pension Morelli				hotel				
+node	1804745816	41.9200585	8.7376420	Hôtel Fesch				hotel	7		Rue Cardinal Fesch	
+node	2330127530	41.9117070	8.7221494	Boulangerie du parc				bakery				
+node	2331007916	41.9283141	8.7380282	Kallyste				bakery				
+node	2332139085	41.9307721	8.7578973	Spunta di Mare				hotel				
+node	2427012341	41.9323694	8.7404144	Mercure hotel				hotel				
+node	2627082094	41.9214403	8.7374881	Cinéma Empire				cinema				
+node	2627082101	41.9207808	8.7373328	Le Laetitia				cinema				
+node	2731440701	41.9172281	8.7364272	Espace Diamant				theatre				
+node	2899144586	41.9178815	8.7372363	L'Étoile				nightclub				
+node	2899145612	41.9191602	8.7372508	Maison Davoli				bakery				
+node	2903670320	41.9180692	8.7391039	Domu Palazzu				hotel	17		Rue Bonaparte	
+node	3688915222	41.9096895	8.6880001	La Pinède				hotel				
+node	4408731527	41.9363624	8.7410451	Boulangerie Gambini				bakery				
+node	4909173588	41.9171798	8.7272719	Pâtisserie Au Bon Pain du Casone				bakery	12		Cours du Général Leclerc	
+node	4913505822	41.9326464	8.7356733	Aghja				music_venue				
+node	5088141686	41.9195978	8.7377023	Boulangerie Galeani				bakery	3		Rue Cardinal Fesch	
+node	5146912722	41.9455797	8.7546122	Ibis Budget				hotel		20090	Rue des Magnolias	
+node	5174417988	41.9084598	8.6574688	Les Calanques				hotel				
+node	5804137936	41.9181852	8.7351671	L'Atelier Papilles				bakery				
+node	5894819285	41.9433802	8.7541074	Au bon pain de la Rocade				bakery				
+node	6789364278	41.9203709	8.7377646	Amorino				ice_cream				
+node	6814586906	41.9198629	8.7381515	Marché aux poissons d'Ajaccio				market				
+node	7107869855	41.9132952	8.7260918	Boulangerie Pâtisserie Caviglioli				bakery				
+node	8167272951	41.9306738	8.7392441	Mercure				hotel				
+node	8255089439	41.9352700	8.7364499	Brasilia				bakery				
+node	8769926735	41.9277641	8.7712459	Tahiti Beach				beach				
+node	9846681146	41.9408836	8.7776864	Domaine du Comte Péraldi				wine_shop				
+node	10068494435	41.9101474	8.6880932	La pinède				hotel				
+node	11004108205	41.9202109	8.7382630	Hôtel du Golfe				hotel				
+node	11079150276	41.9291776	8.7387679	Ibis Styles Ajaccio Napoléon				hotel	91	20000	Cours Napoléon	
+node	11079159858	41.9243010	8.7377293	HOTEL KALLISTE				hotel	51	20000	Cours Napoléon	
+node	11084061954	41.9271277	8.7594979	Novaya Suites				hotel	9	20090	Route de l'Ancienne Batterie d'Aspretto	
+node	11620026244	41.9167210	8.7387402	NapoRama				museum				
+node	11921932300	41.9154345	8.7239512	Neri				ice_cream				
+node	12058444266	41.9383363	8.7186220	Domaine des Milelli. Duminiu di i Milelli				park				
+node	12089533369	41.9174899	8.7389205	L'empire des vins				wine_shop				
+node	12090070233	41.9207018	8.7393315	Centre d'Interprétation de l'Architecture et du Patrimoine				museum				
+node	12090330869	41.9202153	8.7372174	La Cave du Cardinal				wine_shop				
+node	12115082130	41.9193908	8.7378187	I'm Gelazo				ice_cream				
+node	12115092710	41.9220818	8.7382844	Casalonga Christophe				ice_cream				
+node	12115102710	41.9225884	8.7385719	Glaces Artisanales				ice_cream				
+node	12115110215	41.9202537	8.7377135	Yayourt				ice_cream				
+node	12115120958	41.9258420	8.7380407	La Boulangerie du Cours				bakery				
+node	12115151005	41.9251978	8.7379277	La Princiere				bakery				
+node	12855585001	41.9185856	8.7385013	Bonagelat				ice_cream	1		Rue Bonaparte	
+node	12983305301	41.9184171	8.7349345	Boulangerie Patisserie du Diamant				bakery				
+node	12983305401	41.9183779	8.7347072	Glacier				ice_cream				
+node	13107845839	41.9054411	8.6287227	Hôtel La Parata				hotel				
+node	13115522481	41.9171300	8.7378216	Glacier Canaille				ice_cream				
+node	13709156362	41.9347201	8.7536870	Boulangerie Patisserie				bakery				
+node	13713264611	41.9182107	8.7317903	Conti 1855				hotel	26	20000	Cours Grandval	
+node	13887403201	41.9204700	8.7383499	Paul				bakery				
+node	13957521346	41.9177791	8.7390008	Gourmandises Impériales - Glacier Ajaccio				ice_cream				
+node	14017611487	41.9353409	8.7455137	Pasquale Paoli				bakery				
+node	14054182001	41.9100406	8.7084914	Sun Beach Hôtel				hotel				
+node	14056201402	41.9359456	8.7536990	Banette				bakery				
+node	14056201801	41.9374440	8.7543048	Le Chemin des Vignobles				wine_shop				
+node	14058135701	41.9194028	8.7383844	La cave du Cardinal				wine_shop				
+node	14058526505	41.9186596	8.7361790	Dreams Donuts				bakery				
+node	14058526506	41.9186558	8.7361252	La Fabrique Givrée				ice_cream				
+node	14060111001	41.9169158	8.7278181	Hôtel Albion				hotel				
+node	14060148101	41.9132429	8.7276444	Sucré Glacé				ice_cream				
+node	14060892602	41.9284421	8.7407482	Le Koya				nightclub				
+node	14114255501	41.9280926	8.7972721	Ange				bakery				
+way	24724460	41.9168514	8.7400785	Citadelle d'Ajaccio				museum				
+way	25333836	41.9165252	8.7243495	Théatre de verdure du Casone				park				
+way	25393650	41.9055768	8.6713455	Esplanade du Scudo				park				
+way	25421071	41.9332248	8.6234438	Plage du Grand Capo				beach				
+way	25421150	41.9091916	8.6898506	Barbicagja				beach				
+way	25421190	41.9124324	8.7257521	Plage Trottel				beach				
+way	25421192	41.9127746	8.7260616	Square Trottel				park				
+way	25441201	41.9513465	8.7719959	Stade Ange Casanova				stadium				
+way	66268250	41.9062139	8.6683500	Hôtel Cala di Sole				hotel				
+way	66269478	41.9284366	8.7377736	Kallisté				theatre			Avenue Colonel Colonna d'Ornano	
+way	66269559	41.9020548	8.6187510	La Parata				ice_cream				
+way	66270432	41.9101228	8.7215248	Les Mouettes				hotel	9		Cours Lucien Bonaparte	
+way	66271556	41.9172560	8.7389842	San Carlu				hotel				
+way	66273683	41.9233312	8.7383057	Résidence Kalliste				hotel	1	20000	Rue des Charrons	
+way	66273715	41.9335613	8.7403391	Castel Vecchio				hotel				
+way	66274673	41.9264084	8.7369046	Hôtel du Palais				hotel				
+way	66274796	41.9218884	8.7388030	Musée Fesch				museum	50-52		Rue Cardinal Fesch	
+relation	1027846	41.9281960	8.7588247	Ancien Lazaret d'Aspretto				museum				
+way	66276085	41.9329999	8.7576299	Best Western Ajaccio Amirauté				hotel				
+way	66276118	41.9285854	8.7774580	Campo Dell' Oro				hotel				
+way	66276580	41.9244988	8.7387071	Hôtel Le Dauphin				hotel	11		Boulevard Sampiero	
+way	66276749	41.9179613	8.7386147	Maison de Napoléon Bonaparte				museum			Rue Saint-Charles	
+way	66280394	41.9209307	8.7360894	Hôtel Napoléon				hotel	4		Rue Lorenzo Vero	
+way	66281260	41.9089626	8.6386285	Dolce Vita				hotel				
+way	66281615	41.9132691	8.7268541	Hôtel Impérial				hotel				
+way	66281930	41.9215246	8.7382975	Palais Fesch				museum				
+way	66282384	41.9088395	8.6360711	Eden Roc				hotel				
+way	66283767	41.9177061	8.7374327	Résidence MADEMOISELLE JOSEPHINE				hotel	24	20000	Rue du Conventionnel Chiappe	
+way	66284816	41.9331303	8.7570544	Best Western Ajaccio Amirauté				hotel				
+way	224214335	41.9183377	8.7325792	Jardins de la Collectivité de Corse				park				
+way	224237951	41.9123558	8.7209999	Parc Armand Berthault				park				
+way	224281676	41.9334599	8.7403329	Castell Vecchio				hotel				
+way	238207470	41.9371534	8.7276928	Les Mimosas				hotel				
+way	257094842	41.9181016	8.7384569	Square Letizia				park				
+way	269095204	41.9309332	8.7768012	Stade Michel-Moretti				stadium				
+way	286465199	41.9206877	8.7388843	Square Élisa				park				
+way	286787664	41.9215167	8.7983342	Aéroport Napoléon Bonaparte				airport				
+way	286852141	41.9329371	8.7582181	Best Western Ajaccio Amirauté				hotel				
+relation	4489137	41.9195637	8.7361688	Palais Lantivy				museum				
+way	443326465	41.9357828	8.7401740	Place Maréchal de Lattre de Tassigny				park				
+way	529910565	41.9459855	8.7553462	L'Ellipse				cinema			Boulevard Louis Campi	
+way	664754420	41.9100136	8.6441182	Plage de la Terre Sacrée				beach				
+way	664754421	41.9097245	8.6472293	Plage Week-end				beach				
+way	665891788	41.9449831	8.7564866	Holliday Inn Express				hotel		20090	Boulevard Louis Campi, Residence la Palmeraie	
+way	749463964	41.9250586	8.7315762	Parc de la Pietrina				park				
+way	840118090	41.9203893	8.7389953	Marché d'Ajaccio - Marcatu d'Aiacciu				market				
+way	1073682971	41.9201148	8.7315748	Parc des Oliviers				park				
+way	1076705696	41.9099412	8.6848289	Camping Barbicaja				hotel				
+way	1095486376	41.9164571	8.7236907	Monument commémoratif de Napoléon Ier				museum				
+way	1097551694	41.9372391	8.7430344	Jardin Alzo di Leva				park				
+relation	18813540	41.9074095	8.6328501	I Frati				beach				
+relation	18813541	41.9069889	8.6313631	Plage dolce Vita				beach				
+relation	134044			Alata	8	20167	2A006					
+node	7256025342	41.9834959	8.6705250	Paese di Lava				hotel				
+way	533350860	41.9569089	8.7082819	Château de la Punta				museum				
+way	1085526161	41.9671988	8.7798811	Au Bon Pain Alata				bakery			Route de Calvi par la côte	
+relation	73280			Albitreccia	8	20128;20166	2A008					
+node	10929408405	41.8579007	8.8055418	Casa Maredda				hotel		20128	Route de molini	
+node	11084024173	41.8584282	8.7968058	RESIDENCE KALLISTE PORTICCIO				hotel		20166	Molini	
+way	180013761	41.8648677	8.7919900	Radisson Blu Resort & SPA, Ajaccio Bay				hotel			Agosta plage	
+way	688087977	41.8646275	8.7917829	U Punente				hotel			Agosta plage	
+relation	134092			Appietto	8	20167	2A017					
+node	5079392960	41.9922136	8.6699794	MARINA DI LAVA				hotel				
+relation	2534526			Arbellara	8	20110	2A018					
+node	3066610878	41.6630192	8.9932728	Camping à la ferme "La Rivière"				hotel				
+relation	2016490			Aullène	8	20116	2A024					
+node	4447566781	41.7702319	9.0803952	Hôtel San Lanrenzu				hotel			Rue de La Poste	
+node	5908872085	41.7733344	9.0818457	Villa Cardellini				hotel				
+relation	2162106			Bastelica	8	20119	2A031					
+node	4942869552	42.0008872	9.0498000	Monument commémoratif de Sampiero Corso				museum				
+node	13018739420	42.0002420	9.0462685	Artemisia Boutique Hotel				hotel		20119	Strada di Boccialacce	
+way	320690552	42.0002343	9.0463300	Artemisia Boutique Hôtel				hotel		20119	Strada di Boccialacce	
+way	437562772	42.0315585	9.1473243	Bivouac des Pozzi				hotel				
+way	758209352	42.0039275	9.1260870	Val d'Ese				ski_resort				
+relation	73267			Bastelicaccia	8	20129	2A032					
+node	14060900601	41.9145937	8.8225459	Le Ranch				hotel				
+relation	2566743			Belvédère-Campomoro	8	20110	2A035					
+node	3834569596	41.6286993	8.8180317	Le Ressac				hotel				
+node	3834569606	41.6318486	8.8108409	Hôtel Campomoro				hotel				
+way	193803337	41.6251379	8.8149283	Peretto Les Roseaux				hotel				
+way	193803349	41.6388421	8.8072533	Tour de Campomoro				museum				
+way	193803350	41.6388398	8.8074804	Tour de Campomoro et son enceinte fortifiée				museum				
+way	226436579	41.6233179	8.7949683	Plage de Canusellu				beach				
+way	258422977	41.5963711	8.7894655	Cala d'Agulia				beach				
+way	353035676	41.6399456	8.8671851	Leci é Murta				hotel				
+relation	143267			Bocognano	8	20136	2A040					
+node	10020434019	42.0816862	9.0532283	Hôtel Beau Séjour				hotel				
+node	12048099502	42.0818429	9.0604261	Écomusée				museum				
+way	66562793	42.0806710	9.0566975	Boulanger Guidotti				bakery				
+way	66563586	42.0809655	9.0600725	Boulangerie le Four a Bois				bakery				
+relation	122377			Bonifacio / Bunifaziu	8	20169	2A041					
+node	59857471	41.3872348	9.1590609	Bonifacio				museum				
+node	835973098	41.3945338	9.1634696	Faby & Fils				bakery				
+node	1426959649	41.3900973	9.1876589	Hôtel A Trama				hotel				
+node	1438677814	41.3876771	9.1682819	A Madonetta				hotel				
+node	3044470083	41.4061110	9.1688890	Acheda				hotel				
+node	3106967429	41.3879497	9.1630716	Noël Faby				bakery				
+node	3720682526	41.3875574	9.1562644	Hôtel Genovese				hotel				
+node	3721142126	41.3870274	9.1571734	Patisserie Sorba				bakery				
+node	4393094693	41.4103327	9.1248361	Residence Bocca di feno				hotel				
+node	6860016460	41.3867092	9.1578354	Rocca Serra				ice_cream				
+node	6888801185	41.4280988	9.1062741	Residence La Tonnara				hotel				
+node	7645957910	41.3871873	9.1589867	Chez Vincent				ice_cream				
+node	8013265005	41.3876738	9.1686153	L'Ortulinu				bakery				
+node	8490508329	41.3629676	9.2662234	Hôtel & Spa des Pêcheurs				hotel		20169		
+node	8954266972	41.3685624	9.2200896	Pointe de Sperone				park				
+node	9952501670	41.3880311	9.1613951	Patisserie Sorba				bakery				
+node	10921016766	41.4069649	9.2117467	Résidence Casarina				hotel				
+node	10928722394	41.4039535	9.1988878	La Bonifacienne				bakery				
+node	10928750308	41.4062211	9.2100187	Maora Village				hotel				
+node	10969662550	41.3868671	9.1577792	"Faro della Madonetta"				hotel	8	20169	Rue Saint-Dominique	
+node	10969662551	41.3868818	9.1596334	Faro di Capo Testa				hotel	1	20169	Place du Marché	
+node	12069998969	41.4193587	9.2238246	U Capu Biancu				hotel		20169	Lieu dit Ricetti, Domaine de Pozzoniello	
+node	12161564640	41.3881829	9.1648791	Rocca Serra				ice_cream				
+node	12172966898	41.3897065	9.1643062	Centre Nautique				hotel				
+node	14204669701	41.4129613	9.1456089	Campement Natura				hotel				
+way	61373471	41.4733881	9.2604998	La Rondinara				park			Route de la plage	
+way	65710123	41.4639955	9.2415805	Réserve naturelle des Tre Padule de Suartone				nature_reserve				
+way	66658398	41.3933258	9.1649789	Hôtel Des Etrangers				hotel				
+way	66659251	41.3867973	9.1521301	Hôtel Santateresa				hotel			Quartier Saint François	
+way	66660438	41.3878196	9.1643009	Hôtel La Caravelle				hotel				
+way	66660912	41.3933971	9.1649611	Hôtel Des Etrangers				hotel				
+way	66661240	41.3934883	9.1649424	Hôtel Des Etrangers				hotel		20169	Avenue Sylver Bohn	
+way	67301170	41.3440729	9.2538490	Cala di Chiesa				beach				
+way	89612477	41.3878229	9.1571333	Jardin Carotola				park				
+way	125300735	41.3862574	9.1561756	Escalier du roi d'Aragon				museum				
+way	187973062	41.4232526	9.2253743	Plage de Canetto				beach				
+way	224886590	41.4262266	9.1049815	Plage de la Tonnara				beach				
+way	227169170	41.3667825	9.1822822	Plage Saint Antoine (Pertusato)				beach				
+way	234881039	41.3866919	9.1608808	Sutta Rocca				beach				
+way	266360760	41.3780922	9.1738783	Plage de la Lune				beach				
+way	287883070	41.4101130	9.1261405	La Trinité				hotel				
+way	440519018	41.4771258	9.2673794	Les Terrasses de Rondinara				park			Route de la plage	
+relation	11493537	41.3979385	9.1568302	Cala di Greco				hotel				
+way	837484446	41.3873476	9.1560410	Place de l'Europe				park				
+way	837485154	41.4069102	9.1514879	Hôtel Padolo				hotel				
+way	837485326	41.4066081	9.1515924	Hôtel Padolo				hotel				
+way	837485852	41.4066851	9.1518195	Hôtel Padolo				hotel				
+way	978980157	41.3798671	9.2112410	Camping des Îles				hotel		20169	Route de Piantarella	
+way	1031497930	41.4067230	9.1873766	La Pomposa				hotel			Route de Santa Manza	
+way	1033348534	41.4202074	9.1761602	Camping Campo di Liccia				hotel				
+way	1033348537	41.4159593	9.1807334	Pertamina - U Farniente				hotel				
+way	1033348552	41.3998778	9.2002411	Camping Pian Del Fosse				hotel				
+relation	14572164	41.3925121	9.1654506	L'Araguigna				hotel				
+way	1422273323	41.3934728	9.1372944	Fazzio				beach				
+way	1422481680	41.3708146	9.2210133	Plage du Petit Sperone				beach				
+way	1422649249	41.4558777	9.2560596	Tavonata				beach				
+relation	134207			Calcatoggio	8	20111	2A048					
+way	35997085	42.0478960	8.7490856	Marina				hotel				
+way	66680164	42.0448871	8.7470614	Club Marmara Le Grand Bleu				hotel				
+way	132506835	42.0473196	8.7554367	La Liscia				hotel				
+way	1096847142	42.0411699	8.7541683	Lacasa				hotel				
+relation	147300			Carbuccia	8	20133	2A062					
+node	7798716085	42.0280518	8.9238453	Le Detente				hotel				
+relation	1110906			Cargèse	8	20130	2A065					
+node	1888084976	42.1345516	8.5969305	L'atelier des saveurs				bakery				
+node	1940229535	42.1347760	8.6200808	Résidence l'Alivetu				hotel				
+node	2914293718	42.1353416	8.6016318	Roc E Mare				hotel				
+node	7873829272	42.1345100	8.5967873	L'Atelier des glaces				ice_cream				
+node	13766340201	42.1364255	8.5947207	Théâtre de verdure				theatre				
+node	13807070105	42.1365514	8.5955032	A casa di gusto				wine_shop				
+way	66686246	42.1341317	8.5969374	Hôtel Cyrnos				hotel			Rue de la République	
+way	66686441	42.1365764	8.5965026	Hôtel Saint-Jean				hotel				
+way	66686746	42.1366918	8.5966342	Continental				hotel				
+way	66688779	42.1370360	8.6192489	Hôtel Helios				hotel				
+way	66689019	42.1364463	8.6192607	Résidence Itylon				hotel				
+way	66689352	42.1349053	8.6202256	Résidence l'Alivetu				hotel				
+way	701035121	42.1632817	8.5976896	Flower Campings Camping Corse Torraccia				hotel				
+way	1104521634	42.1590182	8.6067742	Le Mandriale - Camping à la ferme				hotel				
+relation	135279			Casaglione	8	20111	2A070					
+node	1265784560	42.0602259	8.7438929	Les flots bleus				hotel				
+way	117470405	42.0820532	8.7494565	Les Couchants				hotel				
+way	129406869	42.0713811	8.7292283	Sommalu				hotel				
+relation	2815073			Casalabriva	8	20140	2A071					
+way	635638880	41.7719033	8.9091148	Camping Kiesale				hotel				
+relation	73285			Cauro	8	20117	2A085					
+node	1794697037	41.9072382	8.8233560	Boulangerie Benista				bakery				
+node	10916722405	41.9176397	8.9384160	Bergerie du				hotel		20117		
+way	1064470592	41.9070980	8.8198891	Benista				hotel				
+way	1064470594	41.9107779	8.8239151	U Prunelli				hotel				
+way	1071313595	41.9180626	8.9135082	Place Mascarone				park				
+relation	2015113			Ciamannacce	8	20134	2A089					
+way	77602617	41.9847966	9.1121394	Réserve biologique intégrale de Punteniellu				nature_reserve				
+relation	2566768			Coggia	8	20118;20160	2A090					
+node	13807050070	42.1135547	8.7019485	Fleur De Caramel				bakery				
+relation	2730694			Cognocoli-Monticchi	8	20123;20166	2A091					
+node	5713244336	41.7955349	8.8269327	Biscuiterie fine Stella Inzuccarata				bakery			D 55	
+relation	1541896			Conca	8	20135	2A092					
+node	1424393888	41.7693038	9.3961899	Les Pavillons du Golfe				hotel		20144	Lieu dit Favone	
+node	8829309175	41.7331380	9.3380780	Gite d'Étape La Tonnelle				hotel				
+way	108585225	41.7170581	9.4013555	Plage de Fautea				beach				
+way	129414856	41.7027479	9.3474710	Aqua & Sole				hotel				
+way	437544876	41.7943344	9.2601894	Bivouac de Paliri				hotel				
+way	556043769	41.7217347	9.3543296	Zone Naturelle d'Intérêt Écologique, Faunistique et Floristique				nature_reserve				
+way	1410828882	41.7595781	9.4024442	Mozziconaccio				hotel				
+relation	73218			Coti-Chiavari	8	20138	2A098					
+node	9212153723	41.7716541	8.7574584	Le Belvédère				hotel		20138		
+way	4843047	41.8117514	8.7456567	L'Isula Piana				nature_reserve				
+way	66695355	41.7731868	8.7723849	A Luna Rossa				hotel		20138		
+way	803564225	41.7940374	8.7691408	Pénitencier de Chjavari				park				
+relation	11127585	41.7369650	8.7441308	Forêt de Scoddu Biancu				nature_reserve				
+relation	11134828	41.7388548	8.7824200	Cupabia				nature_reserve				
+relation	11097051	41.8037550	8.7912157	Forêt de Chiavari				nature_reserve				
+relation	11127367	41.7346838	8.7169053	Forêt de Capu Neru				nature_reserve				
+way	1071062929	41.8070976	8.7653754	Camping La Vallée				hotel				
+relation	2044274			Cozzano	8	20148	2A099					
+node	1379768801	41.9368140	9.1605962	Gîte d'étape Bella Vista				hotel				
+node	13913935801	41.9399736	9.1624251	gîte Paulette Renucci				hotel				
+node	13913995301	41.9350782	9.1559683	Relais des cols				hotel				
+way	437549979	41.9346963	9.2055628	Bivouac d'Usciolu				hotel				
+relation	270816			Cuttoli-Corticchiato	8	20167	2A103					
+node	6468338996	41.9885184	8.9092711	Hôtel Sole e Monte				hotel				
+relation	2015742			Eccica-Suarella	8	20117	2A104					
+node	7724027450	41.9141859	8.8421256	Acqua Dolce				hotel				
+relation	2432259			Évisa	8	20126	2A108					
+node	6886352831	42.2515545	8.8121171	Hôtel Scopa Rossa				hotel				
+node	8946331185	42.2516727	8.8093059	U Pozzu				hotel			Sierra Piana	
+way	108045985	42.2504288	8.8159994	Acciola				hotel				
+way	580187764	42.2531860	8.7957479	Hôtel La Chataigneraie				hotel				
+relation	122378			Figari	8	20114	2A114					
+node	26860205	41.5313890	9.1652780	U Moru				hotel				
+way	42019355	41.5034306	9.0978591	Figari - Sud Corse				airport				
+way	224886588	41.4457191	9.0891587	Giardinelli				beach				
+way	293868416	41.4976899	9.1346701	Domaine de Petra Bianca				wine_shop				
+way	372809397	41.4572886	9.0664632	Plage la Testa				beach				
+relation	2605566			Fozzano	8	20143	2A118					
+node	8424846705	41.7127421	8.9752298	U Fracintu				hotel				
+relation	73286			Grosseto-Prugna	8	20128;20166	2A130					
+node	477080038	41.8888551	8.7991336	Hôtel U Paradisu				hotel				
+node	807768409	41.8883892	8.8019281	Hôtel de Porticcio				hotel				
+node	1794695729	41.8908606	8.8036955	Boulangerie Le Club				bakery				
+node	4908046505	41.8931804	8.8056413	Ettori				bakery				
+node	7897372511	41.8798088	8.9330617	Auberge du Col Saint Georges				hotel				
+node	8279189517	41.8692999	8.9643635	Dolce'Val				bakery				
+node	9198114117	41.8945820	8.8063868	Hôtel Club Marina Viva				hotel		20166	Boulevard Rive Sud	
+node	10583719805	41.8934778	8.8045942	Sun club				nightclub				
+node	11847455874	41.8885794	8.8031739	Le Bon Pain de Purtichju				bakery				
+node	14024199697	41.8885596	8.8035731	La Mie Câline				bakery				
+node	14027441027	41.9030045	8.8037611	Marina di Capitello				hotel				
+node	14027453009	41.8983785	8.8085741	Résidence CCAS Marinca				hotel				
+node	14027467733	41.8905954	8.8035606	Glacier Le Club				ice_cream				
+way	66839950	41.8834859	8.7801836	Sofitel Golfe d'Ajaccio Thalassa sea & spa				hotel				
+way	870464187	41.8973814	8.8063768	Centre de Vacances CCAS MARINCA				hotel				
+way	1060264470	41.8699039	8.9633256	Piazza Sanzaru				park				
+relation	17614346	41.9036203	8.7991868	Plage de Capitello				beach				
+relation	1112953			Guagno	8	20160	2A131					
+node	4988087879	42.1688394	8.9495336	Gîte d'étape				hotel				
+relation	85886			Lecci	8	20137	2A139					
+node	834242017	41.6383183	9.3461181	La Canne A Sucre Plage				bakery		20137		
+node	836786204	41.6288191	9.3348150	Le Ranch'o				nightclub				
+node	4270422689	41.6249666	9.3371069	Domaine de Caranella				hotel				
+node	7674056841	41.6659073	9.3085957	Résidence du Pont l'Oso				hotel				
+node	7823889849	41.6298388	9.3341004	La Tour Viennoise				bakery				
+node	7921020717	41.6286687	9.3357061	Cala Rossa Bay				hotel				
+node	8948928634	41.6668800	9.3075164	Maison Ghisoni Mariotti				bakery				
+way	67299985	41.6218317	9.3385702	Grand Hotel de Cala Rossa				hotel				
+way	836862003	41.6384639	9.3466461	Hôtel Spa & Restaurant - Son de Mar				hotel		20137	Corsu Casabianca	
+way	844583913	41.6258788	9.3168261	Camping Golfo di Sogno				hotel				
+way	844837970	41.6741208	9.2995325	Camping Mulinacciu				hotel				
+way	847307828	41.6188617	9.3525788	Place des lices				park				
+relation	1112164			Levie	8	20170	2A142					
+node	6537984101	41.6988404	9.1234691	Gite d'Étape de Levie				hotel				
+node	14143107855	41.7045045	9.1230246	Point Chaud				bakery				
+way	67517707	41.7039590	9.1254368	Musée Départemental de l'Alta Rocca				museum				
+relation	138789			Lopigna	8	20139	2A144					
+way	1099466883	42.1131053	8.8127747	Camping Pont de Truggia				hotel	D1		Truggia	
+relation	2603011			Marignana	8	20141	2A154					
+node	4943975926	42.2363205	8.8063377	Mini-camping Gite di a Rota				hotel				
+node	4943975927	42.2364312	8.8061110	Gite de Etappe di a Rota				hotel				
+way	607838279	42.2358324	8.8056900	Maistrale				cinema				
+relation	2577722			Monacia-d'Aullène	8	20171	2A163					
+node	858226108	41.5622056	9.0646635	Uomo di Cagna				museum				
+way	77602430	41.4909601	8.9677079	Réserve biologique dirigée de Funtanaccia				nature_reserve				
+way	147054633	41.4857923	8.9944559	Plage de Furnellu				beach				
+relation	2162170			Murzo	8	20160	2A174					
+node	10082914781	42.1685346	8.8273591	Maison du Miel				museum				
+relation	2162147			Ocana	8	20117	2A181					
+way	848215323	41.9598431	8.9341995	Piazza Antoine Romanetti				park				
+relation	73339			Olmeto	8	20113	2A189					
+node	9948919906	41.7006018	8.8382507	Le Pain d'Abbartello				bakery				
+node	9956697317	41.7185393	8.9193540	L'Aiglon				hotel				
+way	70695294	41.7169413	8.9185477	U Santa maria				hotel				
+way	70695296	41.6848898	8.9230355	Arcu Di Sole				hotel				
+way	70695483	41.6978336	8.8422487	Hôtel Abbartello				hotel				
+way	239805749	41.6984331	8.8405093	Plage Abbartello				beach				
+way	282932469	41.6957595	8.8709760	Plage du Ruesco				beach				
+way	282932519	41.6969351	8.8586768	Plage Piscona				beach				
+way	282932793	41.6967171	8.8497021	Plage Scodi Neri				beach				
+way	504848834	41.6952141	8.8830722	Chez Antoine				hotel				
+way	557853172	41.7193489	8.9207420	Villa Les Orangers				hotel				
+way	967854655	41.6852203	8.9274318	Camping Colomba				hotel				
+way	980976577	41.6980814	8.8441499	Camping Abbartello				hotel				
+way	980976581	41.7026965	8.8368491	Ras l'Bol				hotel				
+way	1041303165	41.6954911	8.8876954	Esplanade				hotel				
+way	1041303168	41.6995055	8.8967143	Camping Vigna Maggiore				hotel				
+way	1041555613	41.7019018	8.8590168	U Libecciu				hotel				
+relation	2577698			Osani	8	20147	2A197					
+node	5173369535	42.3205243	8.6683445	Gîte d'étape de Curzu				hotel				
+relation	1023779	42.3706807	8.5731535	Réserve naturelle de Scandola				nature_reserve				
+way	226608019	42.3476272	8.6125839	Fortin de Girolata				museum				
+way	505883074	42.3067813	8.6451947	Camping Corsica Gradelle				hotel				
+way	1106172000	42.3500589	8.6131988	Gîte E Casarelle				hotel				
+relation	1110926			Ota	8	20150	2A198					
+node	3746148875	42.2656375	8.7053856	Le Vaïta				hotel	375	20150	Rue Vaïta	
+node	3746148889	42.2684269	8.6939358	Le Subrini				hotel				
+node	4304893843	42.2672493	8.6935124	Le Belvédère				hotel				
+node	5868963165	42.2686956	8.6934348	Les Flots Bleus				hotel				
+node	7190964562	42.2560459	8.7180936	Csa del Torrente				hotel			Route d'Evisa	
+node	7804928051	42.2676303	8.6937518	Le Golfe				hotel				
+node	10759370305	42.2661837	8.7054204	Hôtel Le Colombo				hotel				
+node	11199610555	42.2684585	8.6938657	Histoire de Pains				bakery				
+node	12989045901	42.2654095	8.7058553	Escape Game - Escape Carotte - Porto Corse				theatre		20150	Porto Marine	
+way	37577499	42.2563320	8.7612002	Ponte Vecciu				museum				
+way	41688589	42.2651457	8.6914858	Plage de Porto				beach				
+way	70220923	42.2643793	8.7072269	Le Bon Accueil				hotel				
+way	70221095	42.2650910	8.7057920	Cala Di Sole				hotel				
+way	70221167	42.2676766	8.6945648	Hôtel Idéal				hotel				
+way	70221214	42.2648948	8.7064911	Le Beau Séjour				hotel				
+way	70221221	42.2678898	8.6945370	Kalliste				hotel				
+way	70221227	42.2668335	8.7045082	Hôtel Bella Vista				hotel	244	20150	Strada di Calvi	
+way	70221234	42.2662172	8.7037539	Boulangerie, pâtisserie chez Lœtitia Julien				bakery		20150	Vaita	
+way	70221263	42.2662221	8.7042570	Le Lonca				hotel				
+way	70221315	42.2665053	8.6996089	Hôtel Corsica				hotel				
+way	70221322	42.2580596	8.7426832	Gite d'Etape 'Chez Felix'				hotel				
+way	70221336	42.2672800	8.6945504	Le Méditerrannée				hotel				
+way	70221365	42.2673996	8.6942939	Brise de Mer				hotel				
+way	70221524	42.2671994	8.6948925	Le Méditérranée				hotel				
+way	70221659	42.2669154	8.6963054	Le Marina				hotel				
+way	238180293	42.2637554	8.7115783	Sole E Vista				hotel				
+way	295052065	42.2673201	8.6963295	Corsica				hotel				
+way	297999711	42.2670792	8.6977923	Costa Rossa				hotel				
+way	370957624	42.2618228	8.7123538	Les Oliviers				hotel				
+way	370957625	42.2656377	8.7069310	Capo d'Orto				hotel				
+way	429736707	42.2637297	8.7092684	La Cigale				ice_cream				
+way	621306728	42.2522137	8.7229889	Camping Funtana a l'Ora				hotel				
+way	621306877	42.2618141	8.7088607	Le Porto				hotel				
+way	654590000	42.2675049	8.6916612	Le Petit Musée de la Bruyère				museum				
+way	836218629	42.2672366	8.6954119	Résidence Porto Marine				hotel				
+relation	2049504			Palneca	8	20134	2A200					
+way	77602651	41.9654160	9.1937905	Réserve biologique dirigée des Patriarches				nature_reserve				
+way	437551969	42.0082815	9.2182345	Bivouac de Prati				hotel				
+way	437562771	42.0279268	9.1937020	Bivouac Col de Verde				hotel				
+relation	2085778			Pastricciola	8	20121	2A204					
+way	444234243	42.1364502	8.9828972	Gite d'étape de Pastricciola				hotel				
+relation	150120			Peri	8	20167	2A209					
+node	13027139421	41.9935709	8.8486028	Boulangerie Pâtisserie				bakery				
+relation	2718370			Petreto-Bicchisano	8	20140	2A211					
+node	5201726516	41.7876860	8.9736142	Boulangerie Leonetti				bakery		20140		
+node	5257425610	41.7915602	8.9697558	Biscuiterie Ettori				bakery				
+node	11356058969	41.7885133	8.9790029	Canistrelli Monte San Petru				bakery		20140		
+way	537098604	41.7909117	8.9633454	U Pratu				park				
+way	1044388904	41.7904419	8.9668823	I Suvari				hotel		20140	Strada di Porti Poddu	
+relation	1112167			Piana	8	20115	2A212					
+node	3744633537	42.2374675	8.6400328	Giargalo				hotel				
+node	3744633538	42.2377724	8.6389155	Hôtel Mare e Monti				hotel				
+node	14023929901	42.2089605	8.5830675	Marina d'Arone				hotel		20115	Strada di Cariu	
+way	41736880	42.2514067	8.6268412	Ficaghjola				beach				
+way	70222175	42.2384593	8.6368213	Boulangerie Pâtisserie Giovannelli				bakery				
+way	70222274	42.2370760	8.6358131	Hôtel Les Calanches				hotel				
+way	70222437	42.2378940	8.6335071	La Scandola Hotel				hotel				
+way	70222950	42.2402106	8.6415559	Hôtel Les Roches Rouges				hotel				
+way	70222951	42.2402254	8.6436045	Capo Rosso				hotel				
+way	130448425	42.2114217	8.5846153	Camping Plage d'Arone (high season only)				hotel				
+way	130448426	42.2072193	8.5793062	Plage d'Arone				beach				
+way	1022705705	42.2365750	8.5520781	Tour de Turghiu				museum				
+relation	1120356			Pianottoli-Caldarello	8	20131	2A215					
+node	2984735962	41.4916781	9.0559574	Ronde des Pains M. Maniccia				bakery				
+way	147053068	41.4735971	9.0166727	Plage Hugo				beach				
+way	191065082	41.4933099	9.0514651	Macchie e Fiori				hotel				
+way	224880802	41.4602965	9.0502753	St Jean (Plage de San Giovanni)				beach				
+way	278796616	41.4728938	9.0609750	Residence Ribellinu				hotel				
+way	278797087	41.4724670	9.0450230	Camping Kévano Plage				hotel				
+way	294544665	41.4643735	9.0273642	La Vénus				beach				
+way	711326495	41.4658422	9.0254475	Plage Thia				beach				
+way	711326496	41.4695274	9.0187508	Plage Emma				beach				
+way	711627694	41.4767362	9.0461158	Le Damier				hotel				
+relation	73260			Pietrosella	8	20166	2A228					
+node	5932451762	41.8276417	8.7830832	A Biscotta				bakery				
+node	9798920106	41.8290177	8.7839012	Le Jardin d'Emile				hotel				
+way	70243002	41.8444049	8.7545867	Tour de l'Isolella				museum				
+way	628385942	41.8284940	8.7855997	Le Sud				hotel				
+way	1069409895	41.8517269	8.7951149	Camping Europe				hotel				
+way	1157092642	41.8442372	8.7560827	Pinède de l'Isolella				park				
+relation	2164993			Poggiolo	8	20125;20160	2A240					
+node	4927396369	42.1731274	8.8872914	Des Deux Sorru				hotel				
+relation	89326			Porto-Vecchio	8	20137	2A247					
+node	510159650	41.5469782	9.2848760	Le Roc e Fiori				hotel				
+node	510205784	41.5669063	9.2738535	Vins de Figari				wine_shop				
+node	510754913	41.6108915	9.2856042	Paese Serenu				hotel		20137		
+node	512024388	41.5930127	9.2785984	Le Tilbury				hotel				
+node	512095872	41.5832415	9.2788726	Boulangerie Pietri				bakery				
+node	836711619	41.5342499	9.2745658	Résidence Cala Sultana				hotel				
+node	836786035	41.5912042	9.2795928	Le Glacier de La Place				ice_cream				
+node	836786154	41.5901069	9.2792127	Clint				nightclub				
+node	836786157	41.5663106	9.3345007	La Palombaggia				hotel				
+node	836786188	41.6141054	9.2794627	Taravella				bakery				
+node	886431613	41.5905045	9.2789498	L'Art de la Glace				ice_cream				
+node	886431659	41.5908820	9.2796161	Casa Vechja				bakery				
+node	891025596	41.5890539	9.2835832	Le Glacier du Port				ice_cream				
+node	891025598	41.5889823	9.2836574	La Canne à Sucre				ice_cream				
+node	891025601	41.5884941	9.2840689	Hôtel U Palmu				hotel				
+node	2338505806	41.5908432	9.2795729	Boulangerie Patisserie Simoni				bakery				
+node	2430061257	41.5263472	9.2717461	Résidence Moby Dick				hotel				
+node	2430061261	41.5350120	9.2694824	Hôtel Castell'verde				hotel				
+node	2574918498	41.5657609	9.3269819	Les Bergeries de Palombaggia				hotel				
+node	2579526288	41.5642854	9.3192593	Résidence Belvédère de Palombaggia				hotel				
+node	2952044988	41.5689569	9.3275944	Littariccia				hotel				
+node	2958288232	41.5793508	9.3343795	Les Oliviers				hotel				
+node	3560432401	41.5355403	9.2854207	Hôtel Carré Noir				hotel			Lieu-dit Bella Vista	
+node	3560456808	41.5860687	9.3008670	Hôtel Belvédère				hotel			Route de Palmobaggia	
+node	3662802826	41.5834997	9.2752516	Corsica Hostel				hotel			Rue Maréchal Juin	
+node	3721141225	41.5903662	9.2790642	Glaces Ghjacci				ice_cream				
+node	4350631389	41.5968076	9.2756955	Lupains				bakery				
+node	4381354867	41.5906096	9.3374132	Camping à la Ferme U Paradisu				hotel				
+node	4454876013	41.5941822	9.2837650	Hôtel Shegara				hotel			Avenue Georges Pompidou	
+node	4799360175	41.5954502	9.2703974	Les Cigales				hotel				
+node	6788878185	41.5903432	9.2765157	Hôtel Panorama				hotel	12	20137	Rue Jean Nicoli	
+node	7612811259	41.5827882	9.2670688	Boulangerie Pâtisserie Paul Mallaroni				bakery				
+node	9938040922	41.5886745	9.3045299	Hôtel Mariosa				hotel				
+node	10567820334	41.5952573	9.2846781	Roc Seven Porto-Vecchio				hotel		20137	Avenue Georges Pompidou	
+node	10578185201	41.6461000	9.1764200	Le refuge				hotel				
+node	10857745105	41.6035691	9.2772016	Paul Mallaroni				bakery				
+node	10862662905	41.6027831	9.2764132	Casa Dolce				bakery				
+node	11572200469	41.5345060	9.2687268	Résidence Castell'verde				hotel				
+node	12070075169	41.6084400	9.2854291	Hôtel Marina Corsica				hotel		20137	Voie d'Arena	
+node	12173033662	41.5883950	9.2872222	Hotel Les Roches Blanches				hotel				
+node	12670322170	41.6302420	9.2970515	Camping  Simple Nature				hotel		20137	Ancienne Voie Ferrée, lieu dit le Velto, Trinité	
+node	12917362601	41.5799169	9.2548711	Hôtel San Giovanni				hotel			Route d'Arca	
+node	14191562275	41.5905816	9.2794299	Raugi				ice_cream				
+node	14245174693	41.5844514	9.3071835	Le San Lorenzo				hotel				
+node	14245174694	41.5839990	9.3073672	U Cantu Di i Cardellini Résidence de Vacances Porto Vecchio Corse				hotel				
+way	26976211	41.5747486	9.3471589	Plage de Carataggio (Tahiti Beach)				beach				
+way	66458113	41.6034967	9.2672996	Boulangerie Patisserie Artisanale				bakery				
+way	66458390	41.5633080	9.2792350	Via Notte				nightclub				
+way	66459240	41.5952552	9.2846787	Casa Santini x ROC SEVEN PORTO-VECCHIO				hotel			Avenue Georges Pompidou	
+way	66459737	41.6011473	9.2801058	Résidence Le Relax				hotel				
+way	66461151	41.6313342	9.3277978	Hôtel Klima				hotel				
+way	66461189	41.5245855	9.2715781	Hôtel Moby Dick				hotel				
+way	66469732	41.5904870	9.2760669	Hôtel Le Mistral				hotel				
+way	66470770	41.5801212	9.2750301	Hotel Franca				hotel				
+way	74797012	41.5901396	9.2768491	Hôtel Holzer II				hotel				
+way	129414866	41.6318955	9.2937000	La Vetta				hotel				
+way	154260395	41.5923066	9.3606169	Camping naturiste La Chiappa				hotel		20137	Route de Palombaggia	
+way	222127585	41.6180562	9.2115809	U Furu				hotel		20137	Route de Muratello	
+way	285737820	41.5884506	9.2866577	Hôtel Costa Salina				hotel		20137	Quai Pascal Paoli	
+way	453025767	41.6012916	9.2648079	Camping Arutoli				hotel				
+way	837962154	41.5994398	9.2843547	Hôtel Don Cesar				hotel			Rue Commandant Dominique Quilici	
+way	837962346	41.5974681	9.2779911	Golden Tulip Porto-Vecchio				hotel			Rue Henri Frenay	
+way	844480666	41.6302867	9.3244743	Camping L'Oso				hotel				
+way	844583991	41.6348334	9.2960631	Camping Pitrera				hotel	RT 10	20137	Traversa di a Trinità	
+way	844584061	41.6223987	9.3020457	La Baie des Voiles				hotel				
+way	844584065	41.6215280	9.3018260	Camping Les Ilots d´Or				hotel				
+way	844584067	41.6195510	9.3008052	Campo di mare				hotel				
+way	844584069	41.6205606	9.2997860	Pezza Cardo				hotel				
+way	976999111	41.5940004	9.2744256	La Matonara				hotel		20137	Rue Giudice de Cinarca	
+way	996904387	41.6595161	9.1979251	Cocoon Village				hotel				
+way	1013399291	41.5706631	9.2754851	U stabiacciu				hotel				
+way	1025904061	41.5732188	9.2921772	Les Jardins du Golfe				hotel				
+way	1033532721	41.5880144	9.3337742	Bella Vista				hotel				
+way	1033532722	41.5887737	9.3299662	U Pirellu				hotel				
+way	1057106370	41.6072804	9.2791441	Ibis Styles				hotel				
+way	1099941552	41.6325675	9.3186176	Camping La Pioppa				hotel				
+relation	73343			Propriano	8	20110	2A249					
+node	1296669766	41.6768009	8.9092108	A Panattaria				bakery				
+node	2190991083	41.6722550	8.8931869	Les Hammeaux de Figarella				hotel				
+node	2190991268	41.6725214	8.8936922	Marina Figarella				hotel				
+node	2430048272	41.6758525	8.9039876	La Viennoiserie				bakery				
+node	4307779012	41.6720075	8.8916154	Hôtel Belambra Arena Bianca				hotel				
+node	4307779013	41.6747064	8.9038163	Hôtel Le Claridge				hotel				
+node	4307779014	41.6752772	8.8938376	Hôtel Lido				hotel				
+node	7632902655	41.6712229	8.9157245	Théâtre de Propriano				cinema				
+node	9037469417	41.6754245	8.9004974	Glacier Artisanal "Chez Christelle"				ice_cream				
+node	9543750876	41.6764338	8.9072098	Hôtel Le Neptune				hotel				
+node	9947393100	41.6750377	8.9005855	A Tramuntana				bakery				
+node	13395388134	41.6699575	8.9144935	L'atelier & co				bakery				
+way	42019352	41.6600725	8.8895894	Aérodrome de Tavaria - Propriano				airport				
+way	70662925	41.6711652	8.9160549	Théâtre de Propriano				theatre				
+way	70662955	41.6808949	8.9156818	Hôtel Roc e Mare				hotel			Route de la Corniche	
+way	70663116	41.6752321	8.8971836	Beach Hotel				hotel	38		Avenue Napoleon III	
+way	70663177	41.6785608	8.9179264	Bartaccia Hôtel				hotel				
+way	258424460	41.6660325	8.8807371	Plage de Capu Laurosu				beach				
+way	723978784	41.6791691	8.9173530	Bartaccia				hotel				
+way	1323447592	41.6797511	8.9141948	Sampiero				hotel	21	20110	Route de la Corniche	
+relation	2701895			Quenza	8	20122	2A254					
+node	14183064254	41.7838281	9.1253981	Chez Pierrot				hotel				
+way	437545324	41.8414829	9.2147494	Bivouac d'Asinau				hotel				
+relation	2165206			Rosazia	8	20121	2A262					
+way	662696098	42.1234030	8.8371816	i castagni a foce				park				
+relation	77318			Sari-Solenzara	8	20145	2A269					
+node	506370650	41.8584200	9.4020288	Glacier du Port				ice_cream		20145		
+node	2315849136	41.8561432	9.3996446	Maquis et Mer				hotel				
+node	4454872308	41.8592113	9.3970348	Hôtel La Caravelle				hotel				
+node	4454885175	41.8571278	9.3995864	Hôtel Les 3 Terrasses				hotel			Rue Principale	
+node	5163048243	41.8597025	9.3949879	Le Point Chaud				bakery				
+node	14191793052	41.8568625	9.3993145	Orsoni				hotel				
+node	14191942764	41.8572566	9.3988971	Nokto				nightclub				
+way	70672710	41.8590085	9.3985054	Domaine de Solenzara				hotel				
+way	70672793	41.8034392	9.3929108	Auberge de Cannedda				hotel				
+way	129406103	41.8448114	9.3417036	Camping U Rosumarinu				hotel				
+way	129414868	41.8656182	9.3855569	Sole di Sari				hotel				
+way	129769121	41.8344465	9.3235291	U Ponte Grossu				hotel	km 10		Route de Bavella	
+way	1315275388	41.7993919	9.3942442	Le Grand Bleu				hotel				
+relation	2540348			Sari-d'Orcino	8	20151	2A270					
+way	576130378	42.0762350	8.8022815	Clos d'alceto				wine_shop				
+way	576410689	42.0597890	8.8291086	Écomusée - Maison de la Mémoire				museum				
+relation	135862			Sarrola-Carcopino	8	20167	2A271					
+node	5927165111	41.9643258	8.8133330	U Criscente				bakery				
+way	1218534463	41.9568335	8.8005275	Paul				bakery		20167	Zone Industrielle Et Commerciale De Baleone	
+relation	1112243			Sartène	8	20100	2A272					
+node	5145396710	41.5403255	8.8515984	Hôtel du Golfe				hotel			Tizzano	
+node	5622910821	41.6183948	8.9735091	Mondoloni				bakery				
+node	5708259714	41.6207798	8.9736651	Musée Départemental de Préhistoire Corse				museum				
+node	5820816957	41.5855843	8.9966803	Domaine Saparale				wine_shop				
+node	6532275988	41.4987648	8.9488320	A Casa di Roccapina				museum				
+node	9004584746	41.6219261	8.9721792	Patisserie Porro				bakery				
+node	10742142669	41.5294858	8.9181552	Dolmen de Fontanaccia				museum				
+node	11948622541	41.6228180	8.9711580	Hôtel des Roches				hotel		20100	Impasse des Roches	
+node	12053783469	41.5580196	8.9826762	Heidis Escape				hotel		20100	Barrage de l'Ortolo	
+node	12088787769	41.6194452	8.9726950	Filicità				ice_cream				
+node	12120487306	41.6210180	8.9728573	Bistrot des Voûtes				ice_cream				
+node	12245881875	41.6208851	8.9723631	Marché de sartène				market				
+way	40875967	41.5302775	8.9217260	Alignement de Stantari				museum				
+way	40875968	41.5267736	8.9212873	Alignement de Renaju				museum				
+way	70679657	41.6218255	8.9638915	Hôtel Rossi				hotel				
+way	70680393	41.6198634	8.9679278	San Damianu				hotel				
+way	70681474	41.6223801	8.9712474	Hôtel Des Roches				hotel		20100	Avenue Jean Jaurès	
+way	89837114	41.4957888	8.9343110	Plage de Roccapina				beach				
+way	224876728	41.5555428	8.8169151	Cala Longa				beach				
+way	224876865	41.5483873	8.8331531	Barcaju				beach				
+way	224876868	41.5461564	8.8255393	Cala di Murta Spana				beach				
+way	224877440	41.5166988	8.8903908	Plage d'Argent				beach				
+way	224877443	41.5215759	8.8601839	Crique				beach				
+way	266589686	41.4955695	8.9287278	Tour Génoise de Roccapina				museum				
+way	840938147	41.6203535	8.9702188	Square Joseph Tramoni				park				
+way	982016120	41.5353339	8.8631705	Campéole l'Avena				hotel		20100	Tizzano	
+way	985181053	41.5568101	8.8868379	Alignement de menhirs de Pagliajo				museum				
+way	1025981197	41.5364505	8.8561180	Lilium Maris				hotel				
+way	1025981403	41.6406671	8.9776084	Camping Olva				hotel				
+relation	73196			Serra-di-Ferro	8	20140	2A276					
+node	2337832262	41.7121767	8.8027205	Artisan Boulanger				bakery				
+node	4951499201	41.7069704	8.7940084	Le Golfe				hotel				
+node	5046447551	41.7073850	8.7918049	Casa Murina				hotel			Igliastrolo	
+node	6561739676	41.7108521	8.7971232	L'Escale				hotel				
+node	8911077112	41.7106978	8.7930141	L’Oriente				hotel				
+node	9178442948	41.7106364	8.7954488	Auberge Kallisté				hotel				
+node	9947726821	41.7090611	8.7937119	Le Fournil				bakery				
+way	114992337	41.7112300	8.8057036	Camping U Caseddu				hotel				
+way	524079064	41.7147267	8.8172728	Cyrnos				hotel				
+way	1071062984	41.7249612	8.7954354	U Turracconu				hotel				
+relation	2741595			Serra-di-Scopamène	8	20127	2A278					
+node	9495146548	41.7535230	9.0975697	Gîte d'Étape "Le Scopos"				hotel				
+node	9495146552	41.7537811	9.1004074	Point Chaud de Pain				bakery				
+way	1021536150	41.7581364	9.0959260	Camping Municipal Serra di Scopamène				hotel				
+relation	2540343			Serriera	8	20147	2A279					
+node	6450750607	42.2845957	8.6928932	Stella Marina				hotel				
+node	9943424017	42.2995013	8.7076134	Régine à l'Alivi				hotel				
+node	13761104001	42.2890766	8.6989392	Domaine de l'Oriu				hotel				
+way	77602682	42.2843802	8.7420533	Réserve biologique intégrale de Sabinetto				nature_reserve				
+way	1058497994	42.2960136	8.7013630	Résidence Cabanaccia				hotel				
+relation	2166026			Soccia	8	20125	2A282					
+node	4988089471	42.1899277	8.9114814	Hôtel U Paese				hotel				
+relation	2741603			Sollacaro	8	20140	2A284					
+way	130679624	41.7451887	8.8706799	Musée de Filitosa				museum				
+way	901538912	41.7471506	8.8715465	Site préhistorique de Filitosa				museum				
+relation	1120354			Sotta	8	20146	2A288					
+node	10064528828	41.5444675	9.2007723	Boulangerie - Patisserie				bakery				
+relation	85719			San-Gavino-di-Carbini	8	20170;20137	2A300					
+way	458865777	41.7229530	9.1551313	Camping Municipal d'Ora				hotel		20170		
+way	458866269	41.7235412	9.1534718	théâtre de plein air				theatre				
+way	1102350130	41.6461781	9.2932689	Cupulatta				hotel				
+relation	2690777			Sainte-Lucie-de-Tallano	8	20112	2A308					
+node	5661791342	41.7003677	9.0639903	U Fragnonu				hotel				
+node	7861872935	41.6975690	9.0625675	Au Point Chaud				bakery				
+way	319262833	41.7046906	9.0531736	Église Saint-Jean Baptiste				museum				
+way	319262870	41.6952495	9.0659060	Couvent Saint-François				museum				
+way	319263559	41.7000175	9.0636247	Moulin à Huile Artisanal				museum				
+way	319263639	41.6972121	9.0627804	Maison Giacomoni				museum				
+relation	2078224			Santa-Maria-Siché	8	20190	2A312					
+way	577634831	41.8728410	8.9817733	Château de Vico d'Ornano				museum				
+way	1060264456	41.8775407	8.9811515	Place Ceppo				park				
+relation	2815284			Urbalacone	8	20128	2A331					
+node	2338367318	41.8308210	8.9626302	Epicerie fine Corse				market				
+relation	137640			Vero	8	20172	2A345					
+way	70728806	42.0610579	8.9279392	U Castellu				hotel				
+way	785461514	42.0296149	8.9136028	Camping les Eaux-Vives				hotel				
+relation	1110949			Vico	8	20118;20160	2A348					
+node	882362454	42.1153406	8.6982062	U Libbiu				hotel				
+node	882371438	42.1152529	8.6941884	Cyrnos				hotel				
+node	5131647764	42.1652578	8.7949308	U Paradisu				hotel				
+way	74698631	42.1155397	8.6932994	Hôtel Cyrnos				hotel				
+way	74699651	42.1148318	8.6978313	California motel				hotel				
+way	147074707	42.1308740	8.7027774	Sagone Resort				hotel				
+way	702075603	42.1148979	8.6997682	U Sampieru				cinema				
+way	1101342613	42.1666569	8.7984234	Square François Padrona				park				
+way	1103910568	42.1652290	8.7866397	La Sposata				hotel				
+relation	1110952			Viggianello	8	20110	2A349					
+way	967855700	41.6837731	8.9234189	Camp Milella				hotel				
+way	967855701	41.6808384	8.9228862	Camping Tikiti				hotel				
+relation	135282			Villanova	8	20167	2A351					
+node	11918682253	41.9595420	8.6679138	Théâtre de plein air				theatre				
+relation	2079889			Zicavo	8	20132	2A359					
+node	1282830173	41.9107915	9.1298630	Hôtel du tourisme				hotel				
+node	1329785003	41.9124219	9.1298828	Hôtel le Florida				hotel				
+node	5747021665	41.9120797	9.1297796	Gîtes "Le Paradis"				hotel				
+relation	85496			Zonza	8	20124;20144	2A362					
+node	772473668	41.7001222	9.3480321	U Pani Casanu				bakery				
+node	1427973168	41.6966898	9.3430232	Santa Lucia				hotel		20144	Lieu dit Mulindinu	
+node	2311279350	41.6829209	9.3760710	La Boulangerie				bakery				
+node	2339706639	41.6826437	9.3758774	Le Golfe				hotel				
+node	2339706646	41.6821755	9.3749954	Le Pinarello				hotel				
+node	3666127495	41.7506027	9.1716463	O. de Peretti				bakery				
+node	4304892106	41.7479035	9.1716231	Boulangerie				bakery				
+node	4304896947	41.7515781	9.1718759	Le Tourisme				hotel				
+node	4304897795	41.7504437	9.1715555	L'Aiglon				hotel				
+node	4994622134	41.7640366	9.1736428	U Fuconu				hotel				
+node	7284298728	41.6923573	9.3606207	A Ruscana				cinema				
+node	7688734038	41.6861780	9.3672187	U Peasolu				hotel				
+node	9082453591	41.7504069	9.1718814	La Terrasse				hotel				
+node	10958005374	41.6973931	9.3422480	U Furnili di u Palazzu				bakery			Route de Bastia	
+way	159630745	41.7043800	9.4010566	Plage de Lavu Santu				beach				
+way	181219472	41.7690012	9.1771990	Camping La rivière				hotel				
+way	232220759	41.7155158	9.4032140	Camping Fautea				hotel				
+way	302387952	41.6659610	9.3787216	California				hotel				
+way	302507499	41.6834025	9.3763799	Plage de Pinareddu				beach				
+way	444713116	41.7433982	9.1684188	Le Mouflon d'Or				hotel				
+way	458674207	41.7506090	9.1957652	Camping Municipal Zonza				hotel				
+way	458692424	41.7553168	9.1719746	Bavella Vista				hotel				
+way	777036511	41.6960457	9.3337787	Domaine du Puntonu				hotel				
+way	823532902	41.6513617	9.3496737	Ranch Villata				hotel				
+way	823532938	41.6838739	9.3696103	U Pinarellu				hotel				
+way	1011340966	41.7134411	9.4057245	Tour génoise de Fautea				museum				
+way	1279725186	41.6867773	9.3671322	Les Regalia				hotel				
+way	1454404897	41.7505247	9.1710813	Musée de la Résistance en Alta Rocca				museum				
+relation	21466770	41.6612825	9.3756175	Camping Villata				hotel				

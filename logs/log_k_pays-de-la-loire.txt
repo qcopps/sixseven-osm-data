@@ -1,1 +1,8 @@
-FAILED: pays-de-la-loire
+pass A: 6277 venues, 1237 communes
+kinds: {'hotel': 1354, 'museum': 847, 'theatre': 238, 'bakery': 1681, 'wine_shop': 156, 'nightclub': 73, 'cinema': 132, 'park': 1141, 'market': 223, 'nature_reserve': 49, 'ice_cream': 88, 'beach': 262, 'music_venue': 1, 'stadium': 22, 'airport': 10}
+venues in target départements: 6054 (outside any commune: 220)
+kfr44: 1998 venues in 180 communes, 8470 addresses, 11734 roads
+kfr49: 1275 venues in 140 communes, 4253 addresses, 6527 roads
+kfr53: 449 venues in 120 communes, 1209 addresses, 2194 roads
+kfr72: 835 venues in 190 communes, 3120 addresses, 4877 roads
+kfr85: 1497 venues in 186 communes, 6844 addresses, 7004 roads

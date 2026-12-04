@@ -1,1 +1,7 @@
-FAILED: auvergne
+pass A: 3025 venues, 1301 communes
+kinds: {'museum': 799, 'hotel': 847, 'cinema': 51, 'nightclub': 28, 'bakery': 693, 'theatre': 56, 'market': 61, 'ice_cream': 25, 'wine_shop': 40, 'park': 352, 'nature_reserve': 24, 'music_venue': 3, 'stadium': 11, 'beach': 20, 'airport': 4, 'ski_resort': 11}
+venues in target départements: 3001 (outside any commune: 22)
+kfr03: 797 venues in 238 communes, 2071 addresses, 3123 roads
+kfr15: 497 venues in 142 communes, 1725 addresses, 2188 roads
+kfr43: 529 venues in 161 communes, 1933 addresses, 3267 roads
+kfr63: 1178 venues in 260 communes, 6756 addresses, 7395 roads

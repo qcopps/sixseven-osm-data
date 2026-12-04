@@ -1,0 +1,640 @@
+@type	@id	@lat	@lon	name	admin_level	postal_code	ref:INSEE	amenity	addr:housenumber	addr:postcode	addr:street	addr:place
+relation	2073357			Allanche	8	15160	15001					
+node	12121705408	45.2308773	2.9341236	Le fournil Saint Jean				bakery	18	15160	Place du Cézallier	
+node	13008977577	45.2301167	2.9348376	Espace Cézallier				museum				
+way	154662303	45.2125005	2.9390840	Ancien château de Mercoeur				museum				
+way	154663027	45.2289180	2.9341755	Place du Marché				market				
+way	174148787	45.2183524	2.9399581	Camping municipal Les Gentianes				hotel		15160	Le Pont Valat	
+relation	1223480			Alleuze	8	15100	15002					
+way	234446731	44.9561686	3.0908552	Château d'Alleuze				museum				
+relation	447646			Ally	8	15700	15003					
+node	6048681790	45.1734415	2.3139325	Claude Lamarche				bakery				
+way	154670054	45.1767035	2.3300897	Château de la Vigne				museum				
+relation	2804231			Andelat	8	15100	15004					
+way	208496507	45.0370830	3.0640580	Hôtel The Originals				hotel				
+way	208496850	45.0368250	3.0641330	3 Caves				wine_shop	11		ZAC de Montplain	
+way	251862484	45.0688695	3.0417835	Château du Sailhant				museum				
+relation	1435172			Anglards-de-Saint-Flour	8	15100	15005					
+node	4121299692	44.9791038	3.1670048	Le Panoramic Garabit				hotel	2		Route du Viaduc	
+node	4121319391	44.9738839	3.1720995	Garabit Hôtel				hotel				
+node	6721660046	44.9989955	3.1656724	Hôtel La Méridienne				hotel		15100		
+node	7885644885	44.9899831	3.1776557	dom saveurs				hotel				
+relation	135779			Anglards-de-Salers	8	15380	15006					
+way	146289140	45.2062525	2.4405760	Château de la Trémolière				museum				
+way	395127295	45.2160465	2.4581320	Château de Longevergne				museum				
+relation	3049086			Apchon	8	15400	15009					
+node	2874245103	45.2486240	2.6934340	Boulangerie				bakery				
+node	2874622882	45.2500135	2.6945630	Château fort d'Apchon				museum				
+relation	117214			Arpajon-sur-Cère	8	15130	15012					
+node	2502676904	44.9025634	2.4592803	Les Provinciales				hotel				
+node	5713714094	44.9007869	2.4591531	Boulangerie Le Galet				bakery				
+way	42019231	44.8913694	2.4221354	Aéroport d'Aurillac				airport				
+way	168226133	44.8988346	2.4608128	Camping de la Cère				hotel		15130	Rue Félix Ramond	
+way	246004025	44.8795000	2.4205960	Château de Conros				museum				
+way	1014455850	44.9017015	2.4625287	Parc du puy Gioli				park				
+relation	1792410			Auriac-l'Église	8	15500	15013					
+way	757532632	45.2673897	3.1210627	Camping municipal de la Sianne				hotel				
+relation	115997			Aurillac	8	15000	15014					
+node	565751530	44.9303850	2.4446573	La Chapellénie				hotel	8	15000	Rue de Noailles	
+node	1190855115	44.9347147	2.4458622	Muséum des Volcans				museum				
+node	1752647805	44.9301361	2.4486926	Levrette Cafe				nightclub	16	15000	Rue du Buis	
+node	2435369673	44.9287677	2.4457795	Llinares				bakery				
+node	2502694668	44.9110532	2.4266834	Le Fournil Auvergnat				bakery	100	15000	Avenue Charles de Gaulle	
+node	2915939303	44.9116449	2.4359894	Vabret				bakery				
+node	2915939308	44.9081940	2.4386245	Vabret				bakery				
+node	2917475455	44.9307948	2.4425015	Boulangerie Llinares				bakery				
+node	3220411166	44.9281508	2.4449066	La Mie Câline				bakery				
+node	4044201612	44.9283297	2.4421711	Hôtel de Bordeaux				hotel				
+node	4788251322	44.9290589	2.4498387	Bougnat Bohème				nightclub				
+node	5176111822	44.9115379	2.4521959	Secret de Pains				bakery	29	15000	Avenue Georges Pompidou	
+node	6580283562	44.9253069	2.4420708	Musée d'art et d'archéologie				museum				
+node	7795406261	44.9295311	2.4423957	Zadig				hotel	6		Rue Beauclair	
+node	9047895117	44.9122190	2.4501490	Marie Blachère				bakery		15000		
+node	9048340218	44.9136220	2.4554903	Hôtel Aurena				hotel	41	15000	Avenue Georges Pompidou	
+node	9083899718	44.9197548	2.4388111	Le Fournil D'Aurillac				bakery				
+node	9746927418	44.9278969	2.4429590	Le Square				hotel				
+node	10252854209	44.9154050	2.4346750	Maison Audissergues				bakery	56	15000	Avenue des Prades	
+node	11212701537	44.9108293	2.4438574	Maison Mas				bakery	84	15000	Avenue du Général Leclerc	
+node	11553879380	44.9261501	2.4428043	Maison Proumen				bakery	29	15000	Rue des Carmes	
+node	11642933562	44.9153971	2.4307538	Llinares				bakery				
+node	12117120071	44.9267375	2.4430095	Hôtel des Carmes				hotel	20	15000	Rue des Carmes	
+node	12768188206	44.9287449	2.4458045	La petite gourmande				bakery				
+node	13018627102	44.9143954	2.4319117	La Cave À Vins				wine_shop	10	15000	Boulevard de Lescudilliers	
+node	13031773650	44.9126416	2.4323745	Marie Blachère				bakery				
+node	13103071265	44.9235364	2.4366602	Hugues Bunout				bakery				
+node	13981322746	44.9314873	2.4497389	Maison Rouchet				bakery				
+node	14048276922	44.9206446	2.4271210	Le Petit Fournil				bakery	17	15000	Boulevard du Vialenc	
+node	14073615795	44.9292205	2.4443901	L'Helios				nightclub				
+way	35682005	44.9283789	2.4435753	Square Arsène Vermenouze				park				
+way	44536942	44.9314846	2.4492389	Square des Justes				park				
+way	44624412	44.9310170	2.4451387	Marché Couvert d'Aurillac				market				
+way	44624436	44.9309822	2.4458583	Théâtre Municipal d'Aurillac				theatre				
+way	44707677	44.9345721	2.4561396	Camping de l'Ombrade (Camping municipal)				hotel	16	15000	Rue du Gué Bouliaga	
+way	44743435	44.9345892	2.4458703	Château Saint-Etienne				museum				
+way	44941350	44.9320416	2.4339753	Espace Henri Matisse				park				
+way	45460638	44.9139324	2.4443556	Campanile				hotel	3	15000	Rue Louise Michel	
+way	45460662	44.9112169	2.4442866	Le Relax				hotel				
+way	46140650	44.9239180	2.4328354	La Thomasse				hotel				
+way	48146678	44.9177503	2.4236648	Boulangerie Pâtisserie Boissier				bakery	3			
+way	49825619	44.9093455	2.4220255	The Original access aérport				hotel	141	15000	Avenue de Conthe	
+way	52132394	44.9486048	2.4627383	Château de Fabrègues				museum				
+way	159694772	44.9258309	2.4299563	Parc Hélitas				park				
+way	176761718	44.9252348	2.4433635	Jardin des Carmes				park				
+way	176770506	44.9343384	2.4466035	Jardin du Château Saint-Étienne				park				
+way	288046517	44.9241350	2.4421823	Multiplexe "Le Cristal"				cinema				
+way	288046519	44.9175666	2.4272661	Parc de la Fraternité				park				
+way	288291400	44.9309037	2.4428775	Parc de la Chapelle Notre-Dame				park				
+way	288296430	44.9092505	2.4326201	Terrain de Marmiers				park				
+way	288388402	44.9306337	2.4498789	Les berges de la Jordane				park				
+way	400667733	44.9246598	2.4296746	Stade Jean Alric				stadium				
+way	562908537	44.9115000	2.4386355	Square Bernard Frank				park				
+way	1060953316	44.9279435	2.4427543	Le Renaissance				hotel				
+way	1389595880	44.9205403	2.4307527	Square du 19 mars 1962				park				
+way	1488577651	44.9318607	2.4414226	Square des Frères Andrieu				park				
+relation	3044795			Auzers	8	15240	15015					
+way	296133107	45.2648710	2.4614788	Château d'Auzers				museum				
+relation	3030401			Bassignac	8	15240	15019					
+node	9611831446	45.3153719	2.4069302	Château de Bassignac				museum				
+relation	1770451			Beaulieu	8	15270	15020					
+way	666647391	45.4566121	2.5130869	Auberge Le Beaulieu				hotel		15270	Le Bourg	
+way	839819982	45.4520493	2.5107830	L'Air du Temps				hotel				
+relation	1923444			Boisset	8	15600	15021					
+way	361941121	44.7822916	2.2536933	Boulangerie Patisserie				bakery		15600	Rue du Pavé	
+way	361941129	44.7791257	2.2538957	Camping municipal de Boisset				hotel				
+way	514283748	44.7543536	2.2513200	Château d'Entraygues				museum				
+relation	3029243			Bonnac	8	15500	15022					
+way	297958624	45.2082100	3.1572080	Château de Bonnac				museum				
+relation	2857804			Albepierre-Bredons	8	15300	15025					
+way	438655590	45.0733379	2.8349005	Camping Les trois pierres				hotel				
+way	465127911	45.0792062	2.8303877	Camping municipal				hotel				
+relation	2858497			Brezons	8	15230	15026					
+way	297357021	45.0005112	2.8078458	Donjon de la Boyle				museum				
+relation	9134660			Puycapel	8	15340	15027					
+node	1711039859	44.7101442	2.3589046	Municipal				hotel				
+node	3489455564	44.7026715	2.3580434	Château de Lamothe				museum				
+node	7937986857	44.6908560	2.3303551	Musée de la Châtaigne				museum		15340	Le Bourg	
+way	340933140	44.6900071	2.3311651	Maison de la Châtaigne				museum				
+relation	2128464			Carlat	8	15130	15028					
+node	2459535411	44.8739810	2.5878886	Manoir de Courbesserre				museum				
+relation	1901541			Cassaniouze	8	15340	15029					
+node	13947812401	44.6900413	2.3830588	l'auberge des voyageurs				hotel	12	15340	Rue du Lavoir	
+way	258610016	44.6427533	2.3670445	Camping Coursavy				hotel				
+relation	1927279			Celles	8	15170	15031					
+way	458463715	45.1204147	2.9596181	Commanderie des Templiers				museum				
+relation	1435648			Chalinargues	8	15170	15035					
+node	1674343061	45.1550217	2.9315199	La Mie Chamalou				bakery	2	15170	Rue de la Désirée	
+relation	1898991			Chalvignac	8	15200	15036					
+node	2511695228	45.2679141	2.2771268	Château de Miremont				museum				
+way	1360126542	45.2359327	2.2196449	Reconstitution d'une cabane de chantier du Barrage				museum				
+relation	1963138			Champagnac	8	15350	15037					
+node	4132511589	45.3568629	2.3993445	La mine à mie				bakery				
+relation	3059813			Champs-sur-Tarentaine-Marchal	8	15270	15038					
+node	2510124480	45.3955515	2.5615355	PIMY				bakery				
+node	7770080383	45.3935113	2.6048678	Camping de l'Étang				hotel				
+node	8250978065	45.3969325	2.5659477	Musée des Orages et de la Foudre				museum	27	15270	Route de Sarran	
+way	636351920	45.3662896	2.5825286	L'Ecureuil				hotel				
+relation	2848777			La Chapelle-d'Alagnon	8	15300	15041					
+node	2431348830	45.1048982	2.9058953	Château du Jarrousset				museum				
+relation	1849163			La Chapelle-Laurent	8	15500	15042					
+node	6075637386	45.1773743	3.2428610	Boulangerie Pâtisserie				bakery				
+relation	2658224			Chaudes-Aigues	8	15110	15045					
+node	2156194905	44.8442314	3.0019701	Hôtel-Restaurant Serge Vieira				hotel				
+node	7649509131	44.8556261	3.0056044	Cinéma La Source				cinema				
+node	13903584001	44.8534989	3.0025055	Musée Géothermia				museum				
+way	197942068	44.8512534	3.0034233	Hôtel du Ban				hotel				
+way	197942074	44.8542371	3.0040865	Arev Hôtel				hotel				
+way	197942082	44.8530058	3.0033726	La Chapelle des Pénitents				museum				
+way	197942114	44.8442760	3.0022546	Tour du Couffour				museum				
+relation	2658240	44.8702180	2.9853155	Château de Montvallat				museum				
+way	236678660	44.8559242	3.0087579	Parc Paysager				park				
+way	438189113	44.8448193	2.9996754	Camping Le Couffour				hotel				
+relation	1435647			Chavagnac	8	15300	15047					
+node	12847254743	45.1657138	2.8940267	La Roche aux Fruits				ice_cream	38	15300		La Boissonnière
+way	155164176	45.1534930	2.8846345	Château de Chavagnac				museum				
+relation	1998545			Cheylade	8	15400	15049					
+node	2431661393	45.1938825	2.7063516	Château d'Escorolles				museum				
+node	8734429027	45.2098815	2.7184781	Camping municipal La Biaugue				hotel				
+node	12437615064	45.2096673	2.7165311	Le grand hôtel de la vallée				hotel	12	15400	Route du Puy Mary	
+node	14195495603	45.2065003	2.7165056	Naturessime				hotel	3		Route du Limon	
+relation	1998546			Le Claux	8	15400	15050					
+node	395335	45.1140957	2.6717462	Pas de Peyrol				museum				
+node	2698058771	45.1506493	2.7106099	Gîte d'étape Du Puy Mary				hotel				
+node	6652975339	45.1606410	2.7070764	Viva la vie				bakery				
+way	148492771	45.1586758	2.7076418	Camping communal				hotel				
+relation	1847529			Clavières	8	15320	15051					
+node	3526266116	44.9934720	3.3069198	Le Relais De Clavières				hotel				
+way	1462073448	44.9749207	3.2669835	Camping à la ferme				hotel				
+relation	1927275			Coltines	8	15170	15053					
+node	6501696950	45.0928396	2.9893842	L'ostal de la Marissou				museum				
+relation	1022036			Condat	8	15190	15054					
+node	2800752904	45.3403806	2.7405273	Le Bénitier				park				
+node	2800752910	45.3403816	2.7576707	Exposition Albert Monier				museum		15190	Grand Rue	
+node	2800818600	45.3392179	2.7609683	Boulangerie Pâtisserie Maurin				bakery		15190	Grand Rue	
+node	2800819408	45.3429074	2.7592644	Le Poulainville				park				
+way	839907779	45.3347741	2.7562122	Camping de la Borie Basse				hotel				
+relation	1223476			Deux-Verges	8	15110	15060					
+relation	1178037	44.7810254	3.0127078	Réserve biologique dirigée du Puy de la Tuile				nature_reserve				
+relation	1450246			Dienne	8	15300	15061					
+node	11007944093	45.1585195	2.7887570	Épicerie de Dienne				hotel	6	15300	Route du Puy Mary	
+way	235068792	45.1531276	2.7961751	Château de la Cheyrelle				museum				
+relation	1787108			Drugeac	8	15140	15063					
+way	660953080	45.1717989	2.3889014	Château de Ferluc				museum				
+relation	450808			Escorailles	8	15700	15064					
+way	155832504	45.1741470	2.3290510	Château d'Escorailles				museum				
+relation	447645			Le Falgoux	8	15380	15066					
+node	2201803021	45.1546943	2.6233044	Hôtel des Voyageurs				hotel				
+way	148492767	45.1530584	2.6203183	Camping communal				hotel				
+way	390210725	45.1531507	2.6198832	Gîte d'étape				hotel		15380		
+relation	447648			Le Fau	8	15140	15067					
+node	5894620725	45.1021884	2.5847233	Gîte d'étape du Fau				hotel				
+node	9932553155	45.1025466	2.5944642	Pain du Bois Noir				bakery				
+way	841659152	45.1008811	2.5957800	Domaine du Lissart de Miège				hotel				
+relation	3028821			Ferrières-Saint-Mary	8	15170	15069					
+way	478907288	45.1829375	3.0570699	Hôtel des Voyageurs				hotel				
+relation	1223509			Fontanges	8	15140	15070					
+node	1392825214	45.1131260	2.5040341	Gîte Communal				hotel				
+way	125387574	45.1132228	2.4999698	Camping municipal				hotel				
+way	242157316	45.1144935	2.5035574	Château de Lamargé				museum				
+way	242157321	45.1267235	2.4823520	Château de Palmont				museum				
+relation	1223471			Fridefont	8	15110	15073					
+way	231510687	44.9108531	3.1161994	Plage de Mallet				beach				
+way	754779153	44.9037701	3.0844451	Camp Municipal Les Prés Verts				hotel				
+relation	2517623			Glénat	8	15150	15076					
+way	1313342183	44.9019453	2.1792308	Château de La Grillère				museum				
+relation	3028822			Joursac	8	15170	15080					
+node	2431348843	45.1409805	3.0018489	Château de Mardogne				museum				
+relation	121802			Jussac	8	15250	15083					
+node	6047299381	44.9887260	2.4208692	Maison Canches				bakery				
+way	241180638	44.9877465	2.4207055	Le Prado				hotel				
+way	610811567	44.9975172	2.4238389	Parc de la Cité du Buron				park				
+way	1161063650	44.9915965	2.4189850	Camping du Moulin				hotel				
+relation	1524564			Labrousse	8	15130	15085					
+way	318390634	44.8487895	2.5698050	Musée de l'agriculture et de la vie rurale				museum				
+relation	2989096			Lacapelle-del-Fraisse	8	15120	15087					
+node	2085157150	44.7594469	2.4611679	gîtes				hotel				
+node	2085157238	44.7599649	2.4617902	musée du Veinazes				museum	12	15120	Rue des Fourmillères	
+relation	129335			Lacapelle-Viescamp	8	15150	15088					
+node	1817276342	44.9131880	2.2464100	Camping du Puech des Ouilhes				hotel				
+node	4308890324	44.9229622	2.2631569	Hôtel du Lac				hotel				
+way	170553684	44.9136653	2.2488493	Plage du Puech des Ouilhes				beach				
+way	572189887	44.9197485	2.2802178	Château de Viescamp				museum				
+way	1557592022	44.9214813	2.2628405	Camping municipal				hotel				
+relation	1770467			Lanobre	8	15270	15092					
+node	4391568374	45.4370436	2.5340986	Hôtel restaurant Delmas				hotel				
+node	4391568376	45.4370387	2.5332811	Boulangerie-Patisserie - Au Petit Gourmand				bakery				
+way	168539360	45.4439883	2.5064389	Plage de Val				beach				
+way	173524628	45.4285830	2.5008747	Plage de la Siauve				beach				
+way	338836092	45.4426844	2.5053227	Château de Val				museum				
+way	840276192	45.4312911	2.5027873	Camping Huttopia Lac de la Siauve				hotel		15270	Rue du Camping	
+way	1106282091	45.4410260	2.5321518	Boulangerie du Château				bakery				
+relation	1792393			Laroquebrou	8	15150	15094					
+node	3169448129	44.9677071	2.1908319	Boulangerie Maison Chambon				bakery				
+way	244693173	44.9625579	2.1969608	Camping municipal				hotel				
+way	1301818186	44.9693125	2.1888412	Chateau Montal de Laroque				museum				
+way	1330164617	44.9671296	2.1896335	Hotel de la Terrasse				hotel				
+way	1344570351	44.9716235	2.1928501	Château de Messac				museum				
+relation	133164			Lascelle	8	15590	15096					
+node	4565149060	45.0212368	2.5731966	Centre de Vacances (UCPA)				hotel		15590		
+way	168075539	45.0158538	2.5608964	Lac des Graves				hotel		15590	lieu-dit jaulhac	
+relation	2032836			Laurie	8	15500	15098					
+node	13773696403	45.2764503	3.1084533	Gîte de Laurie				hotel		15500		
+node	14065618601	45.2760711	3.1095275	Attention, réservation et règlement à l'Auberge de Laurie, pas sur place				hotel				
+relation	2848698			Laveissière	8	15300	15101					
+node	9715979917	45.1155161	2.8053965	Gîte Hôtel Bellevue				hotel	1	15300	Rue du 19 Mars 1962	
+node	11268220135	45.0831450	2.7509433	Le rocher du Cerf				hotel	4			
+way	234561942	45.1150851	2.8055685	Le Cheval Blanc				hotel				
+way	370089812	45.1037156	2.7679421	Buron de Belles-Aigues				museum				
+way	668347416	45.1155316	2.8116578	Camping "Le Vallagnon"				hotel	6	15300	Rue du Lac Glory	
+relation	1451015			Lavigerie	8	15300	15102					
+node	3739562430	45.1378961	2.7436348	Alta Terra Cantal				hotel			Le Pradel	
+node	6653016040	45.1253990	2.7392674	La Boudio				hotel				
+relation	2972368			Leucamp	8	15120	15103					
+way	456436050	44.7779601	2.5337190	Les Mineurs de la Chataigneraie				museum				
+relation	5759907			Val d'Arcomie	8	15320	15108					
+node	2343724491	44.9410457	3.1948145	Château de Pompignac				museum				
+node	2343736256	44.9485218	3.2325333	Château de Longevialle				museum				
+node	2347199274	44.9420598	3.1497282	Château du Chassan				museum				
+node	4116157691	44.9395605	3.1477444	Boulangerie epicerie				bakery				
+node	4118737589	44.8895494	3.2075136	Club 15 48				nightclub				
+node	4121299691	44.9724027	3.1764184	Le Beau Site				hotel				
+node	7074795378	44.9406446	3.1465597	Le Relais des Sites				hotel				
+way	37909341	44.9745646	3.1774879	Viaduc de Garabit				museum				
+way	238980442	44.9388907	3.1465862	Camping municipal de Faverolles				hotel				
+way	410999800	44.8902121	3.2102064	Camping municipal de Saint-Just				hotel				
+relation	1050552			Lugarde	8	15190	15110					
+way	408241448	45.2881274	2.7613283	Gite d'Étape Communal de Lugarde				hotel				
+relation	133173			Mandailles-Saint-Julien	8	15590	15113					
+node	1005619049	45.0705070	2.6570128	Aux Genets d'or - Chez Guiguite				hotel				
+node	4176755490	45.0705472	2.6570712	Boulangerie				bakery				
+node	7825408097	45.0587565	2.6234003	Ferme du Perruchet				hotel				
+way	613979904	45.0762206	2.6657646	Camping du Puy Mary				hotel		15190	Route du Puy Mary	
+relation	2793889			Marcenat	8	15190	15114					
+node	4181146392	45.3062080	2.8275336	Joël Gladines				bakery	2		Place de la Mairie	
+node	4181176193	45.3068629	2.8270559	Hôtel de la poste				hotel				
+relation	2929523			Marcolès	8	15220	15117					
+node	3669273931	44.7813948	2.3523931	MA Boulangerie pâtisserie				bakery	21	15220	Rue Longue	
+way	362662806	44.7806841	2.3535932	Camping municipal				hotel				
+relation	129339			Marmanhac	8	15250	15118					
+node	7026999293	45.0030766	2.4811869	Boulangerie Pâtisserie - Maison Canches				bakery	3			
+way	254855441	44.9995590	2.4686950	Château d'Estang				museum				
+way	254855442	45.0050720	2.4877700	Château de la Voulte				museum				
+way	409255046	45.0017859	2.4833509	Château de Sedaiges				museum				
+relation	1851586			Massiac	8	15500	15119					
+node	1693118420	45.2500599	3.2004116	Musée Élise Rieuf				museum				
+node	2501847969	45.2518558	3.1974942	Le Macaron Massiacois				bakery				
+node	3950171323	45.2536726	3.1980435	Les portes du Cantal				hotel	26	15500	Avenue du Général de Gaulle	
+node	3950171332	45.2517274	3.1983966	Boulangerie Des Petits Gourmands				bakery				
+node	11840700378	45.2517012	3.1977053	Au macaron de Massiac				bakery	14		Rue du Docteur Mallet	
+node	13416691581	45.2509211	3.1993721	Ciné Massiac				cinema				
+way	162786617	45.2641095	3.1960215	Hôtel La Colombière				hotel				
+way	475598286	45.2519646	3.1942038	Place de Pupilles de la Nation				park				
+relation	135763			Mauriac	8	15200	15120					
+node	2304998467	45.2186812	2.3315522	Boulangerie David				bakery				
+node	2422583870	45.2236080	2.3234950	Centre Renouveau Le Miraflor				hotel				
+node	2425910994	45.2218623	2.3403599	La Panetière				bakery				
+node	2428199180	45.2174930	2.3325990	Musée municipal				museum				
+node	13326070388	45.2177319	2.3326984	Les Feuillantines				bakery				
+node	13326265278	45.2197974	2.3364555	Glaces Richard				ice_cream				
+node	13332556181	45.2211639	2.3376712	La Cave de Mauriac				wine_shop				
+way	118995293	45.2192995	2.3358995	Hôtel l'Écu de France				hotel	6	15200	Avenue Charles Périé	
+way	118995329	45.2178920	2.3358130	Le Pré Bourges				cinema				
+way	118995363	45.2186400	2.3316505	Boulangerie David				bakery				
+way	118998341	45.2102310	2.3331505	Marché au Cadran				market				
+way	170936751	45.2182924	2.3163186	Camping Val Saint-Jean				hotel				
+way	958103889	45.2167677	2.3305801	Parc d'Ingersheim				park				
+way	1183509622	45.2178084	2.3369168	Square Cassin				park				
+way	1567366548	45.2176380	2.3319955	Monastère Saint-Pierre de Mauriac				museum	5	15200	Place Georges Pompidou	
+relation	2178638			Maurs	8	15600	15122					
+node	4417333030	44.7145977	2.1879105	Village de Vacance la Chateigneraie				hotel				
+node	12121892273	44.7121979	2.1977188	Le Cosy				hotel				
+way	268772119	44.7115845	2.1955805	Éco-Musée "Lou Truel"				museum	15	15600	Rue du Pauverel	
+way	268773667	44.7115395	2.1955230	Éco-Musée "Lou Truel"				museum	15	15600	Rue du Pauverel	
+way	949638133	44.7070493	2.2064426	Domaine du Fau				nature_reserve		15600	Avenue du Stade	
+way	1312089587	44.7109999	2.1987023	Maison Cruzel				bakery				
+way	1312089603	44.7109713	2.1975798	Boulangerie Pâtisserie Vacquier				bakery				
+relation	3044796			Méallet	8	15200	15123					
+node	2509874914	45.2351661	2.4177686	Château de Montbrun				museum				
+relation	3058769			Menet	8	15400	15124					
+node	1896767624	45.2965389	2.5846381	Boulangerie Laure et Lilian Dumas				bakery				
+relation	1959417			Molèdes	8	15500	15126					
+node	2430633839	45.2605891	3.0497928	Tour de Colombine				museum				
+relation	2237377			Molompize	8	15500	15127					
+node	2430633838	45.2396145	3.1415893	Château-fort d'Aurouze				museum				
+way	299655896	45.2328778	3.1340985	Camping municipal de Molompize				hotel				
+relation	3059350			La Monselie	8	15240	15128					
+node	1815064439	45.3167972	2.5563382	Murat la Rabbe				museum				
+relation	1022035			Montboudif	8	15190	15129					
+way	297545717	45.3714031	2.7323300	Musée Georges Pompidou				museum				
+relation	2754730			Montgreleix	8	15190	15132					
+node	11007944094	45.3442840	2.8701362	Auberge du Cézallier				hotel	1	15190	Place de l'Église	
+relation	2984312			Montsalvy	8	15120	15134					
+node	5606708306	44.7067502	2.4994956	Boulangerie Coubetergues				bakery		15120	Rue du Tour de Ville	
+node	13752986000	44.7059931	2.4999692	Cave Saint Gausbert				wine_shop	2	15120	Avenue Lucie Colomb	
+node	13918548737	44.7083400	2.5003017	Micro-Folie				museum	25	15120	Rue du Tour de Ville	
+way	440354313	44.7170465	2.5066647	Parcours de santé				park				
+way	790970483	44.6990822	2.5077543	Camping municipal de Montsalvy				hotel				
+way	951834588	44.7032307	2.5026667	Jardin public				park				
+way	956080470	44.7062083	2.5006645	Parc du Château				park				
+relation	6837616			Murat	8	15300	15138					
+node	1841827182	45.1071236	2.8624009	Du pain et des jeux				bakery				
+node	1841827183	45.1096977	2.8694547	Hostellerie du Cantal				hotel				
+node	2366097844	45.1104570	2.8667497	L'Arverne				cinema	18	15300	Avenue Hector Peschaud	
+node	2627812640	45.1109559	2.8694830	Aux Cornets de Murat				bakery	2	15300	Avenue des 12 et 24 Juin 1944	
+node	2627812646	45.1109450	2.8706582	Aux Délices Montagnards				bakery				
+node	3784229725	45.1095707	2.8686479	Aux Globe Trotters				hotel	22	15300	Avenue du Docteur Louis Mallet	
+node	5499467156	45.1157025	2.8529826	Château de Massebeau				museum				
+node	5894620726	45.1121431	2.8672601	Relais des Castors				hotel				
+node	11280738343	45.1121032	2.8680664	L'épi des volcans				bakery	10		Place du Planol	
+node	11280813165	45.1063724	2.8612648	L'épi des Volcans				bakery				
+node	13008955577	45.1104371	2.8692386	Mémorial des déportés de Murat				museum				
+way	260325262	45.1111230	2.8694850	Maison de la Faune				museum				
+way	260325279	45.1061380	2.8521420	Château d'Anterroches				museum				
+way	260326029	45.1116755	2.8680890	Halle				market				
+relation	2484219			Narnhac	8	15230	15139					
+node	11999050079	44.9349783	2.7437841	Auberge de Pont-la-Vieille				hotel	4	15230		Pont la Vieille
+relation	2876535			Neussargues-Moissac	8	15170	15141					
+node	4017899770	45.1255103	2.9747468	Boulangerie du Pont				bakery				
+node	4017899771	45.1256390	2.9749604	Hôtel des voyageurs				hotel				
+way	235034137	45.1302914	2.9780931	Château Marguerite				museum				
+way	235034472	45.1253064	2.9758531	Latourte				bakery				
+way	757541597	45.1287403	2.9666331	Camping de la Prade				hotel				
+way	1001898295	45.1318886	2.9813450	Place du 8 Mai 1945				park				
+relation	6796191			Neuvéglise-sur-Truyère	8	15100;15260	15142					
+way	224924368	44.9240128	2.9786231	Camping municipal de Fontbielle				hotel	4	15260	Impasse Fontbielle	
+way	242856382	44.9490210	2.9342440	Château de Rochebrune				museum				
+way	339352287	44.8849731	2.9626892	Camping de la Taillade				hotel		15260	Domaine de la Taillade	
+way	416256537	44.8961053	3.0014521	Le Belvédère				hotel				
+way	1356236713	44.8815499	2.9655824	Plage du Camping de la Taillade				beach				
+relation	1223512			Omps	8	15290	15144					
+way	676120057	44.8773200	2.2763910	Château de La Plaze				museum				
+relation	1917006			Pailherols	8	15800	15146					
+node	11936989036	44.9508168	2.6845871	Gîte le Flocons verts				hotel		15800	Le bourg	
+relation	1927276			Paulhac	8	15430	15148					
+way	242635354	45.0271935	2.9150695	Château du Jarry				museum				
+way	242635361	45.0283030	2.8388255	Château de Bélinay				museum				
+way	242635364	45.0056700	2.9053575	Château de Paulhac				museum				
+way	242635565	45.0014505	2.8784850	Château du Chambon				museum				
+relation	2868086			Paulhenc	8	15230	15149					
+node	2427388481	44.8791316	2.7977387	Château d'Estresses				museum				
+relation	1923445			Peyrusse	8	15170	15151					
+way	757538184	45.2219527	3.0514016	Camping à la ferme des Carlines				hotel				
+relation	2804450			Pierrefort	8	15230	15152					
+node	1834003117	44.9230318	2.8385176	La Grange Salat				hotel				
+node	1834146518	44.9213407	2.8378426	Mickaël Leroy				bakery				
+way	208524572	44.9213960	2.8368715	Hôtel-Restaurant du Midi				hotel				
+relation	1789654			Pleaux	8	15700	15153					
+node	848824573	45.0789959	2.2304181	Camping de Longairoux				hotel				
+node	848825272	45.0800275	2.2274723	Les Alizés				hotel				
+node	849307884	45.1128229	2.3237609	Château de Branzac				museum				
+way	81818255	45.0790669	2.2295746	Plage de Longairoux				beach				
+way	245023917	45.1371919	2.2233966	Camping d'Entassit				hotel		15700	Allée de Triniac	
+way	294912905	45.1354831	2.2279712	Place d'Empeyssine				market				
+way	338896729	45.1344600	2.2254118	Square de la Paix				park				
+relation	2218359			Polminhac	8	15800	15154					
+node	2635394418	44.9744340	2.5886686	Château de la Cavade				museum				
+node	5918175498	44.9520245	2.5761719	Molinier				bakery				
+way	258138870	44.9406877	2.5938532	Château de Vixouze				museum				
+way	265340685	44.9510595	2.5815125	Au Bon Accueil				hotel	9		Allée des Monts d'Auvergne	
+way	756328009	44.9483561	2.5870121	Camping du Val de Cère				hotel				
+way	1302341326	44.9535135	2.5752868	Château de Pesteils				museum				
+relation	2220036			Raulhac	8	15800	15159					
+node	4979884983	44.8995686	2.6557973	Auberge de Raulhac				hotel				
+node	5499467138	44.9229045	2.6600754	Château de Cropières				museum				
+way	1313013945	44.8742700	2.6332589	Château de Messilhac				museum				
+relation	118454			Reilhac	8	15250	15160					
+way	242293290	44.9564250	2.3986470	Château de Broussette				museum				
+relation	3058938			Riom-ès-Montagnes	8	15400	15162					
+node	2814989279	45.2830015	2.6587797	Les Moulins d'Antoine				bakery				
+node	4176151490	45.2821213	2.6592906	Banette				bakery				
+node	4176152090	45.2816207	2.6593573	Au fin gourmet				bakery				
+node	4176364993	45.2814973	2.6594499	Le Saint-Georges				hotel				
+node	4176364994	45.2835097	2.6600626	Juillard				bakery				
+way	276943541	45.2836957	2.6594093	Place du Monument				park				
+way	294204365	45.2845563	2.6551040	Hôtel Lutea				hotel				
+way	299894972	45.2838528	2.6550029	Place du Foirail				market				
+way	516566934	45.2816830	2.6661164	Camping et gîtes Le Sedour				hotel				
+way	618461385	45.2847328	2.6575403	Le Quai des Arts				cinema				
+relation	2927174			Roannes-Saint-Mary	8	15220	15163					
+node	9002212886	44.8566623	2.3895834	Boulanger-pâtissierChabrier & Deau				bakery		15220	Place de la Mairie	
+relation	1927277			Roffiac	8	15100	15164					
+node	12366127581	45.0397183	3.0573427	V And B				wine_shop	2	15100	ZAC de Montplain	
+relation	1799681			Rouffiac	8	15150	15165					
+node	2511695229	45.0383618	2.1154012	Château de la Pachevie				museum				
+relation	2178737			Ruynes-en-Margeride	8	15320	15168					
+node	2426926299	44.9992109	3.2254297	Château de Ruynes				museum				
+node	2840493096	45.0091051	3.2268801	Diégo n'Co "Le manège"				theatre				
+node	4127550898	45.0029664	3.2232170	Aux Saveurs de la Margeride				bakery				
+node	13022825267	45.0036105	3.2234119	Un monde en peluche				museum				
+way	225301350	44.9971573	3.2196898	Petit Bois				hotel	3	15320	Rue Gustave Effeil Leon Boyer	
+way	234304539	44.9820695	3.1956455	Château de Ligonès				museum				
+relation	3027843			Saignes	8	15240	15169					
+node	4135689990	45.3348585	2.4785047	Relais Arverne				hotel				
+node	4135723290	45.3347326	2.4797418	Maison Tible				bakery				
+way	282813187	45.3351326	2.4748612	Square Saint-Martin Le Beau				park				
+relation	2787455			Saint-Bonnet-de-Condat	8	15190	15173					
+way	479319501	45.2805216	2.7866222	Camping La Santoire				hotel				
+relation	1223475			Saint-Bonnet-de-Salers	8	15140	15174					
+node	14401763062	45.1564788	2.5270472	parc				park				
+way	130069872	45.1578213	2.4943936	Maison de la Salers				museum				
+way	396719179	45.1458810	2.4570980	Tour de Leybros				museum				
+relation	447649			Saint-Cernin	8	15310	15175					
+node	6039019786	45.0579131	2.4220628	Maanane				bakery				
+way	146905031	45.0452200	2.3945965	Château de Ragheaud				museum				
+way	146906493	45.0507710	2.4668760	Château de Faussanges				museum				
+way	146907051	45.0631000	2.4330465	Château du Cambon				museum				
+relation	1223474			Saint-Chamant	8	15140	15176					
+node	6039902885	45.0904002	2.4389616	Auberge des Volcans				hotel				
+way	267560333	45.0883710	2.4457790	Château de Saint-Chamant				museum				
+relation	133169			Saint-Cirgues-de-Jordanne	8	15590	15178					
+node	7803952285	45.0300457	2.5836114	Camping de la Jordanne				hotel				
+relation	5759906			Saint-Constant-Fournoulès	8	15600	15181					
+node	1752572461	44.6819985	2.2606913	Moulin de chaules				hotel	1	15600		Chaules
+node	5499467135	44.6801762	2.2614214	Ruines du château fort de Merle ou de Chaule				museum				
+relation	2517248			Saint-Étienne-Cantalès	8	15150	15182					
+way	244702097	44.9457821	2.2234681	Le Pradel				hotel				
+relation	2965924			Saint-Étienne-de-Maurs	8	15600	15184					
+way	292088226	44.7166553	2.2060932	Logis Hotel Cruzel Le Bruel				hotel			Route d'Aurillac	
+relation	135753			Saint-Flour	8	15100	15187					
+node	982070993	45.0330738	3.0948739	Musée de la Haute-Auvergne				museum				
+node	2585298974	45.0327206	3.0891359	Grand Hôtel de l'Europe				hotel				
+node	2939273645	45.0345901	3.1044751	Hôtel des Messageries				hotel				
+node	4293495136	45.0333917	3.0929203	Le Croissant d'Or				bakery				
+node	4623191644	45.0334250	3.1020097	Maison Raynal				bakery	18	15100	Place de la Liberté	
+node	4886750164	45.0340542	3.0917723	Hôtel des Voyageurs				hotel				
+node	4886750180	45.0328155	3.0895608	Maison Raynal				bakery	65	15100	Rue des Lacs	
+node	4886750182	45.0329581	3.0899484	Le France				hotel				
+node	4886750183	45.0329994	3.0904090	Hôtel du Nord				hotel	18		Rue des Lacs	
+node	5918524000	45.0377932	3.0744960	La Boulangerie				bakery				
+node	7624224621	45.0331662	3.0913190	Delta				cinema	5	15100	Place du Palais de Justice	
+node	8614643435	45.0337107	3.0999174	Hôtel Restaurant Bar Tabac du Pont-Vieux				hotel	49	15100	Place de la Liberté	
+node	12000307171	45.0385074	3.0656497	Le manoir Des Saveurs				bakery	54	15100	Avenue du Lioran	
+node	12366073769	45.0330847	3.0918127	Caves du palais				wine_shop				
+node	12366073772	45.0328739	3.0922722	Relief				bakery				
+node	12366127597	45.0384374	3.0684930	Marie Blachère				bakery				
+node	13307840601	45.0334644	3.1029146	Hotel L'etape				hotel	18	15100	Avenue de la République	
+node	13516205363	45.0487376	3.1067421	Le Mix Club				nightclub	6	15100	Rue de la Florizane	
+way	84381115	45.0295960	3.0934280	Auberge de la Providence				hotel				
+way	84381575	45.0368446	3.1013477	Brit Hotel				hotel				
+way	84392354	45.0334028	3.0910655	Le Rex				theatre				
+way	243472225	45.0340551	3.0952046	Musée Alfred Douët				museum				
+way	294740420	45.0339826	3.1040192	Square Maurice Montel				park				
+way	757115237	45.0417292	3.0871915	Stade municipal René Jarlier				stadium	24	15100	Avenue Léon Bélard	
+way	1454950401	45.0359856	3.0840848	City Stade				stadium				
+relation	1804157			Saint-Georges	8	15100	15188					
+node	2359926737	45.0274849	3.1479375	Château de Varillettes				museum				
+way	234198137	45.0083165	3.1352285	Hôtel le Bout du Monde				hotel	3		Moulin de Saint-Michel	
+way	757570791	45.0303218	3.1399800	Hôtel Cantal Cottages				hotel				
+relation	2515940			Saint-Gérons	8	15150	15189					
+way	170560575	44.9333147	2.2289736	Plage d'Espinet				beach				
+way	170583616	44.9354545	2.2286687	Domaine du Lac				hotel				
+way	170583637	44.9363843	2.2309826	Camping des Rives du Lac				hotel				
+way	170585374	44.9379445	2.2150019	Le Garoustel				hotel				
+way	242817150	44.9338616	2.2190956	Plage de Rénac				beach				
+way	242817152	44.9337540	2.2225761	Plage de Rénac				beach				
+way	285069978	44.9267248	2.2176183	Camping Le Moulès				hotel				
+way	1426361300	44.9349967	2.2180810	Plage de Rénac				beach				
+relation	2188695			Saint-Jacques-des-Blats	8	15800	15192					
+node	2399767523	45.0814217	2.7364279	VVF Villages « Hauts du Roy »				hotel				
+node	2420548315	45.0512176	2.7105864	Boulangerie Patisserie Chazelon Trauchessec				bakery				
+node	6292144038	45.0490088	2.7133314	L'Escoundillou				hotel				
+node	6292144634	45.0695462	2.7189268	Les Chazes				hotel				
+way	229942547	45.0518943	2.7129125	Camping des Blats				hotel				
+way	265326925	45.0506951	2.7110272	Hôtel restaurant Le Griou				hotel				
+way	265327551	45.0516760	2.7113050	Hôtel Le Brunet				hotel				
+way	758151764	45.0692109	2.7569262	Le Lioran				ski_resort				
+relation	2073465			Saint-Julien-de-Toursac	8	15600	15194					
+way	1307271333	44.7857520	2.1878723	Château de Naucase				museum				
+relation	127316			Saint-Mamet-la-Salvetat	8	15220	15196					
+node	3672554629	44.8570447	2.3043831	Le Coin Gourmand				bakery				
+node	5139896223	44.8573056	2.3056556	Le Croissant Doré				bakery				
+way	243976682	44.8587122	2.3076719	Espace du 19 Mars 1962				park				
+way	1431663472	44.8531779	2.3095992	Camping municipal St-Mamet-la-Salvetat				hotel		15220	Rue du Camping	
+relation	1524575			Saint-Martin-Cantalès	8	15140	15200					
+node	10015430497	45.0720893	2.2591034	Camping Pont du Rouffet				hotel	10	15140	Route du Pont du Rouffet	
+relation	2868087			Saint-Martin-sous-Vigouroux	8	15230	15201					
+node	2427388483	44.9446076	2.8078309	Château de Lescure				museum				
+node	2427388485	44.9524160	2.8002160	Château de Vigouroux				museum				
+way	655466220	44.9260306	2.8103627	Château de La Volpihère				museum				
+relation	1223472			Saint-Martin-Valmeroux	8	15140	15202					
+node	5501914640	45.1129957	2.4061038	Château de Saint-Pol				museum				
+node	9014657380	45.1181831	2.4271408	Gladines				bakery	16	15140	Rue de l'Église	
+way	242274764	45.1322855	2.4706720	Domaine de la Chaux de Revel				hotel				
+way	242275624	45.1176025	2.4279225	Halle				market				
+way	718454386	45.1155733	2.4209050	Camping Le Moulin du Teinturier				hotel	9	15140	Rue de Montjoly	
+relation	132808			Saint-Paul-des-Landes	8	15250	15204					
+node	6041979892	44.9424483	2.3158240	Banette				bakery				
+way	257530039	44.9440630	2.3137105	Hôtel des voyageurs				hotel	22	15250	Grande Rue	
+relation	447652			Saint-Paul-de-Salers	8	15140	15205					
+node	1416055534	45.1337541	2.4869800	Camping a la ferme d'Apcher, Salers				hotel		15140		
+way	245102701	45.1547058	2.5362035	Musée du Buronnier				museum				
+way	346284248	45.1550037	2.5369314	Musée du Gençanaïre				museum				
+relation	3029833			Saint-Poncy	8	15500	15207					
+node	2326772770	45.1646372	3.1869291	Auberge de l'Alagnonette				hotel				
+relation	2471530			Saint-Santin-Cantalès	8	15150	15211					
+node	5501914641	45.0339310	2.2745468	Château de Vals				museum				
+relation	2073510			Saint-Saturnin	8	15190	15213					
+node	5501914642	45.2466228	2.7898420	Château de Combes				museum				
+way	428324036	45.2435167	2.7738736	Château de Peyrelade				museum				
+way	1106282118	45.2592181	2.8030476	Camping de la Plaine				hotel				
+relation	135751			Saint-Simon	8	15130	15215					
+way	242282887	44.9764515	2.5149325	Château d'Oyez				museum				
+way	242282920	44.9702230	2.4989465	Château de Lalaubie				museum				
+relation	2303090			Saint-Urcize	8	15110	15216					
+node	2015790231	44.6978589	3.0031556	Hôtel restaurant Chez Remise				hotel				
+node	6668098687	44.6976132	3.0042923	Boulangerie Vigouroux				bakery				
+way	360890054	44.6878737	2.9991873	Camping du domaine de l'Ours				hotel				
+relation	447643			Saint-Vincent-de-Salers	8	15380	15218					
+way	389798264	45.2149519	2.4944233	Château de Chanterelle				museum				
+way	390043316	45.2141003	2.5037103	Fournil Les Brémailles de l'Adret				bakery				
+way	394422532	45.2034250	2.5306715	Château de la Borie				museum				
+relation	1223496			Salers	8	15140	15219					
+node	1393762338	45.1388604	2.4950437	Pâtisserie Servans				bakery				
+node	1393802133	45.1376603	2.4932896	Hôtel Saluces				hotel				
+node	1393802135	45.1365101	2.4938678	Hôtel des Remparts				hotel	32		Avenue de Barrouze	
+node	1393802141	45.1373743	2.4928185	La Bastide				hotel				
+node	1393802170	45.1373208	2.4937706	Musée des Templiers				museum	5	15140	Rue des Templiers	
+node	1393808763	45.1385368	2.4936580	Aux Carrés de Salers				bakery	18	15140	Rue Notre-Dame	
+node	1433727476	45.1383188	2.4942434	Le Beffroi				hotel				
+way	107166837	45.1376588	2.4927806	Porte de la Martille				museum				
+way	107166892	45.1379850	2.4939577	Maison du Bailliage				museum				
+way	107167108	45.1381451	2.4937812	Beffroi				museum				
+way	109584242	45.1470114	2.4980953	Camping municipal Le Mouriol				hotel				
+way	1463070332	45.1385736	2.4954543	Le cimetière vieux				park				
+way	1463076678	45.1393276	2.4954253	Le Baillage				hotel				
+way	1463119906	45.1362338	2.4946824	Esplanade de Barrouze				park				
+relation	135774			Salins	8	15200	15220					
+way	146223256	45.1887400	2.3772325	Château de Mazerolles				museum				
+relation	127310			Sansac-de-Marmiesse	8	15130	15221					
+way	1302320079	44.8815552	2.3451847	Château de Veyrières				museum				
+relation	3044362			Sauvat	8	15240	15223					
+node	2431661394	45.3199666	2.4335239	Château de Chavaniac				museum				
+relation	2032859			Ségur-les-Villas	8	15300	15225					
+relation	8530764	45.2033812	2.8510770	Réserve naturelle des tourbières du Jolan et de la Gazelle				nature_reserve				
+relation	2500090			Siran	8	15150	15228					
+node	6063434446	44.9550647	2.1264757	Musée de l'accordéon et des instruments de musique populaire				museum				
+relation	3031912			Sourniac	8	15200	15230					
+way	513670142	45.2786148	2.3519629	Château de Sourniac				museum				
+relation	3028823			Talizat	8	15170	15231					
+node	11649378270	45.1143301	3.0469947	Boulangerie Laborie				bakery	11	15170	Rue des Écoles	
+way	297363247	45.1168100	3.0582477	Château de Vernières				museum				
+relation	2871406			Les Ternes	8	15100	15235					
+node	2431661397	44.9970738	3.0153300	Château des Ternes				museum				
+relation	447644			Thiézac	8	15800	15236					
+node	1760601226	45.0142777	2.6651847	L'Elancez				hotel				
+node	2373262602	45.0158093	2.6715728	Casteltinet				hotel				
+node	13644905001	45.0220385	2.6681705	La Ferme de Trielle				hotel		15800		
+way	155110513	45.0137995	2.6700420	Camping municipal La Bedisse				hotel				
+way	168526741	45.0145657	2.6684919	Espace Hélène Canis				park				
+way	225573389	45.0116263	2.6694983	Square Jean Baduel				park				
+way	316790690	45.0153801	2.6682497	Jardin des Balcons				park				
+relation	1493130			Tournemire	8	15310	15238					
+node	13089146441	45.0535922	2.4836440	Auberge Hotel De Tournemire				hotel				
+way	1304297538	45.0541911	2.4781997	Château d'Anjony				museum				
+way	1360728150	45.0522406	2.4828312	La Borie d’Hélipse				hotel	5	15310	Chemin du Moulin	
+relation	3059667			Trémouille	8	15270	15240					
+node	1872620078	45.4040377	2.6659844	Camping municipal Les bruyères				hotel		15270	La Crégut	
+relation	2906844			Trizac	8	15400	15243					
+node	3030886282	45.2481675	2.5366523	Camping Le Pioulat				hotel				
+way	299141260	45.2518853	2.5380735	Place du 18 Mars 1962				park				
+relation	135794			Valette	8	15400	15246					
+node	17851033	45.2593341	2.5958510	Scénoparc iO				museum				
+relation	1927280			Valuéjols	8	15300	15248					
+node	2326067316	45.0536244	2.9338929	Les blés d'or				bakery				
+relation	3046316			Vebret	8	15240	15250					
+way	303969747	45.3578045	2.5402620	Château de Couzan				museum				
+relation	135743			Velzic	8	15590	15252					
+way	248492006	44.9851100	2.5390920	Château de Clavières				museum				
+relation	118401			Vézac	8	15130	15255					
+way	149288740	44.9128930	2.5266510	Château de Caillac				museum				
+relation	1902780			Vic-sur-Cère	8	15800	15258					
+node	1800279058	44.9771559	2.6155945	Château de Cols				museum				
+node	1800281499	44.9700519	2.6094561	Château de Comblat				museum				
+node	1800281502	44.9799746	2.6242856	Hôtel de Monaco				museum				
+node	1800283064	44.9861456	2.6297852	Grange-étable et pigeonnier de la Prade				museum				
+node	2435123642	44.9797715	2.6256496	À la Tarte de Vic				bakery				
+node	13997787102	44.9767491	2.6349952	Maison des eaux minérales				museum	4	15800	Avenue des Sources	
+way	166089762	44.9805899	2.6303556	Camping municipal Vic'Nature				hotel				
+way	168940525	44.9894963	2.6418620	Camping CGU de Vic-sur-Cère				hotel		15800		Salvanhac
+way	229496269	44.9755296	2.6195919	Family Hôtel				hotel				
+way	229496320	44.9838461	2.6419504	Château de Lasalle				museum				
+way	231045850	44.9708732	2.6340477	Club la Pommeraie				hotel				
+way	671541892	44.9771284	2.6342531	Parc des Eaux				park				
+way	1587074014	44.9799435	2.6230142	Nouveau parc				park				
+way	1587084695	44.9808036	2.6251180	Parc de la Princesse Gabriella				park				
+relation	2967226			Vieillevie	8	15120	15260					
+node	4075856349	44.6446939	2.4194561	Château de Vieillevie				museum				
+node	5811916329	44.6444683	2.4191001	Hôtel de la Terrasse				hotel				
+relation	2927713			Vitrac	8	15220	15264					
+node	5186478033	44.8153402	2.3138235	La Tomette				hotel				
+relation	1792404			Ydes	8	15210	15265					
+node	1834993217	45.3481920	2.4379899	Ciné Vox				cinema				
+way	241170942	45.3509190	2.4717610	Château de Trancis				museum				
+relation	116435			Ytrac	8	15000;15130	15267					
+node	1799005355	44.9335291	2.3811733	Max' Hotel				hotel				
+node	1975075177	44.9137920	2.3620681	Saint-Paul Pain				bakery				
+way	266799599	44.9192240	2.4003570	Château de la Martinie				museum				
+relation	5759905			Le Rouget-Pers	8	15290	15268					
+node	1324672484	44.8505153	2.2316848	Camping Les Bouleaux				hotel				
+node	2736337118	44.8553824	2.2336126	Boulangerie Patisserie				bakery				
+way	832252328	44.9052102	2.2550766	Camping du Viaduc				hotel				
+way	833243193	44.8899836	2.2380245	Camping de la Ferme de Viescamp				hotel				
