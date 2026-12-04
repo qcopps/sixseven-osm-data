@@ -28,10 +28,10 @@ jobs:
       max-parallel: 2
       matrix:
         include:
-          - { name: es-madrid, extract: europe/spain/madrid, iso: ES-M, codes: "esmd kesmd", args: "" }
-          - { name: es-navarra, extract: europe/spain/navarra, iso: ES-NA, codes: "esnc kesnc", args: "" }
+          # the Geofabrik region extract is exactly the region: keep every venue of the file (the region boundary is not in it)
+          - { name: es-madrid, extract: europe/spain/madrid, iso: ES-M, codes: "esmd kesmd", args: "--no-country" }
+          - { name: es-navarra, extract: europe/spain/navarra, iso: ES-NA, codes: "esnc kesnc", args: "--no-country" }
           - { name: austria-ski, extract: europe/austria, iso: AT, codes: "atski katski", args: "--no-country --bboxes=12.34,47.42,12.45,47.48;10.22,47.11,10.32,47.15;10.25,46.99,10.33,47.04" }
-          - { name: berlin, extract: europe/germany/berlin, iso: DE, codes: "kber", args: "--no-country" }
           - { name: stockholm, extract: europe/sweden, iso: SE, codes: "ksto", args: "--no-country --bboxes=17.85,59.25,18.20,59.40" }
     steps:
       - uses: actions/checkout@v4
@@ -45,8 +45,11 @@ jobs:
       - name: Download the Geofabrik extract
         run: |
           mkdir -p dl out
-          curl -fsSL --retry 10 --retry-delay 60 --retry-all-errors -A "sixseven-osm-data (GitHub Actions)" \
-            -o dl/full.osm.pbf "https://download.geofabrik.de/${{ matrix.extract }}-latest.osm.pbf"
+          # Geofabrik first, then the OpenStreetMap France mirror (Geofabrik refused some runners)
+          curl -fsSL --retry 4 --retry-delay 60 --retry-all-errors -A "sixseven-osm-data (GitHub Actions)" \
+            -o dl/full.osm.pbf "https://download.geofabrik.de/${{ matrix.extract }}-latest.osm.pbf" \
+          || curl -fsSL --retry 4 --retry-delay 60 --retry-all-errors -A "sixseven-osm-data (GitHub Actions)" \
+            -o dl/full.osm.pbf "https://download.openstreetmap.fr/extracts/${{ matrix.extract }}-latest.osm.pbf"
           ls -la dl
       - name: Keep only what the extraction reads
         run: |
