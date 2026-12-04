@@ -9,6 +9,8 @@ import os, re, sys, unicodedata
 ORDER = ['film', 'serie', 'livre', 'bd', 'album', 'artiste', 'club', 'jeu_societe', 'jeu_video', 'plat', 'boisson', 'spectacle', 'festival']
 FR_ONLY = {'plat', 'boisson'}
 MASC, FEM = 'Q499327', 'Q1775415'
+CATEGORIES = {'restauration rapide', 'dessert', 'pâtisserie', 'plat', 'mets', 'aliment', 'nourriture', 'boisson', 'boisson alcoolisée', 'cocktail avec alcool', 'boisson non alcoolisée', 'soda', 'repas'}
+FEST = re.compile(r'fest|mostra|biennale|berlinale|carnaval|rock|jazz|solidays|coachella|glastonbury|tomorrowland|lollapalooza|primavera|s[oó]nar|burning man|eurock|francofolies|charrues|bourges|roskilde|sziget|woodstock|wacken|pal[eé]o|montreux|we love green|hellfest|main square|garorock|cannes|sundance|venise|venice|toronto|awakenings|dekmantel|ultra music|electric|weekend|open.?air|music', re.I)
 
 
 def norm(s):
@@ -49,7 +51,10 @@ def main():
             if not title or re.fullmatch(r'Q\d+', title) or len(title) > 100:
                 skipped += 1
                 continue
-            if fam in FR_ONLY and (re.search(r'\d', title) or len(title) > 50 or title.lower().startswith(('cuisine', 'liste'))):
+            if fam in FR_ONLY and (re.search(r'\d', title) or len(title) > 50 or title.lower().startswith(('cuisine', 'liste')) or title.lower() in CATEGORIES):
+                skipped += 1
+                continue
+            if fam == 'festival' and not FEST.search(title + ' ' + en):
                 skipped += 1
                 continue
             seen.add(q)
@@ -82,6 +87,8 @@ def main():
                     article = 'un'
                 elif w.endswith(('s', 'x')) and len(w) > 3:
                     article = 'des'
+                elif w.endswith('e') and not w.endswith(('age', 'isme', 'ème', 'ède', 'one', 'ome', 'ste', 'ère', 'ble', 'tre', 'ice')):
+                    article = 'une'
                 else:
                     article = 'un'
             photo = 't' if fam in FR_ONLY else 'f'
