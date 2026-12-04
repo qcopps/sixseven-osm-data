@@ -1,0 +1,132 @@
+name: build-kinds
+
+# Builds place files for the Six-seven app outside France (area/extract_country.py), December 2026:
+# - codes starting with "k": the 16 new place kinds (scripts/kinds.py), run with --kinds;
+# - other codes: bars / pubs / cafés / restaurants (Spain, ski resorts).
+# Each matrix line downloads one Geofabrik extract and builds every code of its "codes" list.
+# Data © OpenStreetMap contributors, ODbL.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/build-kinds.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-kinds
+  cancel-in-progress: false
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        include:
+          - { name: kenya, extract: africa/kenya, iso: KE, codes: "kkenya", args: "" }
+          - { name: es-andalucia, extract: europe/spain/andalucia, iso: ES-AN, codes: "esan kesan", args: "" }
+          - { name: es-aragon, extract: europe/spain/aragon, iso: ES-AR, codes: "esar kesar", args: "" }
+          - { name: es-asturias, extract: europe/spain/asturias, iso: ES-AS, codes: "esas kesas", args: "" }
+          - { name: es-cantabria, extract: europe/spain/cantabria, iso: ES-CB, codes: "escb kescb", args: "" }
+          - { name: es-castilla-la-mancha, extract: europe/spain/castilla-la-mancha, iso: ES-CM, codes: "escm kescm", args: "" }
+          - { name: es-castilla-y-leon, extract: europe/spain/castilla-y-leon, iso: ES-CL, codes: "escl kescl", args: "" }
+          - { name: es-cataluna, extract: europe/spain/cataluna, iso: ES-CT, codes: "esct kesct", args: "" }
+          - { name: es-extremadura, extract: europe/spain/extremadura, iso: ES-EX, codes: "esex kesex", args: "" }
+          - { name: es-galicia, extract: europe/spain/galicia, iso: ES-GA, codes: "esga kesga", args: "" }
+          - { name: es-islas-baleares, extract: europe/spain/islas-baleares, iso: ES-IB, codes: "esib kesib", args: "" }
+          - { name: es-la-rioja, extract: europe/spain/la-rioja, iso: ES-RI, codes: "esri kesri", args: "" }
+          - { name: es-madrid, extract: europe/spain/madrid, iso: ES-MD, codes: "esmd kesmd", args: "" }
+          - { name: es-murcia, extract: europe/spain/murcia, iso: ES-MC, codes: "esmc kesmc", args: "" }
+          - { name: es-navarra, extract: europe/spain/navarra, iso: ES-NC, codes: "esnc kesnc", args: "" }
+          - { name: es-pais-vasco, extract: europe/spain/pais-vasco, iso: ES-PV, codes: "espv kespv", args: "" }
+          - { name: es-valencia, extract: europe/spain/valencia, iso: ES-VC, codes: "esvc kesvc", args: "" }
+          - { name: london, extract: europe/united-kingdom/england/greater-london, iso: GB, codes: "kldn", args: "--no-country" }
+          - { name: brussels, extract: europe/belgium, iso: BE, codes: "kbru", args: "--no-country --bboxes=4.24,50.76,4.49,50.92" }
+          - { name: milan, extract: europe/italy/nord-ovest, iso: IT, codes: "kmil", args: "--no-country --bboxes=9.04,45.38,9.28,45.54" }
+          - { name: rome, extract: europe/italy/centro, iso: IT, codes: "krom", args: "--no-country --bboxes=12.23,41.65,12.86,42.05" }
+          - { name: courmayeur, extract: europe/italy/nord-ovest, iso: IT, codes: "cmy kcmy", args: "--no-country --bboxes=6.90,45.75,7.02,45.83" }
+          - { name: cortina, extract: europe/italy/nord-est, iso: IT, codes: "ctn kctn", args: "--no-country --bboxes=12.08,46.50,12.19,46.58" }
+          - { name: swiss-ski, extract: europe/switzerland, iso: CH, codes: "chski kchski", args: "--no-country --bboxes=7.70,45.99,7.80,46.05;7.19,46.07,7.27,46.12;9.79,46.47,9.89,46.53;7.43,46.28,7.53,46.33;7.24,46.44,7.33,46.50" }
+          - { name: austria-ski, extract: europe/austria, iso: AT, codes: "atski katski", args: "--no-country --bboxes=12.34,47.42,12.45,47.48;10.22,47.11,10.32,47.15;10.25,46.99,10.33,47.04" }
+          - { name: vienna, extract: europe/austria, iso: AT, codes: "kvie", args: "--no-country --bboxes=16.18,48.11,16.58,48.33" }
+          - { name: amsterdam, extract: europe/netherlands/noord-holland, iso: NL, codes: "kams", args: "--no-country --bboxes=4.73,52.28,5.07,52.43" }
+          - { name: berlin, extract: europe/germany/berlin, iso: DE, codes: "kber", args: "--no-country" }
+          - { name: prague, extract: europe/czech-republic, iso: CZ, codes: "kprg", args: "--no-country --bboxes=14.22,49.94,14.71,50.18" }
+          - { name: lisbon, extract: europe/portugal, iso: PT, codes: "klis", args: "--no-country --bboxes=-9.25,38.68,-9.08,38.80" }
+          - { name: copenhagen, extract: europe/denmark, iso: DK, codes: "kcph", args: "--no-country --bboxes=12.45,55.61,12.66,55.73" }
+          - { name: dublin, extract: europe/ireland-and-northern-ireland, iso: IE, codes: "kdub", args: "--no-country --bboxes=-6.39,53.27,-6.11,53.42" }
+          - { name: athens, extract: europe/greece, iso: GR, codes: "kath", args: "--no-country --bboxes=23.65,37.92,23.80,38.05" }
+          - { name: budapest, extract: europe/hungary, iso: HU, codes: "kbud", args: "--no-country --bboxes=18.92,47.35,19.33,47.61" }
+          - { name: warsaw, extract: europe/poland/mazowieckie, iso: PL, codes: "kwaw", args: "--no-country --bboxes=20.85,52.10,21.27,52.37" }
+          - { name: stockholm, extract: europe/sweden, iso: SE, codes: "ksto", args: "--no-country --bboxes=17.85,59.25,18.20,59.40" }
+          - { name: oslo, extract: europe/norway, iso: "NO", codes: "kosl", args: "--no-country --bboxes=10.62,59.85,10.90,59.98" }
+          - { name: helsinki, extract: europe/finland, iso: FI, codes: "khel", args: "--no-country --bboxes=24.82,60.13,25.10,60.25" }
+          - { name: dubai, extract: asia/gcc-states, iso: AE, codes: "kdxb", args: "--no-country --bboxes=55.05,24.95,55.45,25.35" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install libraries
+        run: |
+          pip install osmium==4.3.2 shapely
+          sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool
+      - name: Download the Geofabrik extract
+        run: |
+          mkdir -p dl out
+          curl -fsSL --retry 3 --retry-delay 30 -A "sixseven-osm-data (GitHub Actions)" \
+            -o dl/full.osm.pbf "https://download.geofabrik.de/${{ matrix.extract }}-latest.osm.pbf"
+          ls -la dl
+      - name: Keep only what the extraction reads
+        run: |
+          KINDS=$(python3 -I -c "import sys; sys.path.insert(0, 'scripts'); import kinds; print(' '.join(kinds.TAGS_FILTER))")
+          osmium tags-filter dl/full.osm.pbf nwr/amenity nwr/leisure=beach_resort $KINDS \
+            r/boundary=administrative n/place=city,town,village nwr/addr:housenumber w/highway -o dl/extract.osm.pbf --overwrite
+          rm dl/full.osm.pbf
+          ls -la dl
+      - name: Extract
+        env:
+          ARGS: ${{ matrix.args }}
+        run: |
+          set -o pipefail
+          for c in ${{ matrix.codes }}; do
+            K=""
+            case "$c" in k*) K="--kinds" ;; esac
+            # shellcheck disable=SC2086
+            python3 -I area/extract_country.py dl/extract.osm.pbf out "$c" "${{ matrix.iso }}" $K $ARGS 2>&1 | tee "out/log_${c}.txt" \
+              || echo "FAILED: $c" >> "out/log_${c}.txt"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kout-${{ matrix.name }}
+          path: out/
+          retention-days: 7
+
+  commit:
+    needs: extract
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+          pattern: kout-*
+          merge-multiple: true
+      - name: Commit the files
+        run: |
+          mkdir -p data logs
+          cp artifacts/*_poi.csv artifacts/*_addr.csv artifacts/*_roads.json data/ 2>/dev/null || true
+          cp artifacts/log_* logs/ 2>/dev/null || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data logs
+          git commit -m "Place files: new kinds, Spain, ski resorts, cities (data © OpenStreetMap contributors, ODbL)" || echo "nothing to commit"
+          git pull --rebase origin main
+          git push
