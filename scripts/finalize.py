@@ -81,7 +81,7 @@ def low(s):
 def load(data, code):
     kinds_mode = code.startswith('k')
     allowed = KINDS if kinds_mode else BARS
-    types = ('node', 'way', 'relation') if kinds_mode else ('node', 'way', 'relation', 'overture')
+    types = ('node', 'way', 'relation', 'overture')   # Overture venues too (Kenya places to stay, kkenyaov)
     country, pc_re_s = meta(code)
     pc_re = re.compile(pc_re_s)
     v, seen = [], set()
