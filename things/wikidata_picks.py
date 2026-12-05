@@ -8,15 +8,11 @@ import json, os, sys, time, urllib.parse, urllib.request
 EP = 'https://query.wikidata.org/sparql'
 UA = 'sixseven-things/1.0 (https://github.com/qcopps/sixseven-osm-data; titles picked by hand)'
 OUT = sys.argv[1] if len(sys.argv) > 1 else 'data/things/final/picks.tsv'
+# (picks.tsv holds the last run only: earlier runs are already in the catalogue)
 
 # (English label, year, family)
 PICKS = [
-    ('Kill Bill: Volume 1', 2003, 'film'),
-    ('The Castle of Cagliostro', 1979, 'film'), ('Nausicaä of the Valley of the Wind', 1984, 'film'),
-    ('Castle in the Sky', 1986, 'film'), ('My Neighbor Totoro', 1988, 'film'), ("Kiki's Delivery Service", 1989, 'film'),
-    ('Porco Rosso', 1992, 'film'), ('Princess Mononoke', 1997, 'film'), ('Spirited Away', 2001, 'film'),
-    ("Howl's Moving Castle", 2004, 'film'), ('Ponyo', 2008, 'film'), ('The Wind Rises', 2013, 'film'),
-    ('The Boy and the Heron', 2023, 'film'),
+    ('Kill Bill: Volume 1', 2003, 'film'), ('Kill Bill: Vol. 1', 2003, 'film'), ('Kill Bill Volume 1', 2003, 'film'),
 ]
 
 

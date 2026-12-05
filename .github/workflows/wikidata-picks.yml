@@ -19,14 +19,14 @@ jobs:
         with:
           python-version: '3.12'
       - name: Query Wikidata
-        run: python3 -I things/wikidata_picks.py data/things/final/picks.tsv 2>&1 | tee picks-log.txt
+        run: python3 -I things/wikidata_picks.py data/things/final/picks2.tsv 2>&1 | tee picks-log.txt
       - name: Commit
         if: always()
         run: |
           mkdir -p logs && cp picks-log.txt logs/picks-log.txt || true
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/things/final/picks.tsv logs/picks-log.txt
+          git add data/things/final/picks2.tsv logs/picks-log.txt
           git commit -m "Choses: titles picked by hand from Wikidata (CC0) [skip ci]" || echo "nothing to commit"
           git pull --rebase -X theirs origin main
           git push
