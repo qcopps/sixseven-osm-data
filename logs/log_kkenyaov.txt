@@ -1,0 +1,22 @@
+Overture release: 2026-11-18.0
+columns: ['addresses', 'basic_category', 'bbox', 'brand', 'confidence', 'emails', 'geometry', 'id', 'names', 'operating_status', 'phones', 'socials', 'sources', 'taxonomy', 'theme', 'type', 'version', 'websites']
+6321 places to stay in the box (before confidence / status filters)
+  confidence >= 0.3: 6237
+  confidence >= 0.5: 5848
+  confidence >= 0.6: 4912
+  confidence >= 0.7: 4034
+  confidence >= 0.8: 2764
+  confidence >= 0.9: 1480
+  operating status: {'': 6316, 'open': 5}
+  top categories: [(('hotel', 'hotel'), 4271), (('hotel', 'lodging'), 548), (('hotel', 'lodge'), 379), (('hotel', 'resort'), 322), (('hotel', 'bed_and_breakfast'), 271), (('hotel', 'campground'), 196), (('hotel', 'hostel'), 159), (('hotel', 'service_apartment'), 81), (('hotel', 'cottage'), 42), (('hotel', 'cabin'), 17), (('hotel', 'beach_resort'), 14), (('hotel', 'motel'), 13), (('hotel', 'inn'), 4), (('hotel', 'ski_resort'), 2), (('hotel', 'rv_park'), 2)]
+  55 crowded points (416 places on them)
+kept 4495 places (confidence >= 0.6); dropped {'confidence': 1409, 'closed': 0, 'category': 0, 'name': 131, 'point': 286}
+pass A: 6735 venues in the file, 8875 places, 1498 admin areas, country KE found: True
+venues inside KE: 6717; places inside: 8577
+other source: 3781 venues inside KE; 878 already in OpenStreetMap, 15 duplicates of each other; 2888 new
+  not a metropolitan area: Kakamega (3012 km²)
+metropolitan areas: 6 Kisumu, Nakuru, Mombasa, Kitui, Nairobi, Garissa
+kinds: {'hotel': 2888}
+town source: {'metro': 890, 'nearest': 314, 'near': 1071, 'addr_city': 613}; 547 towns
+biggest towns: Nairobi 611, Mombasa 178, Nakuru 83, Kisumu 82, Ukunda 55, Eldoret 53, Watamu 49, Nyeri 49, Malindi 45, Nanyuki 28, Ruiru 28, Kisii 26, Thika 26, Voi 25, Galu 23, Mtwapa 23, Narok 23, Kilifi 22, Lamu 22, Bungoma 21, Murang'a 21, Embu 21, Athi River 19, Kitale 18, Machakos 17
+kkenyaov: 2888 venues in 547 towns, 93 addresses, 2712 roads
