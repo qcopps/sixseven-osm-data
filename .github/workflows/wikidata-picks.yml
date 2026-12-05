@@ -1,0 +1,32 @@
+name: wikidata-picks
+
+# Titles picked by hand for albums (Miyazaki, Kill Bill: Volume 1…) that the big lists missed, from Wikidata (CC0).
+# Writes data/things/final/picks.tsv, loaded by osm_import.things_tick.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Query Wikidata
+        run: python3 -I things/wikidata_picks.py data/things/final/picks.tsv 2>&1 | tee picks-log.txt
+      - name: Commit
+        if: always()
+        run: |
+          mkdir -p logs && cp picks-log.txt logs/picks-log.txt || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/things/final/picks.tsv logs/picks-log.txt
+          git commit -m "Choses: titles picked by hand from Wikidata (CC0) [skip ci]" || echo "nothing to commit"
+          git pull --rebase -X theirs origin main
+          git push
