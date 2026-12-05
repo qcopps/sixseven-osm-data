@@ -1,0 +1,92 @@
+name: build-overture-lodging
+
+# Kenya: hotels, safari lodges and camps from the Overture Maps places theme (Meta, Microsoft, Foursquare,
+# AllThePlaces…) that OpenStreetMap does not have yet. area/overture_venues.py reads them (mode « lodging »,
+# kind « hotel »), then area/extract_country.py --kinds --venues drops the ones OpenStreetMap already has
+# (similar name within --dup_m metres) and attaches each to its town. Output: data/kkenyaov_{poi,addr}.csv
+# and data/kkenyaov_roads.json, finalized offline with scripts/finalize.py (code kkenyaov).
+# Overture places: CDLA-Permissive-2.0 / Apache-2.0 / CC0 depending on the source; OSM data © OpenStreetMap contributors, ODbL.
+
+on:
+  workflow_dispatch:
+    inputs:
+      min_confidence: { description: 'Minimum Overture confidence (0-1)', default: '0.6' }
+      dup_m: { description: 'Distance (m) under which a similar OSM name is the same place', default: '600' }
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-overture-lodging
+  cancel-in-progress: false
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      CODE: kkenyaov
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install libraries
+        run: |
+          pip install osmium==4.3.2 shapely duckdb
+          sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool
+      - name: Read the Overture places to stay
+        run: |
+          mkdir -p dl out
+          RELEASE=$(aws s3 ls --no-sign-request s3://overturemaps-us-west-2/release/ | awk '{print $2}' | tr -d '/' | sort | tail -1)
+          echo "Overture release: $RELEASE" | tee "out/log_$CODE.txt"
+          set -o pipefail
+          python3 -I area/overture_venues.py "$RELEASE" "33.9,-4.8,41.95,5.1" dl/overture.tsv "${{ inputs.min_confidence || '0.6' }}" lodging 2>&1 | tee -a "out/log_$CODE.txt"
+      - name: Download the Geofabrik extract
+        run: |
+          curl -fsSL --retry 3 --retry-delay 30 -A "sixseven-osm-data (GitHub Actions)" \
+            -o dl/full.osm.pbf "https://download.geofabrik.de/africa/kenya-latest.osm.pbf" \
+          || curl -fsSL --retry 3 --retry-delay 30 -A "sixseven-osm-data (GitHub Actions)" \
+            -o dl/full.osm.pbf "https://download.openstreetmap.fr/extracts/africa/kenya-latest.osm.pbf"
+          KINDS=$(python3 -I -c "import sys; sys.path.insert(0, 'scripts'); import kinds; print(' '.join(kinds.TAGS_FILTER))")
+          osmium tags-filter dl/full.osm.pbf nwr/amenity nwr/leisure=beach_resort $KINDS \
+            r/boundary=administrative n/place=city,town,village nwr/addr:housenumber w/highway -o dl/extract.osm.pbf --overwrite
+          rm dl/full.osm.pbf
+      - name: Drop what OpenStreetMap has, attach towns, addresses and roads
+        run: |
+          set -o pipefail
+          python3 -I area/extract_country.py dl/extract.osm.pbf out "$CODE" KE --kinds --venues=dl/overture.tsv --dup_m="${{ inputs.dup_m || '600' }}" 2>&1 | tee -a "out/log_$CODE.txt"
+      - name: Keep the log even on failure
+        if: failure()
+        run: |
+          mkdir -p out
+          echo "FAILED: $CODE" >> "out/log_$CODE.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: out-kkenyaov
+          path: out/
+          retention-days: 7
+
+  commit:
+    needs: extract
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+          pattern: out-*
+          merge-multiple: true
+      - name: Commit the files
+        run: |
+          mkdir -p data logs
+          cp artifacts/*_poi.csv artifacts/*_addr.csv artifacts/*_roads.json data/ 2>/dev/null || true
+          cp artifacts/log_* logs/ 2>/dev/null || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data logs
+          git commit -m "Kenya places to stay from Overture (Overture Maps places; OSM data © OpenStreetMap contributors, ODbL) [skip ci]" || echo "nothing to commit"
+          git pull --rebase origin main
+          git push

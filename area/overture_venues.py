@@ -1,8 +1,8 @@
-"""Bars, pubs, cafés and restaurants of a bounding box from the Overture Maps places theme
+"""Bars, pubs, cafés and restaurants (or, with mode « lodging », hotels, lodges and camps) of a bounding box from the Overture Maps places theme
 (https://docs.overturemaps.org/guides/places, CDLA-Permissive-2.0 / Apache-2.0 / CC0 depending on the source),
 written as a TSV for area/extract_country.py --venues=<file>.
 
-Usage: python3 -I overture_venues.py <release, e.g. 2026-11-18.0> <xmin,ymin,xmax,ymax> <out.tsv> [min_confidence]
+Usage: python3 -I overture_venues.py <release, e.g. 2026-11-18.0> <xmin,ymin,xmax,ymax> <out.tsv> [min_confidence] [food|lodging]
 """
 import re
 import sys
@@ -25,12 +25,18 @@ JUNK = re.compile(r"\b(technolog\w*|enterprises?|college|academy|school|universi
 # Fast-food chains filed as restaurants (OpenStreetMap's fast_food is not imported either).
 CHAINS = re.compile(r"^(kfc|chicken inn|pizza inn|galito'?s|burger king|mcdonald'?s|domino'?s|subway|debonairs|creamy inn|"
                     r"hashi express|steers|simbisa)\b", re.IGNORECASE)
+# Places to stay (mode « lodging », kind « hotel »): safari lodges and camps, hotels, guest houses. Holiday rentals
+# and apartments are left out (private flats, not places people meet).
+LODGING = ["lodging", "hotel", "resort", "lodge", "motel", "inn", "bed_and_breakfast", "guest_house", "hostel",
+           "campground", "cabin", "cottage", "holiday_park", "beach_resort", "resort_hotel", "safari"]
+LODGING_EXCLUDED = ["holiday_rental_home", "apartment", "serviced_apartment", "private_lodging", "vacation_rental"]
 SAME_POINT_MAX = 3   # more places than this on the exact same point = a default geocode (junk)
 
 
 def main():
     release, bbox, out = sys.argv[1:4]
     min_conf = float(sys.argv[4]) if len(sys.argv) > 4 else 0.6
+    mode = sys.argv[5] if len(sys.argv) > 5 else "food"
     xmin, ymin, xmax, ymax = (float(v) for v in bbox.split(","))
     con = duckdb.connect()
     con.execute("INSTALL httpfs; LOAD httpfs; SET s3_region='us-west-2';")
@@ -50,6 +56,9 @@ def main():
       WHERE bbox.xmin BETWEEN {xmin} AND {xmax} AND bbox.ymin BETWEEN {ymin} AND {ymax}
     )
     SELECT *, CASE
+        WHEN '{mode}' = 'lodging' THEN CASE
+          WHEN (list_has_any(h, {LODGING}) OR cat IN {tuple(LODGING)} OR basic IN {tuple(LODGING)})
+               AND NOT list_has_any(h, {LODGING_EXCLUDED}) AND cat NOT IN {tuple(LODGING_EXCLUDED)} THEN 'hotel' END
         WHEN list_contains(h, 'pub') OR basic = 'pub' OR cat LIKE '%pub' THEN 'pub'
         WHEN list_has_any(h, {BAR}) OR basic IN ('bar', 'nightclub', 'night_club', 'lounge') OR cat LIKE '%\\_bar' ESCAPE '\\' THEN 'bar'
         WHEN list_has_any(h, {CAFE}) OR basic IN ('cafe', 'coffee_shop') THEN 'cafe'
@@ -60,7 +69,7 @@ def main():
     """
     rows = con.execute(f"SELECT * FROM ({q}) WHERE kind IS NOT NULL AND name IS NOT NULL").fetchall()
     names = [d[0] for d in con.description]
-    print(f"{len(rows)} food & drink places in the box (before confidence / status filters)", flush=True)
+    print(f"{len(rows)} {'places to stay' if mode == 'lodging' else 'food & drink places'} in the box (before confidence / status filters)", flush=True)
     i = {n: k for k, n in enumerate(names)}
     for th in (0.3, 0.5, 0.6, 0.7, 0.8, 0.9):
         print(f"  confidence >= {th}: {sum(1 for r in rows if (r[i['confidence']] or 0) >= th)}", flush=True)

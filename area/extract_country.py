@@ -143,10 +143,10 @@ def main():
         return not boxes or any(b[0] <= v["lon"] <= b[2] and b[1] <= v["lat"] <= b[3] for b in boxes)
 
     def kind_of(t):
+        if t.get("_kind"):   # another source's venue (Overture) already carries its kind, also with --kinds
+            return t["_kind"]
         if kinds_mode:
             return kinds.new_kind(t, guest=True)
-        if t.get("_kind"):
-            return t["_kind"]
         a = t.get("amenity")
         if a in AMENITIES:
             return a
@@ -216,16 +216,20 @@ def main():
         # Other source: keep its venues inside the country that OpenStreetMap does not already have.
         lat0 = sum(v["lat"] for v in kept) / max(1, len(kept)) if kept else 0.0
         kx = 111320 * math.cos(math.radians(lat0))
+        # --dup_m: how far an OpenStreetMap copy with a similar name may be (safari camps spread over hundreds of metres).
+        dup_m = float(opts.get("dup_m", 150))
+        cell = max(150.0, dup_m)
         osm = defaultdict(list)
         for v in kept:
-            osm[(int(v["lon"] * kx // 150), int(v["lat"] * 111000 // 150))].append((v["lon"] * kx, v["lat"] * 111000, vnorm(v["tags"].get("name"))))
+            osm[(int(v["lon"] * kx // cell), int(v["lat"] * 111000 // cell))].append((v["lon"] * kx, v["lat"] * 111000, vnorm(v["tags"].get("name"))))
         other = [v for v in read_overture(opts["venues"]) if country.contains(Point(v["lon"], v["lat"]))]
         fresh, dup_osm, dup_self, seen = [], 0, 0, defaultdict(list)
         for v in sorted(other, key=lambda v: (-v["conf"], v["id"])):   # best-rated copy first
             x, y, n = v["lon"] * kx, v["lat"] * 111000, vnorm(v["tags"]["name"])
+            gx, gy = int(x // cell), int(y // cell)
+            near = [(a, b, m) for i in (gx - 1, gx, gx + 1) for j in (gy - 1, gy, gy + 1) for a, b, m in osm.get((i, j), ())]
             cx, cy = int(x // 150), int(y // 150)
-            near = [(a, b, m) for i in (cx - 1, cx, cx + 1) for j in (cy - 1, cy, cy + 1) for a, b, m in osm.get((i, j), ())]
-            if any(math.hypot(a - x, b - y) <= 150 and similar(m, n) for a, b, m in near):
+            if any(math.hypot(a - x, b - y) <= dup_m and similar(m, n) for a, b, m in near):
                 dup_osm += 1
                 continue
             mine = [(a, b, m) for i in (cx - 1, cx, cx + 1) for j in (cy - 1, cy, cy + 1) for a, b, m in seen.get((i, j), ())]

@@ -18,7 +18,7 @@ KINDS = {'bakery', 'ice_cream', 'wine_shop', 'market', 'music_venue', 'nightclub
 BARS = {'bar', 'pub', 'cafe', 'restaurant', 'biergarten', 'nightclub'}
 
 COUNTRY = {
-    'kkenya': ('Kenya', r'^\d{5}$'), 'kldn': ('United Kingdom', r'^[A-Z]{1,2}\d[A-Z\d]?\s?\d[A-Z]{2}$'),
+    'kkenya': ('Kenya', r'^\d{5}$'), 'kkenyaov': ('Kenya', r'^\d{5}$'), 'kldn': ('United Kingdom', r'^[A-Z]{1,2}\d[A-Z\d]?\s?\d[A-Z]{2}$'),
     'kmil': ('Italia', r'^\d{5}$'), 'krom': ('Italia', r'^\d{5}$'), 'kbru': ('Belgique', r'^\d{4}$'),
     'chski': ('Suisse', r'^\d{4}$'), 'kchski': ('Suisse', r'^\d{4}$'), 'atski': ('Österreich', r'^\d{4}$'),
     'katski': ('Österreich', r'^\d{4}$'), 'cmy': ('Italia', r'^\d{5}$'), 'kcmy': ('Italia', r'^\d{5}$'),
@@ -468,7 +468,7 @@ def main():
     for code in codes:
         v, a, segs, (country, _) = load(data, code)
         stats = process(v, a, segs, country) if v else {}
-        if code == 'kkenya':
+        if code in ('kkenya', 'kkenyaov'):
             ke_fix(v)
         for m in v:
             if code == 'kldn':
