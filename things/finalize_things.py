@@ -46,7 +46,8 @@ def main():
             if not q.startswith('Q') or q in seen:
                 skipped += 1
                 continue
-            title = fr or ('' if fam in FR_ONLY else en)
+            # Some famous titles came back without any label (Pulp Fiction, Alien…): their original title stands in.
+            title = fr or ('' if fam in FR_ONLY else (en or orig))
             title = clean(title, 120)
             if not title or re.fullmatch(r'Q\d+', title) or len(title) > 100:
                 skipped += 1
